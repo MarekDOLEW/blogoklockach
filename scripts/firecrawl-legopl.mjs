@@ -22,6 +22,8 @@
 // Wymaga FIRECRAWL_KEY. Użycie:
 //   node scripts/firecrawl-legopl.mjs --wyjscie katalog-legopl.json
 //   node scripts/firecrawl-legopl.mjs --strony 3            # próbka: 3 strony z każdego listingu
+//   node scripts/firecrawl-legopl.mjs --black-friday        # dodatkowo listing kampanii BF/CM
+//   node scripts/firecrawl-legopl.mjs --kampania <url>      # dodatkowo dowolny listing kampanii
 //   node scripts/firecrawl-legopl.mjs --rrp ceny-rrp.json   # dodatkowo plik dla wczytaj-rrp.mjs
 //   node scripts/firecrawl-legopl.mjs --mimo-alarmu         # zapisz mimo alarmu strażnika (tylko człowiek)
 //   node scripts/firecrawl-legopl.mjs --z-pliku katalog.json --rrp ceny-rrp.json
@@ -44,6 +46,13 @@ const LISTING = 'https://www.lego.com/pl-pl/categories/all-sets';
 // że żaden przeceniony zestaw nie wypadnie przez niepełne stronicowanie /all-sets.
 const WYPRZEDAZ = 'https://www.lego.com/pl-pl/categories/sales-and-deals';
 const LISTINGI = [LISTING, WYPRZEDAZ];
+// Trzeci listing NA ŻĄDANIE (od 29.11.2026). Powód: w weekend Black Friday
+// przeceny żyją na osobnej stronie kampanii, nie w /all-sets ani /sales-and-deals.
+// Sprawdzone 28.11.2026: 75192, 21333, 10335, 21353 i 75367 były przecenione na
+// karcie /black-friday-deals i NIE WYSTĄPIŁY w żadnym z dwóch listingów, więc
+// tabela huba pokazywała dla nich cenę katalogową z poprzedniego tygodnia.
+// `--kampania <url>` dokłada dowolny listing kampanii, `--black-friday` to skrót.
+const BLACK_FRIDAY = 'https://www.lego.com/pl-pl/black-friday-deals';
 const NA_STRONIE = 24; // tyle kafelków oddaje jedna strona listingu
 // Strażnik parsera (od 14.10.2026). Na stronie, z której parser zgubił więcej
 // niż ZGUBIONE_NA_STRONIE kafelków, coś się rozjechało — 14.10 stary parser
@@ -65,6 +74,10 @@ const limitStron = Number(opcja('strony') ?? 0) || Infinity;
 const zPliku = opcja('z-pliku');
 const mimoAlarmu = args.includes('--mimo-alarmu');
 const tryb = opcja('tryb') ?? 'markdown'; // 'markdown' (tanio, regułą) | 'ekstrakcja' (drogo, modelem)
+const kampania = args.includes('--black-friday') ? BLACK_FRIDAY : opcja('kampania');
+if (kampania) LISTINGI.push(kampania);
+const etykietaDla = (baza) =>
+  baza === WYPRZEDAZ ? 'wyprzedaż' : baza === kampania ? 'kampania' : 'katalog';
 if (!['markdown', 'ekstrakcja'].includes(tryb)) {
   console.error("--tryb przyjmuje 'markdown' albo 'ekstrakcja'.");
   process.exit(2);
@@ -149,7 +162,7 @@ async function pobierzStrone(baza, nr) {
         const md = dane?.markdown ?? '';
         const produkty = parsujListing(md);
         kafelkiStron.push({
-          etykieta: baza === WYPRZEDAZ ? 'wyprzedaż' : 'katalog',
+          etykieta: etykietaDla(baza),
           nr,
           kafelki: policzKafelki(md),
           produkty: produkty.length,
@@ -229,7 +242,7 @@ async function przejdzListing(baza, etykieta) {
 
 if (!zPliku) {
   for (const baza of LISTINGI) {
-    const etykieta = baza === WYPRZEDAZ ? 'wyprzedaż' : 'katalog';
+    const etykieta = etykietaDla(baza);
     const przed = zebrane.size;
     const dalej = await przejdzListing(baza, etykieta);
     console.log(`  ${etykieta}: ${zebrane.size - przed} pozycji, których nie miał poprzedni listing`);
