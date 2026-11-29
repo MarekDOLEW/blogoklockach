@@ -1201,6 +1201,7 @@ Trzy rzeczy warte zapisania, bo dotyczą każdego kolejnego dopisywania:
 **Mamy?** — tak: huby `/zestaw/42709/`, `/zestaw/42718/`, `/zestaw/42719/`, `/zestaw/67005/` i tabela potwierdzonych w `/zapowiedzi-lego-2027/`; brakuje tekstu.
 **Zrobić:** — tekst o styczniowej fali Friends 2027 na podstawie tych hubów (według StoneWars styczeń to 13 zestawów Friends i dwa polybagi, więc ta trójka to pierwsza część); najmocniejszy pojedynczy temat to 67005 — cztery wersje zombie i Strange Supreme, których nie było w żadnym zestawie.
 **Kto:** — Piotr (tekst)
+↻ 2026-11-29 (Scout): nadal aktualne — styczniowa partia Friends urosła do czterech zestawów. Doszło **42717 Rodzinny domek dla lalek** (212 elementów, 39,99 euro, 5+), od dziś w `sety.json` z hubem `/zestaw/42717/`; polskiej ceny katalogowej ten jeden jeszcze nie ma. To zestaw dla najmłodszego adresata z tej czwórki i jednocześnie najdroższy na element (0,19 euro), co w tekście daje gotowe porównanie z 42718 (0,09 euro).
 
 ## 2026-10-24 05:15 · SCOUT · Do zrobienia
 
