@@ -198,6 +198,11 @@ if (zPliku) {
 async function przejdzListing(baza, etykieta) {
   let wlasna = 0;      // numer strony w obrębie tego listingu
   let pusteZRzedu = 0;
+  // Listing, który IGNORUJE ?page= (29.11.2026: strona kampanii Black Friday
+  // oddawała te same 34 kafelki na każdej stronie, więc pętla kręciła się
+  // w nieskończoność i paliła kredyty — zatrzymana po 35 stronach). Gdy strona
+  // zwróci dokładnie ten sam zestaw numerów co poprzednia, kończymy ten listing.
+  let poprzedniaStrona = null;
   while (wlasna < limitStron) {   // --strony ogranicza KAŻDY listing z osobna
     wlasna += 1;
     strona += 1;
@@ -216,6 +221,13 @@ async function przejdzListing(baza, etykieta) {
       continue;
     }
     pusteZRzedu = 0;
+
+    const odcisk = produkty.map((p) => ustalNumer(p.url) ?? '').sort().join(',');
+    if (poprzedniaStrona !== null && odcisk === poprzedniaStrona) {
+      console.log(`  ${etykieta}: strona ${wlasna} powtarza stronę ${wlasna - 1} — listing nie stronicuje, kończę go.`);
+      return true;
+    }
+    poprzedniaStrona = odcisk;
 
     let nowe = 0;
     for (const p of produkty) {
