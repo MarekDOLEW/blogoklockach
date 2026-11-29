@@ -1,7 +1,7 @@
 {
  "_meta": {
   "opis": "Adresy, które scripts/kolejka-indeksacji.mjs dał do „Poproś o zindeksowanie\" w GSC, według dnia (zgloszenia), oraz ostatni odczyt stanu z URL Inspection API per adres (stany: v = werdykt, s = coverageState, c = ostatni crawl, d = dzień odczytu; od 06.11.2026). Skrypt nie wybiera ponownie adresu przez 14 dni, chyba że Google go od tego dnia nie odwiedził (wtedy wraca następnego dnia); adresu z PASS nie sprawdza przez 30 dni. Plik generowany — nie edytować ręcznie.",
-  "zaktualizowano": "2026-11-28"
+  "zaktualizowano": "2026-11-29"
  },
  "zgloszenia": {
   "2026-10-14": [
@@ -716,6 +716,23 @@
    "https://tylkoklocki.pl/zestaw/43018/",
    "https://tylkoklocki.pl/zestaw/43279/",
    "https://tylkoklocki.pl/zestaw/43289/"
+  ],
+  "2026-11-29": [
+   "https://tylkoklocki.pl/serie/the-lego-movie/",
+   "https://tylkoklocki.pl/zestaw/42235/",
+   "https://tylkoklocki.pl/zestaw/43018/",
+   "https://tylkoklocki.pl/zestaw/43279/",
+   "https://tylkoklocki.pl/zestaw/43289/",
+   "https://tylkoklocki.pl/artykuly/lego-fortnite-77084-p-1000-i-77088-guacos-tacos-oficjalnie-dwa-zestawy/",
+   "https://tylkoklocki.pl/artykuly/black-friday-na-lego-pl-do-30-listopada-upominki-40914-i-40918/",
+   "https://tylkoklocki.pl/artykuly/lego-11514-kosmosy-recenzja/",
+   "https://tylkoklocki.pl/artykuly/lego-technic-8880-super-car-samochod-ktory-mial-wszystko-i-granica/",
+   "https://tylkoklocki.pl/deale/deal-76474-rosliny-zielarstwo-hogwart-minimum/",
+   "https://tylkoklocki.pl/nowosci/grudzien-2026/",
+   "https://tylkoklocki.pl/zestaw/43011/",
+   "https://tylkoklocki.pl/zestaw/43297/",
+   "https://tylkoklocki.pl/zestaw/43299/",
+   "https://tylkoklocki.pl/zestaw/60205/"
   ]
  },
  "stany": {
@@ -897,7 +914,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/deale/deal-42689-domek-klubu-heartlake-minimum/": {
    "v": "PASS",
@@ -3279,7 +3296,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-11-16",
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/21597/": {
    "v": "PASS",
@@ -3483,7 +3500,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-11-20",
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/42204/": {
    "v": "PASS",
@@ -3681,7 +3698,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/42236/": {
    "v": "PASS",
@@ -3837,7 +3854,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43020/": {
    "v": "PASS",
@@ -3846,10 +3863,10 @@
    "d": "2026-11-25"
   },
   "https://tylkoklocki.pl/zestaw/43027/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43028/": {
    "v": "PASS",
@@ -3858,10 +3875,10 @@
    "d": "2026-11-25"
   },
   "https://tylkoklocki.pl/zestaw/43030/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43031/": {
    "v": "NEUTRAL",
@@ -3870,16 +3887,16 @@
    "d": "2026-11-25"
   },
   "https://tylkoklocki.pl/artykuly/lego-60480-zolta-koparko-ladowarka-recenzja/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/artykuly/lego-harry-potter-wedlug-serialu-hbo-cztery-zestawy-od-1-stycznia-2027/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43260/": {
    "v": "PASS",
@@ -3888,16 +3905,16 @@
    "d": "2026-11-26"
   },
   "https://tylkoklocki.pl/artykuly/lego-marvel-67023-jeff-the-land-shark-oficjalnie-pierwszy-zestaw-z-gry/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/artykuly/poczworne-punkty-lego-insiders-na-trzy-zestawy-przedluzone/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43265/": {
    "v": "PASS",
@@ -3927,37 +3944,37 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43280/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43283/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43288/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43289/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43290/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-11-28"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/43292/": {
    "v": "NEUTRAL",
@@ -3987,19 +4004,85 @@
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/deale/deal-76474-rosliny-zielarstwo-hogwart-minimum/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-11-28"
+   "d": "2026-11-29"
   },
   "https://tylkoklocki.pl/zestaw/42697/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
    "d": "2026-11-28"
+  },
+  "https://tylkoklocki.pl/artykuly/black-friday-na-lego-pl-do-30-listopada-upominki-40914-i-40918/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/artykuly/lego-11514-kosmosy-recenzja/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/artykuly/lego-technic-8880-super-car-samochod-ktory-mial-wszystko-i-granica/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/nowosci/grudzien-2026/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/zestaw/43011/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/zestaw/43297/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/zestaw/43299/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/zestaw/43300/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-03",
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/zestaw/43303/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-09-12",
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/zestaw/60205/": {
+   "v": "NEUTRAL",
+   "s": "Excluded by ‘noindex’ tag",
+   "c": "2026-09-11",
+   "d": "2026-11-29"
+  },
+  "https://tylkoklocki.pl/zestaw/60304/": {
+   "v": "NEUTRAL",
+   "s": "Excluded by ‘noindex’ tag",
+   "c": "2026-09-12",
+   "d": "2026-11-29"
   }
  }
 }
