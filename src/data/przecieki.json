@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-11-26",
+  "zaktualizowano": "2026-11-29",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -2418,12 +2418,21 @@
      "nazwa": "StoneWars — „LEGO Friends Januar-Neuheiten 2027: Erste drei Sets offiziell vorgestellt” (tabela zbiorcza fali styczniowej)",
      "url": "https://www.stonewars.de/news/lego-friends-januar-2027/",
      "data": "2026-10-28"
+    },
+    {
+     "nazwa": "Brickset — pełna karta zestawu 42717-1 (RRP 39,99 euro / 39,99 dolara / 34,99 funta, 5+, 212 elementów, kody EAN i UPC, numery towarowe LEGO, dostępność „Retail”)",
+     "url": "https://brickset.com/sets/42717-1",
+     "data": "2026-11-29"
     }
    ],
    "dodano": "2026-11-05",
-   "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 39,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
+   "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 39,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.\n\n29.11.2026: ROZSTRZYGNIĘTE jako potwierdzony. Karta Bricksetu ma pełne dane producenta: 212 elementów, RRP 39,99 euro (39,99 dolara, 34,99 funta), 5+, EAN 5702018345795, UPC 673419440424, numery towarowe LEGO (EU 6654919), dostępność „Retail”. Numer i liczba elementów zgadzają się z tabelą StoneWars z 28.10, cena co do centa. Zastrzeżenie do testu terminu: karta nie podaje dnia startu, więc miesiąc opiera się na styczniowym oknie całej fali — trzy pozostałe zestawy tej fali mają w sety.json premierę 2027-01 i polskie ceny katalogowe. Pewność przed rozstrzygnięciem zostaje „niska”: tym razem tabela jednego serwisu trafiła we wszystko, co podawała.",
    "opis": "Rodzinny domek dla lalek: według przecieków 212 elementów za 39,99 euro, czyli orientacyjnie około 170 zł. Stosunek ceny do liczby elementów jest tu wyraźnie gorszy niż w pozostałych zestawach fali, co w Friends zwykle zapowiada dużo dużych części i wyposażenia wnętrza. Zestawu nie zapowiedział producent — informacja pochodzi z tabeli niemieckiego serwisu branżowego.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-11-29",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Zestaw wszedł do katalogu producenta dokładnie w tej postaci, w jakiej opisywały go przecieki: numer 42717, 212 elementów i cena 39,99 euro. Doszło oznaczenie wieku 5+, najmłodsze w styczniowej fali Friends. Dnia premiery LEGO jeszcze nie podało — fala jest zaplanowana na styczeń 2027."
+   }
   },
   {
    "id": "42726",
@@ -2528,12 +2537,21 @@
      "nazwa": "Brickset — karta zestawu 77084-1 (motyw Fortnite, podseria Sculptures, 1103 elementy, bez ceny i daty startu)",
      "url": "https://brickset.com/sets/77084-1",
      "data": "2026-11-16"
+    },
+    {
+     "nazwa": "Brickset — pełna karta zestawu 77084-1 (RRP 89,99 euro / 99,99 dolara / 79,99 funta, 14+, kody EAN i UPC, numery towarowe LEGO, dostępność „Retail”)",
+     "url": "https://brickset.com/sets/77084-1",
+     "data": "2026-11-29"
     }
    ],
    "dodano": "2026-11-06",
-   "uwagi": "Dane z listingu Proshopu, opisanego przez StoneWars 05.11.2026 (artykul zmieniony 12:14): 1103 elementy, 1 minifigurka, 89,99 euro, 14+, release 01.01.2027, EOL 31.12.2028. Pewnosc „srednia\" wprost z drabiny: jedno zrodlo branzowe plus dowod w postaci listingu sklepu ze zdjeciami pudelka i oficjalnym opisem produktu. Do „wysokiej\" brakuje drugiego niezaleznego serwisu — PromoBricks o tym nie pisal (strona glowna 06.11.2026 bez tego tematu). Brickset nie ma motywu Fortnite w roczniku 2027: brickset.com/sets/theme-Fortnite/year-2027 oddaje 06.11.2026 pusta liste, wiec LEGO zestawu nie potwierdzilo. 89,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Nazwe zostawiam w oryginale, bo to nazwa wlasna skina; niemiecki sklep zapisuje ja jako „S-1000\".\n\n16.11.2026: Brickset ma już kartę zestawu (motyw Fortnite, podseria Sculptures, rocznik 2027, 1103 elementów) — 06.11 rocznik Fortnite 2027 był u niego pusty, a liczba elementów zgadza się z listingiem Proshopu co do sztuki. Karta nie podaje ceny katalogowej, daty startu ani statusu dostępności, więc test ceny z drabiny jest nierozstrzygnięty: pewność zostaje „średnia”, a do „wysokiej” nadal brakuje drugiego źródła z ceną. Do sety.json nie wchodzi — LEGO zestawu nie pokazało.",
+   "uwagi": "Dane z listingu Proshopu, opisanego przez StoneWars 05.11.2026 (artykul zmieniony 12:14): 1103 elementy, 1 minifigurka, 89,99 euro, 14+, release 01.01.2027, EOL 31.12.2028. Pewnosc „srednia\" wprost z drabiny: jedno zrodlo branzowe plus dowod w postaci listingu sklepu ze zdjeciami pudelka i oficjalnym opisem produktu. Do „wysokiej\" brakuje drugiego niezaleznego serwisu — PromoBricks o tym nie pisal (strona glowna 06.11.2026 bez tego tematu). Brickset nie ma motywu Fortnite w roczniku 2027: brickset.com/sets/theme-Fortnite/year-2027 oddaje 06.11.2026 pusta liste, wiec LEGO zestawu nie potwierdzilo. 89,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Nazwe zostawiam w oryginale, bo to nazwa wlasna skina; niemiecki sklep zapisuje ja jako „S-1000\".\n\n16.11.2026: Brickset ma już kartę zestawu (motyw Fortnite, podseria Sculptures, rocznik 2027, 1103 elementów) — 06.11 rocznik Fortnite 2027 był u niego pusty, a liczba elementów zgadza się z listingiem Proshopu co do sztuki. Karta nie podaje ceny katalogowej, daty startu ani statusu dostępności, więc test ceny z drabiny jest nierozstrzygnięty: pewność zostaje „średnia”, a do „wysokiej” nadal brakuje drugiego źródła z ceną. Do sety.json nie wchodzi — LEGO zestawu nie pokazało.\n\n29.11.2026: ROZSTRZYGNIĘTE jako potwierdzony. Karta Bricksetu ma teraz pełne dane producenta: RRP 89,99 euro (plus 99,99 dolara i 79,99 funta), 14+, EAN 5702018355534, UPC 673419442824, numery towarowe LEGO (EU 6654979) i dostępność „Retail”. Test ceny z drabiny, nierozstrzygnięty 16.11, wypada trafnie: 89,99 euro co do centa. Pewność przed rozstrzygnięciem zostaje „srednia” — tablica mierzy, ile były warte nasze typy. Dane przeniesione do sety.json; polskiej ceny katalogowej nadal nie ma (w feedzie stoi tylko oferta Allegro 433,89 zł z 28.11, czyli przedsprzedaż marketplace'u, nie cennik LEGO).",
    "opis": "Figurka Peely’ego w stroju P-1000 — bananowy koktajl w korpusie humanoidalnego robota, wzorowany na skinie z dziesiątego sezonu Fortnite. Według listingu sklepowego 1103 elementy, jedna minifigurka, cena 89,99 euro, wiek 14+ i premiera 1 stycznia 2027. Model ma stać na podstawce z tabliczką: pokrętło z tyłu obraca głowę i odsłania drugą minę, a ramiona, palce i tors są ruchome. Numer, nazwa i ta sama liczba elementów są już w katalogu Bricksetu, ale karta nie podaje ceny ani daty startu, a w sklepie LEGO zestawu nie ma — polskiej ceny i oficjalnego terminu nadal nie znamy.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-11-29",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO opublikowało kartę produktu i przeciek sprawdził się w całości: numer 77084, 1103 elementy, cena 89,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawał listing sklepowy na początku listopada. Doszło tylko oznaczenie wieku, 14+, i potwierdzenie, że zestaw wchodzi do zwykłej sprzedaży."
+   }
   },
   {
    "id": "77088",
@@ -2554,12 +2572,21 @@
      "nazwa": "Brickset — karta zestawu 77088-1 (motyw Fortnite, podseria Sculptures, 193 elementy, bez ceny i daty startu)",
      "url": "https://brickset.com/sets/77088-1",
      "data": "2026-11-16"
+    },
+    {
+     "nazwa": "Brickset — pełna karta zestawu 77088-1 (RRP 19,99 euro / 19,99 dolara / 17,99 funta, 14+, kody EAN i UPC, numery towarowe LEGO, dostępność „Retail”)",
+     "url": "https://brickset.com/sets/77088-1",
+     "data": "2026-11-29"
     }
    ],
    "dodano": "2026-11-06",
-   "uwagi": "Dane z tego samego listingu Proshopu i artykulu StoneWars z 05.11.2026: 193 elementy, 0 minifigurek, 19,99 euro, 14+, release 01.01.2027, EOL 31.12.2027. Pewnosc „srednia\" — jedno zrodlo branzowe plus listing sklepu ze zdjeciami pudelka; PromoBricks o tym nie pisal. Brickset 06.11.2026 nie zna motywu Fortnite w roczniku 2027. 19,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl; kalibracja z fali Ninjago mowi, ze przy tej kwocie polska cena katalogowa wychodzi raczej 84,99 zl, czyli nasze zaokraglenie jest nieco nizsze.\n\n16.11.2026: Brickset ma już kartę zestawu (motyw Fortnite, podseria Sculptures, rocznik 2027, 193 elementów) — 06.11 rocznik Fortnite 2027 był u niego pusty, a liczba elementów zgadza się z listingiem Proshopu co do sztuki. Karta nie podaje ceny katalogowej, daty startu ani statusu dostępności, więc test ceny z drabiny jest nierozstrzygnięty: pewność zostaje „średnia”, a do „wysokiej” nadal brakuje drugiego źródła z ceną. Do sety.json nie wchodzi — LEGO zestawu nie pokazało.",
+   "uwagi": "Dane z tego samego listingu Proshopu i artykulu StoneWars z 05.11.2026: 193 elementy, 0 minifigurek, 19,99 euro, 14+, release 01.01.2027, EOL 31.12.2027. Pewnosc „srednia\" — jedno zrodlo branzowe plus listing sklepu ze zdjeciami pudelka; PromoBricks o tym nie pisal. Brickset 06.11.2026 nie zna motywu Fortnite w roczniku 2027. 19,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl; kalibracja z fali Ninjago mowi, ze przy tej kwocie polska cena katalogowa wychodzi raczej 84,99 zl, czyli nasze zaokraglenie jest nieco nizsze.\n\n16.11.2026: Brickset ma już kartę zestawu (motyw Fortnite, podseria Sculptures, rocznik 2027, 193 elementów) — 06.11 rocznik Fortnite 2027 był u niego pusty, a liczba elementów zgadza się z listingiem Proshopu co do sztuki. Karta nie podaje ceny katalogowej, daty startu ani statusu dostępności, więc test ceny z drabiny jest nierozstrzygnięty: pewność zostaje „średnia”, a do „wysokiej” nadal brakuje drugiego źródła z ceną. Do sety.json nie wchodzi — LEGO zestawu nie pokazało.\n\n29.11.2026: ROZSTRZYGNIĘTE jako potwierdzony. Karta Bricksetu ma pełne dane producenta: RRP 19,99 euro (19,99 dolara, 17,99 funta), 14+, EAN 5702018355541, UPC 673419442831, numery towarowe LEGO (EU 6654981), dostępność „Retail”. Test ceny trafny co do centa. Pewność przed rozstrzygnięciem zostaje „srednia”. Dane w sety.json; polskiej ceny katalogowej nie ma, w feedzie zero ofert.",
    "opis": "Zestaw wystawowy z taco o wielkich oczach, wzorowany na skinie Guaco z Fortnite. Według listingu sklepowego 193 elementy, bez minifigurek, cena 19,99 euro, wiek 14+ i premiera 1 stycznia 2027. Skorupę taco można rozchylić — w środku kryje się miniaturowa scenka restauracji z maskotką. To ten sam pomysł, co wcześniejsze Durrr Burger i głowa pomidora z tej serii. Numer, nazwa i ta sama liczba elementów są już w katalogu Bricksetu, ale bez ceny katalogowej i bez daty startu; w sklepie LEGO zestawu wciąż nie ma.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-11-29",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO opublikowało kartę produktu i przeciek sprawdził się w całości: numer 77088, 193 elementy, cena 19,99 euro i premiera 1 stycznia 2027 zgadzają się z listingiem sklepowym z początku listopada. Doszło oznaczenie wieku 14+ i potwierdzenie zwykłej sprzedaży."
+   }
   },
   {
    "id": "ideas-interstellar",

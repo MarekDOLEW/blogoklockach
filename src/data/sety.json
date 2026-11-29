@@ -51164,5 +51164,41 @@
   "dla_rodzica": "Oznaczenie 18+ wynika z drobnych, delikatnych elementów i z tego, że to dekoracja na półkę, nie zabawka. Nie da się tego zestawu kupić osobno — trafia do koszyka tylko jako gratis do zakupów w sklepie LEGO, więc nie planuj go jako prezentu samodzielnego.",
   "dla_afol": "Mniejsza alternatywa dla [10370](/zestaw/10370/), który ma 608 elementów, 21 cm wysokości i 49,99 euro w cenniku, a od grudnia 2026 schodzi z oferty. Płatki w obu modelach powstają z tego samego elementu gwiazdki do rzucania, więc konstrukcyjnie to ta sama sztuczka w dwóch skalach. Jako gratis zestaw żyje tylko tyle, ile okno promocyjne.",
   "oferty": []
+ },
+ "77084": {
+  "nazwa": "P-1000",
+  "seria": "Fortnite",
+  "cena_katalogowa": null,
+  "elementy": 1103,
+  "wiek": "14+",
+  "premiera": "2027-01",
+  "opis": "Bananowy robot bojowy P-1000, którym w grze steruje Peely: 1103 elementy i ponad 36 cm wysokości. Ramiona, palce i tors są ruchome, a pokrętło na plecach obraca głowę i zmienia jedną z dwóch min. W pudełku są jeszcze słoik Slurp Juice, czarna podstawka z tabliczką, minifigurka Peely'ego i kod do gry LEGO Fortnite Odyssey odblokowujący strój P-1000 oraz emotkę Peely Pulse. Premiera 1 stycznia 2027, cena w strefie euro 89,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Oznaczenie 14+ bierze się z liczby drobnych elementów i z tego, że to figura do pozowania, nie zabawka do odgrywania scenek — podstawka z tabliczką mówi wprost, że model ma stać na półce. Dziecko grające w Fortnite rozpozna postać od razu; kod do gry działa tylko w LEGO Fortnite Odyssey.",
+  "dla_afol": "0,08 euro za element to dobra stawka na tle figur tej wielkości, a 36 cm wysokości stawia model w jednym rzędzie z większymi zestawami ekspozycyjnymi. Wartość siedzi w samej konstrukcji: ruchome palce i mechanizm zmiany miny to rzadkość w serii, która dotąd stawiała na statyczne skorupy i głowy.",
+  "oferty": []
+ },
+ "77088": {
+  "nazwa": "Guaco's Tacos",
+  "seria": "Fortnite",
+  "cena_katalogowa": null,
+  "elementy": 193,
+  "wiek": "14+",
+  "premiera": "2027-01",
+  "opis": "Skorupka taco, którą wypełnia się klockowymi składnikami, a po rozchyleniu odsłania miniaturową restaurację z gry wraz z małą maskotką: 193 elementy, bez minifigurek. W pudełku jest też kod do gry LEGO Fortnite Odyssey na emotkę Taco Time. Premiera 1 stycznia 2027, cena w strefie euro 19,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Najtańsze wejście w styczniową falę Fortnite i zestaw na jedno popołudnie — buduje się krótko, a potem stoi na półce albo wraca do rozkładania. Oznaczenie 14+ wynika z drobnych elementów, nie z treści.",
+  "dla_afol": "0,10 euro za element, czyli drożej niż w większym P-1000 z tej samej fali. Pomysł jest ten sam, co we wcześniejszych Durrr Burger i głowie pomidora: duży przedmiot z gry z ukrytą scenką w środku — kto zbiera tę linię, dostaje kolejny element kompletu.",
+  "oferty": []
+ },
+ "42717": {
+  "nazwa": "Rodzinny domek dla lalek",
+  "seria": "Friends",
+  "cena_katalogowa": null,
+  "elementy": 212,
+  "wiek": "5+",
+  "premiera": "2027-01",
+  "opis": "Domek dla lalek z linii Friends: 212 elementów i oznaczenie 5+, czyli najmłodszy adresat w styczniowej fali tej serii. Cena w strefie euro to 39,99 euro, a przy 212 elementach wypada to wyraźnie drożej na element niż w pozostałych trzech zestawach tej fali — w Friends zwykle oznacza to dużo dużych części i gotowego wyposażenia wnętrza. Premiera przewidziana na styczeń 2027; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło. Nazwa polska jest tłumaczeniem roboczym i lego.pl może nazwać zestaw inaczej.",
+  "dla_rodzica": "Oznaczenie 5+ to w Friends zestaw do zabawy od pierwszego dnia: duże elementy, krótka budowa i wnętrze, które da się od razu przestawiać. Dla młodszego dziecka to lepszy wybór niż większe modele tej fali z oznaczeniem 7+, ale za liczbę elementów płaci się tu najwięcej.",
+  "dla_afol": "0,19 euro za element to najgorszy przelicznik ze styczniowej czwórki Friends — w zestawach dla najmłodszych tak wygląda cena za duże formy i nadruki. Dla kolekcji serii pozycja uzupełniająca, bez nowych form wartych osobnego zakupu.",
+  "oferty": []
  }
 }

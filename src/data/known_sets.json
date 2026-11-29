@@ -1,7 +1,7 @@
 {
- "data_aktualizacji": "2026-11-28",
+ "data_aktualizacji": "2026-11-29",
  "zrodlo_bazy": "src/data/sety.json z repo blogoklockach (folder Cowork niedostepny w sesji cyklicznej — plik zyje w repo)",
- "liczba_setow": 1415,
+ "liczba_setow": 1418,
  "sety": [
   "10280",
   "10281",
@@ -693,6 +693,7 @@
   "42704",
   "42705",
   "42709",
+  "42717",
   "42718",
   "42719",
   "43008",
@@ -1343,6 +1344,8 @@
   "77080",
   "77081",
   "77082",
+  "77084",
+  "77088",
   "77093",
   "77094",
   "77117",
