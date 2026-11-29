@@ -16,9 +16,9 @@
  "21370": {
   "nazwa": "E.T. the Extra-Terrestrial",
   "cena_katalogowa": 559.99,
-  "najnizsza_cena": 357.99,
-  "najnizsza_data": "2026-11-20",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 329,
+  "najnizsza_data": "2026-11-29",
+  "najnizsza_sklep": "mediaexpert"
  },
  "21369": {
   "nazwa": "The X-Files",
@@ -324,8 +324,8 @@
  "42239": {
   "nazwa": "Batmobile Tumbler",
   "cena_katalogowa": 819.99,
-  "najnizsza_cena": 529,
-  "najnizsza_data": "2026-10-27",
+  "najnizsza_cena": 528.99,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "75454": {
@@ -1003,8 +1003,8 @@
  "71868": {
   "nazwa": "Transformujący smoczy mech Wyldfyre",
   "cena_katalogowa": 379.99,
-  "najnizsza_cena": 250.5,
-  "najnizsza_data": "2026-11-01",
+  "najnizsza_cena": 249,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "11217": {
@@ -1563,8 +1563,8 @@
  "10307": {
   "nazwa": "Wieża Eiffla",
   "cena_katalogowa": 2699.99,
-  "najnizsza_cena": 2850,
-  "najnizsza_data": "2026-09-22",
+  "najnizsza_cena": 2800,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "76417": {
@@ -2025,8 +2025,8 @@
  "21356": {
   "nazwa": "Parowiec rzeczny",
   "cena_katalogowa": 1399.99,
-  "najnizsza_cena": 1046.39,
-  "najnizsza_data": "2026-09-30",
+  "najnizsza_cena": 999,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "10365": {
@@ -2081,8 +2081,8 @@
  "10354": {
   "nazwa": "Władca Pierścieni: Shire",
   "cena_katalogowa": 1149.99,
-  "najnizsza_cena": 879.56,
-  "najnizsza_data": "2026-10-04",
+  "najnizsza_cena": 848.99,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "mediaexpert"
  },
  "42177": {
@@ -2743,9 +2743,9 @@
  "10295": {
   "nazwa": "Porsche 911",
   "cena_katalogowa": 729.99,
-  "najnizsza_cena": 497.99,
-  "najnizsza_data": "2026-10-14",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 489,
+  "najnizsza_data": "2026-11-29",
+  "najnizsza_sklep": "mediaexpert"
  },
  "43269": {
   "nazwa": "101 dalmatyńczyków - Szczeniaczek",
@@ -2890,9 +2890,9 @@
  "42179": {
   "nazwa": "Planeta Ziemia i Księżyc na orbicie",
   "cena_katalogowa": 339.99,
-  "najnizsza_cena": 237.98,
-  "najnizsza_data": "2026-10-17",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 237.6,
+  "najnizsza_data": "2026-11-29",
+  "najnizsza_sklep": "mediaexpert"
  },
  "75380": {
   "nazwa": "Diorama: Wyścig ścigaczy w Mos Espa",
@@ -3394,8 +3394,8 @@
  "40957": {
   "nazwa": "Wiosenny wieniec",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 177.5,
-  "najnizsza_data": "2026-11-28",
+  "najnizsza_cena": 177.29,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "42663": {
@@ -3478,8 +3478,8 @@
  "72034": {
   "nazwa": "Mario kart - baby Mario kontra baby Luigi",
   "cena_katalogowa": 129.99,
-  "najnizsza_cena": 106.28,
-  "najnizsza_data": "2026-09-07",
+  "najnizsza_cena": 92,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "76470": {
@@ -3653,8 +3653,8 @@
  "40913": {
   "nazwa": "Zabytkowy samochód z parady",
   "cena_katalogowa": 109.99,
-  "najnizsza_cena": 65,
-  "najnizsza_data": "2026-11-14",
+  "najnizsza_cena": 64.99,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "75448": {
@@ -3842,8 +3842,8 @@
  "11024": {
   "nazwa": "Szara płytka konstrukcyjna",
   "cena_katalogowa": 61.99,
-  "najnizsza_cena": 40.79,
-  "najnizsza_data": "2026-11-23",
+  "najnizsza_cena": 40.29,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "mediaexpert"
  },
  "77237": {
@@ -4122,8 +4122,8 @@
  "40906": {
   "nazwa": "Restauracje świata: Japonia",
   "cena_katalogowa": 84.99,
-  "najnizsza_cena": 139.99,
-  "najnizsza_data": "2026-11-27",
+  "najnizsza_cena": 135,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "10477": {
@@ -5768,8 +5768,8 @@
  "71422": {
   "nazwa": "Piknik w domu Mario - zestaw rozszerzający",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 117.62,
-  "najnizsza_data": "2026-11-11",
+  "najnizsza_cena": 110.26,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "31150": {
@@ -6652,8 +6652,8 @@
  "40892": {
   "nazwa": "Kolekcja odznak z regionu Kanto",
   "cena_katalogowa": 129.99,
-  "najnizsza_cena": 598.99,
-  "najnizsza_data": "2026-11-28",
+  "najnizsza_cena": 593.99,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "76900": {
@@ -8252,8 +8252,8 @@
  "75428": {
   "nazwa": "Droid bojowy z platformą STAP",
   "cena_katalogowa": 559.99,
-  "najnizsza_cena": 419.99,
-  "najnizsza_data": "2026-10-24",
+  "najnizsza_cena": 391.99,
+  "najnizsza_data": "2026-11-29",
   "najnizsza_sklep": "allegro"
  },
  "75435": {
