@@ -1,8 +1,8 @@
 {
   "_meta": {
     "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-    "ostatnia_aktualizacja": "2026-11-28",
-    "przebieg": "scheduled 2026-11-28 08:00",
+    "ostatnia_aktualizacja": "2026-11-29",
+    "przebieg": "scheduled 2026-11-29 08:00",
     "monitorowane_serwisy": [
       "fanklockow.pl",
       "faniklockow.pl",
@@ -12,7 +12,7 @@
     ],
     "liczba_wpisow": 449,
     "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-    "obserwacje_biezace": "2026-11-28 (Radar): PRZEBIEG CZESCIOWO NIESPRAWDZONY - serwer Firecrawl zazadal ponownego logowania (wymaga czlowieka), wiec nie czytalem dzis zadnej strony u zrodla: konkurencje przejrzalem tylko wyszukiwarka, a promoklocki.pl pominalem calkowicie. Co z tego wyszlo: faniklockow wydal 27.11 dwa teksty (trzecia listopadowa edycje rolujacej listy gratisow i zbiorczy przeglad ofert BF), fanklockow nie wydal nowego, tylko zaktualizowal swoj megaporadnik. WAZNIEJSZE - WLASNE DANE: oferty LEGO.com w sety.json i oferty_feed maja date 24.11 (933 pozycje), bo listing LEGO.pl odswieza sie raz w tygodniu w Routine 'Dane wt'. W efekcie przez caly weekend Black Friday tabele hubow pokazuja ceny katalogowe zamiast promocyjnych - dla 75192 u nas 3599,99 (lego, 24.11), a na karcie BF wczoraj 2519,99. Zgodnie z wpisem z 27.11 uruchomilem recznie zaciag listingu (firecrawl-legopl.mjs korzysta z FIRECRAWL_KEY, czyli innej sciezki niz zablokowany konektor) i przeliczenie lego-ceny.mjs."
+    "obserwacje_biezace": "2026-11-29 (Radar): konkurencja bez nowych publikacji od 27.11 (sprawdzone wyszukiwarka - konektor Firecrawl drugi dzien wymaga logowania, wiec zadnej strony nie czytalem u zrodla; zklockow i promoklocki znowu pominiete). Praca poszla w dane. KOREKTA WLASNEJ TEZY Z 28.11: napisalem, ze przeceny Black Friday zyja na osobnej stronie kampanii, ktorej nie czytamy. Dopisalem wiec do firecrawl-legopl.mjs trzeci listing na zadanie (--black-friday) i dzis przebieg z nim pokazal, ze strona kampanii dodaje DOKLADNIE ZERO pozycji ponad dwa dotychczasowe listingi. Wczorajsze '8 nowych' bylo artefaktem testu: porownywalem kampanie z JEDNA strona katalogu i jedna strona wyprzedazy (--strony 1), a nie z pelnym katalogiem. Teza byla za mocna i jest wycofana. Co zostaje prawda: 75192, 21333, 10335, 21353 i 75367 - przecenione na karcie BF 27.11 - nie wystepuja dzis w ZADNYM z trzech listingow, wiec 75192 ma u nas dalej cene lego z 24.11. Najprawdopodobniej sa wyprzedane (znikaja z listingow), ale TEGO NIE SPRAWDZILEM: karty produktow czyta sie Firecrawlem, ktory nie dziala. Przy okazji wlasny blad kosztowy: strona kampanii ignoruje ?page= i oddawala te same 34 kafelki, wiec pierwszy przebieg doszedl do 35 strony w kolko, zanim go zatrzymalem - skrypt ma teraz odcisk strony i konczy taki listing po pierwszym powtorzeniu. Ceny LEGO.com odswiezone: 903 oferty z data 29.11, 174 pozycje w promocji."
   },
   "publikacje": [
     {

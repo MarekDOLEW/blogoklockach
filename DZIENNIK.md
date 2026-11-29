@@ -168,6 +168,19 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-11-29 08:40 · RADAR · Do zrobienia
+
+**nasze dane · 29.11 · KOREKTA wczorajszej tezy** — Napisałem 28.11, że przeceny Black Friday żyją na osobnej stronie kampanii, której nie czytamy. Dopisałem więc do `firecrawl-legopl.mjs` trzeci listing na żądanie (`--black-friday`) — i **pełny przebieg pokazał, że strona kampanii dodaje zero pozycji** ponad dwa dotychczasowe listingi. Wczorajsze „8 nowych" było artefaktem testu: porównywałem kampanię z **jedną** stroną katalogu i jedną wyprzedaży (`--strony 1`), nie z pełnym katalogiem.
+**Mamy?** — ceny odświeżone: **903 oferty LEGO.com z datą 29.11**, 174 pozycje w promocji, liczba wpisów nie zmalała. Ale 75192 ma dalej cenę z 24.11.
+**Zrobić:** — ustalić **u źródła**, co się stało z pięcioma zestawami przecenionymi na karcie BF 27.11 (75192, 21333, 10335, 21353, 75367), których dziś nie ma w żadnym z trzech listingów. Najprawdopodobniej są **wyprzedane**, ale tego nie sprawdziłem — karty produktów czyta `lego-strony.mjs` przez Firecrawla, który nie działa. Dopóki nie wiemy, **nie wyciągamy z tego wniosków o cenach**.
+**Kto:** — Code (dane, strona)
+
+**nasz skrypt · 29.11 · błąd kosztowy** — Strona kampanii **ignoruje `?page=`** i oddaje w kółko te same 34 kafelki, więc pętla stronicowania doszła do **35. strony** kampanii, zanim ją zatrzymałem. Kilkadziesiąt kredytów Firecrawla w pustych odczytach — mój błąd, bo dodałem listing bez warunku stopu.
+**Mamy?** — naprawione w tym samym przebiegu: każda strona ma teraz odcisk (posortowane numery zestawów) i listing kończy się po pierwszym powtórzeniu. Reguła celuje w powtórzenie, nie w „zero nowych pozycji" — `/sales-and-deals` legalnie oddaje strony w całości znane z katalogu.
+**Zrobić:** — zrobione; `--black-friday` zostawiam w skrypcie (nie szkodzi, koszt dwie strony), ale **bez roli, którą mu wczoraj przypisałem**. Przy następnej kampanii sprawdzić najpierw jedną stroną, czy wnosi cokolwiek.
+**Kto:** — Code (dane, strona)
+
+
 ## 2026-11-28 14:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (9525d61):** 0065 (Historyczne) [LEGO Technic 8880 Super Car](/artykuly/lego-technic-8880-super-car-samochod-ktory-mial-wszystko-i-granica/) (8 zdjęć).
