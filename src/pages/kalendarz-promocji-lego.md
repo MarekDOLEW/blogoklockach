@@ -39,7 +39,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">ok. 1–30.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#allegro-black-weeks"><b>Allegro Black Weeks</b> – miesiąc kampanii na Allegro, od przełomu października i listopada do Cyber Monday</a></li>
 <li><span class="okna__data">14.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>Prywatne zakupy w salonach LEGO</b> – wejście godzinę przed otwarciem, zapisy już trwają</a></li>
 <li><span class="okna__data">18–19.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem tramwaju</b> – listopadowy odpowiednik wrześniowej akcji, 15:00–17:00 w salonach, ograniczona liczba sztuk</a></li>
-<li><span class="okna__data">30.11</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — ostatni dzień tygodnia Black Friday</b> – z regulaminów, które czytaliśmy 27.11, na dziś zostaje <b>40888</b> do zakupu obejmującego 21375 Godzillę; progowe 40914 i 40918 <b>zamknęły się 29.11</b>. Serwisy branżowe piszą o <b>nowych gratisach na sam Cyber Monday</b> — u nas niepotwierdzone, szczegóły niżej</a></li>
+<li><span class="okna__data">30.11</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — ostatni dzień tygodnia Black Friday</b> – dwa polybagi <b>tylko dziś i tylko online</b> przy zakupach <b>od 210 zł</b> (30719 wymaga Insiders, 30718 nie) oraz 40888 do zakupu obejmującego 21375 Godzillę; progowe 40914 i 40918 <b>zamknęły się 29.11</b></a></li>
 <li><span class="okna__data">27–29.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Dwa gratisy progowe Black Friday</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, bez wymogu Insiders; okno zamknęło się 29.11, dzień przed końcem tygodnia BF</a></li>
 <li><span class="okna__data">grudzień</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#grudzien"><b>Święta, trzecie okno punktowe i 323 wycofania</b> – ostatnie terminy dostaw przed Wigilią, spodziewane podwójne punkty i ostatni miesiąc tych zestawów w LEGO.com</a></li>
 </ul>
@@ -549,14 +549,25 @@ w piątek — zgadza się to z tym, co pisaliśmy 27 listopada: najniższa cena 
 była przy każdej przecenie równa cenie promocyjnej. „Cyber Monday" na LEGO.com jest etykietą
 na końcu tygodnia, nie nowym dnem cenowym.
 
-**Czego dziś nie potwierdziliśmy — i mówimy to wprost.** Dwa serwisy branżowe piszą, że na sam Cyber
-Monday LEGO dokłada **nowe upominki do wyboru**: przy zakupach **od 625 zł** jeden z dwóch zestawów
-(40778 Zimowa altanka albo 40788 Przyjazne ślimaki), a przy zakupach **od 165 zł** jeden z dwóch
-polybagów (30718 albo [30719](/zestaw/30719/)), w obu wypadkach tylko online. **Nie sprawdziliśmy
-tego u źródła** — dzisiejszy odczyt karty promocji nam nie wyszedł — więc traktuj te progi jako
-doniesienie, nie jako warunek z regulaminu. Zasada u nas jest stała: próg upominku przepisujemy
-z regulaminu LEGO albo nie podajemy go wcale. Wpiszemy te liczby, gdy przeczytamy regulamin —
-a jeśli okno zdąży się zamknąć wcześniej, zostanie tu ta notka.
+**Cyber Monday ma dwa własne upominki — i próg jest niższy, niż piszą serwisy branżowe.** Regulaminy
+na karcie promocji, sprawdzone **30 listopada**, dają dwa polybagi do zakupów **wyłącznie 30 listopada**,
+**tylko online**, oba wycenione przez LEGO na 16,49 zł:
+
+| Gratis (GWP) | Warunek | Okno |
+|---|---|---|
+| [30719 Gokart wyścigowy](/zestaw/30719/) | zakupy **co najmniej 210 zł**, **wymagane Insiders**, wyłącznie online | tylko 30.11 |
+| 30718 Śnieżna przygoda Cataclaws | zakupy **co najmniej 210 zł**, wyłącznie online — **bez wymogu Insiders** | tylko 30.11 |
+
+Dwie rzeczy, które w tych regulaminach łatwo przeoczyć. Pierwsza: **próg to 210 zł**, a nie 165 zł
+ani 625 zł — oba te progi krążyły 29 listopada po serwisach branżowych razem z numerami 40778
+i 40788, których w polskich regulaminach **nie ma w ogóle**. Druga: **jeden z polybagów wymaga
+członkostwa w Insiders, a drugi nie** — różnica jest w ich własnych akapitach, nie w kafelkach.
+
+**Poczwórne punkty mają dziś trzy równoległe listy** (wszystkie wymagają Insiders): 77984, 72154,
+43031, 43026 i 77082 — od 27.11; [75457](/zestaw/75457/), [72306](/zestaw/72306/),
+[76476](/zestaw/76476/), [76355](/zestaw/76355/), [11385](/zestaw/11385/) i [11387](/zestaw/11387/)
+— od 28.11; oraz [11386](/zestaw/11386/), [72537](/zestaw/72537/) i [43024](/zestaw/43024/) — od 22.11.
+Każda kończy się **dziś**.
 
 LEGO otworzyło kartę Black Friday z regulaminami i mamy wreszcie **konkretne progi**, a nie
 doniesienia. Wszystko poniżej pochodzi z lego.com/pl-pl, sprawdzone **26 listopada rano**:

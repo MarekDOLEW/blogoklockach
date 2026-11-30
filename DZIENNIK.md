@@ -168,6 +168,19 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-11-30 09:05 · RADAR · Uzupełnienie dnia
+
+**lego.com/pl-pl · 30.11 · rozstrzygnięte u źródła** — Regulamin odczytałem **skryptem** (`node scripts/firecrawl.mjs scrape`, klucz API), bo konektor Firecrawl nadal odmawia. Cyber Monday ma dwa własne upominki: **30719 Gokart wyścigowy** i **30718 Śnieżna przygoda Cataclaws**, oba przy zakupach **od 210 zł**, wyłącznie online i wyłącznie 30.11 — **30719 wymaga Insiders, 30718 nie**. Do tego trzecia lista 4× punktów: 75457, 72306, 76476, 76355, 11385, 11387 od 28.11.
+**Mamy?** — tak: kalendarz ma teraz tabelę z regulaminu w miejsce doniesienia, które wpisałem rano.
+**Zrobić:** — zrobione. **Progi z serwisów branżowych (625 zł i 165 zł) są błędne**, a numerów 40778 i 40788 w polskich regulaminach nie ma w ogóle — oba serwisy podały zgodnie tę samą nieprawdziwą liczbę, co jest najlepszą ilustracją zasady „próg z regulaminu albo wcale".
+**Kto:** — Code (dane, strona)
+
+**wniosek narzędziowy · 30.11** — Trzy dni pisałem „nie sprawdzono, bo konektor nie działa", a kartę promocji można było przez cały ten czas przeczytać **skryptem z kluczem API** — tą samą ścieżką, którą odpalałem zaciągi cen.
+**Mamy?** — nie dotyczy: to błąd w moim procesie, nie w danych.
+**Zrobić:** — reguła na przyszłość, do RUNBOOKA przy najbliższej okazji: **gdy konektor Firecrawl odmawia, czytam strony `node scripts/firecrawl.mjs scrape <url> --format markdown`** i dopiero gdy i to zawiedzie, piszę „nie sprawdzono".
+**Kto:** — Code (dane, strona)
+
+
 ## 2026-11-30 08:35 · RADAR · Do zrobienia
 
 **faniklockow.pl i fanklockow.pl · 29.11** — Oba serwisy piszą, że na sam **Cyber Monday** LEGO dokłada nowe upominki do wyboru: od **625 zł** jeden z dwóch zestawów (40778 albo 40788), od **165 zł** jeden z dwóch polybagów (30718 albo 30719), tylko online, plus 4× punkty.
