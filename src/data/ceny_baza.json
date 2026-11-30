@@ -975,8 +975,8 @@
  "40924": {
   "nazwa": "Megatron jako robot i pojazd",
   "cena_katalogowa": 104.99,
-  "najnizsza_cena": 97.95,
-  "najnizsza_data": "2026-11-26",
+  "najnizsza_cena": 95.99,
+  "najnizsza_data": "2026-11-30",
   "najnizsza_sklep": "allegro"
  },
  "42242": {
@@ -1262,8 +1262,8 @@
  "71865": {
   "nazwa": "Bitwa lodowego smoka Zane'a",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 142.3,
-  "najnizsza_data": "2026-11-17",
+  "najnizsza_cena": 138.03,
+  "najnizsza_data": "2026-11-30",
   "najnizsza_sklep": "allegro"
  },
  "71863": {
@@ -2209,8 +2209,8 @@
  "10428": {
   "nazwa": "Duży interaktywny pociąg miejski",
   "cena_katalogowa": 599.99,
-  "najnizsza_cena": 385,
-  "najnizsza_data": "2026-11-20",
+  "najnizsza_cena": 384,
+  "najnizsza_data": "2026-11-30",
   "najnizsza_sklep": "allegro"
  },
  "71822": {
@@ -2496,8 +2496,8 @@
  "42141": {
   "nazwa": "Samochód wyścigowy McLaren Formula 1",
   "cena_katalogowa": 849.99,
-  "najnizsza_cena": 540,
-  "najnizsza_data": "2026-11-20",
+  "najnizsza_cena": 539,
+  "najnizsza_data": "2026-11-30",
   "najnizsza_sklep": "allegro"
  },
  "42154": {
@@ -4658,8 +4658,8 @@
  "10954": {
   "nazwa": "Pociąg z cyferkami - nauka liczenia",
   "cena_katalogowa": 79.99,
-  "najnizsza_cena": 49.87,
-  "najnizsza_data": "2026-11-05",
+  "najnizsza_cena": 49,
+  "najnizsza_data": "2026-11-30",
   "najnizsza_sklep": "allegro"
  },
  "41708": {
@@ -5411,9 +5411,9 @@
  "77238": {
   "nazwa": "Lamborghini Revuelto i Huracán STO",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 139.99,
-  "najnizsza_data": "2026-10-12",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 138.24,
+  "najnizsza_data": "2026-11-30",
+  "najnizsza_sklep": "allegro"
  },
  "10344": {
   "nazwa": "Dracena sandera",
@@ -6132,9 +6132,9 @@
  "75431": {
   "nazwa": "Zestaw bitewny – żołnierze-klony z 327. korpusu galaktycznego",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 119.96,
-  "najnizsza_data": "2026-11-25",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 118.99,
+  "najnizsza_data": "2026-11-30",
+  "najnizsza_sklep": "allegro"
  },
  "10967": {
   "nazwa": "Motocykl policyjny",
@@ -6652,8 +6652,8 @@
  "40892": {
   "nazwa": "Kolekcja odznak z regionu Kanto",
   "cena_katalogowa": 129.99,
-  "najnizsza_cena": 593.99,
-  "najnizsza_data": "2026-11-29",
+  "najnizsza_cena": 592.44,
+  "najnizsza_data": "2026-11-30",
   "najnizsza_sklep": "allegro"
  },
  "76900": {
@@ -7529,8 +7529,8 @@
  "75384": {
   "nazwa": "Karmazynowy Jastrząb",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 114.49,
-  "najnizsza_data": "2026-11-28",
+  "najnizsza_cena": 113,
+  "najnizsza_data": "2026-11-30",
   "najnizsza_sklep": "allegro"
  },
  "10369": {
@@ -8238,9 +8238,9 @@
  "72151": {
   "nazwa": "Eevee",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 154,
-  "najnizsza_data": "2026-11-21",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 153,
+  "najnizsza_data": "2026-11-30",
+  "najnizsza_sklep": "allegro"
  },
  "75415": {
   "nazwa": "Hełm Kylo Rena",
