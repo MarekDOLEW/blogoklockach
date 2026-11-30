@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-11-30 14:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (237a7b9):** 0066 [Cyber Monday na LEGO.pl tylko 30 listopada](/artykuly/cyber-monday-na-lego-pl-tylko-30-listopada-hold-dla-leonarda-da-vinci/) (2 zdjęcia), 0067 [Nieoficjalnie: LEGO Architecture 21070 Angkor Wat](/artykuly/nieoficjalnie-lego-architecture-21070-angkor-wat-swiatynia-z-kambodzy/) (1 zdjęcie) i recenzja 028 [75402 Myśliwiec ARC-170](/artykuly/lego-75402-mysliwiec-arc-170-recenzja/) (bez zdjęć Piotra).
+**Kto:** — Code (automat skrzynki)
+
 
 ## 2026-11-30 10:05 · KONTROLER · Do zrobienia
 
