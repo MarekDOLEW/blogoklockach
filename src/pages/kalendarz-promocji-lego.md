@@ -542,6 +542,13 @@ Kto czekał „do poniedziałku, bo przecież trwa Black Friday", został z raba
 Z regulaminów, które czytaliśmy 27 listopada, na dziś zostaje gratis **40888** do zakupu obejmującego
 [21375 Godzilla](/zestaw/21375/).
 
+**Cyber Monday nie pogłębił cen — i to sprawdziliśmy u siebie.** Przeszliśmy listing LEGO.pl 29 i 30
+listopada i porównaliśmy wyniki: **889 zestawów, 174 pozycje w promocji i zero zmian cen** między
+tymi dwoma dniami. Ostatni dzień tygodnia Black Friday na LEGO.com to więc te same kwoty, co
+w piątek — zgadza się to z tym, co pisaliśmy 27 listopada: najniższa cena z 30 dni przed obniżką
+była przy każdej przecenie równa cenie promocyjnej. „Cyber Monday" na LEGO.com jest etykietą
+na końcu tygodnia, nie nowym dnem cenowym.
+
 **Czego dziś nie potwierdziliśmy — i mówimy to wprost.** Dwa serwisy branżowe piszą, że na sam Cyber
 Monday LEGO dokłada **nowe upominki do wyboru**: przy zakupach **od 625 zł** jeden z dwóch zestawów
 (40778 Zimowa altanka albo 40788 Przyjazne ślimaki), a przy zakupach **od 165 zł** jeden z dwóch
