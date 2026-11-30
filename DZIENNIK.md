@@ -160,7 +160,7 @@ tylko to, co ma przetrwać miesiąc — jednorazowe ustalenia zostają we wpisac
 Wpisy starsze niż 14 dni żyją w plikach miesięcznych. Nic nie zostało
 skasowane — jeśli szukasz czegoś starszego, jest tam:
 
-- [`2026-11`](materialy/dziennik-archiwum-2026-11.md) — 27 wpisów
+- [`2026-11`](materialy/dziennik-archiwum-2026-11.md) — 36 wpisów
 - [`2026-10`](materialy/dziennik-archiwum-2026-10.md) — 97 wpisów
 - [`2026-09`](materialy/dziennik-archiwum-2026-09.md) — 105 wpisów
 - [`2026-08`](materialy/dziennik-archiwum-2026-08.md) — 36 wpisów
@@ -168,6 +168,26 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-11-30 10:05 · KONTROLER · Do zrobienia
+
+Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez właściciela — 30.11.2026" (id `01a22b9e`): 65 pozycji — Piotr 5, Marek 20, Code 39, Cowork 1 (tydzień temu 48; żadna z trzech decyzji z 23.11 bez odpowiedzi). Archiwum: 9 wpisów → `materialy/dziennik-archiwum-2026-11.md`. Kamienie: 1 = 2 z 3 (bez zmian; Performers 24 pending za 359,93 zł), 2 = 2 sklepy, 3 = **28,9/dzień** (7 dni, Black Friday; okno 28 dni **12,8**), 4 = 903 (odczyt z 06.11, 24 dni). Kliknięcia z Polski 202: huby 160, strona główna 35, artykuły 1, prezentowniki 0; ChatGPT 64%. Boty 4 509 → 5 453; reguła z 02.11 czwarty tydzień bez wyjątku. Zamknięte dziś przez Kontrolera 4 pozycje (5011174 — tekst 0058; INSIDERS10 i kupon Allegro — okna minęły; progi Cyber Monday — Radar rozstrzygnął; zrzuty 25.11). ↻ dopisane przy: Smyk (Radar 17.11), Messi (Łowca 17.11), panel GSC, kontrola w przeglądarce, 80122/80123, 11381, konwencja zamknięć Radaru. Pozycje poniżej są nowe.
+
+**Scout 30.11 odpalił się 05:05 (SUCCEEDED), ale do 09:33 nie zostawił commita — trzeci taki przebieg w listopadzie (15.11, 22.11, 30.11); w pozostałe dni commit „Scout: nowości" wchodzi 04:08–04:15 UTC.**
+**Mamy?** — częściowo: nie wiadomo, czy Scout nic nie znalazł (wtedy brak commita jest w porządku), czy przebieg padł po SUCCEEDED; prompt Scouta nie każe zostawiać śladu przy pustym dniu.
+**Zrobić:** — sprawdzić w sesji Scouta przebieg z 30.11; jeśli pusty dzień — dopisać do promptu jedną linię: przy zerze nowości wpis „## <data> · SCOUT · Bez nowości" w dzienniku, żeby Kontroler odróżniał pusty dzień od awarii.
+**Kto:** — Marek (panel)
+
+**Hub `/zestaw/10698/` — najczęściej klikany hub tygodnia (10 kliknięć, 9 do Smyka przez ChatGPT) — ma ostatni crawl Google z 10.09 (81 dni); `/zestaw/42179/` (4 kliknięcia) z 27.10; kolejka indeksacji oznacza ODŚWIEŻENIE tylko dla hubów działów (`/serie/` 16 dni, `/prezentowniki/` 17 dni).**
+**Mamy?** — częściowo: huby zaindeksowane, ale Google trzyma wersję sprzed Black Friday; `kolejka-indeksacji.mjs` nie bierze hubów już zaindeksowanych.
+**Zrobić:** — w `scripts/kolejka-indeksacji.mjs` dopisać regułę ODŚWIEŻENIE także dla hubów `/zestaw/` z ≥3 polskimi kliknięciami w 7 dniach (lista z `kliki-raport.mjs`, `top_sety`) i crawlem starszym niż 30 dni; maks. 3 takie adresy dziennie, żeby nie wypychać nowych tekstów.
+**Kto:** — Code (skrypt)
+
+**Tekst `/artykuly/lego-botanicals-na-poczatek-2027-roku-piwonie-storczyk-galazki-wisni/`: 83 wyświetlenia w Google na pozycji 2,3 (fraza „lego piwonie" — 77 wyświetleń, pozycja 2,2) i 0 kliknięć w tygodniu 21–28.11.**
+**Mamy?** — częściowo: stoimy na podium, snippet nie zachęca — tytuł i opis nie mówią nic o piwoniach wprost (numer, cena, data), czego szuka ta fraza.
+**Zrobić:** — przejrzeć `title` i `description` tego tekstu pod frazę „lego piwonie" (numer zestawu 11532/11533, cena katalogowa, data premiery w opisie); bez zmiany treści.
+**Kto:** — Code (strona)
+
 ## 2026-11-30 09:05 · RADAR · Uzupełnienie dnia
 
 **lego.com/pl-pl · 30.11 · rozstrzygnięte u źródła** — Regulamin odczytałem **skryptem** (`node scripts/firecrawl.mjs scrape`, klucz API), bo konektor Firecrawl nadal odmawia. Cyber Monday ma dwa własne upominki: **30719 Gokart wyścigowy** i **30718 Śnieżna przygoda Cataclaws**, oba przy zakupach **od 210 zł**, wyłącznie online i wyłącznie 30.11 — **30719 wymaga Insiders, 30718 nie**. Do tego trzecia lista 4× punktów: 75457, 72306, 76476, 76355, 11385, 11387 od 28.11.
@@ -180,13 +200,13 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — reguła na przyszłość, do RUNBOOKA przy najbliższej okazji: **gdy konektor Firecrawl odmawia, czytam strony `node scripts/firecrawl.mjs scrape <url> --format markdown`** i dopiero gdy i to zawiedzie, piszę „nie sprawdzono".
 **Kto:** — Code (dane, strona)
 
-
 ## 2026-11-30 08:35 · RADAR · Do zrobienia
 
 **faniklockow.pl i fanklockow.pl · 29.11** — Oba serwisy piszą, że na sam **Cyber Monday** LEGO dokłada nowe upominki do wyboru: od **625 zł** jeden z dwóch zestawów (40778 albo 40788), od **165 zł** jeden z dwóch polybagów (30718 albo 30719), tylko online, plus 4× punkty.
 **Mamy?** — częściowo i **jako doniesienie, nie jako regulamin**: w regulaminach czytanych 27.11 na 30.11 zostawał tylko gratis 40888 do zakupu Godzilli. Dzisiejszego odczytu karty promocji **nie mam** — konektor Firecrawl trzeci dzień wymaga logowania.
 **Zrobić:** — przeczytać regulamin, gdy konektor wróci, i albo wpisać te progi jako potwierdzone, albo zdjąć notkę. **Uwaga do samego siebie:** napisałem najpierw w kalendarzu „z trzech gratisów został dziś tylko 40888" — to było za mocne, bo opierało się na odczycie z 27.11, nie z dzisiaj. Poprawione w tym samym przebiegu. Ta sama lekcja co 15.11 przy 30762: **brak czegoś w moim odczycie nie jest dowodem, że tego nie ma.**
 **Kto:** — Code (dane, strona)
+→ zamknięte 30.11.2026 (Kontroler): rozstrzygnięte u źródła w „Uzupełnieniu dnia" Radaru 30.11 09:05 — progi 625/165 zł błędne, regulamin mówi: dwa polybagi od 210 zł.
 
 **nasze dane · 30.11** — Trzy numery z dzisiejszej akcji — **40778, 40788 i 30718** — nie istnieją w `src/data/sety.json` (30719 jest), więc nie mamy dla nich hubów ani miejsca na ceny.
 **Mamy?** — nie.
@@ -197,7 +217,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — będzie po przeliczeniu; wczoraj było 903 oferty z datą 29.11.
 **Zrobić:** — po Cyber Monday **wracamy do cyklu tygodniowego** (Routine „Dane wt"); trzy ręczne zaciągi pod rząd były wyjątkiem na szczyt sezonu, nie nową normą. Decyzja o stałym codziennym zaciągu w tygodniu BF/CM zostaje u Marka — z moją rekomendacją: warto, ale tylko w tym jednym tygodniu roku.
 **Kto:** — Marek (decyzja)
-
 
 ## 2026-11-29 08:40 · RADAR · Do zrobienia
 
@@ -211,7 +230,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — zrobione; `--black-friday` zostawiam w skrypcie (nie szkodzi, koszt dwie strony), ale **bez roli, którą mu wczoraj przypisałem**. Przy następnej kampanii sprawdzić najpierw jedną stroną, czy wnosi cokolwiek.
 **Kto:** — Code (dane, strona)
 
-
 ## 2026-11-28 14:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (9525d61):** 0065 (Historyczne) [LEGO Technic 8880 Super Car](/artykuly/lego-technic-8880-super-car-samochod-ktory-mial-wszystko-i-granica/) (8 zdjęć).
@@ -222,13 +240,13 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **GitHub (tylkoklocki-teksty) → opublikowane (20064cc):** 0064 [Black Friday na LEGO.pl do 30 listopada](/artykuly/black-friday-na-lego-pl-do-30-listopada-upominki-40914-i-40918/) (4 zdjęcia) i recenzja 027 [11514](/artykuly/lego-11514-kosmosy-recenzja/) (3 zdjęcia).
 **Kto:** — Code (automat skrzynki)
 
-
 ## 2026-11-28 08:50 · ŁOWCA · Do zrobienia
 
 **Konektor Firecrawl_Scrape na koncie claude.ai odrzuca połączenie (wymaga ponownego logowania) — sesja Łowcy nie może weryfikować kart ME przez MCP.**
 **Mamy?** — częściowo: kontrola kart `me-ceny-stron.mjs` działa (własny klucz API w env) i dziś poprawiła 4 ceny, ale ręczna weryfikacja 3 gorących dealów przed pushem stoi
 **Zrobić:** — zalogować ponownie konektor Firecrawl w claude.ai → Settings → Connectors
 **Kto:** — Marek (decyzja, panel)
+
 ## 2026-11-28 08:30 · RADAR · Do zrobienia
 
 **nasze dane · 28.11** — **W weekend Black Friday tabele hubów pokazują ceny LEGO.com z 24 listopada.** Wszystkie 933 oferty `lego` w `sety.json` i w feedzie mają tę jedną datę, bo listing LEGO.pl odświeża się raz w tygodniu (Routine „Dane wt"). Dla [75192](/zestaw/75192/) mamy u siebie 3599,99 zł (cennik), a wczoraj na karcie BF było 2519,99 zł.
@@ -246,7 +264,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — tak i lepiej ułożone: u nas jedna strona `/kalendarz-promocji-lego/` ze statusami okien, więc linki i historia nie rozjeżdżają się co dwa tygodnie. Z wyszukiwarki wynika też, że ich edycja z 16.11 miała progi **685 zł i 1000 zł** „do potwierdzenia", czyli odwrotnie niż regulamin (1070 zł dla 40914, 705 zł dla 40918) — my od 21.11 mamy progi z regulaminu.
 **Zrobić:** — nic w treści; przy następnym działającym odczycie sprawdzić jedną rzecz z ich dzisiejszego przeglądu ofert: piszą o rabatach „do 40%" i 160 przecenionych zestawach, a mój wczorajszy odczyt karty BF pokazywał 20–50%.
 **Kto:** — Code (dane, strona)
-
 
 ## 2026-11-28 05:15 · SCOUT · Do zrobienia
 
@@ -276,7 +293,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — częściowo: tabela huba pokaże to po dzisiejszym odświeżeniu LEGO.pl, więc do tego czasu czytelnik widzi nieaktualny obraz.
 **Zrobić:** — potwierdzić w jutrzejszym przebiegu, że odświeżenie weszło, a jeśli nie — uruchomić odświeżenie LEGO.pl ręcznie; przy BF to jedyny dzień w roku, kiedy sklep LEGO bywa najtańszym źródłem i tabela musi to pokazać od razu.
 **Kto:** — Code (dane, strona)
-
 
 ## 2026-11-27 05:15 · SCOUT · Do zrobienia
 
@@ -309,7 +325,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — nic dzisiaj; w poniedziałkowym przebiegu porównać ich poradnik z naszą sekcją i sprawdzić, czy czegoś u nas nie brakuje (to jest ich mocny format — „megaporadniki" wracają przy każdej akcji).
 **Kto:** — Code (dane, strona)
 
-
 ## 2026-11-25 14:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (619c46e):** 0060 [LEGO Harry Potter według serialu HBO — cztery zestawy od 1 stycznia 2027](/artykuly/lego-harry-potter-wedlug-serialu-hbo-cztery-zestawy-od-1-stycznia-2027/), recenzja 026 [60480 Żółta koparko-ładowarka](/artykuly/lego-60480-zolta-koparko-ladowarka-recenzja/) (bez zdjęć Piotra) oraz nowa wersja 0059 — Piotr przepisał tekst na „BrickLink znów działa” (powrót 24.11).
@@ -332,7 +347,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — nie dotyczy: dzisiejszych publikacji tego serwisu **nie sprawdziłem**, nie zakładam, że ich nie było.
 **Zrobić:** — w jutrzejszym przebiegu zacząć od tego serwisu i, jeśli znowu wróci pusto, czytać go z `markdown` albo z listy kategorii zamiast ze strony głównej.
 **Kto:** — Code (dane, strona)
-
 
 ## 2026-11-24 08:55 · SKRZYNKA · Zrobione
 
@@ -358,14 +372,12 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — nic.
 **Kto:** — Code (dane, strona)
 
-
 ## 2026-11-24 05:15 · SCOUT · Do zrobienia
 
 **W zestawie 76329 (maska Milesa Moralesa) trafiła się komuś przez pomyłkę czarna płytka 2×4 ze złotym nadrukiem „10th Anniversary" i głową z logo BrickHeadz — seria kończy w 2027 roku dziesięć lat, licząc od 41585 Batmana z 2017.**
 **Mamy?** — częściowo: w `katalog.json` jest **195** zestawów BrickHeadz, w `sety.json` 27 (roczniki 2023–2026), ale w dziale Artykuły **nie ma o tej serii ani jednego tekstu**.
 **Zrobić:** — napisać tekst historyczny o dziesięciu latach BrickHeadz (kategoria Historyczne), oparty na naszym katalogu: od 41585 z 2017 do fali 2026, co się zmieniło w cenie za element i w licencjach. Znalezisko z 76329 to tylko punkt zaczepienia — pochodzi z jednego wpisu na Reddicie, a serwis branżowy sam pisze, że nie wie, czy płytka trafi do zestawów 2027; tekst ma stać na rocznicy i katalogu, nie na tej płytce.
 **Kto:** — Piotr (tekst)
-
 
 ## 2026-11-23 10:05 · KONTROLER · Do zrobienia
 
@@ -375,21 +387,25 @@ Raport: `materialy/kontroler-2026-11-23.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — nie: ostatni odczyt `materialy/indeksacja/gsc-strony-2026-11-06.md`; API URL Inspection nie daje liczby zbiorczej.
 **Zrobić:** — odczytać raport „Strony" w panelu GSC (ten sam prompt Coworka co 06.11, punkt C2 z audytu) i zapisać jak `gsc-strony-2026-11-06.md`; Kontroler wpisze liczbę do kamienia 4 w następny poniedziałek.
 **Kto:** — Cowork (panel) albo Marek (panel)
+↻ 2026-11-30 (Kontroler): nadal aktualne — 24 dni; sitemapa hubów 2 454, w `historia.json` 524 adresy ze stanem „zindeksowany" z API, ale to tylko adresy z kolejki, nie cały serwis.
 
 **Kontrola linków w przeglądarce 20.11 odpaliła się (Routine `trig_01NRYdRPRMVTYZTGDf5C8iH6`, 11:45, SUCCEEDED), ale w repo nie ma `materialy/kontrola-przegladarkowa/wyniki-2026-11-20.md` i w dzienniku nie ma wyniku — nie wiadomo, czy 20 linków z listy było żywych.**
 **Mamy?** — nie: lista z 20.11 (`lista.md`, 4 × 5 sklepów, `4da8fe0`) jest, wyniku nie ma; 20.10 wynik wkleił Marek do sesji Kontrolera.
 **Zrobić:** — wkleić wynik z rozmowy Coworka z 20.11 (albo napisać, że przebieg nie dał wyniku); Kontroler zapisze `wyniki-2026-11-20.md` i dopisze pozycje za martwe karty, jeśli były.
 **Kto:** — Marek (przeglądarka)
+↻ 2026-11-30 (Kontroler): nadal aktualne — wyniku dalej nie ma ani w repo, ani w dzienniku.
 
 **80122 Pixiu i 80123 Noworoczny rejs: pole `opis` w `sety.json` podaje dla każdego dwie daty wejścia do sprzedaży („23 grudnia 2026" i „1 stycznia 2027") — `swiezosc-tekstow.mjs` liczy to jako sprzeczność (razem z 11381 są trzy), a `opis` idzie do JSON-LD huba.**
 **Mamy?** — częściowo: najpewniej to wcześniejszy dostęp Insiders (23.12) i sprzedaż ogólna (1.01), czyli obie daty prawdziwe, ale skrypt tego nie rozróżnia i czytelnik JSON-LD też nie.
 **Zrobić:** — w `opis` obu zestawów zostawić jedną datę dzienną (premiera 1 stycznia 2027), a wcześniejszy dostęp opisać bez daty w formacie dziennym; albo nauczyć `swiezosc-tekstow.mjs` frazy „wcześniejszy dostęp" — jedno z dwojga, żeby alarm nie wracał co tydzień.
 **Kto:** — Code (dane)
+↻ 2026-11-30 (Kontroler): nadal aktualne, drugi tydzień — `swiezosc-tekstow.mjs` 30.11 pokazuje te same dwie daty w obu `opis`.
 
 **Zrzuty Empiku i x-komu weszły w piątek 20.11 (`2e7b3fe`, 08:54), nie w poniedziałek; dziś do 09:33 dzisiejszych nie ma — ceny Empiku w hubach mają 3 dni, w tygodniu Black Friday.**
 **Mamy?** — częściowo: piątkowy zrzut jest świeży jak na zwykły tydzień (4 579 Empik, 656 x-kom), ale skill `klocki-zrzuty-tygodniowe` zakłada poniedziałek.
 **Zrobić:** — nic, jeśli piątkowy rytm jest zamierzony na czas Black Weeks (wtedy jedno zdanie tu); jeśli nie — dzisiejszy zrzut jak zwykle.
 **Kto:** — Marek (przeglądarka)
+→ zamknięte 30.11.2026 (Kontroler): zrzut wszedł we wtorek 25.11 (`3ca4206`, 4 813 Empik / 628 x-kom, −46 martwych Empiku); rytm nieregularny, dane świeże — nie drążę.
 
 ## 2026-11-23 08:58 · SKRZYNKA · GitHub: Recenzje_025
 Źródło: repo tylkoklocki-teksty, commit ba2e4d6.
@@ -411,6 +427,7 @@ Raport: `materialy/kontroler-2026-11-23.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: jest w kalendarzu, nie ma krótkiej formy, która by to niosła.
 **Zrobić:** — krótka forma dealowa „Gratis od 310 zł na prezenty dla dzieci — tylko do 26 listopada" z progiem, listą pięciu serii i zastrzeżeniem o Insiders; okno zamyka się w środę, więc tekst ma sens do wtorku.
 **Kto:** — Piotr (tekst)
+→ zamknięte 30.11.2026 (Kontroler): tekst Piotra 0058 „Świąteczny zestaw artystyczny 5011174 gratis na LEGO.pl od 310 zł" opublikowany 24.11.
 
 **bricklink.com · 23.11** — Dziś po **19:00 CET** BrickLink ma podać komunikat o planowanym powrocie we wtorek 24.11.
 **Mamy?** — tak: tekst z 21.11 i sekcja `#bldp` mówią „wtorek, warunkowo".
@@ -441,6 +458,7 @@ Raport: `materialy/kontroler-2026-11-23.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — tak, od dziś: nowa sekcja `#listopad-insiders` w kalendarzu z tabelą pięciu akcji; okna 40906 i 40898 przestawione na zamknięte (skończyły się 20.11).
 **Zrobić:** — zrobione. Lekcja powtarza się drugi raz w tym miesiącu: **wczorajszy pusty odczyt nie był dowodem, że akcji nie ma** — regulaminy pojawiły się dopiero pierwszego dnia okna. Nie wnioskujemy z pustego odczytu.
 **Kto:** — Code (dane, strona)
+→ zamknięte 30.11.2026 (Kontroler): okno kodu INSIDERS10 zamknęło się 22.11 23:59, krótkiej formy nie było; poczwórne punkty opisał tekst 0061 Piotra (26.11). Nieaktualne.
 
 **faniklockow.pl · 20.11** — Tabela dziesięciu zestawów z rabatem −20% na Weekend Insiders — **z przecieków**, co autor pisze wprost („100% pewność będziemy mieli po północy"). Regulamin LEGO.pl żadnej listy ani wysokości rabatu nie podaje.
 **Mamy?** — częściowo: mamy to, czego u nich nie ma — **kod INSIDERS10** (−10% od 420 zł, jedno użycie, tylko dla zapisujących się do Insiders 21–22.11, z imienną listą wykluczeń). Nie mamy krótkiej formy, która by to niosła — tylko sekcję w kalendarzu.
@@ -508,6 +526,7 @@ Uwagi bez blokady:
 **Zrobić:** — w trakcie Black Weeka warto raz sprawdzić na żywej ofercie, czy różnica bierze się z kuponu kampanijnego: jeśli tak, nasze tabele będą przez cały tydzień pokazywać ceny **wyższe** niż to, co widzi kupujący na Allegro, i trzeba to opisać w tekście o Black Weeks.
 **Kto:** — Marek (decyzja)
 ↻ 2026-11-23 (Kontroler): nadal aktualne — **decyzja 2 w raporcie 23.11**: jedna oferta (10316, link z huba) w koszyku Allegro; jeśli cena spada do ~1 689 zł, Code dopisze przy Allegro w tabelach zastrzeżenie „cena bez kuponu Black Weeks" na 24–30.11.
+→ zamknięte 30.11.2026 (Kontroler): okno Black Weeks Allegro minęło 30.11, sprawdzenia na żywej ofercie nie było — nieaktualne. Wniosek na następną kampanię zostaje w `materialy/kontroler-2026-11-30.md`: ceny Allegro czytamy z feedu, kupon koszykowy jest dla nas niewidoczny.
 
 ## 2026-11-19 05:15 · SCOUT · Do zrobienia
 
@@ -574,6 +593,7 @@ Do sprawdzenia w Bricksecie.
 **Zrobić:** — potwierdzić ofertę w panelu (deale_potwierdzone), link w dzisiejszym mailu „podejrzany rynek"; po potwierdzeniu to mocny kandydat na post dealowy (kryterium a)
 **Kto:** — Marek (decyzja, panel)
 ↻ 2026-11-23 (Kontroler): nadal aktualne, szósty dzień — **decyzja 3 w raporcie 23.11**; hub dalej ukrywa 349 zł, ME dokłada 43018 jako gratis od 2 000 zł (Radar 15.11), Black Friday za cztery dni.
+↻ 2026-11-30 (Kontroler): nadal aktualne, trzynasty dzień — ME 299 zł (−62%), hub dalej ukrywa ofertę; w tygodniu BF to był jedyny regularny sklep poniżej 50% RRP na tym zestawie i nie napisaliśmy o tym ani zdania.
 
 ↻ 2026-11-25: nadal aktualne — ME zszedł do 299 zł (−62%, rabat urósł z 431 do 481 zł), karta zweryfikowana; dziewiąty dzień bez decyzji w panelu.
 
@@ -587,6 +607,7 @@ Do sprawdzenia w Bricksecie.
 ↻ 2026-11-23 (Kontroler): nadal aktualne — **decyzja 1 w raporcie 23.11**: proponuję odczyt przez Firecrawl raz w tygodniu (ok. 570 kart; koszt 570–2 850 kredytów zależnie od stawki za kartę — Radar liczył 5, zmierzyć na 10 kartach; pula 5 000 odnawia się dziś), do końca blokady albo do 31.12; Code dopisze tryb `--firecrawl` do `smyk-odswiez.mjs`. Ceny Smyka w hubach stoją na 12–13.11, Smyk ma 18 polskich kliknięć w 30 dni.
 ↻ 2026-11-24 (Dane wt, zwykły wtorkowy przebieg): nadal aktualne, bez poprawy — 618/704 błędów (blokada), 67 kart z ceną, `--stare` dobił 637/637 ponownych prób i 0 sukcesów. Tryb `--firecrawl` z decyzji Kontrolera jeszcze nie wdrożony. Dane bezpieczne (błąd nie usuwa starej ceny), więc przebieg wtorkowy normalnie commitowany — to zadanie nie ma własnej bramki liczbowej jak piątkowe.
 ↻ 2026-11-27 (drugi piątkowy przebieg „Smyk: drugi odczyt"): trzeci tydzień bez zmiany — 610/704 błędów, 71 kart z ceną (bramka 400), `--stare` 633/633 ponownych prób, 0 sukcesów. Bramka nie przeszła, przebieg NIE commitowany. Tryb `--firecrawl` z decyzji Kontrolera 23.11 wciąż niewdrożony, więc źródło na piątki nadal nie istnieje — to już czwarty pomiar (12.11, 20.11, 24.11, 27.11) potwierdzający stałą blokadę, nie przejściową usterkę.
+↻ 2026-11-30 (Kontroler): nadal aktualne, **drugi tydzień bez decyzji** — czwarty pomiar (27.11: 71 kart z ceną na 704) potwierdza stałą blokadę; ceny Smyka w hubach: 348 z 12.11, 152 z 13.11, 67 z 24.11; Smyk miał w tym tygodniu 18 polskich kliknięć (29 w 30 dni) przy zerze transakcji Adtraction. Decyzja 2 w raporcie 30.11.
 
 **dane · 17.11** — Wpis DANE WT mówi, że ceny Smyka „przywrócone ręcznie do stanu z 10.11.2026". **W danych tego nie ma** i warto to wiedzieć, zanim ktoś oprze na tym decyzję.
 **Mamy?** — sprawdzone, zanim czegokolwiek „przywróciłem": w `oferty_feed.json` nie ma ani jednej oferty Smyka z datą 10.11 — jest **368 z 12.11 i 203 z 13.11**, a 579 z 583 wartości zgadza się z moim odświeżeniem z 12.11 (42240 nadal 675 zł). Dane są więc świeższe, niż zapowiada ten wpis.
@@ -635,6 +656,7 @@ Raport: `materialy/kontroler-2026-11-16.md`. Mail „Zadania bez właściciela �
 **Zrobić:** — w prompcie Radaru (panel zadania) dopisać regułę: gdy coś zrobiono w tym samym przebiegu, pod pozycją ma stanąć linia „→ zamknięte <data>: zrobione w przebiegu" — ta konwencja, którą czytają archiwum i Kontroler.
 **Kto:** — Marek (panel)
 ↻ 23.11 (Kontroler): nadal aktualne — dziś 25 pozycji „zrobione w tym przebiegu" bez linii zamknięcia (tydzień temu 17); parser Kontrolera je pomija, archiwum nie.
+↻ 2026-11-30 (Kontroler): nadal aktualne — 35 takich pozycji w dzienniku (23.11: 25), prompt Radaru bez zmiany.
 
 Poza listą dla ludzi: `/serie/marvel/` wypadł z indeksu (09.11 zindeksowany, 16.11 „zeskanowana, niezindeksowana", crawl 01.11) — kolejka go zgłosi, sprawdzę 23.11; `/zestaw/10280/` 66 dni bez crawla; reguła referera z 02.11 drugi tydzień bez wyjątku (0 kliknięć spoza PL ze strony głównej przy 12 742 botach); zrzuty Empiku i x-komu weszły przed Kontrolerem (09:24).
 
@@ -685,18 +707,6 @@ Poza listą dla ludzi: `/serie/marvel/` wypadł z indeksu (09.11 zindeksowany, 1
 **Zrobić:** — potwierdzić ten próg inną drogą (strona akcji ME albo koszyk) i wtedy dopisać do kalendarza przy sekcji o sklepach zewnętrznych; do tego czasu **nie** wpisujemy. Warto użyć w tekście realnej wyceny: ME sprzedaje samo 43018 za 550,51 zł, czyli o ponad 200 zł mniej, niż wynosi cena katalogowa, którą podają.
 **Kto:** — Code (dane, strona)
 
-## 2026-11-14 14:58 · SKRZYNKA · GitHub: 0048 (aktualizacja), 0049, Recenzje_021
-Źródło: repo tylkoklocki-teksty, commit fe623dfa.
-- 0048 (poprawka) → https://tylkoklocki.pl/artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/
-- 0049 → https://tylkoklocki.pl/artykuly/upominek-restauracje-swiata-japonia-na-lego-pl-dluzej-do-20-listopada/
-- Recenzje_021 (31169) → https://tylkoklocki.pl/artykuly/lego-31169-maszyna-do-pisania-z-kwiatami-recenzja/ (1 zdjęcie)
-
-## 2026-11-13 08:58 · SKRZYNKA · GitHub: 0041, 0042, 0048
-Źródło: repo tylkoklocki-teksty, commit dbdefee4 (3 teksty, 9 zdjęć Piotra).
-- 0041 → https://tylkoklocki.pl/artykuly/klasyczny-lego-space-1978-1987-czesc-1-rakiety-bazy-i-flagowce/ (4 zdjęcia)
-- 0042 → https://tylkoklocki.pl/artykuly/klasyczny-lego-space-1978-1987-czesc-2-od-skutera-do-starfleet/ (5 zdjęć)
-- 0048 → https://tylkoklocki.pl/artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/
-
 ## 2026-11-13 09:20 · ŁOWCA · Do zrobienia
 
 **Piątkowy krok Smyka w feedy-lego.py ściął oferty Smyka z 569 do 203 (−64%); straż historii cen uznała to za awarię feedu, Łowca przywrócił wczorajsze oferty z origin (push ba2b640)**
@@ -717,19 +727,6 @@ Poza listą dla ludzi: `/serie/marvel/` wypadł z indeksu (09.11 zindeksowany, 1
 **Mamy?** — **nie sprawdzone**: link do ogłoszenia (`newsview.page?msgid=1239834`) zwraca „Resource Not Found", najpewniej wymaga zalogowania. Nie zgaduję, co tam jest.
 **Zrobić:** — przy następnej okazji sprawdzić, czy to zapowiedź kolejnej serii BLDP; do kalendarza wchodzi **dopiero z datami**, tak jak seria 9 (sekcja `#bldp`).
 **Kto:** — Code (dane, strona)
-
-## 2026-11-13 05:30 · SCOUT · Do zrobienia
-
-**LEGO pokazało 12 listopada całą styczniową falę Star Wars na pięćdziesięciolecie serii: siedem zestawów z kartami produktów, od 39,99 do 299,99 euro. Największy to 75467 Plakat filmowy „Nowa nadzieja" — 3209 elementów za 299,99 euro.**
-**Mamy?** — tak: wszystkie siedem (75466, 75467, 75470, 75478, 75480, 75482, 75495) jest od dziś w `sety.json`, z hubami i danymi z Bricksetu, a siedem przecieków o nich rozstrzygniętych. W dziale Artykuły o tej fali nie ma nic.
-**Zrobić:** — napisać tekst o styczniowej fali Star Wars (kategoria Premiery) na podstawie siedmiu hubów. Teza odróżniająca od zapowiedzi konkurencji: rocznicowa fala nie jest falą rabatów — zestawy wchodzą 1 stycznia po cenie katalogowej, polskich cen LEGO jeszcze nie ogłosiło, więc jedyne, co dziś da się porównać, to stawka za element (0,09 euro przy plakacie, 0,12 przy Y-Wingu). Warto osobno wspomnieć 75495: to hełm z concept artu McQuarrie’ego, nie wersja filmowa.
-**Kto:** — Piotr (tekst)
-→ zamknięte 14.11.2026: Piotr napisał ten tekst tego samego dnia — https://tylkoklocki.pl/artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/ (kategoria Premiery, wszystkie siedem numerów w metadanych).
-
-## 2026-11-12 14:58 · SKRZYNKA · GitHub: Recenzje_020 (opublikowana), 0047 (do poprawki)
-Źródło: repo tylkoklocki-teksty, commit 4aea9e75.
-- Recenzje_020 (75461) → https://tylkoklocki.pl/artykuly/lego-75461-powiekszona-minifigurka-dartha-vadera-recenzja/ — z 1 zdjęciem Piotra.
-- 0047 „BrickLink wciąż niedostępny” — nie poszedł: tekst z Aktualności bez zestawu i bez zdjęcia nie ma okładki, więc build by go odrzucił. Plik leży w `do-poprawki/` z uwagami (commit a824b2c w repo tekstów), a Piotr dostał mail. Recenzję opublikowaliśmy osobno, żeby nie czekała.
 
 ## 2026-11-12 08:30 · RADAR · Do zrobienia
 
@@ -762,18 +759,6 @@ Poza listą dla ludzi: `/serie/marvel/` wypadł z indeksu (09.11 zindeksowany, 1
 **Zrobić:** — dopisać je do `sety.json` i `ceny_baza.json`, zaczynając od **30720**: to upominek z **trwającego** okna 9–15.11 i jedyna pozycja w tabeli upominków kalendarza **bez linku**, a okno kończy się w niedzielę.
 **Kto:** — Code (dane, strona)
 
-## 2026-11-10 14:58 · SKRZYNKA · GitHub: 0035 (aktualizacja) + 92 karty P07
-Źródło: repo tylkoklocki-teksty, commit ffa1b89a. Liczba kart w `karty_setow.json` wzrosła z 2033 do 2108: 75 nowych i 17 nadpisanych nowszą wersją, czyli z poprawkami z maila z 06.11 (40686, 42643, 43242, 41758, 77259, 10338, 75328, 43269, 76326, 76327, 31147, polybagi 30715–30735). Sprawdzone: wszystkie liczby z maila stoją w nowych kartach. 72168 nie przyszła.
-- 0035 → https://tylkoklocki.pl/artykuly/listopadowe-premiery-lego-sagrada-familia-upominek-do-weneckiej/ — dostała aktualizację: upominek 40898 do 20.11 (tylko online) i `wazne_do: 2026-11-20` od Piotra. Po tym dniu nad tekstem stanie komunikat „akcja zakończona”.
-Uwagi bez blokady: liczba elementów u Piotra i w katalogu różni się dla 21057 (827 vs 830), 41946 (118 vs 108), 41957 (486 vs 478), 41958 (115 vs 105) i 41964 (669 vs 659) — do sprawdzenia w Bricksecie. Seria „Avatar” (75573) jest nieznana w `katalog.json`. Karty 30435, 30503, 30584, 30650 i 40567 weszły jako krótkie.
-
-## 2026-11-10 08:55 · SKRZYNKA · GitHub: 0043 (aktualizacja), 0044, 0045, 0046
-Źródło: repo tylkoklocki-teksty, commit cf9de41d.
-- 0043 (poprawka, +3 linie) → https://tylkoklocki.pl/artykuly/trzy-upominki-na-lego-pl-od-9-do-15-listopada-batman-z-retro-gry-wideo/
-- 0044 → https://tylkoklocki.pl/artykuly/weekend-lego-insiders-i-black-friday-2026-na-lego-pl-terminy-godzilla/
-- 0045 → https://tylkoklocki.pl/artykuly/lego-ideas-zatwierdza-trzy-nowe-zestawy-interstellar-wiatrak-wsrod/
-- 0046 → https://tylkoklocki.pl/artykuly/nieoficjalnie-seria-lego-monkie-kid-zniknie-z-oferty-pod-koniec-2026/
-
 ## 2026-11-10 08:15 · RADAR · Do zrobienia
 
 **faniklockow.pl + fanklockow.pl · 09.11** — Oba serwisy piszą o powrocie gratisu **40906**, ale faniklockow podają go jako „przy zakupach za minimum 745 zł ponownie otrzymacie gratisowy zestaw" — **bez słowa o Insiders**, czyli czytelnik spoza programu zostanie bez upominku.
@@ -790,21 +775,6 @@ Uwagi bez blokady: liczba elementów u Piotra i w katalogu różni się dla 2105
 **Mamy?** — tak, jako „przewidywane" w sekcji `#listopad-40906`, z opisem obu nieudanych sprawdzeń (karta promocji 9 i 10.11 oraz blok upominków karty 76333).
 **Zrobić:** — sprawdzić kartę promocji jeszcze raz po 15.11 i **usunąć tę pozycję z kalendarza**, jeśli okno minie bez potwierdzenia przez LEGO.
 **Kto:** — Code (dane, strona)
-
-## 2026-11-10 05:25 · SCOUT · Sygnały wycofań dla runnera Wycofań
-
-- **Cała linia Monkie Kid** — StoneWars, https://www.stonewars.de/news/lego-monkie-kid-wird-eingestellt/ (09.11.2026): linia schodzi z rynku, koniec produkcji bieżących zestawów, EOL 31.12.2026 na większości rynków, w Azji 31.12.2027 (z powodu otwarcia LEGOLAND w Szanghaju). Serwis podaje jako powód rozstanie z studiem animacji i zwrot LEGO w stronę własnych serii oraz Dragon Balla. Uwaga: tytuł tekstu to pytanie, a konkluzja „dla nas: tak" jest oceną serwisu — komunikatu LEGO nie ma, więc to sygnał do weryfikacji, nie fakt.
-  Nasz stan: w `katalog.json` dziesięć zestawów Monkie Kid ze statusem `dostepny` (80040, 80045, 80051, 80054, 80055, 80056, 80057, 80058, 80065, 80066), w `wycofania.json` **ani jednego** wpisu z tej serii. Wszystkie dziesięć siedzi też na liście zestawów w sprzedaży poza `sety.json`.
-→ Wycofania 2026-11-16: dopisane — wszystkie dziesięć weszło na listę jako „przewidywane,
-grudzień 2026". W dziale „Ostatnie zestawy" żadnego nie ma (sprawdzone 16.11), więc bez
-potwierdzenia LEGO; dwa źródła: StoneWars (EOL 31.12.2026 poza Azją, w Azji 31.12.2027)
-i Brickset/brickonomics (terminy 07/2027 i 12/2027 — wg StoneWars to daty azjatyckie).
-Rozbieżność dat odnotowana w polu `zrodlo`; gdy LEGO oznaczy zestawy w dziale albo
-znikną z listingu, statusy pójdą w górę zwykłym trybem.
-
-## 2026-11-09 14:58 · SKRZYNKA · GitHub: 25 kart P07
-Źródło: repo tylkoklocki-teksty, commit 91e4ad85. Karty: 10320, 10991, 10992, 10993, 10994, 11028, 21375, 30635, 30651, 30652, 31133, 31144, 40597, 40598, 40646, 41738, 41741, 43211, 43213, 43223, 60397, 76243, 76410, 76423, 76959 (huby /zestaw/<nr>/).
-Pierwszy przebieg zatrzymała cena 40646 Żonkile (Piotr 69,99 zł, katalog 59,99 zł). Rację miał Piotr (promoklocki: 69,99 zł), więc w `katalog.json` poprawiliśmy cenę na 69,99 zł, z adnotacją w `cena_zrodlo`. Karty 30635, 30651 i 30652 mają po jednym akapicie, więc weszły jako krótkie (--krotkie).
 
 ## 2026-11-09 10:05 · KONTROLER · Do zrobienia
 
@@ -837,12 +807,6 @@ Raport: `materialy/kontroler-2026-11-09.md`. Mail „Zadania bez właściciela �
 **Kto:** — Code (skrypt)
 
 Poza listą dla ludzi: reguła referera z 02.11 zadziałała — kliknięć „human" spoza PL ze strony głównej 40 → 0 przy fali 13 301 botów 05.11; `/zestaw/11208/` zindeksowany 04.11 po trzech zgłoszeniach kolejki; `/zestaw/10280/` crawl 11.09 (59 dni) — sprawdzę za tydzień, czy kolejka może objąć huby zindeksowane ze starym crawlem; `/aktualnosci/` crawl 26.10 (14 dni). Kolizja 09:30 bez szkody czwarty tydzień.
-
-## 2026-11-09 08:55 · SKRZYNKA · GitHub: 0043 i Recenzje_019
-Źródło: repo tylkoklocki-teksty (do-publikacji/), 2 teksty + 5 zdjęć, commit 89eee676.
-- 0043 → https://tylkoklocki.pl/artykuly/trzy-upominki-na-lego-pl-od-9-do-15-listopada-batman-z-retro-gry-wideo/
-- Recenzje_019 (42682) → https://tylkoklocki.pl/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/
-Pierwszy przebieg zatrzymał recenzję („brak pliku None_zdjecie_1.jpg”): zdjęcia recenzji przychodzą jako `019_zdjecie_K.jpg`, a importer znał tylko `NNNN_`. `numer_pliku()` w `scripts/import-artykul-md.py` rozumie teraz też `Recenzje_NNN_`.
 
 ## 2026-11-09 08:20 · RADAR · Do zrobienia
 
@@ -1075,6 +1039,7 @@ Raport: `materialy/kontroler-2026-11-02.md`. Mail „Zadania bez właściciela �
 ↻ 09.11 (Kontroler): nadal aktualne — `swiezosc-tekstow.mjs` 09.11 pokazuje tę samą sprzeczność (karta „1 lipca", recenzja i `sety.json` sierpień).
 ↻ 16.11 (Kontroler): trzeci tydzień — ta sama sprzeczność w `swiezosc-tekstow.mjs` 16.11.
 ↻ 23.11 (Kontroler): czwarty tydzień — `swiezosc-tekstow.mjs` 23.11 pokazuje to samo; doszły dwie nowe sprzeczności dat (80122, 80123), osobna pozycja we wpisie KONTROLER 23.11.
+↻ 2026-11-30 (Kontroler): piąty tydzień — bez zmian.
 
 Poza listą dla ludzi: Scout nie zostawił commita 27.10 (jedyna luka runnera w tygodniu; 28.10–02.11 codziennie) — sprawdzę za tydzień, czy to jednorazowe. `/zestaw/10280/` nadal z crawlem 11.09 (52 dni), `/serie/marvel/` odwiedzony 01.11 sam. Nowy kanał GitHub skrzynki (`tylkoklocki-teksty`) i panel — kontrola za tydzień, czy zostawiają wpisy w dzienniku.
 
