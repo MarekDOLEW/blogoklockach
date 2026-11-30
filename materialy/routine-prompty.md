@@ -1,7 +1,7 @@
 # Prompty Routines LEGO — kopia z konta
 
 *Plik w całości generuje `scripts/harmonogram-z-konta.mjs` z odpowiedzi `list_triggers`;
-odczyt z konta: 30.11.2026, 07:47 (CET). Nie edytuj ręcznie — źródłem prawdy
+odczyt z konta: 30.11.2026, 08:55 (CET). Nie edytuj ręcznie — źródłem prawdy
 jest panel claude.ai, a ten plik odświeża sesja Code (Routine „Harmonogram z konta", pon 07:45) co poniedziałek. Diff w git
 pokazuje, co i kiedy zmieniło się w promptach. Zmiana promptu: Routine ze stałą sesją
 wymaga delete + create (sesja Code), Routine ze świeżą sesją edytuje się w panelu.*
@@ -347,23 +347,6 @@ DZIENNIK: pozycje, w których „Kto” to nie Ty, a „Zrobić” to nie „nic
 Łowca odpala się codziennie: do dziennika trafia tylko pozycja NOWA (której wczoraj nie było) — powtarzające się codziennie stany (np. ta sama kategoria poniżej 5 zestawów) idą jedną linią „↻” pod istniejący wpis, najwyżej raz w tygodniu.
 ```
 
-## LEGO 09:30 — Alerty cen (Obserwuj zestaw)
-
-- ID: `trig_018D4PGvCaYkcDKDfNM3fjLZ` · cron `CRON_TZ=Europe/Warsaw 30 9 * * *` · włączony · świeża sesja na każdy przebieg
-
-```
-Codzienna wysyłka alertów cenowych „Obserwuj zestaw" dla tylkoklocki.pl. Czytelnicy zapisują się na hubie zestawu, zapisy leżą w R2, a ten przebieg porównuje dzisiejsze ceny (po porannym Łowcy) z progiem i wysyła maile przez Resend. Wszystko robi jeden skrypt; Ty go uruchamiasz i czytasz wynik. Kontekst: RUNBOOK.md, sekcja „Alerty cenowe (Obserwuj zestaw)".
-
-Kroki:
-1. Jeśli katalogu `blogoklockach` nie ma: `cd /home/user && git clone --depth 1 https://github.com/MarekDOLEW/blogoklockach.git`. W repo: `git fetch origin main && git checkout -B alerty origin/main` (skrypt nie ma zależności npm). Nic nie commitujesz, nic nie pushujesz.
-2. Sprawdź, czy ceny są dzisiejsze: python3 -c "import json,datetime;d=json.load(open('src/data/oferty_feed.json'));t=datetime.date.today().isoformat();print(sum(1 for s in d['sety'].values() if (s.get('daty') or {}).get('mediaexpert')==t))". Wynik 0 = Łowca dziś jeszcze nie zapisał cen; skrypt i tak pominie oferty starsze niż 2 dni, ale napisz to w podsumowaniu jednym zdaniem.
-3. `node scripts/alerty-cen.mjs --sucho` — przeczytaj, ile alertów skrypt chce wysłać. Jeśli więcej niż 200 albo lista wygląda podejrzanie (jeden adres wiele razy, ceny 0 zł) — NIE uruchamiaj wysyłki, opisz to w podsumowaniu.
-4. `node scripts/alerty-cen.mjs` — wysyłka. Kod wyjścia 2 = brak zmiennej środowiska (CF_ACCOUNT_ID, CF_R2_TOKEN, RESEND_API_KEY): wklej komunikat, nie szukaj obejść.
-5. Podsumowanie: jedna linijka ze skryptu (zapisów / potwierdzonych / wysłanych / błędów). Gdy były błędy — wklej je dosłownie.
-
-Nie rób niczego poza tym: żadnych zmian w repo, żadnych innych skryptów, żadnych maili poza tymi, które wysyła skrypt.
-```
-
 ## LEGO pon 09:30 — Kontroler (raport tygodnia, runner z pushem, Opus 5)
 
 - ID: `trig_01KB8XkPcHyvc5kCRKEKYjri` · cron `CRON_TZ=Europe/Warsaw 30 9 * * 1` · włączony · stała sesja (zmiana promptu = delete + create)
@@ -412,6 +395,23 @@ KTO CO ROBI (od 13.10.2026, prośba Marka — ten sam format we wszystkich runne
 
 Kolejność: najpierw pozycje dla Piotra, potem dla Marka, potem Code i Cowork. Wypisz WSZYSTKO, co wymaga ruchu człowieka albo innej sesji — także to, co dotąd stało tylko w treści raportu (rozbieżności cen i ekskluzywów, podejrzane oferty, luki katalogu, błąd skryptu, brak zmiennej, nieudany push). Bez ogólników („warto rozważyć”, „do obserwacji”) — każda pozycja ma jedno „Zrobić” i jednego „Kto”. Gdy nie ma nic dla ludzi, sekcja ma jedno zdanie: „Kto co robi: nic dla Piotra i Marka.” Szczegóły przebiegu idą pod tą sekcją, jak dotąd.
 DZIENNIK: pozycje, w których „Kto” to nie Ty, a „Zrobić” to nie „nic”, dopisz też do `DZIENNIK.md` pod linią znacznika `WPISY PONIŻEJ` jako jeden wpis „## <RRRR-MM-DD> <GG:MM> · KONTROLER · Do zrobienia” z tymi samymi czterema linijkami na pozycję. Kontroler zbiera te wpisy co poniedziałek do maila „Zadania bez właściciela” dla Marka i Piotra, a skrypt archiwum trzyma wpis w dzienniku, dopóki pod każdą pozycją nie stanie linia „→ zamknięte …”. Nie zakładaj drugiego wpisu o sprawie, która już stoi otwarta w dzienniku — pod istniejącym dopisz najwyżej jedną linię „↻ <data>: nadal aktualne — <co się zmieniło>”. (Znacznik to linia `<!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->` — ta sama fraza stoi w instrukcji na górze pliku, więc szukaj całej linii z komentarzem HTML.) Wpis dziennika idzie do tego samego commita co dane; gdy przebieg nie ma innych zmian, a są pozycje do dziennika — osobny commit „Kontroler: do zrobienia <data>” i push jak zwykle.
+```
+
+## LEGO 10:32 — Alerty cen (Obserwuj zestaw)
+
+- ID: `trig_018D4PGvCaYkcDKDfNM3fjLZ` · cron `CRON_TZ=Europe/Warsaw 32 10 * * *` · włączony · świeża sesja na każdy przebieg
+
+```
+Codzienna wysyłka alertów cenowych „Obserwuj zestaw" dla tylkoklocki.pl. Czytelnicy zapisują się na hubie zestawu, zapisy leżą w R2, a ten przebieg porównuje dzisiejsze ceny (po porannym Łowcy) z progiem i wysyła maile przez Resend. Wszystko robi jeden skrypt; Ty go uruchamiasz i czytasz wynik. Kontekst: RUNBOOK.md, sekcja „Alerty cenowe (Obserwuj zestaw)".
+
+Kroki:
+1. Jeśli katalogu `blogoklockach` nie ma: `cd /home/user && git clone --depth 1 https://github.com/MarekDOLEW/blogoklockach.git`. W repo: `git fetch origin main && git checkout -B alerty origin/main` (skrypt nie ma zależności npm). Nic nie commitujesz, nic nie pushujesz.
+2. Sprawdź, czy ceny są dzisiejsze: python3 -c "import json,datetime;d=json.load(open('src/data/oferty_feed.json'));t=datetime.date.today().isoformat();print(sum(1 for s in d['sety'].values() if (s.get('daty') or {}).get('mediaexpert')==t))". Wynik 0 = Łowca dziś jeszcze nie zapisał cen; skrypt i tak pominie oferty starsze niż 2 dni, ale napisz to w podsumowaniu jednym zdaniem.
+3. `node scripts/alerty-cen.mjs --sucho` — przeczytaj, ile alertów skrypt chce wysłać. Jeśli więcej niż 200 albo lista wygląda podejrzanie (jeden adres wiele razy, ceny 0 zł) — NIE uruchamiaj wysyłki, opisz to w podsumowaniu.
+4. `node scripts/alerty-cen.mjs` — wysyłka. Kod wyjścia 2 = brak zmiennej środowiska (CF_ACCOUNT_ID, CF_R2_TOKEN, RESEND_API_KEY): wklej komunikat, nie szukaj obejść.
+5. Podsumowanie: jedna linijka ze skryptu (zapisów / potwierdzonych / wysłanych / błędów). Gdy były błędy — wklej je dosłownie.
+
+Nie rób niczego poza tym: żadnych zmian w repo, żadnych innych skryptów, żadnych maili poza tymi, które wysyła skrypt.
 ```
 
 ## Kontrola linków w przeglądarce

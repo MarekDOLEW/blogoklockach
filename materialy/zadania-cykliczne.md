@@ -44,7 +44,7 @@ dwunastu Routines i niczego o dostępach nie dowodzi.
 
 ## Zrzut — runnery LEGO
 
-**Odczyt z konta: 30.11 07:47 (CET, UTC+1).** Objął **21 Routines** — pełna lista, bez paginacji.
+**Odczyt z konta: 30.11 08:55 (CET, UTC+1).** Objął **21 Routines** — pełna lista, bez paginacji.
 
 Tej sekcji nie pisze się ręcznie. Generuje ją `scripts/harmonogram-z-konta.mjs`
 z odpowiedzi `list_triggers`, a uruchamia sesja Code Routine „Harmonogram z konta" (pon 07:45 PL); Kontroler ją czyta.
@@ -60,8 +60,8 @@ z odpowiedzi `list_triggers`, a uruchamia sesja Code Routine „Harmonogram z ko
 | Dane wt 05:30 — katalog LEGO.pl + ceny Ceneo i Smyk (runner z pushem) | `CRON_TZ=Europe/Warsaw 30 5 * * 2` | wt 05:30 | ✅ | 24.11 05:35 | ✅ SUCCEEDED | `trig_011BMbbJSYKiauzGNXUk576y` |
 | LEGO pt 05:30 — Smyk: drugi odczyt cen w tygodniu (runner z pushem, do 31.12) | `CRON_TZ=Europe/Warsaw 30 5 * * 5` | pt 05:30 | ✅ | 27.11 05:37 | ✅ SUCCEEDED | `trig_01SLg8WTqDmV7GW29RJKpgpG` |
 | LEGO 08:30 — Łowca promocji (runner z pushem) | `CRON_TZ=Europe/Warsaw 30 8 * * *` | 08:30 | ✅ | 29.11 08:35 | ✅ SUCCEEDED | `trig_019xWfJ67XhPdnX6GknSYrb3` |
-| LEGO 09:30 — Alerty cen (Obserwuj zestaw) | `CRON_TZ=Europe/Warsaw 30 9 * * *` | 09:30 | ✅ | 29.11 09:36 | ✅ SUCCEEDED | `trig_018D4PGvCaYkcDKDfNM3fjLZ` |
 | LEGO pon 09:30 — Kontroler (raport tygodnia, runner z pushem, Opus 5) | `CRON_TZ=Europe/Warsaw 30 9 * * 1` | pon 09:30 | ✅ | 23.11 09:32 | ✅ SUCCEEDED | `trig_01KB8XkPcHyvc5kCRKEKYjri` |
+| LEGO 10:32 — Alerty cen (Obserwuj zestaw) | `CRON_TZ=Europe/Warsaw 32 10 * * *` | 10:32 | ✅ | 29.11 09:36 | ✅ SUCCEEDED | `trig_018D4PGvCaYkcDKDfNM3fjLZ` |
 | Kontrola linków w przeglądarce | `CRON_TZ=Europe/Warsaw 45 11 20 * *` | 11:45 | ✅ | 20.11 11:45 | ✅ SUCCEEDED | `trig_01NRYdRPRMVTYZTGDf5C8iH6` |
 | LEGO 04:45 — Zdjęcia → R2 (stała sesja z repo) | `CRON_TZ=Europe/Warsaw 45 4 * * *` | 04:45 | ✅ | 30.11 04:45 | ✅ SUCCEEDED | `trig_01HFHKLvDpfYPVuCr3KgGG9E` |
 | LEGO pon 07:45 — Harmonogram z konta (sesja Code, list_triggers) | `CRON_TZ=Europe/Warsaw 45 7 * * 1` | pon 07:45 | ✅ | 30.11 07:46 | ✅ SUCCEEDED | `trig_01LU2xZxWqyCmNYv7rPyik3x` |
@@ -83,9 +83,7 @@ wywrócił harmonogram 21.08. Trzymane tu, żeby obraz obciążenia konta był p
 
 ### Kolizje — zadania na tej samej minucie
 
-- **pon 09:30 PL**
-  - LEGO pon 09:30 — Kontroler (raport tygodnia, runner z pushem, Opus 5) — `CRON_TZ=Europe/Warsaw 30 9 * * 1`
-  - LEGO 09:30 — Alerty cen (Obserwuj zestaw) — `CRON_TZ=Europe/Warsaw 30 9 * * *`
+- brak — żadne dwa włączone zadania nie startują w tej samej minucie
 
 <!-- HARMONOGRAM:KONIEC -->
 
@@ -150,7 +148,7 @@ z 14.09.2026 (czas PL):
 
 Poza poniedziałkiem chodzą tylko trzy zadania codzienne (05:00, 08:00, 08:30)
 plus **Herzfaden w środę o 11:00**. *(Rozkład z 14.09 — od tego czasu doszły
-codzienne Zdjęcia → R2 04:30 i Alerty cen 09:30, wtorkowe Dane wt 05:30 oraz
+codzienne Zdjęcia → R2 04:30 i Alerty cen 09:30 (od 30.11.2026 10:32), wtorkowe Dane wt 05:30 oraz
 poniedziałkowe Harmonogram z konta 07:45 i Przypomnienie: Empik 08:15; aktualny
 obraz daje blok generowany wyżej.)*
 
@@ -184,7 +182,7 @@ Tamta kolizja przez to wisiała niezauważona.
 | Kontroler (pon 09:30) | `materialy/kontroler-RRRR-MM-DD.md`, archiwum dziennika (do 21.09 także dwa pliki harmonogramu — teraz tylko je czyta) |
 | Lista linków do przeglądarki (20. dnia miesiąca 07:49, Kontroler) | `materialy/kontrola-przegladarkowa/lista.md` |
 | Kontrola linków w przeglądarce (20. dnia miesiąca 11:45, zadanie z Maca Marka) | nic w repo — oddaje wypełnioną tabelę do rozmowy, Code zapisuje ją jako `materialy/kontrola-przegladarkowa/wyniki-RRRR-MM-DD.md` |
-| Alerty cen (codziennie 09:30) | nic w repo — czyta R2 `_obserwuj/`, wysyła maile, kasuje niepotwierdzone zapisy w R2 |
+| Alerty cen (codziennie 10:32) | nic w repo — czyta R2 `_obserwuj/`, wysyła maile, kasuje niepotwierdzone zapisy w R2 |
 | Zdjęcia → R2 (codziennie 04:45 i 09:45, stała sesja od 04.11.2026) | nic w repo — wgrywa do kubełka R2 `tylkoklocki-obrazy`, ślad `_stan/r2-obrazy.json` |
 | Przypomnienie: Empik (pon 08:15) | nic — jeden mail na kontakt@ |
 | Backfill (wyłączony) | `katalog.json` → `cena_katalogowa` |
@@ -219,7 +217,7 @@ Od 30.09.2026 wszystkie crony runnerów LEGO założone przez sesję Code są za
 w czasie polskim (`CRON_TZ=Europe/Warsaw …`): Scout, Dane wt, Wycofania,
 Harmonogram, Radar, Łowca, Kontroler, Alerty cen i Zdjęcia 09:45. Po przejściu
 na CET startują o tych samych godzinach co dziś — Łowca dalej o 08:30, po
-wylądowaniu feedu Media Expert (~07:40), a Alerty o 09:30, po Łowcy.
+wylądowaniu feedu Media Expert (~07:40), a Alerty o 10:32, po Łowcy (do 30.11.2026 o 09:30; przesunięte, bo w poniedziałki startowały razem z Kontrolerem).
 
 Godzinę bez strefy (UTC) mają tylko zadania zapisane w panelu — panel nie
 zapisuje strefy. Po 25.10 przesuną się o godzinę wcześniej i to nie szkodzi:
