@@ -168,6 +168,24 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-11-30 08:35 · RADAR · Do zrobienia
+
+**faniklockow.pl i fanklockow.pl · 29.11** — Oba serwisy piszą, że na sam **Cyber Monday** LEGO dokłada nowe upominki do wyboru: od **625 zł** jeden z dwóch zestawów (40778 albo 40788), od **165 zł** jeden z dwóch polybagów (30718 albo 30719), tylko online, plus 4× punkty.
+**Mamy?** — częściowo i **jako doniesienie, nie jako regulamin**: w regulaminach czytanych 27.11 na 30.11 zostawał tylko gratis 40888 do zakupu Godzilli. Dzisiejszego odczytu karty promocji **nie mam** — konektor Firecrawl trzeci dzień wymaga logowania.
+**Zrobić:** — przeczytać regulamin, gdy konektor wróci, i albo wpisać te progi jako potwierdzone, albo zdjąć notkę. **Uwaga do samego siebie:** napisałem najpierw w kalendarzu „z trzech gratisów został dziś tylko 40888" — to było za mocne, bo opierało się na odczycie z 27.11, nie z dzisiaj. Poprawione w tym samym przebiegu. Ta sama lekcja co 15.11 przy 30762: **brak czegoś w moim odczycie nie jest dowodem, że tego nie ma.**
+**Kto:** — Code (dane, strona)
+
+**nasze dane · 30.11** — Trzy numery z dzisiejszej akcji — **40778, 40788 i 30718** — nie istnieją w `src/data/sety.json` (30719 jest), więc nie mamy dla nich hubów ani miejsca na ceny.
+**Mamy?** — nie.
+**Zrobić:** — dopisać te trzy karty (Scout albo ręcznie, na wzór 40914/40918: `cena_katalogowa: null` + `bez_rrp` z progiem i oknem), gdy potwierdzimy akcję u źródła. Bez potwierdzenia nie dopisuję — żeby nie wsadzić do danych zestawu-gratisu, którego warunków nie znam.
+**Kto:** — Code (dane, strona)
+
+**nasze dane · 30.11 (ceny Cyber Monday)** — Uruchomiłem dzisiejszy zaciąg listingu LEGO.pl, żeby ceny z ostatniego dnia tygodnia BF weszły do tabel hubów (skrypty biorą klucz API, więc działają mimo zablokowanego konektora).
+**Mamy?** — będzie po przeliczeniu; wczoraj było 903 oferty z datą 29.11.
+**Zrobić:** — po Cyber Monday **wracamy do cyklu tygodniowego** (Routine „Dane wt"); trzy ręczne zaciągi pod rząd były wyjątkiem na szczyt sezonu, nie nową normą. Decyzja o stałym codziennym zaciągu w tygodniu BF/CM zostaje u Marka — z moją rekomendacją: warto, ale tylko w tym jednym tygodniu roku.
+**Kto:** — Marek (decyzja)
+
+
 ## 2026-11-29 08:40 · RADAR · Do zrobienia
 
 **nasze dane · 29.11 · KOREKTA wczorajszej tezy** — Napisałem 28.11, że przeceny Black Friday żyją na osobnej stronie kampanii, której nie czytamy. Dopisałem więc do `firecrawl-legopl.mjs` trzeci listing na żądanie (`--black-friday`) — i **pełny przebieg pokazał, że strona kampanii dodaje zero pozycji** ponad dwa dotychczasowe listingi. Wczorajsze „8 nowych" było artefaktem testu: porównywałem kampanię z **jedną** stroną katalogu i jedną wyprzedaży (`--strony 1`), nie z pełnym katalogiem.

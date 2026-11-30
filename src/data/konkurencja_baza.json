@@ -1,8 +1,8 @@
 {
   "_meta": {
     "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-    "ostatnia_aktualizacja": "2026-11-29",
-    "przebieg": "scheduled 2026-11-29 08:00",
+    "ostatnia_aktualizacja": "2026-11-30",
+    "przebieg": "scheduled 2026-11-30 08:00",
     "monitorowane_serwisy": [
       "fanklockow.pl",
       "faniklockow.pl",
@@ -10,9 +10,9 @@
       "promoklocki.pl",
       "klockoradar.pl"
     ],
-    "liczba_wpisow": 449,
+    "liczba_wpisow": 451,
     "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-    "obserwacje_biezace": "2026-11-29 (Radar): konkurencja bez nowych publikacji od 27.11 (sprawdzone wyszukiwarka - konektor Firecrawl drugi dzien wymaga logowania, wiec zadnej strony nie czytalem u zrodla; zklockow i promoklocki znowu pominiete). Praca poszla w dane. KOREKTA WLASNEJ TEZY Z 28.11: napisalem, ze przeceny Black Friday zyja na osobnej stronie kampanii, ktorej nie czytamy. Dopisalem wiec do firecrawl-legopl.mjs trzeci listing na zadanie (--black-friday) i dzis przebieg z nim pokazal, ze strona kampanii dodaje DOKLADNIE ZERO pozycji ponad dwa dotychczasowe listingi. Wczorajsze '8 nowych' bylo artefaktem testu: porownywalem kampanie z JEDNA strona katalogu i jedna strona wyprzedazy (--strony 1), a nie z pelnym katalogiem. Teza byla za mocna i jest wycofana. Co zostaje prawda: 75192, 21333, 10335, 21353 i 75367 - przecenione na karcie BF 27.11 - nie wystepuja dzis w ZADNYM z trzech listingow, wiec 75192 ma u nas dalej cene lego z 24.11. Najprawdopodobniej sa wyprzedane (znikaja z listingow), ale TEGO NIE SPRAWDZILEM: karty produktow czyta sie Firecrawlem, ktory nie dziala. Przy okazji wlasny blad kosztowy: strona kampanii ignoruje ?page= i oddawala te same 34 kafelki, wiec pierwszy przebieg doszedl do 35 strony w kolko, zanim go zatrzymalem - skrypt ma teraz odcisk strony i konczy taki listing po pierwszym powtorzeniu. Ceny LEGO.com odswiezone: 903 oferty z data 29.11, 174 pozycje w promocji."
+    "obserwacje_biezace": "2026-11-30 (Cyber Monday): dwa serwisy opisaly 29.11 NOWE upominki na sam Cyber Monday - od 625 zl jeden z dwoch zestawow (40778 albo 40788) i od 165 zl jeden z dwoch polybagow (30718 albo 30719), tylko online, plus 4x punkty. W regulaminach, ktore czytalem 27.11, na 30.11 zostawal TYLKO gratis 40888 do zakupu Godzilli, wiec albo LEGO dolozylo akcje po tej dacie, albo doniesienia sa nieprecyzyjne - NIE WIEM, bo konektor Firecrawl trzeci dzien wymaga logowania i karty promocji nie odczytalem. Wazne, co z tym zrobilem w kalendarzu: najpierw napisalem 'z trzech gratisow zostal dzis tylko 40888' - i to bylo za mocne, bo opieralo sie na odczycie z 27.11, nie z dzisiaj. Poprawilem na: z regulaminow z 27.11 zostaje 40888, a nowe progi sa opisane JAKO DONIESIENIE serwisow branzowych, z wyrazna uwaga, ze prog upominku przepisujemy z regulaminu albo nie podajemy go wcale. To ta sama lekcja co 15.11 (sprostowanie 30762): brak czegos w moim odczycie nie jest dowodem, ze tego nie ma. LUKA: 40778, 40788 i 30718 nie istnieja w sety.json. Osobno: uruchomilem dzisiejszy zaciag listingu LEGO.pl, zeby ceny Cyber Monday weszly do tabel hubow."
   },
   "publikacje": [
     {
@@ -5317,6 +5317,32 @@
       "ocena": "NOTUJEMY",
       "sklepy_linkowane": [],
       "notatki": "Zbiorczy przeglad ofert Black Friday. Z wyszukiwarki wynika, ze pisza o rabatach 'do 40%' i 160 zestawach na liscie przecen oraz o jednorazowej wymianie 100 punktow na 500 od 27.11 - ZADNEJ Z TYCH LICZB NIE SPRAWDZILEM u zrodla (Firecrawl niedostepny). Moj wlasny odczyt karty BF z 27.11 pokazywal rabaty 20-50%, wiec ich 'do 40%' i moje 50% sie nie zgadzaja - do rozstrzygniecia przy nastepnym dzialajacym odczycie."
+    },
+    {
+      "serwis": "faniklockow.pl",
+      "tytul": "LEGO Cyber Monday 2026 - promocje, gratisy i 4x punkty Insiders",
+      "url": "https://faniklockow.pl/2026/11/29/lego-cyber-monday-2026-promocje-gratisy-i-4x-punkty-insiders/",
+      "data_publikacji": "2026-11-29",
+      "data_wykrycia": "2026-11-30",
+      "typ": "promocja",
+      "ocena": "LUKA",
+      "sklepy_linkowane": [
+        "lego"
+      ],
+      "notatki": "Podaja, ze na sam Cyber Monday (30.11) LEGO doklada NOWE upominki do wyboru: przy zakupach od 625 zl jeden z dwoch zestawow (40778 Zimowa altanka albo 40788 Przyjazne slimaki), a od 165 zl jeden z dwoch polybagow (30718 albo 30719), oba warianty tylko online; plus 4x punkty Insiders. TEGO NIE POTWIERDZILISMY u zrodla - konektor Firecrawl trzeci dzien wymaga logowania, wiec karty promocji nie odczytalem. W regulaminach, ktore czytalem 27.11, na 30.11 zostawal tylko gratis 40888 do zakupu Godzilli. W kalendarzu dopisalem te progi JAKO DONIESIENIE, z wyrazna informacja, ze nie sa z regulaminu. LUKA W DANYCH: 40778, 40788 i 30718 nie istnieja w sety.json (30719 jest), wiec nie mamy dla nich hubow."
+    },
+    {
+      "serwis": "fanklockow.pl",
+      "tytul": "mikroPoradnik LEGO.pl: Cyberponiedzialek 2026",
+      "url": "https://fanklockow.pl/poradnik-lego-pl-cyberponiedzialek-2026/",
+      "data_publikacji": "2026-11-29",
+      "data_wykrycia": "2026-11-30",
+      "typ": "poradnik",
+      "ocena": "NOTUJEMY",
+      "sklepy_linkowane": [
+        "lego"
+      ],
+      "notatki": "Osobny, krotki poradnik na jeden dzien akcji - trzeci format tej rodziny w listopadzie (MEGAPoradnik Weekend Insiders, MEGAPoradnik BF/CM, mikroPoradnik CM). Potwierdza te same progi co faniklockow (625 zl i 165 zl, online), czyli dwa serwisy mowia to samo - ale zadne z nich nie jest regulaminem. Tresci nie czytalem."
     }
   ],
   "obserwacje_strategiczne": {
