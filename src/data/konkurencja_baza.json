@@ -1,8 +1,8 @@
 {
   "_meta": {
     "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-    "ostatnia_aktualizacja": "2026-11-30",
-    "przebieg": "scheduled 2026-11-30 08:00",
+    "ostatnia_aktualizacja": "2026-12-01",
+    "przebieg": "scheduled 2026-12-01 08:00",
     "monitorowane_serwisy": [
       "fanklockow.pl",
       "faniklockow.pl",
@@ -10,9 +10,9 @@
       "promoklocki.pl",
       "klockoradar.pl"
     ],
-    "liczba_wpisow": 451,
+    "liczba_wpisow": 459,
     "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-    "obserwacje_biezace": "2026-11-30 (Cyber Monday): dwa serwisy opisaly 29.11 NOWE upominki na sam Cyber Monday - od 625 zl jeden z dwoch zestawow (40778 albo 40788) i od 165 zl jeden z dwoch polybagow (30718 albo 30719), tylko online, plus 4x punkty. W regulaminach, ktore czytalem 27.11, na 30.11 zostawal TYLKO gratis 40888 do zakupu Godzilli, wiec albo LEGO dolozylo akcje po tej dacie, albo doniesienia sa nieprecyzyjne - NIE WIEM, bo konektor Firecrawl trzeci dzien wymaga logowania i karty promocji nie odczytalem. Wazne, co z tym zrobilem w kalendarzu: najpierw napisalem 'z trzech gratisow zostal dzis tylko 40888' - i to bylo za mocne, bo opieralo sie na odczycie z 27.11, nie z dzisiaj. Poprawilem na: z regulaminow z 27.11 zostaje 40888, a nowe progi sa opisane JAKO DONIESIENIE serwisow branzowych, z wyrazna uwaga, ze prog upominku przepisujemy z regulaminu albo nie podajemy go wcale. To ta sama lekcja co 15.11 (sprostowanie 30762): brak czegos w moim odczycie nie jest dowodem, ze tego nie ma. LUKA: 40778, 40788 i 30718 nie istnieja w sety.json. Osobno: uruchomilem dzisiejszy zaciag listingu LEGO.pl, zeby ceny Cyber Monday weszly do tabel hubow. | DOPISANE PO POLUDNIU 30.11: konektor Firecrawl nadal odmawia, ale regulamin odczytalem skryptem (scripts/firecrawl.mjs scrape, klucz API) - i to rozstrzyga sprawe: Cyber Monday ma dwa polybagi od 210 ZL, tylko online, tylko 30.11, przy czym 30719 wymaga Insiders, a 30718 nie. Progi 625 zl i 165 zl z serwisow branzowych sa bledne, numerow 40778 i 40788 w polskich regulaminach nie ma. Kalendarz poprawiony: doniesienie zamienione na tabele z regulaminu, dolozona trzecia lista 4x punktow (75457, 72306, 76476, 76355, 11385, 11387 od 28.11). WNIOSEK NARZEDZIOWY: gdy konektor pada, karte promocji czytam skryptem - ta sciezka dziala i trzeba o niej pamietac od pierwszego dnia awarii, a nie trzeciego."
+    "obserwacje_biezace": "2026-12-01 (Radar): PELNY MONITORING WROCIL, ale nie przez konektor - konektor Firecrawl dalej odmawia, a wszystkie trzy serwisy plus promoklocki przeczytalem skryptem (scripts/firecrawl.mjs scrape --format markdown, klucz API). Tak to teraz robimy, dopoki konektor nie wroci. Nadrobilem zaleglosc z trzech dni: osiem wpisow, w tym piec publikacji konkurencji z 28-30.11 i 01.12. Najwazniejsze dwie rzeczy. (1) NOWY FORMAT U KONKURENCJI: faniklockow wydal 29.11 'Kalendarz klockowych eventow w Polsce 2027' - roczny kalendarz wystaw i targow. U nas wydarzenia to jedna sekcja w kalendarzu promocji i obejmuja tylko akcje w salonach LEGO; wystaw fanowskich nie mamy wcale. (2) ZAPOWIEDZI 2027: fanklockow ma juz DZIESIEC osobnych stron (Star Wars, Harry Potter, Marvel, Technic, Ninjago, Ideas, Editions, Minifigurki, Super Mario, BrickHeadz), faniklockow leci seria po serii. U nas jedna strona /zapowiedzi-lego-2027/ z brakami wiszacymi od 07.11 (Botanicals 10 pozycji, Seasonal 3, 42254, 11227, 71888). Roznica nie jest w formacie, a w kompletnosci - i ten material zbiera linki przez caly rok. Promoklocki bez zmian strukturalnych (paginacja 229 -> 227), ale ich nowe karty daja cztery numery, ktorych nie mamy: 11518, 60533, 11098, 5010808. Kalendarz: tydzien BF/CM przestawiony na zamkniety, sekcja grudniowa na 'trwa' z akapitem o tym, ze od dzis decyduje termin dostawy i dostepnosc, nie cena."
   },
   "publikacje": [
     {
@@ -5343,6 +5343,94 @@
         "lego"
       ],
       "notatki": "Osobny, krotki poradnik na jeden dzien akcji - trzeci format tej rodziny w listopadzie (MEGAPoradnik Weekend Insiders, MEGAPoradnik BF/CM, mikroPoradnik CM). Potwierdza te same progi co faniklockow (625 zl i 165 zl, online), czyli dwa serwisy mowia to samo - ale zadne z nich nie jest regulaminem. Tresci nie czytalem. | 30.11: ich progi (625 zl / 165 zl) rozjezdzaja sie z regulaminem - prawdziwy prog to 210 zl dla obu polybagow. Dwa serwisy podaly zgodnie te sama bledna liczbe, co jest dobra ilustracja, dlaczego trzymamy zasade 'prog z regulaminu albo wcale'."
+    },
+    {
+      "serwis": "faniklockow.pl",
+      "tytul": "Kalendarz klockowych eventow w Polsce - 2027 rok",
+      "url": "https://faniklockow.pl/2026/11/29/kalendarz-klockowych-eventow-w-polsce-2027-rok/",
+      "data_publikacji": "2026-11-29",
+      "data_wykrycia": "2026-12-01",
+      "typ": "kalendarz",
+      "ocena": "LUKA",
+      "sklepy_linkowane": [],
+      "notatki": "Nowy format u nich: roczny kalendarz wystaw i eventow klockowych w Polsce na 2027. U nas wydarzenia sa tylko jedna sekcja w /kalendarz-promocji-lego/ (#wydarzenia) i dotycza wylacznie akcji w salonach LEGO (Zbuduj i Zabierz, prywatne zakupy) - zadnych wystaw fanowskich ani targow. To tresc, ktora zyje caly rok i zbiera linki od organizatorow, czyli inny typ ruchu niz nasze teksty cenowe. Do rozwazenia jako osobna strona na 2027, nie jako sekcja."
+    },
+    {
+      "serwis": "faniklockow.pl",
+      "tytul": "Zapowiedzi serii LEGO Icons na 2027 rok",
+      "url": "https://faniklockow.pl/2026/11/28/zapowiedzi-serii-lego-icons-na-2027-rok/",
+      "data_publikacji": "2026-11-28",
+      "data_wykrycia": "2026-12-01",
+      "typ": "premiera",
+      "ocena": "LUKA",
+      "sklepy_linkowane": [],
+      "notatki": "Kolejna czesc ich cyklu 2027. Stan konkurencji na 01.12: fanklockow ma juz dziesiec osobnych stron zapowiedzi 2027 (Star Wars, Harry Potter, Marvel, Technic, Ninjago, Ideas, Editions, Minifigurki, Super Mario, BrickHeadz), faniklockow publikuje serie po serii plus wpis zbiorczy. U nas jedna strona /zapowiedzi-lego-2027/, na ktorej od 07.11 wisi brak Botanicals (10 pozycji), Seasonal (3), 42254, 11227 i 71888. Roznica nie jest w formacie, a w kompletnosci."
+    },
+    {
+      "serwis": "faniklockow.pl",
+      "tytul": "Poznajcie historie minifigurek LEGO - ewolucja, poczatki i ciekawostki",
+      "url": "https://faniklockow.pl/2026/11/30/poznajcie-historie-minifigurek-lego-ewolucja-poczatki-i-ciekawostki/",
+      "data_publikacji": "2026-11-30",
+      "data_wykrycia": "2026-12-01",
+      "typ": "inne",
+      "ocena": "NOTUJEMY",
+      "sklepy_linkowane": [],
+      "notatki": "Tekst historyczny o minifigurkach. Mamy kategorie Historyczne, wiec format jest u nas mozliwy, ale ten temat nie niesie ruchu zakupowego - notujemy bez rekomendacji."
+    },
+    {
+      "serwis": "faniklockow.pl",
+      "tytul": "Firma LEGO nie chce, zebys o tym wiedzial. Poznajcie liste kontrowersyjnych zestawow",
+      "url": "https://faniklockow.pl/2026/11/28/firma-lego-nie-chce-zebys-o-tym-wiedzial-poznajcie-liste-kontrowersyjnych-zestawow/",
+      "data_publikacji": "2026-11-28",
+      "data_wykrycia": "2026-12-01",
+      "typ": "inne",
+      "ocena": "NOTUJEMY",
+      "sklepy_linkowane": [],
+      "notatki": "Clickbaitowy tytul i zbior ciekawostek - poza naszym tonem i poza nisza zakupowa. Nie robimy."
+    },
+    {
+      "serwis": "faniklockow.pl",
+      "tytul": "Zapowiedzi serii LEGO Editions na 2027 rok",
+      "url": "https://faniklockow.pl/2026/12/01/zapowiedzi-serii-lego-editions-na-2027-rok/",
+      "data_publikacji": "2026-12-01",
+      "data_wykrycia": "2026-12-01",
+      "typ": "premiera",
+      "ocena": "NOTUJEMY",
+      "sklepy_linkowane": [],
+      "notatki": "Dalsza czesc cyklu 2027 (Editions). Tego samego dnia fanklockow ma u siebie Editions i Ninjago."
+    },
+    {
+      "serwis": "fanklockow.pl",
+      "tytul": "Zapowiedzi LEGO 2027: Ninjago",
+      "url": "https://fanklockow.pl/zapowiedzi-lego-2027-ninjago/",
+      "data_publikacji": "2026-12-01",
+      "data_wykrycia": "2026-12-01",
+      "typ": "premiera",
+      "ocena": "NOTUJEMY",
+      "sklepy_linkowane": [],
+      "notatki": "Dziesiata seria w ich cyklu zapowiedzi 2027."
+    },
+    {
+      "serwis": "fanklockow.pl",
+      "tytul": "Zapowiedzi LEGO 2027: Minifigurki",
+      "url": "https://fanklockow.pl/zapowiedzi-lego-2027-minifigurki/",
+      "data_publikacji": "2026-12-01",
+      "data_wykrycia": "2026-12-01",
+      "typ": "premiera",
+      "ocena": "NOTUJEMY",
+      "sklepy_linkowane": [],
+      "notatki": "Jak wyzej - cykl zapowiedzi 2027."
+    },
+    {
+      "serwis": "promoklocki.pl",
+      "tytul": "Katalog 01.12: nowe karty rocznika 2027 (Harry Potter 76481, 76482 i dalej)",
+      "url": "https://promoklocki.pl/?stan=2026-12-01",
+      "data_publikacji": "2026-12-01",
+      "data_wykrycia": "2026-12-01",
+      "typ": "produkt",
+      "ocena": "NOTUJEMY",
+      "sklepy_linkowane": [],
+      "notatki": "Bez zmian strukturalnych: te same pozycje menu i te same kategorie, paginacja 229 (21.11) -> 227, czyli katalog sie nie powiekszyl. Nowe karty to rocznik 2027 i sezonowe: 76481 Privet Drive i 76482 Pokoj wspolny Gryffindoru (oba SA w naszym sety.json), a takze 11518, 60533, 11098 i 5010808, ktorych u nas NIE MA (67023 jest). Cztery numery do uzupelnienia przez Scouta."
     }
   ],
   "obserwacje_strategiczne": {

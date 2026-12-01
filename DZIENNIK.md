@@ -168,6 +168,29 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-01 08:20 · RADAR · Do zrobienia
+
+**faniklockow.pl · 29.11** — Wydali **„Kalendarz klockowych eventów w Polsce 2027"** — roczny kalendarz wystaw i targów, nowy format u konkurencji.
+**Mamy?** — częściowo i wąsko: wydarzenia to u nas **jedna sekcja** w kalendarzu promocji (`#wydarzenia`), obejmująca wyłącznie akcje w salonach LEGO („Zbuduj i Zabierz", prywatne zakupy). Wystaw fanowskich i targów nie mamy wcale.
+**Zrobić:** — decyzja, czy robimy osobną stronę „Wydarzenia klockowe 2027". Argument za: treść żyje cały rok i ściąga linki od organizatorów, czyli inny typ ruchu niż nasze teksty cenowe. Argument przeciw: nie konwertuje afiliacyjnie, a utrzymanie to robota przez 12 miesięcy.
+**Kto:** — Marek (decyzja)
+
+**fanklockow.pl i faniklockow.pl · 28.11–01.12** — Cykl zapowiedzi 2027 rozkręcił się na dobre: fanklockow ma już **dziesięć osobnych stron** (Star Wars, Harry Potter, Marvel, Technic, Ninjago, Ideas, Editions, Minifigurki, Super Mario, BrickHeadz), faniklockow publikuje seria po serii.
+**Mamy?** — częściowo: jedna strona `/zapowiedzi-lego-2027/`, na której **od 07.11** wiszą braki — Botanicals (10 pozycji), Seasonal (3), 42254, 11227 i 71888. Różnica nie jest w formacie, tylko w kompletności.
+**Zrobić:** — domknąć te braki, bo to material, który zbiera linki przez cały rok, a nie jednorazowy news. Punkt wisi czwarty tydzień — przy grudniowym spadku tempą promocyjnego to dobry moment.
+**Kto:** — Code (dane, strona)
+
+**promoklocki.pl · 01.12** — Bez zmian strukturalnych (te same kategorie, paginacja 229 → 227), ale ich nowe karty dają numery, których u nas nie ma: **11518, 60533, 11098 i 5010808** (76481, 76482 i 67023 mamy).
+**Mamy?** — nie dla tych czterech.
+**Zrobić:** — dopisać je przy najbliższym przebiegu Scouta; 5010808 to akcesorium sezonowe, więc sprawdzić, czy w ogóle chcemy je w `sety.json`.
+**Kto:** — Code (dane, strona)
+
+**monitoring · 01.12** — Konektor Firecrawl nadal odmawia, ale **monitoring wrócił do pełni**: wszystkie trzy serwisy plus promoklocki przeczytałem skryptem (`scripts/firecrawl.mjs scrape --format markdown`).
+**Mamy?** — tak, bez luki w pokryciu: nadrobiłem też zaległość z 28–30.11.
+**Zrobić:** — zostać przy tej ścieżce, dopóki konektor nie wróci; logowanie i tak warto odnowić, bo konektor jest wygodniejszy przy jednorazowych odczytach.
+**Kto:** — Marek (decyzja)
+
+
 ## 2026-11-30 14:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (237a7b9):** 0066 [Cyber Monday na LEGO.pl tylko 30 listopada](/artykuly/cyber-monday-na-lego-pl-tylko-30-listopada-hold-dla-leonarda-da-vinci/) (2 zdjęcia), 0067 [Nieoficjalnie: LEGO Architecture 21070 Angkor Wat](/artykuly/nieoficjalnie-lego-architecture-21070-angkor-wat-swiatynia-z-kambodzy/) (1 zdjęcie) i recenzja 028 [75402 Myśliwiec ARC-170](/artykuly/lego-75402-mysliwiec-arc-170-recenzja/) (bez zdjęć Piotra).

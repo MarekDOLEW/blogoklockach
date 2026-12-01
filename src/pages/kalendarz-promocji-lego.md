@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-11-30"
+zaktualizowano: "2026-12-01"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -39,7 +39,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">ok. 1–30.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#allegro-black-weeks"><b>Allegro Black Weeks</b> – miesiąc kampanii na Allegro, od przełomu października i listopada do Cyber Monday</a></li>
 <li><span class="okna__data">14.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>Prywatne zakupy w salonach LEGO</b> – wejście godzinę przed otwarciem, zapisy już trwają</a></li>
 <li><span class="okna__data">18–19.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem tramwaju</b> – listopadowy odpowiednik wrześniowej akcji, 15:00–17:00 w salonach, ograniczona liczba sztuk</a></li>
-<li><span class="okna__data">30.11</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — ostatni dzień tygodnia Black Friday</b> – dwa polybagi <b>tylko dziś i tylko online</b> przy zakupach <b>od 210 zł</b> (30719 wymaga Insiders, 30718 nie) oraz 40888 do zakupu obejmującego 21375 Godzillę; progowe 40914 i 40918 <b>zamknęły się 29.11</b></a></li>
+<li><span class="okna__data">30.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — koniec tygodnia Black Friday</b> – dwa polybagi przy zakupach od 210 zł (30719 wymagał Insiders, 30718 nie) i 40888 do zakupu obejmującego 21375 Godzillę; cały tydzień BF/CM zamknął się 30.11 o północy</a></li>
 <li><span class="okna__data">27–29.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Dwa gratisy progowe Black Friday</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, bez wymogu Insiders; okno zamknęło się 29.11, dzień przed końcem tygodnia BF</a></li>
 <li><span class="okna__data">grudzień</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#grudzien"><b>Święta, trzecie okno punktowe i 323 wycofania</b> – ostatnie terminy dostaw przed Wigilią, spodziewane podwójne punkty i ostatni miesiąc tych zestawów w LEGO.com</a></li>
 </ul>
@@ -534,9 +534,9 @@ warto najpierw sprawdzić w tabeli na podstronie zestawu, czy poza LEGO.com nie 
 22.11 trzy zestawy — [11386 SpongeBob: Bikini Dolne](/zestaw/11386/), [72537 Tygrys Derpy i Sroka
 Sussie](/zestaw/72537/) i [43024 Kask Ayrtona Senny](/zestaw/43024/) — również do 26 listopada.
 
-<h3 id="listopad-bf">Black Friday 27–30.11: trzy gratisy i jedna pułapka w datach <span class="status status--trwa">trwa tylko dziś</span></h3>
+<h3 id="listopad-bf">Black Friday 27–30.11: trzy gratisy i jedna pułapka w datach <span class="status status--stop">zamknięte</span></h3>
 
-**Stan na 30 listopada, Cyber Monday.** Oba upominki progowe Black Friday zamknęły się **wczoraj,
+**Jak to się skończyło (zapis z 30 listopada, dnia zamknięcia).** Oba upominki progowe Black Friday zamknęły się **wczoraj,
 29 listopada** — dokładnie tak, jak mówiły regulaminy od początku i jak pisaliśmy tu 26 listopada.
 Kto czekał „do poniedziałku, bo przecież trwa Black Friday", został z rabatem, ale bez tych upominków.
 Z regulaminów, które czytaliśmy 27 listopada, na dziś zostaje gratis **40888** do zakupu obejmującego
@@ -650,7 +650,12 @@ odwieżyliśmy 12 listopada). Jeśli i tak kupujesz w Smyku zestaw z tej półki
 poduszkę dodaj; jeśli ten sam zestaw jest taniej w innym sklepie, policz różnicę,
 zanim dopłacisz.
 
-<h2 id="grudzien">Grudzień: 323 wycofania, zero premier i jedno okno promocyjne do przewidzenia <span class="status status--maybe">przewidywane</span></h2>
+<h2 id="grudzien">Grudzień: 323 wycofania, zero premier i jedno okno promocyjne do przewidzenia <span class="status status--trwa">trwa</span></h2>
+
+**1 grudnia: tydzień Black Friday jest zamknięty i to zmienia zasadę zakupową na ten miesiąc.**
+Przez listopad sensowna rada brzmiała „poczekaj do końca miesiąca". Od dziś jest odwrotnie: największe
+okno rabatów minęło, a to, co zostaje do świąt, to **termin dostawy i dostępność**, nie cena.
+Przy zestawach z listy wycofań różnica jest jeszcze ostrzejsza — one nie tanieją, one się kończą.
 
 Grudzień wygląda inaczej niż listopad i to nie jest słabsza wersja Black Friday. Listopad jest miesiącem rabatów, grudzień – miesiącem **terminów**: dostaw, końca produkcji i ostatniego w roku okna punktowego.
 
