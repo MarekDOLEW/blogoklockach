@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-11-29",
+  "zaktualizowano": "2026-12-01",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -1807,12 +1807,21 @@
      "nazwa": "StoneWars — „LEGO Ninjago 2027: Beschreibungen der Januar-Neuheiten” (przegląd plotek, kanały społecznościowe)",
      "url": "https://www.stonewars.de/geruechte/lego-ninjago-2027-geruechte/",
      "data": "2026-10-20"
+    },
+    {
+     "nazwa": "Brickset — „LEGO NINJAGO 71887 Oni Demon Mech announced!” (oficjalna zapowiedź LEGO: 1326 elementów, 129,99 euro, premiera 1 marca 2027, 37 cm)",
+     "url": "https://brickset.com/article/136723",
+     "data": "2026-12-01"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "1326 elementow, 129,99 euro, marzec 2027. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.",
+   "uwagi": "1326 elementow, 129,99 euro, marzec 2027. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n01.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Zapowiedź na Bricksecie (artykuł 136723) podaje 1326 elementów, 129,99 euro, 119,99 funta, 129,99 dolara i premierę 1 marca 2027 — nasze pole elementy (1326) i cena_wg_zrodla (550 zł z około 129,99 euro) trafiły co do liczby. Pewność przed rozstrzygnięciem zostaje „niska”: wpis szedł z październikowej tabeli jednego serwisu i tym razem ta tabela miała rację. Dane w sety.json; karta zestawu w katalogu Bricksetu jeszcze nie istnieje (strona brickset.com/sets/71887-1 nie oddaje dziś żadnych pól), więc oznaczenia wieku nie mamy.",
    "opis": "Mech demona Oni zapowiadany na marzec 2027: 1326 elementów i cena 129,99 euro, czyli orientacyjnie około 550 zł. To największa pozycja marcowej części fali. Informacja opiera się na kanałach społecznościowych relacjonowanych przez StoneWars.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-01",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO zapowiedziało zestaw 1 grudnia 2026 i przeciek sprawdził się w całości: numer 71887, 1326 elementów, cena 129,99 euro i premiera 1 marca 2027 zgadzają się z tym, co podawało źródło. Doszły szczegóły modelu: 37 cm wysokości, łuk w wyposażeniu i asymetryczne ramiona."
+   }
   },
   {
    "id": "71888",
@@ -3635,6 +3644,27 @@
    "dodano": "2026-11-26",
    "uwagi": "Wpis z tabeli oczekiwanych nowości 2027 prowadzonej przez StoneWars, dołączonej do artykułu o oficjalnej prezentacji czterech zestawów Harry Potter (25.11.2026). Tabela miesza pozycje przedstawione przez LEGO z takimi, o których krążą same plotki — ten numer należy do drugiej grupy: bez zdjęcia (w tabeli zastępcza grafika), bez oferty w sklepie, bez potwierdzenia LEGO. Jedno źródło branżowe, więc pewność „niska”. Znane są liczba elementów (1442) i UVP (179,99 euro). Z całej tej trójki ten wpis jest najbardziej konkretny, ale nadal opiera się na jednym serwisie i nie ma ani zdjęcia, ani oferty w żadnym sklepie.",
    "opis": "Duży zestaw ekspozycyjny zapowiadany na kwiecień 2027: według branżowych tabel 1442 elementy i 179,99 euro, czyli orientacyjnie 760 zł. Nazwa wskazuje na edycję kolekcjonerską w konwencji, w której LEGO wydało wcześniej 76457 Hogsmeade, a więc model do postawienia na półce, nie do zabawy. Polskiej ceny katalogowej nie ma.",
+   "rozstrzygniecie": null
+  },
+  {
+   "id": "21070",
+   "numer": "21070",
+   "nazwa": "Angkor Wat",
+   "seria": "Architecture",
+   "elementy": 3142,
+   "cena_wg_zrodla": 1150,
+   "premiera_wg_zrodla": "2027-03",
+   "pewnosc": "niska",
+   "zrodla": [
+    {
+     "nazwa": "tylkoklocki.pl — „Nieoficjalnie: LEGO Architecture 21070 Angkor Wat” (źródło pierwotne: informator ze środowiska fanów, bez zdjęć)",
+     "url": "/artykuly/nieoficjalnie-lego-architecture-21070-angkor-wat-swiatynia-z-kambodzy/",
+     "data": "2026-11-30"
+    }
+   ],
+   "dodano": "2026-12-01",
+   "uwagi": "Wpis zakłada Scout 01.12.2026, żeby tablica trafności nie rozjechała się z działem Artykuły: tekst o tym zestawie stoi na produkcji od 30.11, a numeru nie było w przecieki.json. Dane z tekstu: 3142 elementy, około 270 dolarów, premiera 1 marca 2027. Pewność „niska” wprost z drabiny — jedno źródło społecznościowe (informator), bez zdjęć, bez listingu sklepu i bez karty w katalogu. Kanały RSS StoneWars i PromoBricks czytane 01.12.2026 nie mają tego tematu, Brickset też go nie zapowiadał. cena_wg_zrodla przeliczona z 270 dolarów kursem 4,25 i zaokrąglona do 10 zł (1150 zł) — dolar nie jest tu dobrą podstawą dla polskiej drabiny, więc liczbę trzymać jako orientacyjną, a nie prognozę ceny katalogowej.",
+   "opis": "Zestaw z serii Architecture przedstawiający kompleks świątynny Angkor Wat w Kambodży. Według nieoficjalnych informacji ma mieć numer 21070, liczyć 3142 elementy i trafić do sprzedaży 1 marca 2027, a cena w Stanach Zjednoczonych ma wynieść około 270 dolarów. Informacja pochodzi z jednego źródła ze środowiska fanów — zdjęć, nazwy w ostatecznym brzmieniu ani polskiej ceny nie ma, a LEGO niczego nie potwierdziło. Z taką liczbą elementów byłby to jeden z największych modeli serii, obok Sagrady Família 21065.",
    "rozstrzygniecie": null
   }
  ]
