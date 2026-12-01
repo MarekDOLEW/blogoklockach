@@ -251,6 +251,7 @@ Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: kontrola kart `me-ceny-stron.mjs` działa (własny klucz API w env) i dziś poprawiła 4 ceny, ale ręczna weryfikacja 3 gorących dealów przed pushem stoi
 **Zrobić:** — zalogować ponownie konektor Firecrawl w claude.ai → Settings → Connectors
 **Kto:** — Marek (decyzja, panel)
+↻ 2026-12-01 (Dane wt): nadal aktualne, trzy dni później — krok 2a (sprawdzenie 3 nowych rozbieżności ekskluzywów: 40725, 40743, 31163) odrzucony tym samym komunikatem „connected again with its existing sign-in and was refused". Flagi `ekskluzyw` dla tych trzech numerów zostają niesprawdzone do następnego przebiegu.
 
 ## 2026-11-28 08:30 · RADAR · Do zrobienia
 
@@ -614,6 +615,7 @@ Do sprawdzenia w Bricksecie.
 ↻ 2026-11-24 (Dane wt, zwykły wtorkowy przebieg): nadal aktualne, bez poprawy — 618/704 błędów (blokada), 67 kart z ceną, `--stare` dobił 637/637 ponownych prób i 0 sukcesów. Tryb `--firecrawl` z decyzji Kontrolera jeszcze nie wdrożony. Dane bezpieczne (błąd nie usuwa starej ceny), więc przebieg wtorkowy normalnie commitowany — to zadanie nie ma własnej bramki liczbowej jak piątkowe.
 ↻ 2026-11-27 (drugi piątkowy przebieg „Smyk: drugi odczyt"): trzeci tydzień bez zmiany — 610/704 błędów, 71 kart z ceną (bramka 400), `--stare` 633/633 ponownych prób, 0 sukcesów. Bramka nie przeszła, przebieg NIE commitowany. Tryb `--firecrawl` z decyzji Kontrolera 23.11 wciąż niewdrożony, więc źródło na piątki nadal nie istnieje — to już czwarty pomiar (12.11, 20.11, 24.11, 27.11) potwierdzający stałą blokadę, nie przejściową usterkę.
 ↻ 2026-11-30 (Kontroler): nadal aktualne, **drugi tydzień bez decyzji** — czwarty pomiar (27.11: 71 kart z ceną na 704) potwierdza stałą blokadę; ceny Smyka w hubach: 348 z 12.11, 152 z 13.11, 67 z 24.11; Smyk miał w tym tygodniu 18 polskich kliknięć (29 w 30 dni) przy zerze transakcji Adtraction. Decyzja 2 w raporcie 30.11.
+↻ 2026-12-01 (Dane wt, zwykły wtorkowy przebieg): nadal aktualne, bez poprawy — 619/704 błędów, 57 kart z ceną, `--stare` 647/647 bez sukcesu (piąty pomiar: 12.11, 20.11, 24.11, 27.11, 01.12). Dodatkowa komplikacja dla ewentualnego trybu `--firecrawl`: **konektor Firecrawl_Scrape jest dziś sam zablokowany** (wymaga ponownego logowania — patrz wpis Łowcy 28.11), więc nawet po decyzji Marka ten obejście nie zadziała, dopóki ktoś nie zaloguje konektora. Dane bezpieczne, przebieg normalnie commitowany.
 
 **dane · 17.11** — Wpis DANE WT mówi, że ceny Smyka „przywrócone ręcznie do stanu z 10.11.2026". **W danych tego nie ma** i warto to wiedzieć, zanim ktoś oprze na tym decyzję.
 **Mamy?** — sprawdzone, zanim czegokolwiek „przywróciłem": w `oferty_feed.json` nie ma ani jednej oferty Smyka z datą 10.11 — jest **368 z 12.11 i 203 z 13.11**, a 579 z 583 wartości zgadza się z moim odświeżeniem z 12.11 (42240 nadal 675 zł). Dane są więc świeższe, niż zapowiada ten wpis.
