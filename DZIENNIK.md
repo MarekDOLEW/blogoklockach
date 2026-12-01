@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-01 08:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (1f5e248):** 0068 [Upominek 40888 Godzilla do 8 grudnia](/artykuly/upominek-40888-godzilla-logo-i-slad-na-lego-pl-dluzej-do-8-grudnia/) (2 zdjęcia), 0069 [NINJAGO 71887 Oni Demon Mech](/artykuly/lego-ninjago-71887-oni-demon-mech-oficjalnie-1326-elementow-od-1-marca/) (1), 0070 (Poradniki) [Zestawy wycofywane z końcem 2026](/artykuly/zestawy-lego-wycofywane-z-koncem-2026-co-warto-kupic-przed-31-grudnia/) (5) oraz poprawka recenzji 028 [75402](/artykuly/lego-75402-mysliwiec-arc-170-recenzja/) — Piotr dołożył 5 zdjęć; data 30.11 zostaje, `zaktualizowano: 01.12`.
+**Kto:** — Code (automat skrzynki)
+
 ## 2026-12-01 08:20 · RADAR · Do zrobienia
 
 **faniklockow.pl · 29.11** — Wydali **„Kalendarz klockowych eventów w Polsce 2027"** — roczny kalendarz wystaw i targów, nowy format u konkurencji.
