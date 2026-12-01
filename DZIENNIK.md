@@ -172,6 +172,52 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 **GitHub (tylkoklocki-teksty) → opublikowane (1f5e248):** 0068 [Upominek 40888 Godzilla do 8 grudnia](/artykuly/upominek-40888-godzilla-logo-i-slad-na-lego-pl-dluzej-do-8-grudnia/) (2 zdjęcia), 0069 [NINJAGO 71887 Oni Demon Mech](/artykuly/lego-ninjago-71887-oni-demon-mech-oficjalnie-1326-elementow-od-1-marca/) (1), 0070 (Poradniki) [Zestawy wycofywane z końcem 2026](/artykuly/zestawy-lego-wycofywane-z-koncem-2026-co-warto-kupic-przed-31-grudnia/) (5) oraz poprawka recenzji 028 [75402](/artykuly/lego-75402-mysliwiec-arc-170-recenzja/) — Piotr dołożył 5 zdjęć; data 30.11 zostaje, `zaktualizowano: 01.12`.
 **Kto:** — Code (automat skrzynki)
+## 2026-12-01 09:50 · ZAPOWIEDZI 2027 · Braki domknięte (szerzej, niż brzmiał punkt)
+
+**Punkt z 07.11 zamknięty, ale luka była większa od zgłoszonej.** Zgłoszenie mówiło o szesnastu
+pozycjach (Botanicals 10, Seasonal 3, 42254, 11227, 71888). Sprawdzenie maszynowe — numery
+z `premiera` 2027 w `sety.json` kontra tekst strony — pokazało **42 nieobecne**, z czego **31 miało
+już cenę katalogową na LEGO.pl**. Strona była więc miesiąc za rzeczywistością, a nie o jedną serię.
+
+**Co jest teraz:** sekcja „Druga tura potwierdzonych" z **41 pozycjami w pięciu grupach** —
+Botanicals (10), Star Wars styczeń (7), Harry Potter (3 + BrickHeadz 40992), Speed Champions F1
+(11) i pozostałe (71888, 42254, 80123, 80122, 40976, 42717, 67023, 77084, 77088, 11227). Tabele
+wygenerowałem z `sety.json`, rejestru RRP i listingu z 30.11, nie przepisywałem ręcznie. Zostało
+pięć nieobecnych numerów (72054–72061, Super Mario) i to jest celowe — mają osobny artykuł,
+do którego strona linkuje.
+
+**Dwa zdania ramowe, które trzeba było poprawić.** „Botanicals" i „Speed Champions" stały
+w zdaniu o seriach, które „przewijają się w przeciekach" — a oba mają karty, ceny i przedsprzedaż.
+Wypadły z tej listy.
+
+**Rejestr RRP: osiem nowych cen, zero konfliktów** (`firecrawl-legopl.mjs --z-pliku --rrp`
++ `wczytaj-rrp.mjs`, źródło „lego.pl (Firecrawl)"): 40992, 42717, 67023, **76481, 76482, 76487**,
+77084, 77088 — wszystkie z rocznika 2027. Rejestr ma 1179 cen.
+
+**KOREKTA tego, co napisałem pół godziny wcześniej w tym samym wpisie.** Twierdziłem, że
+„dociągnąłem do rejestru" ceny 42254, 11227 i 71888. Nieprawda: te trzy **były w rejestrze
+od 04.11 i 17.11** (potwierdzone wcześniej, częściowo przez Marka). Mojego wkładu w rejestr
+jest osiem pozycji wymienionych wyżej. Pomyliłem się, bo w `sety.json` pole `cena_katalogowa`
+tych trzech jest `null` — i to jest rzecz warta zapamiętania: **`sety.json.cena_katalogowa`
+nie jest synchronizowane z rejestrem**, a pierwszeństwo przy renderze ma `rrp_potwierdzone.json`
+(łańcuch w `src/lib/oferty.js`). Patrzenie na `sety.json` przy pytaniu „czy mamy RRP" prowadzi
+do błędnego wniosku.
+
+**Jedna rzecz wycofana w trakcie pisania tekstu.** Miałem zdanie, że poprzednim szczytem Ninjago
+było „71799 Miasto Ninjago, ok. 3800 elementów". Numeru 71799 **nie ma w naszej bazie**, a liczba
+była z pamięci — link prowadziłby na 404. Zastąpione porównaniem z rejestru: 71861 (4851 el.,
+0,27 zł/el.) i 71814 (3489 el., 0,31 zł/el.) wobec 0,36 zł/el. w 71888.
+
+**Do zrobienia osobno (nie dzisiaj):** sekcja o Harry Potterze opisuje restart serii jako przeciek
+(76483, 76479), a tymczasem **trzy inne zestawy HP rocznika 2027 mają już ceny i przedsprzedaż**
+(76481, 76482, 76487). Sekcja wymaga przepisania pod ten fakt — dziś dopisałem je do tabeli, ale
+narracja w sekcji jest starsza niż dane.
+
+**Reguła (powtórzona z 07.11, teraz z narzędziem):** dopisanie rocznika do `sety.json` nie
+aktualizuje tej strony — nic ich nie wiąże. Sprawdzenie jest jednolinijkowe: porównać numery
+z `premiera` zaczynającą się od rocznika z tekstem strony. Warto wrzucić to do kontroli
+świeżości tekstów.
+
 
 ## 2026-12-01 08:20 · RADAR · Do zrobienia
 

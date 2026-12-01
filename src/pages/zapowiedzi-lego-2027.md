@@ -1,10 +1,10 @@
 ---
 layout: ../layouts/Artykul.astro
 title: "Zapowiedzi LEGO 2027: co wiadomo i co kupić już teraz"
-opis: "Wszystkie znane zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, restart Harry'ego Pottera, Marvel, DC, Star Wars na 50-lecie i przebudowana seria Super Mario. Osiem pozycji styczniowej fali ma już polskie ceny katalogowe i przedsprzedaż – rozdzielamy je od przecieków. Przy każdej podpowiadamy, które zestawy z obecnej oferty warto mieć, zanim znikną."
-seo_opis: "Zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, Harry Potter, Marvel, DC, Star Wars i Super Mario. Które mają już ceny katalogowe i przedsprzedaż, a które są tylko przeciekiem."
+opis: "Wszystkie znane zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, restart Harry'ego Pottera, Marvel, DC, Star Wars na 50-lecie, przebudowana seria Super Mario, cała fala Botanicals i największy Ninjago w historii. Blisko trzydzieści pozycji ma już polskie ceny katalogowe na LEGO.pl – rozdzielamy je od przecieków. Przy każdej podpowiadamy, które zestawy z obecnej oferty warto mieć, zanim znikną."
+seo_opis: "Zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, Harry Potter, Marvel, DC, Star Wars, Super Mario, Botanicals i Ninjago. Które mają już ceny katalogowe i przedsprzedaż, a które są tylko przeciekiem."
 data: "2026-08-20"
-zaktualizowano: "2026-10-29"
+zaktualizowano: "2026-12-01"
 kategoria: "Premiery"
 faq:
   - q: "Czy zapowiedzi LEGO na 2027 rok są oficjalne?"
@@ -19,7 +19,7 @@ faq:
 
 Rok 2027 zapowiada się mocno: czerw z Arrakis, oliphant ze Śródziemia, możliwy restart serii Harry Potter pod serial HBO, panorama Marvela, rok Batmobili, 50-lecie Gwiezdnych wojen i przebudowana od zera seria Super Mario. Zebraliśmy wszystko, co dziś wiadomo – i dołożyliśmy coś, czego nie znajdziesz w zwykłych newsach: **przy każdej zapowiedzi podpowiadamy, które zestawy z obecnej oferty warto mieć wcześniej**, żeby kolekcja była kompletna, zanim starsze pozycje znikną z półek.
 
-Od października ta strona ma dwie warstwy i trzeba je rozdzielać. **Część styczniowej fali LEGO już oficjalnie wystawiło**: te zestawy mają własne karty produktowe na lego.com/pl-pl, polskie ceny katalogowe i są do zamówienia w przedsprzedaży, z wysyłką od 1 stycznia 2027 – sprawdziliśmy to u źródła 19.10.2026. Reszta to nadal <span class="status status--maybe">przeciek</span>, czyli informacja nieoficjalna, przy której numery, ceny i liczby elementów mogą się jeszcze zmienić. Nie podajemy plotek jako faktów i nie mieszamy jednych z drugimi.
+Od października ta strona ma dwie warstwy i trzeba je rozdzielać. **Część styczniowej fali LEGO już oficjalnie wystawiło**: te zestawy mają własne karty produktowe na lego.com/pl-pl, polskie ceny katalogowe i są do zamówienia w przedsprzedaży, z wysyłką od 1 stycznia 2027 – sprawdziliśmy to u źródła 19.10.2026. **Od listopada ta lista jest znacznie dłuższa:** w listingu LEGO.pl z 30 listopada stało już kilkadziesiąt kart rocznika 2027 z polskimi cenami — cała fala Botanicals, trzy zestawy noworoczne, Technic, Koci Domek Gabi i największy zestaw Ninjago, jaki LEGO zapowiedziało. Rozpisujemy je w drugiej tabeli niżej. Reszta to nadal <span class="status status--maybe">przeciek</span>, czyli informacja nieoficjalna, przy której numery, ceny i liczby elementów mogą się jeszcze zmienić. Nie podajemy plotek jako faktów i nie mieszamy jednych z drugimi.
 
 ## Potwierdzone: karta produktowa LEGO i polska cena
 
@@ -42,6 +42,116 @@ Te zestawy mają na lego.com/pl-pl kartę z ceną i statusem przedsprzedaży. Ce
 
 Super Mario to w sumie osiem zestawów; w tabeli są dwa największe, całą ósemkę rozpisaliśmy w [osobnym artykule o restarcie serii](/artykuly/lego-super-mario-2027-minifigurki/).
 
+### Druga tura potwierdzonych: rocznik 2027 z listingu LEGO.pl
+
+Te zestawy miały **30 listopada** własne karty na lego.com/pl-pl z polską ceną katalogową
+i etykietą „Wkrótce dostępne" albo „Przedsprzedaż". To nie są przecieki — ceny poniżej są cenami
+LEGO, a nie szacunkiem źródeł branżowych. Dat wysyłki LEGO przy większości z nich jeszcze nie
+podaje, dlatego w kolumnie statusu podajemy to, co stało na karcie, a nie własne domysły.
+**Łącznie jest to czterdzieści jeden pozycji w pięciu grupach** — i to one, nie przecieki, są dziś
+najważniejszą częścią tej strony.
+
+**Botanicals: dziesięć pozycji, od 20,99 zł**
+
+| Zestaw | Elementy | Cena katalogowa | Status na LEGO.pl (30.11) |
+|---|---|---|---|
+| [11515 Bukiet piwonii](/zestaw/11515/) | 633 | 259,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11519 Dzika orchidea](/zestaw/11519/) | 606 | 259,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11522 Cudownie pastelowy bukiet kwiatów](/zestaw/11522/) | 650 | 259,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11516 Gałązki kwiatów wiśni](/zestaw/11516/) | 405 | 126,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11532 Kwiaty jaskrów](/zestaw/11532/) | 78 | 20,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11533 Kwiaty malwy](/zestaw/11533/) | 56 | 20,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11534 Kwiaty dzwonków](/zestaw/11534/) | 57 | 20,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11535 Kwiaty groszku pachnącego](/zestaw/11535/) | 69 | 20,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11536 Kwiaty nasturcji](/zestaw/11536/) | 75 | 20,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11537 Kwiaty cykorii](/zestaw/11537/) | 73 | 20,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+
+**Star Wars: siedem zestawów styczniowych**
+
+| Zestaw | Elementy | Cena katalogowa | Status na LEGO.pl (30.11) |
+|---|---|---|---|
+| [75467 Plakat filmowy „Nowa nadzieja”](/zestaw/75467/) | 3209 | 1329,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [75482 Powiększona minifigurka Luke'a Skywalkera](/zestaw/75482/) | 981 | 429,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [75495 Hełm szturmowca z concept artu](/zestaw/75495/) | 832 | 349,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [75480 Pojedynek na Bespinie](/zestaw/75480/) | 718 | 349,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [75478 Y-Wing Rebelii](/zestaw/75478/) | 676 | 349,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [75466 Darth Vader — dekoracja ścienna 2 w 1](/zestaw/75466/) | 628 | 299,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [75470 Pojedynek na Mustafarze](/zestaw/75470/) | 372 | 174,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+
+**Harry Potter: trzy zestawy z cenami**
+
+| Zestaw | Elementy | Cena katalogowa | Status na LEGO.pl (30.11) |
+|---|---|---|---|
+| [76487 Ekspres Hogwart i peron 9¾](/zestaw/76487/) | 771 | 429,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [76482 Pokój wspólny Gryffindoru](/zestaw/76482/) | 738 | 389,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [76481 Privet Drive](/zestaw/76481/) | 545 | 259,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [40992 Harry, Draco i Hagrid](/zestaw/40992/) | 380 | 104,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+
+**Speed Champions: cała siatka F1 2027**
+
+| Zestaw | Elementy | Cena katalogowa | Status na LEGO.pl (30.11) |
+|---|---|---|---|
+| [77267 Bolid F1 Ferrari SF-26](/zestaw/77267/) | 230 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77268 Bolid F1 Oracle Red Bull Racing RB22](/zestaw/77268/) | 203 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77269 Bolid F1 McLaren Mastercard MCL40](/zestaw/77269/) | 198 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77270 Bolid F1 Mercedes-AMG PETRONAS W17](/zestaw/77270/) | 216 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77271 Bolid F1 Aston Martin Aramco AMR26](/zestaw/77271/) | 199 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77272 Bolid F1 Atlassian Williams FW48](/zestaw/77272/) | 231 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77273 Bolid F1 Visa Cash App RB VCARB 03](/zestaw/77273/) | 206 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77274 Bolid F1 BWT Alpine A526](/zestaw/77274/) | 212 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77275 Bolid F1 TGR Haas VF-26](/zestaw/77275/) | 209 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77276 Bolid F1 Audi Revolut R26](/zestaw/77276/) | 215 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [77277 Bolid F1 Cadillac MAC-26](/zestaw/77277/) | 212 | 126,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+
+**Pozostałe serie**
+
+| Zestaw | Elementy | Cena katalogowa | Status na LEGO.pl (30.11) |
+|---|---|---|---|
+| [71888 Dojo ninja Mistrza Ivo](/zestaw/71888/) | 3495 | 1249,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [42254 Planety Układu Słonecznego na orbicie](/zestaw/42254/) | 572 | 429,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [80123 Noworoczny rejs](/zestaw/80123/) | 1529 | 429,99 zł | <span class="status status--ok">przedsprzedaż</span> |
+| [80122 Pixiu pod drzewkiem szczęścia](/zestaw/80122/) | 879 | 299,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [40976 Lew dobrobytu](/zestaw/40976/) | 411 | 126,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [42717 Rodzinny domek dla lalek](/zestaw/42717/) | 212 | 174,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [67023 Marvel Rivals: Jeff, rekin lądowy](/zestaw/67023/) | 495 | 219,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [77084 P-1000](/zestaw/77084/) | 1103 | 389,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [77088 Guaco's Tacos](/zestaw/77088/) | 193 | 84,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11227 Koci domek Gabi i buda Doozie](/zestaw/11227/) | 133 | 84,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+
+**71888 to drugi największy Ninjago w naszej bazie.** 3495 elementów za 1249,99 zł daje **0,36 zł
+za element** — drogo na tle Icons, normalnie na tle dużych zestawów licencyjnych. W porównaniu
+z dwoma największymi, które mamy w rejestrze: [71861 Stare miasto — 15-lecie](/zestaw/71861/) ma
+4851 elementów przy 1299,99 zł, czyli **0,27 zł za element**, a [71814 Turniejowe miasto ze
+świątynią](/zestaw/71814/) — 3489 elementów przy 1079,99 zł, czyli **0,31 zł**. Nowe dojo jest więc
+przy niemal identycznej wielkości jak 71814 droższe o 170 zł w cenniku. Zestaw jest
+w przedsprzedaży, czyli ta cena jest pewna — i to ona będzie punktem odniesienia dla każdej
+późniejszej „promocji".
+
+**Jedenasta siatka F1 w cenie jednej.** Cała stawka bolidów 2027 (77267–77277) stoi po **126,99 zł**
+za 198–231 elementów, czyli **0,55–0,64 zł za element** — najdroższy przelicznik na tej stronie.
+Speed Champions zawsze tak wyglądało: płaci się za licencję i nadruki, nie za plastik. Wszystkie
+jedenaście jest w **przedsprzedaży**, więc kto zbiera komplet, zna już pełny koszt: 1396,89 zł
+w cenach katalogowych.
+
+**Sześć nowych Botanicals po 20,99 zł zmienia dolną półkę prezentową.** 11532–11537 to pojedyncze
+kwiaty po 56–78 elementów z oznaczeniem 8+ — najtańsze pozycje, jakie ta seria miała, i jedyne
+w niej poniżej 100 zł bez oznaczenia 18+. Do bukietu z [11515](/zestaw/11515/) albo
+[11519](/zestaw/11519/) nie mają się jak równać rozmiarem, ale jako dodatek do większego prezentu
+liczą się inaczej niż reszta serii.
+
+**Trzy zestawy noworoczne (80122, 80123, 40976) mają krótkie okno.** Seria „Tradycyjne festiwale"
+wychodzi pod chiński Nowy Rok i schodzi ze sprzedaży szybciej niż zwykłe zestawy sezonowe —
+tak było z [80120](/zestaw/80120/) i [80121](/zestaw/80121/) rocznika 2026. Jeśli kogoś
+interesują, liczą się pierwsze tygodnie po premierze, nie przeceny.
+
+**Czego w tej tabeli nie ma, choć ma rocznik 2027.** Cztery zestawy z dziesiątej serii BrickLink
+Designer Program (910069–910072, od 2252 do 4027 elementów) oraz [50090 Przygoda w parku
+LEGOLAND](/zestaw/50090/) i [71887 Mech demona Oni](/zestaw/71887/) **nie mają polskiej ceny
+katalogowej**, bo nie idą zwykłą dystrybucją: BLDP sprzedaje się wyłącznie na Bricklinku
+(patrz [kalendarz promocji](/kalendarz-promocji-lego/#bldp)), a zestaw LEGOLAND kupuje się
+w parkach. Osiem zestawów Super Mario rozpisaliśmy w
+[osobnym artykule](/artykuly/lego-super-mario-2027-minifigurki/).
+
 ## Przecieki: co mówią źródła branżowe
 
 | Zestaw | Elementy | Cena orientacyjna | Termin | Status |
@@ -60,7 +170,7 @@ Super Mario to w sumie osiem zestawów; w tabeli są dwa największe, całą ós
 | DC: Daily Planet – budynek modularny | – | – | 2027 | <span class="status status--maybe">przeciek</span> |
 | Pokémon: budowane figurki w blind boxach | – | ~60 zł za pudełko | III 2027 | <span class="status status--maybe">przeciek</span> |
 
-Poza tym w przeciekach przewijają się kolejne serie na 2027: Creator (numery 31396–31411, premiera w styczniu), Dragon Ball, Botanicals, City, Speed Champions, Disney i nowa seria Cutelings. To zestawy z niższych półek cenowych – śledzimy je w [Nowościach](/nowosci/), a tutaj skupiamy się na tym, co kolekcjonerskie. Każdy przeciek z tej tabeli prowadzimy też z oceną pewności i zapisem, czy się sprawdził, w dziale [Przecieki](/przecieki/).
+Poza tym w przeciekach przewijają się kolejne serie na 2027: Creator (numery 31396–31411, premiera w styczniu), Dragon Ball, City, Disney i nowa seria Cutelings. (**Botanicals i Speed Champions wyszły z tej listy** — mają karty, ceny i przedsprzedaż, więc są w tabelach potwierdzonych wyżej.) To zestawy z niższych półek cenowych – śledzimy je w [Nowościach](/nowosci/), a tutaj skupiamy się na tym, co kolekcjonerskie. Każdy przeciek z tej tabeli prowadzimy też z oceną pewności i zapisem, czy się sprawdził, w dziale [Przecieki](/przecieki/).
 
 ## Jak czytać bloki „skompletuj kolekcję"
 

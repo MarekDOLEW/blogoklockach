@@ -2119,6 +2119,11 @@
     "zrodlo": "lego.pl — lista „Wkrótce dostępne\" (za tekstem Piotra z 07.11.2026), polecenie Marka",
     "data": "09.11.2026"
   },
+  "40992": {
+    "cena": 104.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
+  },
   "41805": {
     "cena": 109.99,
     "zrodlo": "karta P07 Piotra (metryka „Cena katalogowa w Polsce”)",
@@ -2678,6 +2683,11 @@
     "cena": 219.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "03.11.2026"
+  },
+  "42717": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
   },
   "42718": {
     "cena": 259.99,
@@ -3483,6 +3493,11 @@
     "cena": 749.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "14.10.2026"
+  },
+  "67023": {
+    "cena": 219.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
   },
   "71037": {
     "cena": 17.99,
@@ -5114,6 +5129,21 @@
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
   },
+  "76481": {
+    "cena": 259.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
+  },
+  "76482": {
+    "cena": 389.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
+  },
+  "76487": {
+    "cena": 429.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
+  },
   "76780": {
     "cena": 224.99,
     "zrodlo": "karta P07 Piotra (metryka „Cena katalogowa w Polsce”)",
@@ -5418,6 +5448,16 @@
     "cena": 869.99,
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
+  },
+  "77084": {
+    "cena": 389.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
+  },
+  "77088": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "01.12.2026"
   },
   "77092": {
     "cena": 1299.99,
