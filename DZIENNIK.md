@@ -627,6 +627,8 @@ Do sprawdzenia w Bricksecie.
 
 ↻ 2026-11-25: nadal aktualne — ME zszedł do 299 zł (−62%, rabat urósł z 431 do 481 zł), karta zweryfikowana; dziewiąty dzień bez decyzji w panelu.
 
+→ zamknięte 01.12.2026: promocja wygasła bez potwierdzenia — karta ME wróciła do 550,51 zł (z 299), oferta nie jest już <50% RRP, więc strona pokazuje ją normalnie. Przy następnym zjeździe poniżej ~390 zł mail „podejrzany rynek" wyśle się ponownie.
+
 ## 2026-11-17 08:30 · RADAR · Do zrobienia
 
 **`smyk-odswiez.mjs` · 17.11** — Zadanie z dzisiejszego wpisu DANE WT (adresowane do „Code") **zrobione**: skrypt rozpoznaje stronę blokady bota (`Gcore`, „Browser Validation Page", „Please enable cookies") i zwraca ją jako **błąd**, nie jako „niedostępny" — cena z poprzedniego przebiegu zostaje, oferta nie znika.

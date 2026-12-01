@@ -408,9 +408,9 @@
  "21582": {
   "nazwa": "Kurzy jeździec",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 79,
-  "najnizsza_data": "2026-11-10",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 78.99,
+  "najnizsza_data": "2026-12-01",
+  "najnizsza_sklep": "allegro"
  },
  "75458": {
   "nazwa": "Hełm kierowcy AT-RT Resztek Imperium",
@@ -1808,9 +1808,9 @@
  "21367": {
   "nazwa": "Tintin i rakieta na Księżyc",
   "cena_katalogowa": 689.99,
-  "najnizsza_cena": 419,
-  "najnizsza_data": "2026-10-10",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 399,
+  "najnizsza_data": "2026-12-01",
+  "najnizsza_sklep": "mediaexpert"
  },
  "21366": {
   "nazwa": "Pływające wydry",
@@ -3394,8 +3394,8 @@
  "40957": {
   "nazwa": "Wiosenny wieniec",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 177.29,
-  "najnizsza_data": "2026-11-29",
+  "najnizsza_cena": 175.52,
+  "najnizsza_data": "2026-12-01",
   "najnizsza_sklep": "allegro"
  },
  "42663": {
@@ -3653,8 +3653,8 @@
  "40913": {
   "nazwa": "Zabytkowy samochód z parady",
   "cena_katalogowa": 109.99,
-  "najnizsza_cena": 64.99,
-  "najnizsza_data": "2026-11-29",
+  "najnizsza_cena": 64.49,
+  "najnizsza_data": "2026-12-01",
   "najnizsza_sklep": "allegro"
  },
  "75448": {
@@ -4495,9 +4495,9 @@
  "42665": {
   "nazwa": "Plac zabaw dla szczeniaczków",
   "cena_katalogowa": 41.99,
-  "najnizsza_cena": 28.99,
-  "najnizsza_data": "2026-10-05",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 28.97,
+  "najnizsza_data": "2026-12-01",
+  "najnizsza_sklep": "mediaexpert"
  },
  "10281": {
   "nazwa": "Botanicals Drzewko bonsai",
@@ -6155,8 +6155,8 @@
  "76335": {
   "nazwa": "Spider-Man kontra Ghost Rider na motocyklu",
   "cena_katalogowa": 41.99,
-  "najnizsza_cena": 27.97,
-  "najnizsza_data": "2026-11-25",
+  "najnizsza_cena": 27.96,
+  "najnizsza_data": "2026-12-01",
   "najnizsza_sklep": "mediaexpert"
  },
  "75373": {
@@ -7100,8 +7100,8 @@
  "10473": {
   "nazwa": "Wóz strażacki z wężem i strażakiem",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 75.99,
-  "najnizsza_data": "2026-11-15",
+  "najnizsza_cena": 75.98,
+  "najnizsza_data": "2026-12-01",
   "najnizsza_sklep": "allegro"
  },
  "77240": {
@@ -7746,8 +7746,8 @@
  "40917": {
   "nazwa": "Mroczny Miecz",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 179.99,
-  "najnizsza_data": "2026-11-24",
+  "najnizsza_cena": 175.99,
+  "najnizsza_data": "2026-12-01",
   "najnizsza_sklep": "allegro"
  },
  "71404": {
@@ -7965,9 +7965,9 @@
  "11379": {
   "nazwa": "Księgarnia — zakątek z książkami",
   "cena_katalogowa": 559.99,
-  "najnizsza_cena": 388.99,
-  "najnizsza_data": "2026-11-20",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 385,
+  "najnizsza_data": "2026-12-01",
+  "najnizsza_sklep": "allegro"
  },
  "21333": {
   "nazwa": "Gwiaździsta noc Vincenta van Gogha",
@@ -8490,9 +8490,9 @@
  "21360": {
   "nazwa": "Willy Wonka i fabryka czekolady",
   "cena_katalogowa": 949.99,
-  "najnizsza_cena": 708,
-  "najnizsza_data": "2026-09-18",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 649,
+  "najnizsza_data": "2026-12-01",
+  "najnizsza_sklep": "mediaexpert"
  },
  "31171": {
   "nazwa": "Dzikie zwierzęta: dumny nosorożec z ptakami",
