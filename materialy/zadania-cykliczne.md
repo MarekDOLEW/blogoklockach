@@ -353,6 +353,22 @@ linii SMART Play, 559,99 dla zapowiedzi Icons) — obsługuje je Łowca regułą
 
 ## Historia zmian harmonogramu
 
+**01.12.2026 (Smyk — piątkowy odczyt wyłączony na czas blokady bota, Firecrawl we wtorki)**
+- Powód: decyzja Marka 01.12 (raport Kontrolera 30.11, decyzja 2) — smyk.com blokuje
+  ruch z kontenera od 17.11 (cztery pomiary: 67–83 karty z ceną na 704), ceny Smyka
+  w hubach stały na 12–13.11 przez cały Black Friday. Firecrawl czyta karty za
+  1 kredyt (zmierzone 01.12), pełny przebieg ~704 kredyty — dwa razy w tygodniu to
+  ~5 600/mies., ponad pulę 5 000.
+- `smyk-odswiez.mjs` od 01.12 sam przełącza się na Firecrawl przy blokadzie (RUNBOOK,
+  sekcja „Smyk"), do 31.12.2026 i przy zapasie ≥800 kredytów. Wtorkowy „Dane wt"
+  (`trig_011BMbbJSYKiauzGNXUk576y`) bez zmian w harmonogramie; jego prompt (krok 6a,
+  „bez kredytów Firecrawla") jest nieaktualny, ale nieszkodliwy — zmiana wymagałaby
+  delete+create triggera przypiętego do stałej sesji.
+- Piątkowy `trig_01SLg8WTqDmV7GW29RJKpgpG` **wyłączony** (`update_trigger enabled=false`,
+  nie skasowany). Włączyć z powrotem, gdy próbka curl-em w przebiegu wtorkowym przejdzie
+  bez blokad (wtedy drugi odczyt znów kosztuje 0) — albo skasować po 31.12 zgodnie
+  z pierwotnym terminem.
+
 **16.11.2026 (Smyk — drugi odczyt cen w tygodniu, piątek)**
 - Powód: decyzja Marka 16.11 (raport Kontrolera, decyzja 2) — środowa akcja Smyka
   11.11 (progowa poduszka + obniżki, 42240 719 → 675 zł) była przy jednym odczycie

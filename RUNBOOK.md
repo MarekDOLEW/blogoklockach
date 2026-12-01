@@ -1876,6 +1876,41 @@ Ceneo pomijamy (porównywarka — jej cena jest echem innych sklepów).
 
 ## Smyk: ceny wprost ze stron produktów, bez feedu i bez Firecrawla *(od 16.09.2026)*
 
+### Blokada bota od 17.11.2026 i Firecrawl na czas blokady *(decyzja Marka 01.12.2026)*
+
+Od 17.11 smyk.com oddaje kontenerowi na ~85–90% żądań stronę **„Browser Validation
+Page" (Gcore)** z kodem 200 — czyli coś, co wygląda jak karta wyprzedanego zestawu.
+Cztery pomiary (12.11: 569 kart z ceną; 20.11: 83; 24.11: 67; 27.11: 71 na 704)
+pokazały, że to stan stały, nie usterka; mniejsza równoległość nie pomaga (Radar
+17.11: 5–7 blokad na 12 przy 1–2 wątkach). Skrypt od 17.11 traktuje blokadę jak
+błąd sieci (cena zostaje), więc dane były bezpieczne, ale ceny Smyka w hubach stały
+na 12–13.11 przez cały Black Friday.
+
+**Firecrawl przechodzi** (`proxy: basic`, format `rawHtml`): zmierzone 01.12 na 3,
+potem 20 kartach — **1 kredyt za kartę** (nie 5, jak zakładał Radar 17.11), 4–25 s
+na kartę, po 4 naraz ok. 18 min na 704 karty. Uwaga parsera: Firecrawl oddaje
+atrybuty małymi literami (`itemprop`), SSR Smyka — `itemProp`; regex jest od 01.12
+bez rozróżniania wielkości liter.
+
+Od 01.12 `smyk-odswiez.mjs` **sam decyduje o źródle**: pierwsze 12 kart czyta
+curl-em; gdy co najmniej połowa to blokada, resztę (i te 12) czyta przez Firecrawl.
+Trzy bezpieczniki: tylko do **31.12.2026** (`DO_KIEDY_AUTO` — po tej dacie trzeba
+jawnie `--firecrawl` albo odnowić decyzję), tylko z `FIRECRAWL_KEY`, tylko gdy po
+przebiegu zostanie **≥800 kredytów** (`ZAPAS_KREDYTOW` — listing LEGO.pl ~75/tydz.,
+karty ME). Koszt pełnego przebiegu to ~704 kredyty (czytamy wszystkie karty, także
+wyprzedane — nie wiemy z góry, które), czyli ~2 800 na miesiąc z puli 5 000; dlatego
+**raz w tygodniu** (wtorek, „Dane wt") — piątkowy trigger `trig_01SLg8WTqDmV7GW29RJKpgpG`
+wyłączony 01.12 (`enabled: false`, nie skasowany — do włączenia, gdy blokada minie).
+Gdy blokada minie, próbka curl-em przejdzie i skrypt wróci do 0 kredytów sam.
+**`--stare` w trybie Firecrawl kosztuje:** zestaw wyprzedany traci `daty.smyk` razem
+z ceną, więc `--stare` czyta ponownie wszystkie wyprzedane (01.12: 216) plus błędy —
+~217 kredytów za domknięcie jednego błędu. Do czasu poprawki (pozycja Code 01.12)
+`--stare` uruchamiać tylko, gdy błędów po pierwszym przebiegu jest więcej niż 30.
+Prompt „Dane wt" (krok 6a) mówi nadal „bez kredytów Firecrawla" — trigger jest
+przypięty do stałej sesji, prompt zmienia się tylko przez delete+create; zdanie jest
+nieaktualne, skrypt i tak robi swoje.
+
+
 Adtraction **nie daje feedu produktowego dla Smyka** — sprawdzone w API
 (`GET /v2/affiliate/programs?market=PL`: `Smyk PL` ma `"feed": false`, dla
 porównania `Egmont.pl` ma `true`). Dlatego ceny stały od jednorazowego zrzutu

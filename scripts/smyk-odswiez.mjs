@@ -17,7 +17,21 @@
 //
 // Użycie:
 //   node scripts/smyk-odswiez.mjs --limit 12 --sucho   # próbka, bez zapisu
-//   node scripts/smyk-odswiez.mjs                      # pełne odświeżenie (~4 min)
+//   node scripts/smyk-odswiez.mjs                      # pełne odświeżenie (~4 min curl-em)
+//   node scripts/smyk-odswiez.mjs --firecrawl          # wymuś odczyt przez Firecrawl (1 kredyt/kartę)
+//   node scripts/smyk-odswiez.mjs --bez-firecrawl      # nigdy nie przełączaj na Firecrawl
+//
+// Blokada bota (od 17.11.2026) i Firecrawl (decyzja Marka 01.12.2026, raport Kontrolera
+// 30.11): smyk.com oddaje kontenerowi stronę „Browser Validation Page" (Gcore) na
+// ~85–90% żądań — cztery pomiary 12.11–27.11, 67–83 karty z ceną na 704. Firecrawl
+// z `proxy: basic` przechodzi: zmierzone 01.12 na 3 kartach — 1 kredyt za kartę
+// (nie 5, jak zakładał Radar 17.11), 4–25 s na kartę. Dlatego skrypt sam przełącza
+// się na Firecrawl, gdy próbka pierwszych kart z curl-a daje większość blokad —
+// ale tylko do DO_KIEDY_AUTO (koniec 2026, do decyzji Marka w styczniu), tylko gdy
+// jest FIRECRAWL_KEY i gdy na koncie zostaje zapas kredytów na listing LEGO.pl.
+// Pełny przebieg to ~704 kredyty (wszystkie karty, także wyprzedane — nie wiemy
+// z góry, które). Raz w tygodniu (wtorek, „Dane wt"); piątkowy drugi odczyt
+// wyłączony 01.12 na czas blokady, żeby nie podwajać kosztu.
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFile } from 'node:child_process';
@@ -34,6 +48,13 @@ const limit = Number(arg[arg.indexOf('--limit') + 1]) || 0;
 // pozwala to zbadać bez edycji skryptu; domyślne 6 zostaje, bo przez dwa
 // miesiące działało bez blokad.
 const ROWNOLEGLE = Number(arg[arg.indexOf('--rownolegle') + 1]) || 6;
+const FIRECRAWL_WYMUS = arg.includes('--firecrawl');
+const FIRECRAWL_NIGDY = arg.includes('--bez-firecrawl');
+const DO_KIEDY_AUTO = '2026-12-31';   // automatyczne przełączenie tylko do tej daty
+const PROBKA = 12;                    // ile kart curl-em, zanim zdecydujemy o Firecrawlu
+const ZAPAS_KREDYTOW = 800;           // tyle musi zostać po przebiegu (listing LEGO.pl ~75/tydz., karty ME)
+const ROWNOLEGLE_FC = 4;              // równoległość odczytów przez Firecrawl
+const FC_API = 'https://api.firecrawl.dev';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128 Safari/537.36';
 const dzis = new Date().toISOString().slice(0, 10);
 
@@ -63,7 +84,8 @@ const BLOKADA = /Browser Validation Page|Gcore|Please enable cookies|enable cook
 function zeStrony(html) {
   if (BLOKADA.test(html)) return { blokada: true, cena: null, dostepny: false };
   const dostepny = /schema\.org\/InStock/.test(html);
-  const meta = /itemProp="price"\s+content="([\d.]+)"/.exec(html)?.[1];
+  // Firecrawl oddaje rawHtml z atrybutami małymi literami (itemprop), curl — jak SSR (itemProp)
+  const meta = /itemprop="price"\s+content="([\d.]+)"/i.exec(html)?.[1];
   const widoczna = /price__new[^>]*>\s*([\d\s ]+,\d{2})/.exec(html)?.[1];
   const cena = widoczna
     ? Number(widoczna.replace(/[\s ]/g, '').replace(',', '.'))
@@ -85,6 +107,35 @@ const pobierz = async (url) => {
   }
 };
 
+// Firecrawl: jedno wywołanie /v2/scrape curl-em (natywny fetch nie idzie przez proxy
+// środowiska — ta sama pułapka co w firecrawl.mjs). Zwraca surowy HTML karty.
+const pobierzFirecrawl = async (url) => {
+  const cialo = JSON.stringify({ url, formats: ['rawHtml'], onlyMainContent: false, maxAge: 0, proxy: 'basic' });
+  for (let proba = 1; ; proba++) {
+    try {
+      const { stdout } = await wykonaj('curl', ['-sS', '--max-time', '120', '-X', 'POST', `${FC_API}/v2/scrape`,
+        '-H', 'Content-Type: application/json', '-H', `Authorization: Bearer ${process.env.FIRECRAWL_KEY}`,
+        '--data-binary', cialo], { maxBuffer: 16 * 1024 * 1024 });
+      const dane = JSON.parse(stdout);
+      if (dane.success === false || !dane.data) throw new Error(`Firecrawl: ${String(dane.error ?? stdout).slice(0, 80)}`);
+      return dane.data.rawHtml ?? '';
+    } catch (e) {
+      // komunikat bez argumentów curla — w nich jest nagłówek z kluczem API
+      const opis = String(e.message ?? e).replace(/Bearer\s+\S+/g, 'Bearer …').slice(0, 80);
+      if (proba >= 2) throw new Error(opis);
+      await new Promise((r) => setTimeout(r, 2000));
+    }
+  }
+};
+
+async function kredytyFirecrawl() {
+  try {
+    const { stdout } = await wykonaj('curl', ['-sS', '--max-time', '30', `${FC_API}/v1/team/credit-usage`,
+      '-H', `Authorization: Bearer ${process.env.FIRECRAWL_KEY}`]);
+    return JSON.parse(stdout)?.data?.remaining_credits ?? null;
+  } catch { return null; }
+}
+
 async function partiami(el, fn, ile) {
   const out = []; let i = 0;
   await Promise.all(Array.from({ length: Math.min(ile, el.length) }, async () => {
@@ -93,9 +144,9 @@ async function partiami(el, fn, ile) {
   return out;
 }
 
-const wyniki = await partiami(lista, async ([nr, url]) => {
+const odczytaj = (pobieracz) => async ([nr, url]) => {
   try {
-    const { blokada, cena, dostepny } = zeStrony(await pobierz(url));
+    const { blokada, cena, dostepny } = zeStrony(await pobieracz(url));
     // Blokada bota to błąd odczytu, nie brak oferty — patrz komentarz przy BLOKADA.
     if (blokada) return { nr, stan: 'błąd: strona blokady bota (Gcore)' };
     // Karta zestawu wyprzedanego nie pokazuje ceny w ogóle (OutOfStock, przykład
@@ -106,7 +157,46 @@ const wyniki = await partiami(lista, async ([nr, url]) => {
   } catch (e) {
     return { nr, stan: `błąd: ${String(e.message).slice(0, 60)}` };
   }
-}, ROWNOLEGLE);
+};
+
+// Decyzja o źródle: curl (0 kredytów) albo Firecrawl (1 kredyt/kartę).
+let zrodlo = 'curl';
+let wyniki = [];
+if (FIRECRAWL_WYMUS && FIRECRAWL_NIGDY) { console.error('--firecrawl i --bez-firecrawl naraz — wybierz jedno.'); process.exit(2); }
+if (FIRECRAWL_WYMUS) {
+  zrodlo = 'firecrawl';
+} else {
+  // próbka curl-em: pierwsze PROBKA kart — jeśli większość to blokada, przełączamy się
+  const probka = lista.slice(0, PROBKA);
+  const wynikiProbki = await partiami(probka, odczytaj(pobierz), ROWNOLEGLE);
+  const blokad = wynikiProbki.filter((w) => /blokady bota/.test(w.stan)).length;
+  console.log(`Próbka curl-em: ${probka.length} kart, ${blokad} blokad bota.`);
+  if (blokad * 2 >= probka.length && probka.length >= 4) {
+    if (FIRECRAWL_NIGDY) console.log('Blokada bota, ale --bez-firecrawl — zostaję przy curl-u (większość kart da błąd, ceny zostaną stare).');
+    else if (dzis > DO_KIEDY_AUTO) console.log(`Blokada bota, ale automatyczne przełączenie na Firecrawl obowiązywało do ${DO_KIEDY_AUTO} — użyj --firecrawl jawnie albo odnów decyzję (RUNBOOK „Smyk").`);
+    else if (!process.env.FIRECRAWL_KEY) console.log('Blokada bota, a FIRECRAWL_KEY brak — zostaję przy curl-u.');
+    else zrodlo = 'firecrawl';
+  }
+  if (zrodlo === 'curl') {
+    wyniki = wynikiProbki.concat(await partiami(lista.slice(probka.length), odczytaj(pobierz), ROWNOLEGLE));
+  }
+}
+if (zrodlo === 'firecrawl') {
+  if (!process.env.FIRECRAWL_KEY) { console.error('--firecrawl wymaga FIRECRAWL_KEY w środowisku.'); process.exit(2); }
+  const kredyty = await kredytyFirecrawl();
+  const koszt = lista.length;
+  if (kredyty !== null && kredyty - koszt < ZAPAS_KREDYTOW) {
+    console.error(`Firecrawl: na koncie ${kredyty} kredytów, odczyt ${koszt} kart zostawiłby mniej niż zapas ${ZAPAS_KREDYTOW} — przerywam bez odczytu (ceny Smyka zostają stare). Zmniejsz --limit albo poczekaj na odnowienie puli.`);
+    process.exit(3);
+  }
+  console.log(`Źródło: Firecrawl (proxy basic, rawHtml) — ${koszt} kart ≈ ${koszt} kredytów, na koncie ${kredyty ?? '?'}; po ${ROWNOLEGLE_FC} naraz.`);
+  const t0 = Date.now();
+  wyniki = await partiami(lista, odczytaj(pobierzFirecrawl), ROWNOLEGLE_FC);
+  const po = await kredytyFirecrawl();
+  console.log(`Firecrawl: ${((Date.now() - t0) / 60000).toFixed(1)} min, kredyty ${kredyty ?? '?'} → ${po ?? '?'}${kredyty !== null && po !== null ? ` (zużyte ${kredyty - po})` : ''}.`);
+} else {
+  console.log('Źródło: curl (0 kredytów).');
+}
 
 const ok = wyniki.filter((w) => w.stan === 'ok');
 const niedostepne = wyniki.filter((w) => w.stan === 'niedostępny');

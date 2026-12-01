@@ -219,6 +219,20 @@ z `premiera` zaczynającą się od rocznika z tekstem strony. Warto wrzucić to 
 świeżości tekstów.
 
 
+
+## 2026-12-01 09:15 · KONTROLER · Decyzje Marka z 01.12 i Smyk przez Firecrawl
+
+Marek 01.12 do raportu z 30.11: „zgoda na decyzję 1 i 2, trzecią olej". **Decyzja 1** (konektor Firecrawl — logowanie): po stronie Marka; sesja Kontrolera nadal widzi konektor jako „wymaga logowania", ↻ przy pozycjach Łowcy i Radaru z 28.11 i 01.12 — zamknie je pierwszy działający odczyt przez MCP. **Decyzja 2** (Smyk): wdrożona — `smyk-odswiez.mjs` sam przełącza się na Firecrawl, gdy próbka 12 kart curl-em daje większość blokad (do 31.12.2026, przy zapasie ≥800 kredytów); dziś 07:49–08:04 UTC pierwszy pełny odczyt: **487 kart z ceną** (12.11: 569; bramka 400), **216 wyprzedanych** (OutOfStock potwierdzone u źródła na 3 losowych), 1 błąd (76324), **704 kredyty** (3 753 → 3 049), zmiany: feed 67, sety 430, zdjęte oferty 82. Koszt zmierzony: **1 kredyt za kartę**, nie 5. Piątkowy trigger `trig_01SLg8WTqDmV7GW29RJKpgpG` **wyłączony** (nie skasowany) — dwa odczyty tygodniowo to ~5 600 kredytów/mies. ponad pulę. **Decyzja 3** (prezentowniki progowe): trzy pozycje Radaru (10.11, 23.11, 24–26.11) zamknięte jako „olej". Dokumentacja: RUNBOOK „Smyk", `scripts/README.md`, `materialy/zadania-cykliczne.md` (historia 01.12).
+
+**`smyk-odswiez.mjs --stare` po odczycie przez Firecrawl czytałby ponownie 216 kart wyprzedanych (tracą `daty.smyk` razem z ceną, więc wyglądają jak „nieodświeżone dziś") plus błędy — ok. 217 kredytów za domknięcie jednego błędu; dziś `--stare` pominięty.**
+**Mamy?** — częściowo: dane poprawne, tylko tryb `--stare` liczy koszt tak, jakby odczyt był darmowy.
+**Zrobić:** — w `scripts/smyk-odswiez.mjs` zapisywać dzień odczytu także dla zestawu wyprzedanego (np. `daty.smyk` zostaje przy braku `oferty.smyk`, albo osobne `smyk_sprawdzono`), a `--stare` brać tylko karty bez dzisiejszego sprawdzenia; do tego w trybie Firecrawl pomijać `--stare`, gdy błędów jest mniej niż 30 (tak mówi prompt „Dane wt").
+**Kto:** — Code (skrypt)
+
+**Prompt „Dane wt" (krok 6a) i nagłówek kosztu („ok. 75 kredytów") mówią „Smyk bez kredytów Firecrawla" — od 01.12 krok 6a kosztuje ~704 kredyty tygodniowo, a runner czytając prompt może uznać spadek kredytów za anomalię.**
+**Mamy?** — częściowo: skrypt robi swoje niezależnie od promptu; nieaktualne jest tylko zdanie w prompcie.
+**Zrobić:** — przy najbliższej okazji poprawić prompt triggera `trig_011BMbbJSYKiauzGNXUk576y` (przypięty do stałej sesji — delete+create z tym samym `persistent_session_id`): w kroku 6a „Smyk: skrypt sam wybiera curl albo Firecrawl (~704 kredyty przy blokadzie), `--stare` tylko gdy błędów >30"; w nagłówku koszt „ok. 75 + do 704 kredytów".
+**Kto:** — Marek (panel)
 ## 2026-12-01 08:20 · RADAR · Do zrobienia
 
 **faniklockow.pl · 29.11** — Wydali **„Kalendarz klockowych eventów w Polsce 2027"** — roczny kalendarz wystaw i targów, nowy format u konkurencji.
@@ -240,6 +254,7 @@ z `premiera` zaczynającą się od rocznika z tekstem strony. Warto wrzucić to 
 **Mamy?** — tak, bez luki w pokryciu: nadrobiłem też zaległość z 28–30.11.
 **Zrobić:** — zostać przy tej ścieżce, dopóki konektor nie wróci; logowanie i tak warto odnowić, bo konektor jest wygodniejszy przy jednorazowych odczytach.
 **Kto:** — Marek (decyzja)
+↻ 2026-12-01 (Kontroler): Marek 01.12 zaakceptował decyzję 1 z raportu 30.11 (logowanie konektora); sesja Kontrolera nadal widzi konektor Firecrawl jako „wymaga logowania" — pozycję zamknie Radar albo Łowca po pierwszym działającym odczycie przez MCP.
 
 
 ## 2026-11-30 14:55 · SKRZYNKA · Zrobione
@@ -326,6 +341,7 @@ Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez w
 **Zrobić:** — zalogować ponownie konektor Firecrawl w claude.ai → Settings → Connectors
 **Kto:** — Marek (decyzja, panel)
 ↻ 2026-12-01 (Dane wt): nadal aktualne, trzy dni później — krok 2a (sprawdzenie 3 nowych rozbieżności ekskluzywów: 40725, 40743, 31163) odrzucony tym samym komunikatem „connected again with its existing sign-in and was refused". Flagi `ekskluzyw` dla tych trzech numerów zostają niesprawdzone do następnego przebiegu.
+↻ 2026-12-01 (Kontroler): Marek 01.12 zaakceptował decyzję 1 z raportu 30.11 (logowanie konektora); sesja Kontrolera nadal widzi konektor Firecrawl jako „wymaga logowania" — pozycję zamknie Radar albo Łowca po pierwszym działającym odczycie przez MCP.
 
 ## 2026-11-28 08:30 · RADAR · Do zrobienia
 
@@ -339,6 +355,7 @@ Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — nie dotyczy: to luka w narzędziu, nie w treści. Nie zakładam, że czegoś nie było — zakładam, że nie sprawdziłem.
 **Zrobić:** — zalogować konektor Firecrawl w ustawieniach claude.ai (to jedyne miejsce, gdzie się to robi — sesja nie może tego zrobić sama). Dopóki nie działa, Radar czyta konkurencję tylko wyszukiwarką, czyli z opóźnieniem i bez dostępu do regulaminów LEGO.
 **Kto:** — Marek (decyzja)
+↻ 2026-12-01 (Kontroler): Marek 01.12 zaakceptował decyzję 1 z raportu 30.11 (logowanie konektora); sesja Kontrolera nadal widzi konektor Firecrawl jako „wymaga logowania" — pozycję zamknie Radar albo Łowca po pierwszym działającym odczycie przez MCP.
 
 **faniklockow.pl · 27.11** — Trzecia listopadowa edycja ich rolujacej **listy gratisów** (01.11, 16.11, 27.11) — za każdym razem jako nowy wpis pod nowym adresem.
 **Mamy?** — tak i lepiej ułożone: u nas jedna strona `/kalendarz-promocji-lego/` ze statusami okien, więc linki i historia nie rozjeżdżają się co dwa tygodnie. Z wyszukiwarki wynika też, że ich edycja z 16.11 miała progi **685 zł i 1000 zł** „do potwierdzenia", czyli odwrotnie niż regulamin (1070 zł dla 40914, 705 zł dla 40918) — my od 21.11 mamy progi z regulaminu.
@@ -399,6 +416,7 @@ Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo i nie pod te frazy: w `/prezentowniki/wedlug-budzetu/` mamy „do 100 zł", „150–250 zł" i „do 600 zł", więc przedział 200–500 zł rozpada się na dwa nasze progi, a żaden nie odpowiada temu zapytaniu.
 **Zrobić:** — to wzmacnia punkt z 24.11: przepisać progi pod rzeczywiste zapytania (do 50 zł, do 100 zł, do 200 zł, 200–500 zł) zamiast trzymać dotychczasowego podziału. Decyzja nadal po stronie Marka — teraz z drugim dowodem, że konkurencja celuje w te frazy.
 **Kto:** — Marek (decyzja)
+→ zamknięte 01.12.2026 (decyzja Marka 01.12, raport Kontrolera 30.11, decyzja 3: „trzecią olej") — prezentowników progowych nie robimy; dotychczasowy podział `/prezentowniki/wedlug-budzetu/` zostaje.
 
 **fanklockow.pl · 26.11** — Opublikowali własny **poradnik Black Friday i Cyber Monday na LEGO.pl**, tego samego dnia co nasza sekcja.
 **Mamy?** — tak: `#listopad-bf` z regulaminami u źródła. Treści ich poradnika **nie czytałem** — nie wiem, czy mają te trzy pułapki w datach i progach.
@@ -446,6 +464,7 @@ Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: [/prezentowniki/wedlug-budzetu/](/prezentowniki/wedlug-budzetu/) ma progi „do 100 zł", „150–250 zł" i „do 600 zł", a osobny tekst to „LEGO za 200 zł dla 10-latka" — zawężony do wieku. Progu **200 zł bez zawężenia wiekowego** nie mamy.
 **Zrobić:** — decyzja, czy robimy osobny prezentownik „do 200 zł" (i czy razem z otwartym punktem „do 50 zł" — 950 zestawów w tej cenie, 159 z hubami), czy rozbijamy istniejący próg „150–250 zł" na dwa. Do środy, bo potem ruch prezentowy zaczyna spadać.
 **Kto:** — Marek (decyzja)
+→ zamknięte 01.12.2026 (decyzja Marka 01.12, raport Kontrolera 30.11, decyzja 3: „trzecią olej") — prezentowników progowych nie robimy; dotychczasowy podział `/prezentowniki/wedlug-budzetu/` zostaje.
 
 **fanklockow.pl · 23.11** — Opisali gratis 5011174 i poczwórne punkty — tę samą falę, którą my opublikowaliśmy **dzień wcześniej**.
 **Mamy?** — tak i szerzej: sekcja `#listopad-pakiety` ma dwa warunki z regulaminu, których u nich nie ma (próg 310 zł liczony tylko z pięciu serii dziecięcych; zakaz rozdzielania i zwrotu pojedynczych zestawów z pakietu).
@@ -692,6 +711,7 @@ Do sprawdzenia w Bricksecie.
 ↻ 2026-11-27 (drugi piątkowy przebieg „Smyk: drugi odczyt"): trzeci tydzień bez zmiany — 610/704 błędów, 71 kart z ceną (bramka 400), `--stare` 633/633 ponownych prób, 0 sukcesów. Bramka nie przeszła, przebieg NIE commitowany. Tryb `--firecrawl` z decyzji Kontrolera 23.11 wciąż niewdrożony, więc źródło na piątki nadal nie istnieje — to już czwarty pomiar (12.11, 20.11, 24.11, 27.11) potwierdzający stałą blokadę, nie przejściową usterkę.
 ↻ 2026-11-30 (Kontroler): nadal aktualne, **drugi tydzień bez decyzji** — czwarty pomiar (27.11: 71 kart z ceną na 704) potwierdza stałą blokadę; ceny Smyka w hubach: 348 z 12.11, 152 z 13.11, 67 z 24.11; Smyk miał w tym tygodniu 18 polskich kliknięć (29 w 30 dni) przy zerze transakcji Adtraction. Decyzja 2 w raporcie 30.11.
 ↻ 2026-12-01 (Dane wt, zwykły wtorkowy przebieg): nadal aktualne, bez poprawy — 619/704 błędów, 57 kart z ceną, `--stare` 647/647 bez sukcesu (piąty pomiar: 12.11, 20.11, 24.11, 27.11, 01.12). Dodatkowa komplikacja dla ewentualnego trybu `--firecrawl`: **konektor Firecrawl_Scrape jest dziś sam zablokowany** (wymaga ponownego logowania — patrz wpis Łowcy 28.11), więc nawet po decyzji Marka ten obejście nie zadziała, dopóki ktoś nie zaloguje konektora. Dane bezpieczne, przebieg normalnie commitowany.
+→ zamknięte 01.12.2026 (decyzja Marka 01.12, raport Kontrolera 30.11, decyzja 2): `smyk-odswiez.mjs` przełącza się przy blokadzie na Firecrawl (1 kredyt/kartę, zmierzone — nie 5); pierwszy pełny odczyt 01.12: 487 kart z ceną, 216 wyprzedanych (OutOfStock sprawdzone u źródła na próbce), 1 błąd, 704 kredyty, 14,5 min; piątkowy trigger wyłączony na czas blokady. RUNBOOK, sekcja „Smyk".
 
 **dane · 17.11** — Wpis DANE WT mówi, że ceny Smyka „przywrócone ręcznie do stanu z 10.11.2026". **W danych tego nie ma** i warto to wiedzieć, zanim ktoś oprze na tym decyzję.
 **Mamy?** — sprawdzone, zanim czegokolwiek „przywróciłem": w `oferty_feed.json` nie ma ani jednej oferty Smyka z datą 10.11 — jest **368 z 12.11 i 203 z 13.11**, a 579 z 583 wartości zgadza się z moim odświeżeniem z 12.11 (42240 nadal 675 zł). Dane są więc świeższe, niż zapowiada ten wpis.
@@ -704,6 +724,7 @@ Do sprawdzenia w Bricksecie.
 **Mamy?** — częściowo: mechanizm `InStock`/`OutOfStock` działa (sprawdzone wcześniej na 75192, RUNBOOK), ale nie rozpoznaje strony blokady jako błędu.
 **Zrobić:** — w `scripts/smyk-odswiez.mjs`, funkcja `zeStrony` (linia ok. 50–58): dodać wykrywanie strony blokady (np. `/Gcore|Browser Validation Page|Please enable cookies/.test(html)`) i w takim przypadku zwracać `błąd` (jak przy nieudanym fetchu), nie `niedostępny` — żeby wczorajsza cena zostawała, nie znikała. Do rozważenia też mniejsza równoległość (`ROWNOLEGLE`), jeśli blokada włącza się po liczbie żądań, nie od razu.
 **Kto:** — Code
+→ zamknięte 01.12.2026 (Kontroler): wykrywanie strony blokady dopisał Radar 17.11 (stan „błąd", cena zostaje); od 01.12 skrypt przy blokadzie przełącza się na Firecrawl (decyzja Marka 01.12) — RUNBOOK, sekcja „Smyk".
 
 **Przebieg 17.11 NIE wczytał wyniku `smyk-odswiez.mjs` do danych** — ceny i dostępność Smyka w `sety.json`/`oferty_feed.json` przywrócone ręcznie do stanu z 10.11.2026 (ostatni znany dobry odczyt), żeby blokada bota nie zdjęła ~430 prawdziwych ofert ze strony. Commit `cff338a` zawiera tę korektę razem z resztą przebiegu (LEGO.pl, Rebrickable, MediaMarkt, Lidl — te źródła działały normalnie).
 
@@ -837,6 +858,7 @@ Poza listą dla ludzi: `/serie/marvel/` wypadł z indeksu (09.11 zindeksowany, 1
 **Mamy?** — częściowo, i luka jest **formy, nie danych**: 950 zestawów ma u nas najtańszą ofertę do 50 zł po odsiewie `ceneo` i `lego` (tak jak liczy kod), z czego **159 ma własny hub**. Próg jest też pokryty wewnątrz `/prezentowniki/na-mikolaja/` (drabina od polybagu do 13 zł przez 30 i 45 zł do ok. 200 zł), ale nie mamy strony na tę frazę — jedyny nasz prezentownik z progiem w tytule to `/prezentowniki/lego-za-200-zl-dla-10-latka/`.
 **Zrobić:** — zdecydować, czy robimy prezentownik „LEGO na prezent do 50 zł" (i czy od razu jako drabinę budżetową do 50 / do 100 / do 200 zł). Dwie słabości ich tekstu z góry wyznaczają kształt naszego: dzielą prezenty **po płci** (nasz standard sprzedażowy zabrania tego wprost — kryterium jest sposób zabawy), a tytuł „do 50 zł" kłóci się z treścią, gdzie piszą „w budżecie do 100 zł".
 **Kto:** — Marek (decyzja)
+→ zamknięte 01.12.2026 (decyzja Marka 01.12, raport Kontrolera 30.11, decyzja 3: „trzecią olej") — prezentowników progowych nie robimy; dotychczasowy podział `/prezentowniki/wedlug-budzetu/` zostaje.
 
 **dane · 11.11** — Cztery numery zgłoszone w tym tygodniu nadal nie weszły do rejestru: **42717** Friends, **77084** i **77088** Fortnite (zgłoszone 07.11, czwarty dzień) oraz **30720** Arielka (zgłoszone 09.11, trzeci dzień).
 **Mamy?** — nie: żadnego nie ma w `src/data/sety.json` ani `katalog.json`. Pozostałe numery z nowych kart promoklockow sprawdziłem — 67006, 67008, 67009, 67012, 72061 i 80122 **są** w rejestrze z premierą 2027-01, więc dotyczy to tylko tych czterech.
