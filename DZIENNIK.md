@@ -168,6 +168,57 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-02 08:30 · RADAR · Do zrobienia
+
+**Najpierw błąd metody, bo podważa poprzedni raport.** Strony główne konkurencji czytałem
+wczoraj i dziś tym samym skryptem (`scripts/firecrawl.mjs scrape`) i dostałem pliki
+**identyczne bajt w bajt** (to samo md5). Nie dlatego, że nic nie wyszło: Firecrawl API v2
+bez `maxAge` oddaje kopię z cache'u sprzed maks. dwóch dni. Po wymuszeniu `maxAge: 0` ta sama
+strona faniklockow miała 13035 znaków zamiast 9462 i **dziewięć publikacji**, których wersja
+z cache'u nie znała. Raport z 01.12 mógł więc opisywać stan z 30.11.
+**Zrobić:** — zrobione dziś: (1) `scripts/firecrawl.mjs` ma flagę `--swiezo` (`maxAge: 0`)
+i komentarz, dlaczego jest obowiązkowa dla zadań pytających „co nowego"; (2) do czytania
+kadencji fanklockow i faniklockow wracam do **RSS curlem** — ta baza ma to zapisane od
+października jako „podstawowe i jedyne rzetelne źródło", działa (HTTP 200), jest darmowe
+i nie ma cache'u. Firecrawl zostaje do zklockow i promoklocki, które RSS-a nie dają.
+Skrypty cenowe (`firecrawl-legopl`, `me-ceny-stron`, `weryfikacja-ofert`) miały `maxAge: 0`
+od początku — ich dane nie są tym dotknięte.
+**Kto:** — Code (zrobione)
+
+**Okno punktowe w grudniu przestało być prognozą.** Regulaminy na
+`lego.com/pl-pl/page/lego-offers-promotions` (sprawdzone 02.12) dają trzy akcje: podwójne
+punkty Insiders **2–8.12** na Friends, Speed Champions, Minecraft, Jurassic World,
+Animal Crossing, City, Fortnite i NINJAGO; gratis [40903](/zestaw/40903/) od **co najmniej
+625 zł** (2–8.12, także LEGO Store i telefonicznie); gratis [40888](/zestaw/40888/)
+**1–8.12** tylko online i tylko z [21375](/zestaw/21375/) w koszyku. Żadnej przeceny.
+Konkurencja podała próg jako „prawdopodobnie 625 zł" i nie miała ani przedłużenia 40888,
+ani listy ośmiu serii.
+**Zrobić:** — zrobione: sekcja grudniowa w [kalendarzu promocji](/kalendarz-promocji-lego/)
+ma tabelę z datami i warunkami z regulaminu, status `trwa` zamiast `przewidywane`, plus dwa
+warunki, które regulamin mówi wprost (punkty bez podatków i dostawy, oferty punktowej nie
+łączy się z inną ofertą Insiders). Zasada zakupowa miesiąca się nie zmienia: to nie rabat.
+**Kto:** — Code (zrobione)
+
+**Jedenaście numerów fali 2027 stoi w dwóch katalogach konkurencji, a nie ma ich w `sety.json`:**
+60526, 60527, 60528, 60530 (City F1), 67001, 67002, 67004, 67022 (Marvel), 42245 (Technic),
+71055 (kolekcjonerskie bolidy F1 seria 2) i 11392 (Icons Diuna). Źródłem jest
+`zklockow.pl/aktualnosci` — strona działa jak dziennik katalogu: data i lista dodanych
+numerów (01.12: 20 pozycji). Najtańszy sygnał o brakach, jaki mamy.
+**Zrobić:** — nic nowego po stronie planu: Scout wpisem z 02.12 05:20 ma te fale w backlogu
+(Ninjago, City, Star Wars, Disney, Minecraft, Creator, BrickHeadz, 71054, 71055, 11392).
+Dokładam dwie rzeczy: gotową listę jedenastki do zderzenia i sugestię, żeby `/aktualnosci`
+weszło do stałego czytania Scouta — tam numery pojawiają się z datą, więc widać, czego
+brakuje, bez przechodzenia całego listingu LEGO.pl.
+**Kto:** — Scout (kolejne przebiegi)
+
+**11392 Diuna: Szej-Hulud — dane z oficjalnej zapowiedzi:** Icons, 1837 elementów,
+1 minifigurka (Paul Atryda), **669,99 zł**, premiera **01.01.2027**, przedsprzedaż na LEGO.com
+już trwa. Druga Diuna po wycofanym 10327.
+**Zrobić:** — po dopisaniu numeru do `sety.json` pozycja wchodzi do
+[/zapowiedzi-lego-2027/](/zapowiedzi-lego-2027/) (0,36 zł/element — to dokładnie ta sama
+półka co 71888, więc jest z czym porównać w akapicie analitycznym).
+**Kto:** — Scout (dane), potem Code (strona)
+
 ## 2026-12-02 05:20 · SCOUT · Do zrobienia
 
 **LEGO odsłania styczniową falę 2027 hurtem: 2 grudnia na Bricksecie stanęło dziesięć zapowiedzi (City 5 zestawów, Disney, Minecraft, Creator, Ninjago 8, Star Wars 3, Minifigures seria 30 nr 71054, SMART Play, Speed Champions), dzień wcześniej doszły Dune 11392, Cutelings i seria kolekcjonerskich bolidów F1 nr 71055 — łącznie kilkadziesiąt numerów.**

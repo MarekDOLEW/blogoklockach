@@ -1190,6 +1190,33 @@ Bez klucza skrypty kończą się czytelnym komunikatem i niczego nie ruszają.
 Tryb `--z-pliku <katalog.json>` przelicza gotowy plik (np. dostarczony przez Cowork)
 tą samą regułą cenową, bez zaciągu i bez klucza.
 
+### Cache Firecrawla: domyślnie oddaje stronę sprzed dwóch dni *(02.12.2026)*
+
+**Firecrawl API v2 bez parametru `maxAge` zwraca kopię z cache'u** (domyślnie do
+48 godzin). Przy zadaniu, które pyta „co się zmieniło od wczoraj", to nie jest
+oszczędność, tylko fałszywa odpowiedź: 02.12 Radar dostał strony główne
+faniklockow i fanklockow **identyczne bajt w bajt** z plikami z 01.12 (to samo
+md5) i zaraportowałby „bez nowych publikacji". Po wymuszeniu świeżości ta sama
+strona miała 13035 znaków zamiast 9462 i dziewięć publikacji, których kopia
+z cache'u nie znała.
+
+    node scripts/firecrawl.mjs scrape <url> --swiezo      # maxAge: 0, bez cache'u
+    scrape(url, { swiezo: true })                         # to samo z importu
+
+Co z tego wynika na stałe:
+
+- **każde zadanie pytające „co nowego" ustawia `--swiezo` / `swiezo: true`**;
+  bez tego wynik może być o dwa dni starszy od daty przebiegu;
+- skrypty cenowe (`firecrawl-legopl.mjs`, `me-ceny-stron.mjs`,
+  `weryfikacja-ofert.mjs`) miały `maxAge: 0` od początku — ich dane są czyste;
+  cache dotyczył tylko ręcznych wywołań CLI;
+- do kadencji **fanklockow.pl i faniklockow.pl** tańsze i pewniejsze jest RSS
+  curlem (`https://<serwis>/feed/` z nagłówkiem UA przeglądarki, HTTP 200,
+  pełna treść wpisów, zero kredytów i zero cache'u). Firecrawl zostaje do
+  zklockow.pl i promoklocki.pl, które RSS-a nie wystawiają;
+- strony bez cache'u nie są droższe w kredytach — płaci się za pobranie
+  tak samo, więc nie ma powodu oszczędzać tu na świeżości.
+
 **Zabezpieczenia przed śmieciem w rejestrze** — rejestr jest write-once i ma
 pierwszeństwo przed wszystkim, więc bramek jest kilka:
 

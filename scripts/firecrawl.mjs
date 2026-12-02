@@ -11,7 +11,10 @@
 //
 // Użycie z konsoli:
 //   node scripts/firecrawl.mjs test
-//   node scripts/firecrawl.mjs scrape <url> [--format markdown|html|links] [--wyjscie plik]
+//   node scripts/firecrawl.mjs scrape <url> [--format markdown|html|links] [--wyjscie plik] [--swiezo]
+//
+// --swiezo omija cache Firecrawla (maxAge: 0). Bez tego API może oddać kopię
+// strony sprzed dwóch dni — przy sprawdzaniu „co nowego od wczoraj" obowiązkowe.
 //   node scripts/firecrawl.mjs mapa <url> [--szukaj fraza] [--limit 500]
 //
 // Import w innych skryptach:
@@ -68,12 +71,18 @@ function wywolaj(sciezka, ciało, { limitCzasu = 180 } = {}) {
 
 // Pobranie jednej strony. `formaty` wg API v2: 'markdown', 'html', 'links',
 // 'rawHtml', 'screenshot' albo obiekt { type: 'json', schema, prompt }.
-export function scrape(url, { formaty = ['markdown'], glownaTresc = true, czekaj, dodatkowe = {} } = {}) {
+// `swiezo: true` wymusza pobranie na nowo (maxAge: 0). Domyślnie API v2 oddaje
+// kopię z cache'u sprzed maks. dwóch dni — 02.12.2026 Radar dwa dni z rzędu dostał
+// identyczny bajt w bajt plik ze stron konkurencji i zaraportował „bez zmian",
+// podczas gdy świeży zaciąg pokazał dziewięć nowych publikacji. Każde zadanie,
+// które pyta „co się zmieniło od wczoraj", musi ustawiać ten parametr.
+export function scrape(url, { formaty = ['markdown'], glownaTresc = true, czekaj, swiezo = false, dodatkowe = {} } = {}) {
   return wywolaj('/scrape', {
     url,
     formats: formaty,
     onlyMainContent: glownaTresc,
     ...(czekaj ? { waitFor: czekaj } : {}),
+    ...(swiezo ? { maxAge: 0 } : {}),
     ...dodatkowe,
   });
 }
@@ -122,7 +131,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const url = args[1];
       if (!url) throw new Error('Podaj adres.');
       const format = opcja('format') ?? 'markdown';
-      const d = scrape(url, { formaty: [format] });
+      const d = scrape(url, { formaty: [format], swiezo: args.includes('--swiezo') });
       zapisz(typeof d[format] === 'string' ? d[format] : JSON.stringify(d[format] ?? d, null, 1));
     } else if (polecenieCLI === 'mapa') {
       const url = args[1];

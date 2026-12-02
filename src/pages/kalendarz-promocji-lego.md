@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-01"
+zaktualizowano: "2026-12-02"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -41,7 +41,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">18–19.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem tramwaju</b> – listopadowy odpowiednik wrześniowej akcji, 15:00–17:00 w salonach, ograniczona liczba sztuk</a></li>
 <li><span class="okna__data">30.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — koniec tygodnia Black Friday</b> – dwa polybagi przy zakupach od 210 zł (30719 wymagał Insiders, 30718 nie) i 40888 do zakupu obejmującego 21375 Godzillę; cały tydzień BF/CM zamknął się 30.11 o północy</a></li>
 <li><span class="okna__data">27–29.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Dwa gratisy progowe Black Friday</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, bez wymogu Insiders; okno zamknęło się 29.11, dzień przed końcem tygodnia BF</a></li>
-<li><span class="okna__data">grudzień</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#grudzien"><b>Święta, trzecie okno punktowe i 323 wycofania</b> – ostatnie terminy dostaw przed Wigilią, spodziewane podwójne punkty i ostatni miesiąc tych zestawów w LEGO.com</a></li>
+<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Święta, okno punktowe 2–8.12 i 323 wycofania</b> – podwójne punkty na osiem serii, dwa gratisy progowe, ostatnie terminy dostaw przed Wigilią i ostatni miesiąc tych zestawów w LEGO.com</a></li>
 </ul>
 
 <span class="status status--ok">potwierdzone</span> to termin oficjalnie ogłoszony, <span class="status status--maybe">przewidywane</span> – powtarzalny wzorzec z poprzednich lat, data może się przesunąć.
@@ -650,12 +650,13 @@ odwieżyliśmy 12 listopada). Jeśli i tak kupujesz w Smyku zestaw z tej półki
 poduszkę dodaj; jeśli ten sam zestaw jest taniej w innym sklepie, policz różnicę,
 zanim dopłacisz.
 
-<h2 id="grudzien">Grudzień: 323 wycofania, zero premier i jedno okno promocyjne do przewidzenia <span class="status status--trwa">trwa</span></h2>
+<h2 id="grudzien">Grudzień: 323 wycofania, zero premier i okno punktowe 2–8.12 <span class="status status--trwa">trwa</span></h2>
 
-**1 grudnia: tydzień Black Friday jest zamknięty i to zmienia zasadę zakupową na ten miesiąc.**
-Przez listopad sensowna rada brzmiała „poczekaj do końca miesiąca". Od dziś jest odwrotnie: największe
+**Tydzień Black Friday jest zamknięty i to zmienia zasadę zakupową na ten miesiąc.**
+Przez listopad sensowna rada brzmiała „poczekaj do końca miesiąca". Teraz jest odwrotnie: największe
 okno rabatów minęło, a to, co zostaje do świąt, to **termin dostawy i dostępność**, nie cena.
 Przy zestawach z listy wycofań różnica jest jeszcze ostrzejsza — one nie tanieją, one się kończą.
+Jedyne, co LEGO dołożyło po 1 grudnia, to [punkty i dwa gratisy progowe](#grudzien-punkty) — **żadnej przeceny**.
 
 Grudzień wygląda inaczej niż listopad i to nie jest słabsza wersja Black Friday. Listopad jest miesiącem rabatów, grudzień – miesiącem **terminów**: dostaw, końca produkcji i ostatniego w roku okna punktowego.
 
@@ -679,9 +680,21 @@ To jest najważniejsza liczba grudnia i nie ma nic wspólnego z promocjami. Na [
 
 Wyjątkiem są zestawy w dystrybucji wyłącznie LEGO.com, oznaczone u nas jako [ekskluzywne](/ekskluzywne/). Tam po końcu produkcji nie ma dokąd pójść i zostaje rynek wtórny, zwykle drożej.
 
-<h3 id="grudzien-punkty">Trzecie okno punktowe: spodziewane, ale bez daty <span class="status status--maybe">przewidywane</span></h3>
+<h3 id="grudzien-punkty">Okno punktowe 2–8.12: podwójne punkty na osiem serii i dwa gratisy <span class="status status--trwa">trwa</span></h3>
 
-Spodziewamy się w grudniu jeszcze jednego okna z podwójnymi punktami Insiders. **Podstawą jest nasz własny zapis tego roku, nie zapowiedź LEGO** – producent nie ogłosił niczego na grudzień. Z tego kalendarza wynika rytm mniej więcej comiesięczny:
+Przewidywane okno się otworzyło. Wszystkie trzy akcje poniżej mają potwierdzenie w **regulaminach na stronie promocji LEGO.com** (sprawdzone 2 grudnia), nie w zapowiedziach serwisów:
+
+| Akcja | Warunek | Termin |
+|---|---|---|
+| podwójne punkty Insiders | zestawy z serii Friends, Speed Champions, Minecraft, Jurassic World, Animal Crossing, City, Fortnite i NINJAGO | 2–8.12, wymagane konto Insiders |
+| gratis [40903 Mini gwiazdy betlejemskie](/zestaw/40903/) (232 elementy, wycena LEGO 94,99 zł) | zakupy LEGO za **co najmniej 625 zł**, bez ograniczenia do serii | 2–8.12, także w LEGO Store i telefonicznie |
+| gratis [40888 Logo Godzilli ze śladem stopy](/zestaw/40888/) (359 elementów, wycena LEGO 104,99 zł) | w koszyku musi być [21375 Godzilla](/zestaw/21375/) | 1–8.12, tylko zamówienia online |
+
+Dwie rzeczy, które regulamin mówi wprost, a które łatwo przeoczyć: punkty liczą się **bez podatków, dostawy i kart podarunkowych**, a oferty punktowej **nie można łączyć z inną ofertą Insiders, zniżką ani kuponem**. Gratisy są po jednym na gospodarstwo domowe i nie obowiązują w parkach ani w sklepach certyfikowanych.
+
+**Czy to zmienia zasadę zakupową grudnia? Nie.** Podwójne punkty to około 5% zamówienia zwrócone w punktach, a gratis przy 625 zł ma sens tylko wtedy, gdy te 625 zł wydasz i tak – próg dobity drobnicą kosztuje więcej, niż daje. Rabatu w tym oknie nie ma żadnego, więc zestaw z listy wycofań nadal kupujesz dlatego, że się kończy, a nie dlatego, że potaniał.
+
+Dla porządku: tak wyglądały poprzednie okna tego roku i to z nich wynikał rytm mniej więcej comiesięczny:
 
 | Okno | Co dawało |
 |---|---|
@@ -690,11 +703,7 @@ Spodziewamy się w grudniu jeszcze jednego okna z podwójnymi punktami Insiders.
 | [13–19.10 – drugie okno października](#pazdziernik-punkty) | punkty na całe zamówienie plus gratis 40909 od 745 zł |
 | [20–27.10 – trzecie okno października](#pazdziernik-kumulacja) | trzy gratisy naraz: od 165 zł, od 625 zł i od 670 zł w Star Wars, bez punktów |
 
-Dwie z tych trzech akcji LEGO ogłosiło z dnia na dzień albo wcale, więc **planowanie zakupu pod konkretną grudniową datę nie ma sensu** – lepiej mieć gotową listę i sprawdzić cennik, gdy okno się pojawi.
-
-**Ile to jest warte, zanim ktoś przestawi zakupy na grudzień.** Podwójne punkty to około 5% wartości zamówienia zwróconej w punktach. Przy zamówieniu za 700 zł mówimy o jakichś 35 zł ekstra – mniej, niż potrafi dać zwykła przecena w sklepie zewnętrznym. Ta sama arytmetyka obowiązywała w październiku i nie zmieni się w grudniu.
-
-Gratis progowy też jest prawdopodobny: w tym roku LEGO dołożyło go do niemal każdego okna ([40908 Grecja](/zestaw/40908/) w sierpniu przy 745 zł, [wybór dwóch gratisów](#gratis-pazdziernik) przy 450 zł na początku października, [40909 Włochy](/zestaw/40909/) przy 745 zł w drugim oknie, [trzy gratisy naraz](#pazdziernik-kumulacja) od 165 zł w trzecim). Progu na grudzień nikt nie podał i my też go nie zgadujemy.
+Grudniowe okno potwierdza wzorzec, który widać w tej tabeli: LEGO ogłasza takie akcje **z dnia na dzień**, a próg gratisu (625 zł) to dokładnie ta sama kwota, która pojawiła się w trzecim oknie października. Przy zamówieniu za 700 zł podwójne punkty to jakieś 35 zł ekstra – mniej, niż potrafi dać zwykła przecena w sklepie zewnętrznym.
 
 <h3 id="grudzien-premiery">Premier w grudniu nie przewidujemy</h3>
 
