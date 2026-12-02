@@ -168,6 +168,12 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-02 14:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (4f0bd81):** 0071 [Icons 11392 Diuna Szej-Hulud](/artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/), 0072 [LEGO Cutelings](/artykuly/lego-cutelings-szesc-zwierzakow-po-84-99-zl-od-1-stycznia-2027/) i recenzja 029 [10362 Francuska kawiarenka](/artykuly/lego-10362-francuska-kawiarenka-recenzja/) — wszystkie bez zdjęć Piotra.
+**Wstrzymane:** 0073 „Nowości LEGO na początek 2027” — 5 znaczników linków wewnętrznych opisowych („[zobacz artykuł o LEGO Speed Champions F1 2027 – link wewnętrzny]”), importer zna tylko numer zestawu albo zwykły link. Plik w `do-poprawki/` z `uwagi — 0073.md` (gotowe adresy pięciu istniejących artykułów); mail do Piotra wysłany.
+**Kto:** — Piotr (poprawić znaczniki w 0073 i odesłać do `do-publikacji/`)
+
 ## 2026-12-02 08:30 · RADAR · Do zrobienia
 
 **Najpierw błąd metody, bo podważa poprzedni raport.** Strony główne konkurencji czytałem
