@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-01",
+  "zaktualizowano": "2026-12-02",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -560,12 +560,21 @@
      "nazwa": "PROMOBRICKS — „LEGO Cutelings: Neue Themenreihe für 2027” (oficjalne zdjęcia teaserowe udostępnione mediom fanowskim, zdjęcia zestawów z Reddita)",
      "url": "https://www.promobricks.de/lego-cutelings-neue-themenreihe-in-2027/",
      "data": "2026-11-24"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO Cutelings Neuheiten im Januar 2027” (oficjalna prezentacja LEGO: sześć zestawów 34101–34106, 135–149 elementów, 19,99 euro, 5+, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-cutelings-januar-2027-vorstellung/",
+     "data": "2026-12-02"
     }
    ],
    "dodano": "2026-09-24",
-   "uwagi": "Nowy motyw wymieniony w przeglądzie plotek StoneWars. Bez numeru, bez ceny, bez terminu — serwis sam podpisuje tekst jako „Gerüchteküche”, czyli kuchnię plotek. Jeśli się potwierdzi, byłby to nowy motyw w katalogu, więc warto trzymać wpis dla tablicy trafności.\n\n25.11.2026: PODNIESIENIE „niska” → „srednia”. PromoBricks (24.11) opisuje oficjalne zdjęcia teaserowe, które LEGO udostępniło mediom fanowskim, i podaje datę oficjalnej prezentacji: 01.12.2026. Dane z artykułu: sześć postaci na start, po około 150 elementów, UVP 19,99 euro, grupa docelowa 5+, sprzedaż od stycznia 2027. Zdjęcia zestawów wcześniej na Reddicie (r/Legoleak). Uzupełnione pola, które dotąd były puste: seria, elementy, cena_wg_zrodla (19,99 euro przez 4,25, zaokrąglone do 10 zł) i premiera_wg_zrodla — dzięki temu wpis podlega wreszcie regule „okno + 3 miesiące”. Do „wysokiej” brakuje drugiego serwisu: lista newsów StoneWars sprawdzona 25.11.2026 nie ma tego tematu. Numerów zestawów nadal nie ma, więc wpis zostaje bez numeru; rozstrzygnięcie najwcześniej po 01.12.2026.",
+   "uwagi": "Nowy motyw wymieniony w przeglądzie plotek StoneWars. Bez numeru, bez ceny, bez terminu — serwis sam podpisuje tekst jako „Gerüchteküche”, czyli kuchnię plotek. Jeśli się potwierdzi, byłby to nowy motyw w katalogu, więc warto trzymać wpis dla tablicy trafności.\n\n25.11.2026: PODNIESIENIE „niska” → „srednia”. PromoBricks (24.11) opisuje oficjalne zdjęcia teaserowe, które LEGO udostępniło mediom fanowskim, i podaje datę oficjalnej prezentacji: 01.12.2026. Dane z artykułu: sześć postaci na start, po około 150 elementów, UVP 19,99 euro, grupa docelowa 5+, sprzedaż od stycznia 2027. Zdjęcia zestawów wcześniej na Reddicie (r/Legoleak). Uzupełnione pola, które dotąd były puste: seria, elementy, cena_wg_zrodla (19,99 euro przez 4,25, zaokrąglone do 10 zł) i premiera_wg_zrodla — dzięki temu wpis podlega wreszcie regule „okno + 3 miesiące”. Do „wysokiej” brakuje drugiego serwisu: lista newsów StoneWars sprawdzona 25.11.2026 nie ma tego tematu. Numerów zestawów nadal nie ma, więc wpis zostaje bez numeru; rozstrzygnięcie najwcześniej po 01.12.2026.\n\n02.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Prezentacja odbyła się w zapowiedzianym terminie (01.12.2026), a dane z komunikatu LEGO opisane przez StoneWars pokrywają się z wpisem: sześć postaci, 135–149 elementów wobec naszych „około 150”, 19,99 euro wobec cena_wg_zrodla 80 zł, 5+ i premiera 1 stycznia 2027. Wszystkie sześć numerów wpisane do sety.json. Pewność przed rozstrzygnięciem zostaje „srednia” — do „wysokiej” brakowało drugiego serwisu, a numerów nie znaliśmy; prognoza i tak trafiła.",
    "opis": "Nowa linia LEGO: małe, budowane figurki zwierząt z dużymi oczami, adresowane do dzieci od pięciu lat. Na start ma się ukazać sześć postaci, każda z około 150 elementów i w cenie 19,99 euro, czyli orientacyjnie około 80 zł. LEGO rozesłało oficjalne zdjęcia teaserowe i zapowiedziało prezentację całej serii na 1 grudnia 2026, a zestawy mają wejść do sklepów w styczniu 2027. Numerów ani polskich cen nie podano, a zdjęcia samych zestawów wyciekły wcześniej w serwisach społecznościowych — stąd linia jest już niemal pewna, ale jej skład jeszcze nie.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-02",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO przedstawiło serię 1 grudnia 2026 i przeciek sprawdził się w każdym punkcie: sześć zwierząt na start, od 135 do 149 elementów, cena 19,99 euro za zestaw, wiek 5+ i premiera 1 stycznia 2027. Doszły numery, których wcześniej nie było: 34101 jednorożec, 34102 zajączek, 34103 kotek, 34104 psiak, 34105 panda i 34106 słonik."
+   }
   },
   {
    "id": "icons-buldog-francuski",
@@ -3576,12 +3585,21 @@
      "nazwa": "StoneWars — „LEGO Speed Champions im Januar und März 2027: Rennfahrer-Duo als Minifiguren zu jedem Formel 1 Wagen” (dane z listingu sklepu Smyths Toys)",
      "url": "https://www.stonewars.de/news/lego-speed-champions-im-januar-maerz/",
      "data": "2026-11-18"
+    },
+    {
+     "nazwa": "Brickset — „LEGO Speed Champions Lamborghini Fenomeno revealed!” (oficjalna zapowiedź: 280 elementów, 29,99 euro, 29,99 dolara, 24,99 funta)",
+     "url": "https://brickset.com/article/136759",
+     "data": "2026-12-02"
     }
    ],
    "dodano": "2026-11-19",
-   "uwagi": "19.11.2026: z tego samego materiału StoneWars (18.11.2026) i tego samego listingu Smyths Toys: 280 elementów, 1 minifigurka, 29,99 euro, 9+, start 1.01.2027 — jedyna pozycja styczniowa w tej fali, pozostałe jedenaście wchodzi w marcu. Pewność „srednia”: jedno źródło branżowe plus listing sklepu. Cena w źródle oznaczona jako spodziewana; przelicznik 4,25 zaokrąglony do 10 zł. PromoBricks o tej fali nie pisał (strona główna sprawdzona 19.11.2026).\n\n20.11.2026: zostaje „srednia”. Brickset założył dziś karty katalogowe wszystkich jedenastu bolidów F1 z tej fali (77267–77277), ale 77280 w roczniku 2027 nadal nie ma — lista brickset.com/sets/year-2027 (trzy strony, sprawdzone 20.11.2026) przechodzi od 77277 do 80122.",
+   "uwagi": "19.11.2026: z tego samego materiału StoneWars (18.11.2026) i tego samego listingu Smyths Toys: 280 elementów, 1 minifigurka, 29,99 euro, 9+, start 1.01.2027 — jedyna pozycja styczniowa w tej fali, pozostałe jedenaście wchodzi w marcu. Pewność „srednia”: jedno źródło branżowe plus listing sklepu. Cena w źródle oznaczona jako spodziewana; przelicznik 4,25 zaokrąglony do 10 zł. PromoBricks o tej fali nie pisał (strona główna sprawdzona 19.11.2026).\n\n20.11.2026: zostaje „srednia”. Brickset założył dziś karty katalogowe wszystkich jedenastu bolidów F1 z tej fali (77267–77277), ale 77280 w roczniku 2027 nadal nie ma — lista brickset.com/sets/year-2027 (trzy strony, sprawdzone 20.11.2026) przechodzi od 77277 do 80122.\n\n02.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Zapowiedź Bricksetu (artykuł 136759) podaje 280 elementów i 29,99 euro — nasze pola elementy (280) i cena_wg_zrodla (130 zł z 29,99 euro) trafiły co do liczby, termin też. Pewność przed rozstrzygnięciem zostaje „srednia”. Dane w sety.json; pole wiek zostaje puste — karta katalogowa zestawu jeszcze nie istnieje, a oznaczenia nie zgaduję (styczniowe bolidy F1 tej serii mają 10+, starsze modele 9+).",
    "opis": "Lamborghini Fenomeno w skali Speed Champions: według listingu sklepowego 280 elementów, jedna minifigurka kierowcy, cena 29,99 euro (orientacyjnie około 130 zł), oznaczenie 9+ i premiera 1 stycznia 2027. To najwięcej elementów w całej zapowiadanej fali przy tej samej cenie co bolidy Formuły 1. Zestaw wyszedł z listingu sklepu przed oficjalną zapowiedzią LEGO, więc polskiej ceny katalogowej nie ma.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-02",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO zapowiedziało zestaw 2 grudnia 2026 i przeciek sprawdził się w całości: numer 77280, 280 elementów, cena 29,99 euro i styczniowa premiera zgadzają się z tym, co podawało źródło. Okazało się też, że to jedyny samochód drogowy w tej fali Speed Champions — pozostałe styczniowe zestawy serii to bolidy Formuły 1."
+   }
   },
   {
    "id": "30751",

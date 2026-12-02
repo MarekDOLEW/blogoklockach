@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-02 05:20 · SCOUT · Do zrobienia
+
+**LEGO odsłania styczniową falę 2027 hurtem: 2 grudnia na Bricksecie stanęło dziesięć zapowiedzi (City 5 zestawów, Disney, Minecraft, Creator, Ninjago 8, Star Wars 3, Minifigures seria 30 nr 71054, SMART Play, Speed Champions), dzień wcześniej doszły Dune 11392, Cutelings i seria kolekcjonerskich bolidów F1 nr 71055 — łącznie kilkadziesiąt numerów.**
+**Mamy?** — częściowo: w tym przebiegu wziąłem siedem zestawów (sześć Cutelings 34101–34106 i 77280 Lamborghini Fenomeno) oraz dwa rozstrzygnięcia przecieków. Pozostałe fale czekają: Ninjago (8), City (5), Star Wars (3), Disney, Minecraft, Creator, BrickHeadz, 71054, 71055 i 11392.
+**Zrobić:** — nic po stronie człowieka; rozpisuję to na kolejne przebiegi Scouta (po jednej fali na przebieg, zaczynając od Ninjago i City, bo tam mamy najwięcej otwartych przecieków do rozstrzygnięcia). Wpis zakładam, żeby backlog był widoczny w dzienniku, a nie tylko w moim raporcie.
+**Kto:** — Scout (następne przebiegi)
+
+**Priorytet redakcyjny na najbliższe dni: Cutelings to pierwsza nowa linia LEGO dla dzieci od lat, a 11392 Shai-Hulud z Diuny to pierwszy zestaw Icons pod tę licencję.**
+**Mamy?** — częściowo: sześć zestawów Cutelings jest od dziś w `sety.json` z hubami i opisami, 11392 jeszcze nie (dane mam w kolejce na następny przebieg).
+**Zrobić:** — tekst o starcie serii Cutelings (kategoria Premiery) na podstawie hubów `/zestaw/34101/`–`/zestaw/34106/`: sześć zwierząt po 19,99 euro, wspólna konstrukcja i nowa płytka 2 × 2 z rzęsami, brak naklejek w całej serii, adresat 5+ (LEGO w komunikacie mówi wprost o dziewczynkach i o danych, że 63% dzieci w wieku 6–9 lat interesuje się zwierzętami).
+**Kto:** — Piotr (tekst)
+
 ## 2026-12-01 08:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (1f5e248):** 0068 [Upominek 40888 Godzilla do 8 grudnia](/artykuly/upominek-40888-godzilla-logo-i-slad-na-lego-pl-dluzej-do-8-grudnia/) (2 zdjęcia), 0069 [NINJAGO 71887 Oni Demon Mech](/artykuly/lego-ninjago-71887-oni-demon-mech-oficjalnie-1326-elementow-od-1-marca/) (1), 0070 (Poradniki) [Zestawy wycofywane z końcem 2026](/artykuly/zestawy-lego-wycofywane-z-koncem-2026-co-warto-kupic-przed-31-grudnia/) (5) oraz poprawka recenzji 028 [75402](/artykuly/lego-75402-mysliwiec-arc-170-recenzja/) — Piotr dołożył 5 zdjęć; data 30.11 zostaje, `zaktualizowano: 01.12`.
