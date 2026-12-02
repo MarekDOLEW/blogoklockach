@@ -93,8 +93,8 @@
  "11382": {
   "nazwa": "Kosmiczny Teleskop Hubble'a",
   "cena_katalogowa": 559.99,
-  "najnizsza_cena": 369,
-  "najnizsza_data": "2026-09-17",
+  "najnizsza_cena": 360,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "31221": {
@@ -107,8 +107,8 @@
  "21067": {
   "nazwa": "Tower Bridge",
   "cena_katalogowa": 1299.99,
-  "najnizsza_cena": 898.99,
-  "najnizsza_data": "2026-10-21",
+  "najnizsza_cena": 898,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "11512": {
@@ -163,9 +163,9 @@
  "72150": {
   "nazwa": "Munchlax",
   "cena_katalogowa": 299.99,
-  "najnizsza_cena": 198,
-  "najnizsza_data": "2026-10-30",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 179.99,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "mediaexpert"
  },
  "43302": {
   "nazwa": "Main Street, U.S.A.",
@@ -296,16 +296,16 @@
  "42240": {
   "nazwa": "Bolid F1 Aston Martin Aramco AMR25",
   "cena_katalogowa": 999.99,
-  "najnizsza_cena": 619,
-  "najnizsza_data": "2026-11-28",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 579,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "mediaexpert"
  },
  "75453": {
   "nazwa": "Piaskoczołg wędrownych Jawów i bagnorożec",
   "cena_katalogowa": 869.99,
-  "najnizsza_cena": 589,
-  "najnizsza_data": "2026-11-21",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 569,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "31388": {
   "nazwa": "Dzikie zwierzęta: Rodzina koali",
@@ -541,9 +541,9 @@
  "80120": {
   "nazwa": "Karp przeskakujący przez Smoczą Bramę",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 164.98,
-  "najnizsza_data": "2026-11-19",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 129.99,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "mediaexpert"
  },
  "75644": {
   "nazwa": "Dorry kontra Brogy — Giganci z Little Garden",
@@ -1031,8 +1031,8 @@
  "60496": {
   "nazwa": "Dostawa pizzy z pojazdami",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 139.9,
-  "najnizsza_data": "2026-09-16",
+  "najnizsza_cena": 139,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "31391": {
@@ -2004,8 +2004,8 @@
  "42172": {
   "nazwa": "McLaren P1",
   "cena_katalogowa": 1949.99,
-  "najnizsza_cena": 1294.99,
-  "najnizsza_data": "2026-11-26",
+  "najnizsza_cena": 1294.98,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "42215": {
@@ -2118,8 +2118,8 @@
  "71814": {
   "nazwa": "Turniejowe miasto ze świątynią",
   "cena_katalogowa": 1079.99,
-  "najnizsza_cena": 799,
-  "najnizsza_data": "2026-09-11",
+  "najnizsza_cena": 779.99,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "mediaexpert"
  },
  "42206": {
@@ -2694,8 +2694,8 @@
  "75348": {
   "nazwa": "Mandaloriański myśliwiec Fang Fighter kontra TIE Interceptor",
   "cena_katalogowa": 439.99,
-  "najnizsza_cena": 396.99,
-  "najnizsza_data": "2026-10-12",
+  "najnizsza_cena": 389,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "60433": {
@@ -2708,8 +2708,8 @@
  "72306": {
   "nazwa": "PlayStation",
   "cena_katalogowa": 689.99,
-  "najnizsza_cena": 547.25,
-  "najnizsza_data": "2026-11-28",
+  "najnizsza_cena": 539.89,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "10315": {
@@ -3359,8 +3359,8 @@
  "76830": {
   "nazwa": "Lightyear Pościg za Zyklopem",
   "cena_katalogowa": 89.99,
-  "najnizsza_cena": 71.8,
-  "najnizsza_data": "2026-11-24",
+  "najnizsza_cena": 67.99,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "10442": {
@@ -4798,9 +4798,9 @@
  "77249": {
   "nazwa": "Bolid F1 Williams Racing FW46",
   "cena_katalogowa": 114.99,
-  "najnizsza_cena": 69.99,
-  "najnizsza_data": "2026-11-20",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 69.97,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "76967": {
   "nazwa": "Tyranozaur Mały",
@@ -4917,9 +4917,9 @@
  "60479": {
   "nazwa": "Furgonetka policyjnego konwoju więziennego",
   "cena_katalogowa": 81.99,
-  "najnizsza_cena": 49.98,
-  "najnizsza_data": "2026-11-20",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 49.97,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "21269": {
   "nazwa": "Wyprawa do pancernikowej kopalni",
@@ -6225,9 +6225,9 @@
  "77250": {
   "nazwa": "Bolid F1 MoneyGram Haas Team VF-24",
   "cena_katalogowa": 114.99,
-  "najnizsza_cena": 69.99,
-  "najnizsza_data": "2026-10-12",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 69.97,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "71426": {
   "nazwa": "Kwiatek Pirania",
@@ -6918,9 +6918,9 @@
  "11510": {
   "nazwa": "Gałązki magnolii",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 134.99,
-  "najnizsza_data": "2026-11-20",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 126.99,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "10969": {
   "nazwa": "Wóz strażacki",
@@ -7417,9 +7417,9 @@
  "76467": {
   "nazwa": "Dom Luny Lovegood",
   "cena_katalogowa": 419.99,
-  "najnizsza_cena": 287.96,
-  "najnizsza_data": "2026-11-25",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 286.99,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "10347": {
   "nazwa": "Mały słoneczny bukiet",
@@ -7529,8 +7529,8 @@
  "75384": {
   "nazwa": "Karmazynowy Jastrząb",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 113,
-  "najnizsza_data": "2026-11-30",
+  "najnizsza_cena": 109.9,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "10369": {
@@ -7958,9 +7958,9 @@
  "72050": {
   "nazwa": "Mario Kart - Luigi i Mach 8",
   "cena_katalogowa": 779.99,
-  "najnizsza_cena": 479,
-  "najnizsza_data": "2026-11-03",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 478.99,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "11379": {
   "nazwa": "Księgarnia — zakątek z książkami",
@@ -8161,8 +8161,8 @@
  "31215": {
   "nazwa": "Słoneczniki Vincenta van Gogha",
   "cena_katalogowa": 869.99,
-  "najnizsza_cena": 600,
-  "najnizsza_data": "2026-11-14",
+  "najnizsza_cena": 599.58,
+  "najnizsza_data": "2026-12-02",
   "najnizsza_sklep": "allegro"
  },
  "31216": {
@@ -8462,9 +8462,9 @@
  "21282": {
   "nazwa": "Papugowe domki",
   "cena_katalogowa": 299.99,
-  "najnizsza_cena": 227.99,
-  "najnizsza_data": "2026-09-28",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 227.98,
+  "najnizsza_data": "2026-12-02",
+  "najnizsza_sklep": "allegro"
  },
  "21351": {
   "nazwa": "Miasteczko Halloween (Nightmare Before Christmas)",
