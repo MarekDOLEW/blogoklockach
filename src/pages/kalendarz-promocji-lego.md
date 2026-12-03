@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-02"
+zaktualizowano: "2026-12-03"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -704,6 +704,8 @@ Dla porządku: tak wyglądały poprzednie okna tego roku i to z nich wynikał ry
 | [20–27.10 – trzecie okno października](#pazdziernik-kumulacja) | trzy gratisy naraz: od 165 zł, od 625 zł i od 670 zł w Star Wars, bez punktów |
 
 Grudniowe okno potwierdza wzorzec, który widać w tej tabeli: LEGO ogłasza takie akcje **z dnia na dzień**, a próg gratisu (625 zł) to dokładnie ta sama kwota, która pojawiła się w trzecim oknie października. Przy zamówieniu za 700 zł podwójne punkty to jakieś 35 zł ekstra – mniej, niż potrafi dać zwykła przecena w sklepie zewnętrznym.
+
+**Co podobno przyjdzie po 8 grudnia – i czego tu nie ma.** Polskie serwisy fanowskie prowadzą listę zapowiedzianych gratisów i piszą o kolejnym oknie **9–15 grudnia**: gratis 40904 Świąteczny Lampion od około **310 zł** oraz kolejne podwójne punkty. Sami oznaczają te daty i kwotę znakiem zapytania. **Na stronie promocji LEGO.com nie ma ani tego zestawu, ani tych terminów** (sprawdzone 3 grudnia), więc traktujemy to jako doniesienie, nie fakt – i nie wstawiamy 40904 do tabeli powyżej. Jeśli to się potwierdzi, próg spadnie z 625 do 310 zł, czyli do poziomu, przy którym gratis realnie zmienia arytmetykę mniejszego zamówienia. Wpiszemy to, gdy stanie w regulaminie.
 
 <h3 id="grudzien-premiery">Premier w grudniu nie przewidujemy</h3>
 

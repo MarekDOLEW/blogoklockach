@@ -168,6 +168,23 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-03 08:20 · RADAR · Do zrobienia
+
+**zklockow.pl · 03.12** — dwa dni z rzędu hurtem: 66 nowych produktów 02.12 i 26 dziś, czyli cała styczniowa fala 2027 w ich katalogu.
+**Mamy?** — nie, **93 unikalnych numerów** z list 1–3.12 nie ma w `sety.json` (City 60513–60541 dwadzieścia pozycji, Disney 433xx dziesięć, Friends 427xx dziewięć, Creator 313xx/314xx dziesięć, Classic i Duplo 11xxx czternaście, Minecraft 216xx siedem, Marvel 670xx cztery, Technic 422xx pięć, Star Wars 754xx trzy, Harry Potter 764xx dwa, plus 11392, 71054, 71055, 72118, 40977, 40993–40995).
+**Zrobić:** — decyzja o tempie: Scout bierze jedną serię na przebieg (02.12 Cutelings, dziś cała fala Ninjago, 9 zestawów) i przy tym tempie styczniowa fala wejdzie do danych w styczniu, a przedsprzedaż i decyzje zakupowe są teraz. Propozycja: jeden przebieg hurtowy na całą falę, z `zklockow.pl/aktualnosci` jako listą kontrolną — ich format parsuje się jednym regexpem, więc zderzenie z naszymi danymi jest darmowe.
+**Kto:** — Marek (decyzja), potem Scout
+
+**faniklockow.pl · 02.12** — ich lista gratisów zapowiada kolejne okno: 9–15.12, gratis 40904 Świąteczny Lampion od około 310 zł i kolejne podwójne punkty.
+**Mamy?** — częściowo: okno 2–8.12 mamy z regulaminu, kolejnego nie miał nikt; 40904 nie ma też w `sety.json`.
+**Zrobić:** — zrobione: w [kalendarzu promocji](/kalendarz-promocji-lego/) stoi akapit „Co podobno przyjdzie po 8 grudnia", z wyraźnym zapisem, że strona promocji LEGO.com (zaciąg 03.12) nie zna ani 40904, ani tych terminów, i bez wstawiania zestawu do tabeli potwierdzonych. Do sprawdzenia 9.12 z rana: jeśli próg 310 zł się potwierdzi, to jedyna grudniowa akcja, która zmienia arytmetykę małego zamówienia.
+**Kto:** — Code (zrobione), weryfikacja 9.12
+
+**fanklockow.pl · 02.12** — wieczorem doszły Classic, Botanicals, Friends i Okolicznościowe/specjalne; ich osobnych stron „zapowiedzi 2027" jest już **trzydzieści**.
+**Mamy?** — częściowo: jedna strona `/zapowiedzi-lego-2027/` z 41 pozycjami w tabelach — lepsza do porównania cen i elementów, słabsza na frazy typu „zapowiedzi LEGO 2027 Ninjago".
+**Zrobić:** — decyzja o architekturze: zostajemy przy jednej stronie zbiorczej, czy dokładamy podstrony per seria (i wtedy które serie mają na tyle pozycji, żeby podstrona nie była pusta).
+**Kto:** — Marek (decyzja)
+
 ## 2026-12-02 14:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (4f0bd81):** 0071 [Icons 11392 Diuna Szej-Hulud](/artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/), 0072 [LEGO Cutelings](/artykuly/lego-cutelings-szesc-zwierzakow-po-84-99-zl-od-1-stycznia-2027/) i recenzja 029 [10362 Francuska kawiarenka](/artykuly/lego-10362-francuska-kawiarenka-recenzja/) — wszystkie bez zdjęć Piotra.
