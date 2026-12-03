@@ -50614,5 +50614,113 @@
   "dla_rodzica": "Auto mieści się w dłoni, buduje się w godzinę i ma minifigurkę kierowcy, więc nadaje się i do zabawy, i na półkę. Zestawy Speed Champions tej wielkości LEGO oznacza zwykle od 9 lub 10 lat — dokładnego progu dla tego modelu producent jeszcze nie podał.",
   "dla_afol": "0,11 euro za element, czyli dla Speed Champions stawka wysoka — przy 29,99 euro seria przechodzi kolejny raz na wyższą półkę cenową (styczniowe bolidy F1 wchodzą po 29,99 euro przy około 200 elementach). Fenomeno jest w tej fali jedynym samochodem drogowym; kto zbiera wyłącznie supersamochody, kupuje w styczniu jeden zestaw zamiast dwunastu.",
   "oferty": []
+ },
+ "71883": {
+  "nazwa": "Powietrzny szybowiec ninja",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 1282,
+  "wiek": "9+",
+  "premiera": "2027-01",
+  "opis": "Latający okręt ninja: 1282 elementy i osiem minifigurek, czyli najwięcej w całej styczniowej fali Ninjago. To największy i najdroższy zestaw tej fali — w strefie euro 139,99 euro. Premiera 1 stycznia 2027; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Osiem minifigurek w jednym pudełku to główny argument tego zestawu: dziecko dostaje od razu całą obsadę do zabawy, bez dokupowania mniejszych zestawów. Oznaczenie 9+ wynika z rozmiaru konstrukcji — budowa zajmie kilka wieczorów, więc warto liczyć się z pomocą przy pierwszym podejściu.",
+  "dla_afol": "0,11 euro za element i osiem minifigurek przy 139,99 euro — w Ninjago to dobry stosunek, bo flagowce tej serii zwykle kosztują więcej na element. Dla kolekcjonera minifigurek to najtańsze wejście w pełną obsadę styczniowej fali.",
+  "oferty": []
+ },
+ "71882": {
+  "nazwa": "Transformujący się smok Gardoz",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 757,
+  "wiek": "8+",
+  "premiera": "2027-01",
+  "opis": "Smok Gardoz z mechanizmem transformacji: 757 elementów i sześć minifigurek. Premiera 1 stycznia 2027, cena w strefie euro 89,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Sześć minifigurek i duży smok do przestawiania — zestaw nastawiony na zabawę, nie na ekspozycję. Oznaczenie 8+ jest realne: transformacja wymaga przestawiania kilku modułów, ale instrukcja prowadzi przez to krok po kroku.",
+  "dla_afol": "0,12 euro za element. Smoki to w Ninjago osobna kategoria zbieracka, a ten ma sześć minifigurek, czyli o dwie więcej niż większość modeli w tej cenie.",
+  "oferty": []
+ },
+ "71889": {
+  "nazwa": "Mech ziemi — pojedynek",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 733,
+  "wiek": "10+",
+  "premiera": "2027-01",
+  "opis": "Mech ziemi w zestawie pojedynkowym: 733 elementy i dwie minifigurki. Jedyny zestaw styczniowej fali Ninjago z oznaczeniem 10+. Premiera 1 stycznia 2027, cena w strefie euro 69,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Oznaczenie 10+ przy dwóch minifigurkach mówi wprost, na czym polega ten zestaw: to konstrukcja do złożenia i postawienia, nie scenka do odgrywania w kilka postaci. Dla młodszego dziecka lepszy będzie któryś z mechów 7+ z tej samej fali.",
+  "dla_afol": "0,095 euro za element to najlepszy przelicznik w fali po 71880. Dwie minifigurki przy 733 elementach oznaczają, że cała wartość siedzi w samej konstrukcji mecha.",
+  "oferty": []
+ },
+ "71879": {
+  "nazwa": "Transformujący się mech Zane'a",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 491,
+  "wiek": "7+",
+  "premiera": "2027-01",
+  "opis": "Mech Zane'a z mechanizmem transformacji: 491 elementów i cztery minifigurki. Premiera 1 stycznia 2027, cena w strefie euro 49,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Cztery minifigurki i mech, który zmienia formę — zestaw w sam raz na start przygody z serią dla siedmiolatka. Buduje się go w jedno popołudnie.",
+  "dla_afol": "0,10 euro za element, czyli typowa stawka dla mechów średniej wielkości w Ninjago. Transformacja jest tu tym samym pomysłem, co w 71877 i 71880 — cała trójka wychodzi w jednej fali.",
+  "oferty": []
+ },
+ "71877": {
+  "nazwa": "Transformujący się odrzutowiec Jaya",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 365,
+  "wiek": "8+",
+  "premiera": "2027-01",
+  "opis": "Odrzutowiec Jaya z mechanizmem transformacji: 365 elementów i trzy minifigurki. Premiera 1 stycznia 2027, cena w strefie euro 39,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Samolot, który przekłada się w inną formę, to dla dziecka dwie zabawki w jednym pudełku. Trzy minifigurki wystarczają na scenkę pościgu, a oznaczenie 8+ wynika z liczby drobnych części w mechanizmie.",
+  "dla_afol": "0,11 euro za element. Z trzech styczniowych modeli transformujących ten jest środkowy cenowo i ma najwięcej części ruchomych w przeliczeniu na złotówkę.",
+  "oferty": []
+ },
+ "71876": {
+  "nazwa": "Czerwony smok ognia Kaia",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 191,
+  "wiek": "7+",
+  "premiera": "2027-01",
+  "opis": "Smok ognia Kaia: 191 elementów i dwie minifigurki, najmniejszy smok styczniowej fali. Premiera 1 stycznia 2027, cena w strefie euro 19,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Niedrogi zestaw na prezent uzupełniający albo pierwszy kontakt z serią: krótka budowa, smok do trzymania w dłoni i dwie minifigurki. Oznaczenie 7+ jest tu z zapasem.",
+  "dla_afol": "0,10 euro za element — dla zestawu o tej wielkości stawka przyzwoita. Smoki w Ninjago rzadko schodzą poniżej 20 euro, więc ten jest najtańszym wejściem w tę kategorię w 2027 roku.",
+  "oferty": []
+ },
+ "71880": {
+  "nazwa": "Transformujący się motocykl Arina",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 108,
+  "wiek": "7+",
+  "premiera": "2027-01",
+  "opis": "Motocykl Arina z mechanizmem transformacji: 108 elementów i dwie minifigurki. Najtańszy zestaw styczniowej fali Ninjago — w strefie euro 9,99 euro. Premiera 1 stycznia 2027; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Zestaw na jedną krótką budowę i do noszenia w kieszeni. Dwie minifigurki w cenie poniżej dziesięciu euro to w Ninjago rzadkość, więc jako drobny prezent sprawdzi się lepiej niż saszetka.",
+  "dla_afol": "0,09 euro za element to najlepszy przelicznik w całej styczniowej fali. Dwie minifigurki za 9,99 euro czynią z tego zestawu najtańsze źródło postaci z tej fali.",
+  "oferty": []
+ },
+ "71881": {
+  "nazwa": "Pojazd Kaia z napędem",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 370,
+  "wiek": "7+",
+  "premiera": "2027-01",
+  "opis": "Pojazd Kaia z napędem na wycofanie: 370 elementów i cztery minifigurki. Premiera 1 stycznia 2027, cena w strefie euro 64,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Napęd na wycofanie działa bez baterii — auto odjeżdża samo po odciągnięciu do tyłu, co dla młodszego dziecka jest zwykle ważniejsze od liczby elementów. Cztery minifigurki pozwalają odegrać pościg bez dokupowania niczego.",
+  "dla_afol": "0,18 euro za element to najgorszy przelicznik w całej styczniowej fali Ninjago, ponad dwa razy słabszy niż w 71889. Płaci się za mechanizm napędu i cztery minifigurki, nie za liczbę części — przy tej cenie warto porównać z 71879, który ma więcej elementów i tyle samo figurek za 49,99 euro.",
+  "oferty": []
+ },
+ "30748": {
+  "nazwa": "Tygrysi speedor Rasa",
+  "seria": "Ninjago",
+  "cena_katalogowa": null,
+  "elementy": 47,
+  "wiek": "5+",
+  "premiera": "2027-01",
+  "opis": "Saszetka z tygrysim speedorem Rasa: 47 elementów i jedna minifigurka. Premiera 1 stycznia 2027, cena w strefie euro 3,99 euro; polskiej ceny katalogowej LEGO jeszcze nie ogłosiło.",
+  "dla_rodzica": "Kilka minut budowy i jedna minifigurka — zestaw na drobny prezent albo do pudełka z klockami, nie na samodzielny upominek. Oznaczenie 5+ oznacza duże, proste elementy.",
+  "dla_afol": "0,085 euro za element, czyli dla saszetki stawka dobra. W Polsce saszetki tej wielkości zwykle trafiają najpierw do sklepu LEGO jako dodatek do zamówienia, a do zewnętrznej dystrybucji z opóźnieniem albo wcale.",
+  "oferty": []
  }
 }

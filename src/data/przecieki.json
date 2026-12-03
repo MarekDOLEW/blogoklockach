@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-02",
+  "zaktualizowano": "2026-12-03",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -692,8 +692,8 @@
    "numer": "30748",
    "nazwa": "Speedor tygrysa Rasa (nazwa niepotwierdzona)",
    "seria": "Ninjago",
-   "elementy": null,
-   "cena_wg_zrodla": null,
+   "elementy": 47,
+   "cena_wg_zrodla": 20,
    "premiera_wg_zrodla": "2027-01",
    "pewnosc": "niska",
    "zrodla": [
@@ -701,12 +701,21 @@
      "nazwa": "StoneWars — „Offizielle Bilder zu erster LEGO Ninjago 2027 Neuheit”",
      "url": "https://www.stonewars.de/news/lego-ninjago-71875-lloyd-vs-ras-spinner-duell-erste-bilder/",
      "data": "2026-10-01"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-02",
-   "uwagi": "W tabeli nowości Ninjago 2027 u StoneWars numer figuruje z nazwą w nawiasie kwadratowym i znakiem zapytania — „[Ras' Tiger Speedor ?]” — czyli to ich domysł, a nie informacja. Elementów i ceny nie podają. Brickset ma pusty rekord. Numer z zakresu polybagów 307xx.",
+   "uwagi": "W tabeli nowości Ninjago 2027 u StoneWars numer figuruje z nazwą w nawiasie kwadratowym i znakiem zapytania — „[Ras' Tiger Speedor ?]” — czyli to ich domysł, a nie informacja. Elementów i ceny nie podają. Brickset ma pusty rekord. Numer z zakresu polybagów 307xx.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Wpis miał tylko numer i nazwę w wersji roboczej, bez elementów i ceny — teraz uzupełnione z oficjalnej prezentacji (47 elementów, 3,99 euro, 5+). Pewność przed rozstrzygnięciem zostaje „niska”: mieliśmy sam numer, a numer okazał się trafny. Zestaw w sety.json.",
    "opis": "Mały zestaw Ninjago z zakresu numerów saszetek (307xx). StoneWars wymienia go w tabeli nowości na 2027 rok, ale nazwę podaje w nawiasie ze znakiem zapytania, czyli jako własny domysł. Liczby elementów i ceny nie ma.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Saszetka pojawiła się w oficjalnej prezentacji styczniowej fali Ninjago pod numerem 30748 i z nazwą zgodną z przeciekiem. Doszły wszystkie dane, których wcześniej brakowało: 47 elementów, jedna minifigurka, cena 3,99 euro, wiek 5+ i premiera 1 stycznia 2027."
+   }
   },
   {
    "id": "75484",
@@ -1618,12 +1627,21 @@
      "nazwa": "StoneWars — „Erster Blick auf die LEGO NINJAGO Neuheiten im Januar 2027 mit neuen Minifiguren zu «Dragon’s Fury» & «Embers + Ashes»”",
      "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "191 elementow, 19,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (191 elementów, 19,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
+   "uwagi": "191 elementow, 19,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (191 elementów, 19,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 191 elementów, 19,99 euro, 7+, 2 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Mały czerwony smok ognia Kaia z dwiema minifigurkami. Przeciek mówi o 191 elementach, 2 minifigurkach i cenie 19,99 euro, czyli orientacyjnie około 80 zł, przy oznaczeniu 7+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71876, 191 elementów, cena 19,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 7+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "71877",
@@ -1644,12 +1662,21 @@
      "nazwa": "StoneWars — „Erster Blick auf die LEGO NINJAGO Neuheiten im Januar 2027 mit neuen Minifiguren zu «Dragon’s Fury» & «Embers + Ashes»”",
      "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "365 elementow, 39,99 euro. Motyw fali: zestawy transformujace sie. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (365 elementów, 39,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
+   "uwagi": "365 elementow, 39,99 euro. Motyw fali: zestawy transformujace sie. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (365 elementów, 39,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 365 elementów, 39,99 euro, 8+, 3 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Odrzutowiec Jaya z mechanizmem przemiany i trzema minifigurkami. Przeciek mówi o 365 elementach, 3 minifigurkach i cenie 39,99 euro, czyli orientacyjnie około 170 zł, przy oznaczeniu 8+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71877, 365 elementów, cena 39,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 8+ i 3 minifigurki w pudełku."
+   }
   },
   {
    "id": "71879",
@@ -1670,12 +1697,21 @@
      "nazwa": "StoneWars — „Erster Blick auf die LEGO NINJAGO Neuheiten im Januar 2027 mit neuen Minifiguren zu «Dragon’s Fury» & «Embers + Ashes»”",
      "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "491 elementow, 49,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (491 elementów, 49,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
+   "uwagi": "491 elementow, 49,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (491 elementów, 49,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 491 elementów, 49,99 euro, 7+, 4 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Mech Zane’a z mechanizmem przemiany i czterema minifigurkami. Przeciek mówi o 491 elementach, 4 minifigurkach i cenie 49,99 euro, czyli orientacyjnie około 210 zł, przy oznaczeniu 7+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71879, 491 elementów, cena 49,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 7+ i 4 minifigurki w pudełku."
+   }
   },
   {
    "id": "71880",
@@ -1696,12 +1732,21 @@
      "nazwa": "StoneWars — „Erster Blick auf die LEGO NINJAGO Neuheiten im Januar 2027 mit neuen Minifiguren zu «Dragon’s Fury» & «Embers + Ashes»”",
      "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "108 elementow, 9,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (108 elementów, 9,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
+   "uwagi": "108 elementow, 9,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (108 elementów, 9,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 108 elementów, 9,99 euro, 7+, 2 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Motocykl Arina z mechanizmem przemiany, dwie minifigurki — najtańsza pozycja fali. Przeciek mówi o 108 elementach, 2 minifigurkach i cenie 9,99 euro, czyli orientacyjnie około 40 zł, przy oznaczeniu 7+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71880, 108 elementów, cena 9,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 7+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "71881",
@@ -1722,12 +1767,21 @@
      "nazwa": "StoneWars — „Erster Blick auf die LEGO NINJAGO Neuheiten im Januar 2027 mit neuen Minifiguren zu «Dragon’s Fury» & «Embers + Ashes»”",
      "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "370 elementow, 64,99 euro — stosunek ceny do elementow wyraznie wyzszy niz w reszcie fali (mechanizm z napedem). Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (370 elementów, 64,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
+   "uwagi": "370 elementow, 64,99 euro — stosunek ceny do elementow wyraznie wyzszy niz w reszcie fali (mechanizm z napedem). Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (370 elementów, 64,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 370 elementów, 64,99 euro, 7+, 4 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Pojazd Kaia z silnikiem na wycofanie i czterema minifigurkami. Przeciek mówi o 370 elementach, 4 minifigurkach i cenie 64,99 euro, czyli orientacyjnie około 280 zł, przy oznaczeniu 7+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71881, 370 elementów, cena 64,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 7+ i 4 minifigurki w pudełku."
+   }
   },
   {
    "id": "71882",
@@ -1748,12 +1802,21 @@
      "nazwa": "StoneWars — „Erster Blick auf die LEGO NINJAGO Neuheiten im Januar 2027 mit neuen Minifiguren zu «Dragon’s Fury» & «Embers + Ashes»”",
      "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "757 elementow, 89,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (757 elementów, 89,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
+   "uwagi": "757 elementow, 89,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (757 elementów, 89,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 757 elementów, 89,99 euro, 8+, 6 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Duży smok Gardoz z mechanizmem przemiany i sześcioma minifigurkami — najwięcej figurek w tej fali. Przeciek mówi o 757 elementach, 6 minifigurkach i cenie 89,99 euro, czyli orientacyjnie około 380 zł, przy oznaczeniu 8+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71882, 757 elementów, cena 89,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 8+ i 6 minifigurki w pudełku."
+   }
   },
   {
    "id": "71883",
@@ -1769,12 +1832,21 @@
      "nazwa": "StoneWars — „LEGO Ninjago 2027: Beschreibungen der Januar-Neuheiten” (przegląd plotek, kanały społecznościowe)",
      "url": "https://www.stonewars.de/geruechte/lego-ninjago-2027-geruechte/",
      "data": "2026-10-20"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "1282 elementy, 139,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.",
+   "uwagi": "1282 elementy, 139,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 1282 elementów, 139,99 euro, 9+, 8 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Największy styczniowy zestaw zapowiadanej fali: 1282 elementy i cena 139,99 euro, czyli orientacyjnie około 590 zł. Model ma być latającym okrętem ninja, ale szczegółów ani składu minifigurek nikt nie podaje. Dane pochodzą z kanałów społecznościowych.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71883, 1282 elementów, cena 139,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 9+ i 8 minifigurki w pudełku."
+   }
   },
   {
    "id": "71889",
@@ -1795,12 +1867,21 @@
      "nazwa": "StoneWars — „Erster Blick auf die LEGO NINJAGO Neuheiten im Januar 2027 mit neuen Minifiguren zu «Dragon’s Fury» & «Embers + Ashes»”",
      "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „Alle Bilder zu LEGO NINJAGO im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-ninjago-januar-sets-2027-erster-blick/",
+     "data": "2026-12-03"
     }
    ],
    "dodano": "2026-10-21",
-   "uwagi": "733 elementy, 69,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (733 elementów, 69,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
+   "uwagi": "733 elementy, 69,99 euro. Wpis z tabeli zbiorczej przegladu Ninjago 2027 u StoneWars (stan 20.10.2026), zrodlo pierwotne spolecznosciowe. Przelicznik euro na zlote zgrubny (4,25), zaokraglony do 10 zl — to nie cena katalogowa. Kalibracja: w tej samej fali 71875 za 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (733 elementów, 69,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.\n\n03.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane z prezentacji fali: 733 elementów, 69,99 euro, 10+, 2 minifigurek, premiera 01.01.2027. Nasze pole elementy trafiło co do sztuki, a cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Zestaw z mechem ziemi i dwiema minifigurkami. Przeciek mówi o 733 elementach, 2 minifigurkach i cenie 69,99 euro, czyli orientacyjnie około 300 zł, przy oznaczeniu 10+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-03",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą Ninjago i przeciek sprawdził się w całości: numer 71889, 733 elementów, cena 69,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszły dane, których wcześniej nie było: oznaczenie wieku 10+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "71887",
