@@ -168,6 +168,12 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-03 08:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (8078068):** nowe 0073 [Nowości LEGO na początek 2027](/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/) (po poprawce znaczników linków; 5 zdjęć), 0074 [Małe gwiazdy betlejemskie 40903 gratis](/artykuly/male-gwiazdy-betlejemskie-40903-gratis-na-lego-pl-od-625-zl-i-podwojne/) (2), 0075 [SMART Play 72118 Aktywator](/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/) (3), 0076 [Technic 42248 Ferrari F80](/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/) (3); poprawki ze zdjęciami: 0071 (3), 0072 (2), recenzja 029 (5).
+→ zamknięte 03.12: 0073 z wpisu 02.12 opublikowany, `uwagi — 0073.md` usunięte z `do-poprawki/`.
+**Kto:** — Code (automat skrzynki)
+
 ## 2026-12-03 08:20 · RADAR · Do zrobienia
 
 **zklockow.pl · 03.12** — dwa dni z rzędu hurtem: 66 nowych produktów 02.12 i 26 dziś, czyli cała styczniowa fala 2027 w ich katalogu.
