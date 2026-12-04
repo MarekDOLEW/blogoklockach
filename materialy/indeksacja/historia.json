@@ -1,7 +1,7 @@
 {
  "_meta": {
   "opis": "Adresy, które scripts/kolejka-indeksacji.mjs dał do „Poproś o zindeksowanie\" w GSC, według dnia (zgloszenia), oraz ostatni odczyt stanu z URL Inspection API per adres (stany: v = werdykt, s = coverageState, c = ostatni crawl, d = dzień odczytu; od 06.11.2026). Skrypt nie wybiera ponownie adresu przez 14 dni, chyba że Google go od tego dnia nie odwiedził (wtedy wraca następnego dnia); adresu z PASS nie sprawdza przez 30 dni. Plik generowany — nie edytować ręcznie.",
-  "zaktualizowano": "2026-12-03"
+  "zaktualizowano": "2026-12-04"
  },
  "zgloszenia": {
   "2026-10-14": [
@@ -801,6 +801,23 @@
    "https://tylkoklocki.pl/zestaw/60481/",
    "https://tylkoklocki.pl/zestaw/60489/",
    "https://tylkoklocki.pl/zestaw/60492/"
+  ],
+  "2026-12-04": [
+   "https://tylkoklocki.pl/serie/the-lego-movie/",
+   "https://tylkoklocki.pl/zestaw/60492/",
+   "https://tylkoklocki.pl/zestaw/43296/",
+   "https://tylkoklocki.pl/zestaw/60481/",
+   "https://tylkoklocki.pl/zestaw/60489/",
+   "https://tylkoklocki.pl/artykuly/lego-10362-francuska-kawiarenka-recenzja/",
+   "https://tylkoklocki.pl/artykuly/lego-cutelings-szesc-zwierzakow-po-84-99-zl-od-1-stycznia-2027/",
+   "https://tylkoklocki.pl/artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/",
+   "https://tylkoklocki.pl/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/",
+   "https://tylkoklocki.pl/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/",
+   "https://tylkoklocki.pl/artykuly/male-gwiazdy-betlejemskie-40903-gratis-na-lego-pl-od-625-zl-i-podwojne/",
+   "https://tylkoklocki.pl/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/",
+   "https://tylkoklocki.pl/serie/cutelings/",
+   "https://tylkoklocki.pl/deale/deal-42240-aston-martin-f1-minimum/",
+   "https://tylkoklocki.pl/zestaw/43298/"
   ]
  },
  "stany": {
@@ -982,7 +999,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/deale/deal-42689-domek-klubu-heartlake-minimum/": {
    "v": "PASS",
@@ -3568,7 +3585,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-11-20",
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/42204/": {
    "v": "PASS",
@@ -4171,10 +4188,10 @@
    "d": "2026-12-02"
   },
   "https://tylkoklocki.pl/zestaw/43019/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/60312/": {
    "v": "PASS",
@@ -4189,10 +4206,10 @@
    "d": "2026-12-01"
   },
   "https://tylkoklocki.pl/zestaw/60373/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/60423/": {
    "v": "PASS",
@@ -4213,16 +4230,16 @@
    "d": "2026-12-01"
   },
   "https://tylkoklocki.pl/zestaw/60480/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/60481/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/60482/": {
    "v": "PASS",
@@ -4231,28 +4248,28 @@
    "d": "2026-12-01"
   },
   "https://tylkoklocki.pl/artykuly/lego-ninjago-71887-oni-demon-mech-oficjalnie-1326-elementow-od-1-marca/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/artykuly/upominek-40888-godzilla-logo-i-slad-na-lego-pl-dluzej-do-8-grudnia/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/artykuly/zestawy-lego-wycofywane-z-koncem-2026-co-warto-kupic-przed-31-grudnia/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/deale/deal-21367-tintin-rakieta-ksiezyc-minimum/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/40822/": {
    "v": "PASS",
@@ -4261,16 +4278,16 @@
    "d": "2026-12-02"
   },
   "https://tylkoklocki.pl/zestaw/43029/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/43296/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/60483/": {
    "v": "PASS",
@@ -4279,10 +4296,10 @@
    "d": "2026-12-02"
   },
   "https://tylkoklocki.pl/zestaw/60484/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-03"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/60485/": {
    "v": "PASS",
@@ -4298,45 +4315,105 @@
   },
   "https://tylkoklocki.pl/zestaw/60489/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/60492/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-03"
-  },
-  "https://tylkoklocki.pl/zestaw/60494/": {
-   "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/zestaw/60494/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/artykuly/lego-10362-francuska-kawiarenka-recenzja/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/artykuly/lego-cutelings-szesc-zwierzakow-po-84-99-zl-od-1-stycznia-2027/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/serie/cutelings/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-03"
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/artykuly/male-gwiazdy-betlejemskie-40903-gratis-na-lego-pl-od-625-zl-i-podwojne/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/deale/deal-42240-aston-martin-f1-minimum/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/zestaw/42650/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-22",
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/zestaw/43298/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/zestaw/60496/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-10-31",
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/zestaw/60497/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-04"
+  },
+  "https://tylkoklocki.pl/zestaw/60498/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-09-15",
+   "d": "2026-12-04"
   }
  }
 }
