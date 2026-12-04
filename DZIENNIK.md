@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-04 14:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (58d8722):** nowe 0077 (Historyczne) [Historia świątecznych zestawów LEGO](/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/) (7 zdjęć); aktualizacje Piotra z 4 grudnia (blok „Aktualizacja” na górze, data pierwotna zostaje, `zaktualizowano: 04.12`): 0048 [Star Wars na 50-lecie](/artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/) (+75463, 75464, 75476), 0060 [Harry Potter HBO](/artykuly/lego-harry-potter-wedlug-serialu-hbo-cztery-zestawy-od-1-stycznia-2027/) (40992 na LEGO.pl), 0073 [Nowości 2027](/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/) (42245 od 1 stycznia), 0076 [Ferrari F80](/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/) (premiera 1 stycznia, ceny w euro). Przed nadpisaniem sprawdzone: żaden z czterech artykułów nie miał dopisków z sesji.
+**Kto:** — Code (automat skrzynki)
+
 ## 2026-12-03 08:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (8078068):** nowe 0073 [Nowości LEGO na początek 2027](/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/) (po poprawce znaczników linków; 5 zdjęć), 0074 [Małe gwiazdy betlejemskie 40903 gratis](/artykuly/male-gwiazdy-betlejemskie-40903-gratis-na-lego-pl-od-625-zl-i-podwojne/) (2), 0075 [SMART Play 72118 Aktywator](/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/) (3), 0076 [Technic 42248 Ferrari F80](/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/) (3); poprawki ze zdjęciami: 0071 (3), 0072 (2), recenzja 029 (5).
