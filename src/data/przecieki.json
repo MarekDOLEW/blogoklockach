@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-03",
+  "zaktualizowano": "2026-12-04",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -2916,12 +2916,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 136 elementów, 2 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 136 elementów, 2 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 136 elementów, 9,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Trójkołowy wózek z popcornem i dwiema minifigurkami — najmniejszy z nowych pojazdów z jedzeniem w City. Według przecieku 136 elementów, cena 9,99 euro (orientacyjnie około 40 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60515, 136 elementów, cena 9,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "60519",
@@ -2937,12 +2946,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 215 elementów, 2 minifigurek, 19,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 215 elementów, 2 minifigurek, 19,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 215 elementów, 19,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Furgonetka z lodami i dwiema minifigurkami, czyli klasyk serii wracający w nowej odsłonie. Według przecieku 215 elementów, cena 19,99 euro (orientacyjnie około 80 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60519, 215 elementów, cena 19,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "60539",
@@ -2958,12 +2976,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 263 elementów, 1 minifigurek, 24,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 263 elementów, 1 minifigurek, 24,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 263 elementów, 24,99 euro, 6+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Prom kosmiczny z jedną minifigurką — kosmiczna linia City dostaje w styczniu własny zestaw średniej wielkości. Według przecieku 263 elementów, cena 24,99 euro (orientacyjnie około 110 zł) i oznaczenie 6+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60539, 263 elementów, cena 24,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 6+ i 1 minifigurki w pudełku."
+   }
   },
   {
    "id": "60541",
@@ -2979,12 +3006,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 274 elementów, 3 minifigurek, 29,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 274 elementów, 3 minifigurek, 29,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 274 elementów, 29,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Trzy pojazdy służb w jednym pudełku — strażacki, policyjny i budowlany, z trzema minifigurkami. Według przecieku 274 elementów, cena 29,99 euro (orientacyjnie około 130 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60541, 274 elementów, cena 29,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 3 minifigurki w pudełku."
+   }
   },
   {
    "id": "60535",
@@ -3000,12 +3036,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 1124 elementów, 8 minifigurek, 99,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 1124 elementów, 8 minifigurek, 99,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 1124 elementów, 99,99 euro, 7+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Największy zestaw policyjny styczniowej fali: posterunek z radiowozem i ośmioma minifigurkami. Według przecieku 1124 elementów, cena 99,99 euro (orientacyjnie około 420 zł) i oznaczenie 7+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60535, 1124 elementów, cena 99,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 7+ i 8 minifigurki w pudełku."
+   }
   },
   {
    "id": "60534",
@@ -3021,12 +3066,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 563 elementów, 3 minifigurek, 59,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 563 elementów, 3 minifigurek, 59,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 563 elementów, 59,99 euro, 7+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Ciężarówka policyjna z radiowozem schowanym w środku i trzema minifigurkami. Według przecieku 563 elementów, cena 59,99 euro (orientacyjnie około 250 zł) i oznaczenie 7+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60534, 563 elementów, cena 59,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 7+ i 3 minifigurki w pudełku."
+   }
   },
   {
    "id": "60533",
@@ -3042,12 +3096,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 211 elementów, 3 minifigurek, 19,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 211 elementów, 3 minifigurek, 19,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 211 elementów, 19,99 euro, 6+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Scenka z ucieczką z policyjnego helikoptera, trzy minifigurki. Według przecieku 211 elementów, cena 19,99 euro (orientacyjnie około 80 zł) i oznaczenie 6+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60533, 211 elementów, cena 19,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 6+ i 3 minifigurki w pudełku."
+   }
   },
   {
    "id": "60532",
@@ -3063,12 +3126,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 103 elementów, 2 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 103 elementów, 2 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 103 elementów, 9,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Najmniejszy zestaw policyjny fali: radiowóz, dwie minifigurki i scena pościgu. Według przecieku 103 elementów, cena 9,99 euro (orientacyjnie około 40 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60532, 103 elementów, cena 9,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "60530",
@@ -3084,12 +3156,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 86 elementów, 1 minifigurek, 12,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 86 elementów, 1 minifigurek, 12,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 86 elementów, 12,99 euro, 6+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Pojedynczy bolid Mercedes-AMG z kierowcą, z licencjonowanej linii Formuły 1 w City. Według przecieku 86 elementów, cena 12,99 euro (orientacyjnie około 60 zł) i oznaczenie 6+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60530, 86 elementów, cena 12,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 6+ i 1 minifigurki w pudełku."
+   }
   },
   {
    "id": "60516",
@@ -3105,12 +3186,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 79 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 79 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 79 elementów, 9,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Zielony samolot akrobacyjny z jedną minifigurką — pozycja wejściowa lotniczej części serii. Według przecieku 79 elementów, cena 9,99 euro (orientacyjnie około 40 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60516, 79 elementów, cena 9,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 1 minifigurki w pudełku."
+   }
   },
   {
    "id": "60517",
@@ -3126,12 +3216,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 107 elementów, 2 minifigurek, 29,99 euro, 4+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 107 elementów, 2 minifigurek, 29,99 euro, 4+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 107 elementów, 29,99 euro, 4+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Trzy maszyny budowlane w kategorii 4+, czyli z uproszczoną konstrukcją dla najmłodszych. Według przecieku 107 elementów, cena 29,99 euro (orientacyjnie około 130 zł) i oznaczenie 4+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60517, 107 elementów, cena 29,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 4+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "60513",
@@ -3147,12 +3246,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 70 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 70 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 70 elementów, 9,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Furgonetka z logo LEGO z podserii małych pojazdów „Fajne wozy”. Przeciek podaje 70 elementów, cenę 9,99 euro (orientacyjnie około 40 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60513, 70 elementów, cena 9,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 1 minifigurki w pudełku."
+   }
   },
   {
    "id": "60514",
@@ -3168,12 +3276,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 62 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 62 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 62 elementów, 9,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Śmieciarka z tej samej podserii małych pojazdów, 62 elementy. Przeciek podaje 62 elementów, cenę 9,99 euro (orientacyjnie około 40 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60514, 62 elementów, cena 9,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 1 minifigurki w pudełku."
+   }
   },
   {
    "id": "60518",
@@ -3189,12 +3306,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 118 elementów, 1 minifigurek, 17,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 118 elementów, 1 minifigurek, 17,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 118 elementów, 17,99 euro, 5+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma. Nazwa robocza „Monster truck w czerni i czerwieni” pochodziła z opisu zdjęcia; oficjalnie zestaw nazywa się „Off-Road Truck”, więc w rejestrze stoi jako Ciężarówka terenowa.",
    "opis": "Monster truck w czarno-czerwonym malowaniu, z jedną minifigurką. Przeciek podaje 118 elementów, cenę 17,99 euro (orientacyjnie około 80 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60518, 118 elementów, cena 17,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 5+ i 1 minifigurki w pudełku."
+   }
   },
   {
    "id": "60521",
@@ -3210,12 +3336,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 249 elementów, 2 minifigurek, 34,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 249 elementów, 2 minifigurek, 34,99 euro, 6+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 249 elementów, 34,99 euro, 6+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Zestaw z samochodem wyścigowym i motorówką, dwie minifigurki. Przeciek podaje 249 elementów, cenę 34,99 euro (orientacyjnie około 150 zł) i oznaczenie 6+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60521, 249 elementów, cena 34,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 6+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "60526",
@@ -3231,12 +3366,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 99 elementów, 2 minifigurek, 19,99 euro, 4+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 99 elementów, 2 minifigurek, 19,99 euro, 4+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 99 elementów, 19,99 euro, 4+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Dwa bolidy Formuły 1 — Alpine i Cadillac — w kategorii 4+. Przeciek podaje 99 elementów, cenę 19,99 euro (orientacyjnie około 80 zł) i oznaczenie 4+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60526, 99 elementów, cena 19,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 4+ i 2 minifigurki w pudełku."
+   }
   },
   {
    "id": "60527",
@@ -3252,12 +3396,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 528 elementów, 4 minifigurek, 59,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 528 elementów, 4 minifigurek, 59,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 528 elementów, 59,99 euro, 7+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Murek serwisowy z dwoma bolidami F1 (Williams i Aston Martin) oraz czterema minifigurkami. Przeciek podaje 528 elementów, cenę 59,99 euro (orientacyjnie około 250 zł) i oznaczenie 7+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60527, 528 elementów, cena 59,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 7+ i 4 minifigurki w pudełku."
+   }
   },
   {
    "id": "60528",
@@ -3273,12 +3426,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 1276 elementów, 5 minifigurek, 119,99 euro, 8+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 1276 elementów, 5 minifigurek, 119,99 euro, 8+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 1276 elementów, 119,99 euro, 8+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Laweta z trzema bolidami Formuły 1 — RB22, VCARB i Haas — i pięcioma minifigurkami; największy zestaw F1 w tej fali City. Przeciek podaje 1276 elementów, cenę 119,99 euro (orientacyjnie około 510 zł) i oznaczenie 8+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60528, 1276 elementów, cena 119,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 8+ i 5 minifigurki w pudełku."
+   }
   },
   {
    "id": "60536",
@@ -3294,20 +3456,29 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 1205 elementów, nieznana liczba minifigurek, 179,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
+   "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali City. Dane ze źródła: 1205 elementów, nieznana liczba minifigurek, 179,99 euro, 7+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „niska”: ten numer stoi w materiale bez zdjęcia, czyli na samej liście danych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Oficjalne dane: 1205 elementów, 179,99 euro, 7+, premiera 01.01.2027. Pole elementy trafiło co do sztuki, cena_wg_zrodla zgadza się z przelicznikiem euro na złote. Pewność przed rozstrzygnięciem zostaje bez zmian. Dane w sety.json; polskiej ceny katalogowej nadal nie ma.",
    "opis": "Nowy pociąg dużych prędkości z napędem elektrycznym, 1205 elementów — najdroższa pozycja styczniowej fali City. Przeciek podaje 1205 elementów, cenę 179,99 euro (orientacyjnie około 760 zł) i oznaczenie 7+, z premierą 1 stycznia 2027. Ten zestaw znalazł się w materiale bez zdjęcia — serwis wymienia go na podstawie samej listy, więc wiadomo o nim mniej niż o pozostałych z tej fali. Polskiej ceny katalogowej nie ma, bo LEGO zestawu nie zapowiedziało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO pokazało zestaw razem z całą styczniową falą City i przeciek sprawdził się w całości: numer 60536, 1205 elementów, cena 179,99 euro i premiera 1 stycznia 2027 zgadzają się z tym, co podawało źródło. Doszło oznaczenie wieku 7+."
+   }
   },
   {
    "id": "60520",
    "numer": "60520",
    "nazwa": "Zestaw City na styczeń 2027 (dane nieznane)",
    "seria": "City",
-   "elementy": null,
-   "cena_wg_zrodla": null,
+   "elementy": 309,
+   "cena_wg_zrodla": 150,
    "premiera_wg_zrodla": "2027-01",
    "pewnosc": "niska",
    "zrodla": [
@@ -3315,12 +3486,21 @@
      "nazwa": "StoneWars — „Verfrühter Blick auf die LEGO City Neuheiten im Januar 2027: Polizeistation, Popcorn Tuk-Tuk, Eiswagen und vieles mehr”",
      "url": "https://www.stonewars.de/news/lego-city-januar-2027/",
      "data": "2026-11-17"
+    },
+    {
+     "nazwa": "StoneWars — „LEGO City Neuheiten im Januar 2027” (oficjalne zdjęcia i dane LEGO: numery, elementy, liczba minifigurek, UVP, wiek, premiera 1 stycznia 2027)",
+     "url": "https://www.stonewars.de/news/lego-city-neuheiten-januar-2027-vorstellung/",
+     "data": "2026-12-04"
     }
    ],
    "dodano": "2026-11-18",
-   "uwagi": "18.11.2026: w materiale StoneWars z 17.11.2026 numer stoi w tabeli z samymi znakami zapytania — bez nazwy, elementów, ceny i wieku; jedyna informacja to styczniowy termin. Wpis zakładam, żeby kolejny przebieg nie zgłaszał tego numeru jako nowości.",
+   "uwagi": "18.11.2026: w materiale StoneWars z 17.11.2026 numer stoi w tabeli z samymi znakami zapytania — bez nazwy, elementów, ceny i wieku; jedyna informacja to styczniowy termin. Wpis zakładam, żeby kolejny przebieg nie zgłaszał tego numeru jako nowości.\n\n04.12.2026: ROZSTRZYGNIĘTE jako potwierdzony. Wpis miał tylko numer i miesiąc — teraz uzupełniony z oficjalnej prezentacji: 309 elementów, 34,99 euro, 6+, premiera 01.01.2027. Pewność przed rozstrzygnięciem zostaje „niska”: mieliśmy sam numer i ten numer był trafny. Zestaw w sety.json.",
    "opis": "Numer zarezerwowany pod jeszcze jeden zestaw City na styczeń 2027. W przecieku nie ma nic poza nim i terminem: nazwy, liczby elementów, ceny ani oznaczenia wiekowego nie podaje żadne źródło. Do powiedzenia o tym zestawie nie ma więc na razie nic ponad to, że najprawdopodobniej istnieje.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-04",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, który w tabelach przecieków stał z samymi znakami zapytania, okazał się autobusem wycieczkowym w motywie pandy. Doszły wszystkie dane: 309 elementów, cena 34,99 euro, wiek 6+ i premiera 1 stycznia 2027."
+   }
   },
   {
    "id": "77267",
