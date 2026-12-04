@@ -4,7 +4,7 @@ title: "LEGO Harry Potter według serialu HBO – cztery zestawy od 1 stycznia 2
 opis: "LEGO pokazało cztery zestawy Harry Potter oparte na serialu HBO: Ekspres Hogwart, pokój wspólny Gryffindoru, Privet Drive i BrickHeadz. Premiera 1 stycznia."
 seo_tytul: "LEGO Harry Potter z serialu HBO – zestawy na 2027"
 data: "2026-11-25"
-zaktualizowano: "2026-11-26"
+zaktualizowano: "2026-12-04"
 kategoria: "Premiery"
 okladka: "76487"
 zestawy: ["76487", "76482", "76481", "40992"]
@@ -12,16 +12,18 @@ zestawy: ["76487", "76482", "76481", "40992"]
 
 LEGO pokazało pierwsze zestawy z serii Harry Potter oparte na nowym serialu HBO. Cztery modele trafią do sprzedaży 1 stycznia 2027 roku, tydzień po zapowiadanej na Boże Narodzenie premierze pierwszego odcinka.
 
+**Aktualizacja (4 grudnia 2026):** zestaw figurek 40992 pojawił się na LEGO.pl, w zakładce „Wkrótce dostępne”, z polską nazwą „Harry, Draco i Hagrid — figurki” i ceną 104,99 zł. Uzupełniliśmy tabelę. Polskie ceny pozostałych trzech zestawów dopiszemy, gdy je potwierdzimy na LEGO.pl.
+
 ## Cztery zestawy na start
 
-Nowa fala jest niewielka i skupia się na początku historii: domu Dursleyów, podróży do Hogwartu i pokoju wspólnym Gryffindoru. Uzupełnia ją zestaw figurek BrickHeadz. Ceny w tabeli dotyczą krajów strefy euro.
+Nowa fala jest niewielka i skupia się na początku historii: domu Dursleyów, podróży do Hogwartu i pokoju wspólnym Gryffindoru. Uzupełnia ją zestaw figurek BrickHeadz. Ceny w euro dotyczą krajów strefy euro.
 
-| Numer | Nazwa | Elementy | Cena w strefie euro | Premiera |
-|---|---|---|---|---|
-| 76487 | Hogwarts Express & Platform 9¾ | 771 | 99,99 € | 1 stycznia 2027 |
-| 76482 | Gryffindor Common Room | 738 | 89,99 € | 1 stycznia 2027 |
-| 76481 | Privet Drive | 545 | 59,99 € | 1 stycznia 2027 |
-| 40992 | Harry, Draco and Hagrid Figures | 380 | 24,99 € | 1 stycznia 2027 |
+| Numer | Nazwa | Elementy | Cena w strefie euro | Cena na LEGO.pl | Premiera |
+|---|---|---|---|---|---|
+| 76487 | Hogwarts Express & Platform 9¾ | 771 | 99,99 € | brak danych | 1 stycznia 2027 |
+| 76482 | Gryffindor Common Room | 738 | 89,99 € | brak danych | 1 stycznia 2027 |
+| 76481 | Privet Drive | 545 | 59,99 € | brak danych | 1 stycznia 2027 |
+| 40992 | Harry, Draco i Hagrid — figurki | 380 | 24,99 € | 104,99 zł | 1 stycznia 2027 |
 
 ## Co znajdzie się w pudełkach
 

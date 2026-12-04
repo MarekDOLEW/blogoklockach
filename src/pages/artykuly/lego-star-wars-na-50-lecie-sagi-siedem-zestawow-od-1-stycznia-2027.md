@@ -4,7 +4,7 @@ title: "LEGO Star Wars na 50-lecie sagi – siedem zestawów od 1 stycznia 2027,
 opis: "LEGO zapowiedziało siedem zestawów Star Wars na 50-lecie sagi. Premiera 1 stycznia 2027, największy to plakat Nowej nadziei z 3209 elementów za 1329,99 zł."
 seo_tytul: "LEGO Star Wars na 50-lecie – 7 zestawów od stycznia 2027"
 data: "2026-11-13"
-zaktualizowano: "2026-11-14"
+zaktualizowano: "2026-12-04"
 kategoria: "Premiery"
 okladka: "75467"
 zestawy: ["75467", "75482", "75495", "75480", "75478", "75466", "75470"]
@@ -13,6 +13,8 @@ zestawy: ["75467", "75482", "75495", "75480", "75478", "75466", "75470"]
 Grupa LEGO oficjalnie zapowiedziała 12 listopada 2026 roku siedem nowych zestawów LEGO Star Wars, które trafią do sprzedaży 1 stycznia 2027 roku. Część z nich powstała z okazji 50. rocznicy premiery pierwszego filmu z sagi, przypadającej w przyszłym roku. Na LEGO.pl pojawił się już największy z nich, plakat 75467 – za 1329,99 zł. Ceny pozostałych sześciu zestawów w Polsce znamy na razie tylko nieoficjalnie.
 
 **Aktualizacja (14 listopada 2026):** na LEGO.pl, w zakładce „Wkrótce dostępne”, pojawiła się oficjalna cena drugiego zestawu z tej serii. 75466 Darth Vader — dekoracja ścienna 2 w 1 kosztuje 299,99 zł. Uzupełniliśmy tabelę.
+
+**Aktualizacja (4 grudnia 2026):** na początku grudnia LEGO oficjalnie pokazało trzy kolejne, mniejsze zestawy na 50-lecie sagi: 75463, 75464 i 75476. Również trafią do sprzedaży 1 stycznia 2027 roku i mają już polskie ceny na LEGO.pl. Opisaliśmy to w sekcji o wcześniejszych przeciekach.
 
 ## Plakat, hełm, powiększona figurka i trzy zestawy do zabawy
 
@@ -42,7 +44,9 @@ Ceny w euro pochodzą z komunikatu LEGO. Oficjalne polskie ceny mają na razie p
 
 ## Co z wcześniejszymi przeciekami
 
-W październiku na blogu pojawiła się nieoficjalna lista styczniowych zestawów Star Wars. Oficjalna zapowiedź potwierdza z niej sześć pozycji: 75466, 75470, 75478, 75480, 75495 oraz powiększoną minifigurkę Luke'a, która ostatecznie ma numer 75482. Liczby elementów i ceny w euro podawane w przeciekach dla 75466, 75470, 75478, 75480 i 75482 zgadzają się z danymi LEGO. Nowością jest plakat 75467, którego na tamtych listach nie było. W komunikacie nie ma natomiast 75463, 75464, 75476 ani 75474 Master Yoda, więc nie wiadomo, czy pojawią się w styczniu.
+W październiku na blogu pojawiła się nieoficjalna lista styczniowych zestawów Star Wars. Oficjalna zapowiedź potwierdza z niej sześć pozycji: 75466, 75470, 75478, 75480, 75495 oraz powiększoną minifigurkę Luke'a, która ostatecznie ma numer 75482. Liczby elementów i ceny w euro podawane w przeciekach dla 75466, 75470, 75478, 75480 i 75482 zgadzają się z danymi LEGO. Nowością jest plakat 75467, którego na tamtych listach nie było. W komunikacie z 12 listopada nie było natomiast 75463, 75464, 75476 ani 75474 Master Yoda. Trzy pierwsze LEGO pokazało na początku grudnia, w złoto zdobionych pudełkach jubileuszowych, z premierą 1 stycznia 2027 roku: 75463 Mikromyśliwiec X-Wing Luke'a Skywalkera (120 elementów, 62,99 zł), 75464 Myśliwiec Jedi Anakina Skywalkera (160 elementów, 104,99 zł) i 75476 Endor – zestaw bitewny (168 elementów, 126,99 zł). Mistrza Yody 75474 LEGO wciąż nie zapowiedziało.
+
+[Nowości LEGO na początek 2027](/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/)
 
 ## Czego jeszcze nie wiemy
 

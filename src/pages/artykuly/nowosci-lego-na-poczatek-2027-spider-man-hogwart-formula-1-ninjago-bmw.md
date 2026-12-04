@@ -4,13 +4,16 @@ title: "Nowości LEGO na początek 2027 – Spider-Man, Hogwart, Formuła 1, NIN
 opis: "Kilkadziesiąt nowości LEGO na styczeń 2027: Spider-Man, zimowy Hogwart, F1 w City i Editions, NINJAGO, BrickHeadz, Technic BMW. Ceny i szczegóły."
 seo_tytul: "Nowości LEGO na styczeń i marzec 2027 – przegląd i ceny"
 data: "2026-12-03"
+zaktualizowano: "2026-12-04"
 kategoria: "Premiery"
 okladka: "/zdjecia/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/1.webp"
 okladka_alt: "LEGO Marvel 67004 Epicka bitwa: Spider-Man kontra Zielony Goblin"
-zestawy: ["67004", "43058", "67001", "67002", "67022", "76483", "76479", "60528", "60526", "60527", "60530", "71055", "71876", "71877", "71879", "71881", "71882", "71888", "75463", "75464", "75476", "40994", "40995", "31395", "31396", "31397", "31398", "31399", "31400", "31401", "31403", "31404", "31411", "43324", "43340", "43059", "71054", "42250", "42249", "42245", "42254", "77280", "11392", "34101"]
+zestawy: ["67004", "43058", "67001", "67002", "67022", "76483", "76479", "60528", "60526", "60527", "60530", "71055", "71876", "71877", "71879", "71881", "71882", "71888", "75463", "75464", "75476", "40994", "40995", "31395", "31396", "31397", "31398", "31399", "31400", "31401", "31403", "31404", "31411", "43324", "43340", "43059", "71054", "42250", "42249", "42245", "42254", "77280", "11392", "34101", "42248", "42244", "42243", "42246", "30761"]
 ---
 
 1 i 2 grudnia LEGO pokazało kilkadziesiąt zestawów, które trafią do sprzedaży 1 stycznia 2027 roku, a kilka – w marcu i kwietniu. Wśród nich są nowe modele z trylogii Spider-Mana Sama Raimiego, zimowy Hogwart z „Kamienia Filozoficznego”, kolejne zestawy Formuły 1 – od City po duże modele ekspozycyjne, nowa fala NINJAGO, BrickHeadz na 10-lecie serii, nowe BMW w LEGO Technic i dziesięć zestawów Creator 3 w 1. Prawie wszystkie mają już polskie ceny na LEGO.pl – wyjątkiem są dwa duże bolidy F1 z serii Editions, przy których podajemy na razie cenę w euro.
+
+**Aktualizacja (4 grudnia 2026):** helikopter LEGO Technic 42245 trafi do sprzedaży 1 stycznia, a nie w marcu, jak podawaliśmy wcześniej. LEGO pokazało też pozostałe mniejsze zestawy Technic na styczeń oraz duży model 42248 Ferrari F80 z 2689 elementów, który również trafi do sprzedaży 1 stycznia. Poprawiliśmy sekcję o Technic.
 
 Osobno opisaliśmy dwie największe nowości z tych dni: zestaw LEGO Icons 11392 Diuna: Szej-Hulud — czerw pustyni z Arrakis oraz zupełnie nową serię LEGO Cutelings.
 
@@ -96,13 +99,22 @@ W serii Disney najciekawiej zapowiadają się dwa większe modele bez minifigure
 
 ## Technic: nowe BMW M 1000 RR i Monster Jam
 
-LEGO Technic pokazało trzy zestawy na 1 marca 2027 roku:
+LEGO Technic pokazało dwa zestawy na 1 marca 2027 roku:
 
 - 42250 Motocykl BMW M 1000 RR – 675 elementów, 349,99 zł
 - 42249 Monster Jam Grave Digger Wheelie z funkcją jazdy na tylnych kołach – 410 elementów, 219,99 zł
-- 42245 Niebieski helikopter – 133 elementy, 41,99 zł
 
-Nowe BMW to zupełnie inny model niż znany zestaw 42130 BMW M 1000 RR w skali 1:5, który kosztuje 1079,99 zł i jest teraz w dziale ostatnich sztuk na LEGO.pl – jest kilkakrotnie mniejszy i tańszy. W styczniu na półki trafi wcześniej zapowiedziany 42254 Planety Układu Słonecznego na orbitach (572 elementy, 429,99 zł). Mniejszych styczniowych zestawów Technic – m.in. drugiej serii Mighty Machines i dwóch ciężarówek Monster Jam z napędem pull-back – LEGO jeszcze oficjalnie nie pokazało. Nieoficjalnie mówi się też o dużym modelu Technic na marzec, z ponad 2600 elementami.
+Nowe BMW to zupełnie inny model niż znany zestaw 42130 BMW M 1000 RR w skali 1:5, który kosztuje 1079,99 zł i jest teraz w dziale ostatnich sztuk na LEGO.pl – jest kilkakrotnie mniejszy i tańszy. W styczniu na półki trafi wcześniej zapowiedziany 42254 Planety Układu Słonecznego na orbitach (572 elementy, 429,99 zł), a także duży model 42248 Ferrari F80 z 2689 elementów, który opisaliśmy osobno. 1 stycznia pojawią się również mniejsze zestawy Technic:
+
+- 42245 Niebieski helikopter – 133 elementy, 41,99 zł
+- 42244 Beach Buggy – 113 elementów, 9,99 €
+- 42243 Mighty Machines Series 2 – druga seria małych pojazdów w losowych opakowaniach, 4,99 € za opakowanie
+- 42246 Monster Jam Classroom Crusher
+- 30761 Sun, Earth and Moon in Orbit – 62 elementy
+
+Dla tych zestawów poza helikopterem podajemy na razie nazwy angielskie i ceny w euro; polskie dopiszemy, gdy pojawią się na LEGO.pl.
+
+[Ferrari F80 42248](/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/)
 
 ![LEGO Technic 42250 Motocykl BMW M 1000 RR](/zdjecia/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/5.webp)
 ## Co jeszcze w styczniu
