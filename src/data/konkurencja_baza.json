@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-03",
-  "przebieg": "scheduled 2026-12-03 08:00",
+  "ostatnia_aktualizacja": "2026-12-04",
+  "przebieg": "scheduled 2026-12-04 08:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 468,
+  "liczba_wpisow": 469,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-03 (Radar): metoda z dzisiejszej poprawki dziala - kadencje fanklockow i faniklockow przeczytalem RSS-em curlem (darmowe, bez cache'u, HTTP 200), a zklockow i promoklocki Firecrawlem z flaga --swiezo. Zero kredytow wyrzuconych na strony, ktore sie nie zmienily. Trzy rzeczy z tego przebiegu. (1) NAJWAZNIEJSZA LICZBA: 93. Tyle unikalnych numerow z list nowosci zklockow z 1-3.12 nie ma w naszym sety.json, mimo ze Scout pracuje codziennie - bo bierze jedna serie na przebieg, a konkurencja wrzuca cala fale styczniowa hurtem (66 pozycji 02.12, 26 03.12). To nie jest zarzut do Scouta, to pytanie o tempo: przy jednej serii dziennie fala bedzie w danych w styczniu, a przedsprzedaz i decyzje zakupowe sa teraz. Do decyzji Marka. (2) KOLEJNE OKNO PROMOCYJNE: faniklockow zapowiada 9-15.12 z gratisem 40904 od ok. 310 zl - sami z znakiem zapytania, a strona promocji LEGO.com (zaciag 03.12) nic o tym nie wie. Wpisane do kalendarza jako doniesienie, bez wstawiania do tabeli potwierdzonych. Jesli sie potwierdzi, prog spada z 625 na 310 zl, czyli do poziomu, przy ktorym gratis zmienia arytmetyke malego zamowienia - warto sprawdzic regulamin 9.12 z samego rana. (3) ARCHITEKTURA: fanklockow ma juz TRZYDZIESCI osobnych stron 'zapowiedzi 2027' (wczoraj doszly Classic, Botanicals, Friends, Okolicznosciowe). My mamy jedna strone z tabelami - mocniejsza w porownywaniu cen, slabsza na frazy per seria. Pytanie do Marka, nie zadanie."
+  "obserwacje_biezace": "2026-12-04 (Radar): PRZEBIEG BEZ TEMATU. Jedyna nowa publikacja konkurencji od wczoraj to budowla fanowska (Maluch z 400 tys. klockow) - zapisana do bazy, zeby sie nie powtarzala, i nic poza tym. Reszta ruchu u nich to republikacje wlasnych stron stalych: fanklockow odswiezyl 03.12 swoje dwa kalendarze (promocje LEGO 2026/27 i wydarzenia), gazetki BlueOcean na grudzien, wyniki konkursu, Pantasy 2026 oraz serie 2027 ART, ICONS, Editions i Technic - wszystkie te adresy sa w bazie od wczesniejszych dat. promoklocki: ZERO zmian strukturalnych wobec 03.12 (ten sam zrzut menu i kategorii, zadnej nowej sekcji ani funkcji). zklockow: nie dodali bloku z 4 grudnia, a blok z 3 grudnia urosl z 26 do 27 pozycji - jedyny nowy numer to 42248. Postep po wczorajszym zgloszeniu: Scout przebiegiem 2705314 wziął cala styczniowa fale City (21 zestawow, 60513-60541 plus saszetka 30744), czyli z 93 brakujacych numerow zostaje 73. Tempo nadal jedna fala na przebieg - pytanie o hurt zostaje otwarte u Marka, dzisiejszy przebieg niczego do niego nie dodaje. Maila nie wysylam: nic nie zasluguje na piatke."
  },
  "publikacje": [
   {
@@ -5536,6 +5536,17 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Jedyna zmiana strukturalna wobec 02.12: z menu zniknal link /black-friday-lego (sekcja sezonowa wycofana po kampanii). Kalendarze adwentowe zostaja. Reszta roznic to rotacja kart produktowych - weszly City 60517-60541, Creator 31395, Disney 43332 i Minecraft 21605, czyli ta sama fala styczniowa, ktora u nas nie istnieje. Lista porownywanych sklepow bez zmian."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Kultowy Maluch z 400 000 klocków! Jesteście ciekawi jak wygląda?",
+   "url": "https://faniklockow.pl/2026/12/03/kultowy-maluch-z-400-000-klockow-jestescie-ciekawi-jak-wyglada/",
+   "data_publikacji": "2026-12-03",
+   "data_wykrycia": "2026-12-04",
+   "typ": "inne",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Budowla fanowska (Fiat 126p z 400 tys. klockow), nie zestaw LEGO. Zero przelozenia na ruch zakupowy - zapis tylko po to, zeby kolejny przebieg tego nie raportowal."
   }
  ],
  "obserwacje_strategiczne": {
