@@ -915,6 +915,8 @@ Poza listą dla ludzi: `/serie/marvel/` wypadł z indeksu (09.11 zindeksowany, 1
 
 ↻ 2026-11-20: nadal aktualne — piątkowy krok Smyka znowu uciął oferty (572→246, zero z datą 20.11; „Dane wt" potwierdziły blokadę bota). Oferty przywrócone z origin/main, Smyk z powrotem na 572.
 
+↻ 2026-12-04: krok Smyka dziś zadziałał (470 ofert, wszystkie ze świeżą datą) — blokada bota puściła; bramka w feedy-lego.py nadal warta wdrożenia na wypadek nawrotu (trzy incydenty: 13, 20, 27.11).
+
 ## 2026-11-13 08:20 · RADAR · Do zrobienia
 
 **BrickLink · 12.11** — Serwis wrócił po sześciu dniach: `bricklink.com` nie przekierowuje już na `maintenance.bricklink.com`, tylko serwuje normalną stronę główną z katalogiem (21 920 zestawów, 97 246 części) i opiniami sprzedających sprzed minut.
