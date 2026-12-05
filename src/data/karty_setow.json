@@ -3,7 +3,7 @@
   "opis": "Karty katalogowo-sprzedażowe zestawów: akapity opisu + FAQ. Renderowane na /zestaw/<nr>/ POD tabelą cen.",
   "zrodlo": "teksty Piotra Maculewicza (docx), przetworzone: usunięte odwołania do danych historycznych (nie mamy ich), dopisane akapity redakcyjne wg progu elementów (501-1200: +1, 1201+: +2), placeholdery zamienione na linki wewnętrzne",
   "pola": "akapity[] (HTML z linkami), faq[{q,a}], metryka{}, elementy, seria, nazwa",
-  "zaktualizowano": "2026-11-20",
+  "zaktualizowano": "2026-12-05",
   "serie_wgrane": [
    "Animal Crossing",
    "Architecture",
@@ -118462,6 +118462,1883 @@
    {
     "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Friends w podobnej cenie?",
     "a": "Dom Mii 41369 kosztował 299,99 zł i ma 715 elementów, czyli więcej niż restauracja (624), ale zamiast lokalu z kuchnią i balkonem daje rodzinną chatę z pokojami i studnią. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "11227": {
+  "seria": "Koci Domek Gabi",
+  "nazwa": "Koci Domek Gabi i Psi Domek Doozie",
+  "elementy": 133,
+  "akapity": [
+   "Gabi i jej młodsza siostra Doozie mają w tym zestawie po własnym miniaturowym domku. Koci Domek Gabi i Psi Domek Doozie łączy obie budowle jasną zjeżdżalnią, która prowadzi prosto do basenu.",
+   "W kuchni Doozie czekają lody i ciasteczka, a w domku Gabi jest miejsce na chwilę dbania o siebie. Na piętrach urządzono przytulne sypialnie, w których siostry kładą się spać po całym dniu zabawy.",
+   "Zestaw 11227 zawiera 133 elementy, w tym duże klocki startowe, a każda torebka ma części jednego modelu. Przeznaczono go dla przedszkolaków (4+). Cała scenka mierzy 22 cm szerokości i 11 cm wysokości. Sprzedaż zacznie się w Nowy Rok 2027, a domki można połączyć z innymi zestawami z serii, budując większy świat Gabi."
+  ],
+  "metryka": {
+   "Numer": "11227",
+   "Nazwa": "Koci Domek Gabi i Psi Domek Doozie",
+   "Seria": "Koci domek Gabi",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "133",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "2 mikrolaleczki: Gabi i Doozie",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,64 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Koci domek Gabi",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na ile LEGO wyceniło Koci Domek Gabi i Psi Domek Doozie?",
+    "a": "Na 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie smakołyki są w kuchni Doozie?",
+    "a": "Lody i ciasteczka."
+   },
+   {
+    "q": "Dlaczego zestaw nadaje się dla przedszkolaka?",
+    "a": "Ma duże klocki startowe, a każda torebka zawiera części jednego modelu."
+   },
+   {
+    "q": "Czym połączono oba domki?",
+    "a": "Zjeżdżalnią prowadzącą do basenu."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Koci domek Gabi?",
+    "a": "Pozostałe zestawy serii przedstawiają kolejne pokoje i miejsca z serialu, które można łączyć z tymi domkami. <a href=\"/serie/koci-domek-gabi/\">Zobacz wszystkie zestawy LEGO Koci Domek Gabi</a>"
+   }
+  ]
+ },
+ "11515": {
+  "seria": "Botanicals",
+  "nazwa": "Bukiet piwonii",
+  "elementy": 633,
+  "akapity": [
+   "Piwonie w trzech postaciach, pojedyncze, półpełne i jako pąki tuż przed rozkwitem, składają się na Bukiet piwonii, nowość LEGO Botanicals. Płatki mają odcienie brzoskwiniowy, jasnoróżowy i ciemnoróżowy, a środki kwiatów wypełniają jaskrawożółte pręciki. Bukiet zaprojektowano z myślą o dorosłych, którzy lubią odprężające budowanie i dekoracje do domu. Według LEGO kwiaty mają być elegancką ozdobą i naturalnym pretekstem do rozmowy.",
+   "Realistyczna faktura płatków oddaje złożoną i delikatną budowę tych kwiatów. Najdłuższa łodyga sięga 41 cm, więc bukiet zmieści się w standardowym wazonie. Kwiaty można złożyć i dopasować do własnych upodobań, a potem postawić w domu lub w biurze. Producent przedstawia bukiet jako przemyślaną alternatywę dla tradycyjnych kwiatów: te pąki nigdy nie zwiędną i nie potrzebują ani słońca, ani wody. Piwonie mogą też być romantycznym prezentem dla kobiety lub mężczyzny.",
+   "Bukiet 11515 składa się z 633 elementów, a jego odbiorcami są dorośli (18+). Premierę zaplanowano na Nowy Rok 2027. Bukiet wpisuje się w kolekcję Botanicals obok sukulentów i innych roślin.",
+   "Gdyby stanął obok 17 zestawów LEGO Botanicals z 2026 roku, byłby 4. co do wielkości. Za element płaci się tu katalogowo 0,41 zł, przy typowych dla serii 0,43 zł."
+  ],
+  "metryka": {
+   "Numer": "11515",
+   "Nazwa": "Bukiet piwonii",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "633",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po jakiej cenie będzie sprzedawany Bukiet piwonii?",
+    "a": "Zestaw będzie kosztować 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Do jakiego wazonu pasuje bukiet?",
+    "a": "Do standardowego, bo najdłuższa łodyga ma 41 cm."
+   },
+   {
+    "q": "Jakie kolory mają piwonie?",
+    "a": "Brzoskwiniowy, jasnoróżowy i ciemnoróżowy, z jaskrawożółtymi pręcikami."
+   },
+   {
+    "q": "Dla kogo zaprojektowano bukiet?",
+    "a": "Dla dorosłych, którzy lubią odprężające budowanie i dekoracje do domu."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Kategoria zbiera bukiety i rośliny do ustawienia w wazonie lub doniczce, od dużych kompozycji po pojedyncze kwiaty. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11516": {
+  "seria": "Botanicals",
+  "nazwa": "Gałązki kwiatów wiśni",
+  "elementy": 405,
+  "akapity": [
+   "Gałęzie z białymi płatkami i różowymi pąkami, osadzone w wazonie w odcieniu morskiego błękitu, tworzą zestaw LEGO 11516 Gałązki kwiatów wiśni z linii Botanicals. Wazon jest tu częścią zestawu, a drobne kwiaty pokrywają gałęzie podobnie jak na prawdziwym drzewie wiśni.",
+   "Kompozycja jest wysoka na 21 cm i szeroka na 18 cm, więc pasuje na półkę lub biurko. LEGO wiąże kwitnącą wiśnię z nowymi początkami i proponuje zestaw jako prezent na Księżycowy Nowy Rok albo podziękowanie dla bliskiej osoby. Realistyczna faktura i odwzorowane detale mają oddać wdzięk tej rośliny.",
+   "Gałązki składają się z 405 elementów. To nowość na rok 2027 dla dorosłych konstruktorów, a w serii Botanicals gałązki należą do kompozycji, które można ustawiać razem z innymi roślinami."
+  ],
+  "metryka": {
+   "Numer": "11516",
+   "Nazwa": "Gałązki kwiatów wiśni",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "405",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,31 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za jaką kwotę LEGO sprzeda Gałązki kwiatów wiśni?",
+    "a": "126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "W jakim wazonie stoją gałązki?",
+    "a": "W dołączonym do zestawu wazonie w odcieniu morskiego błękitu."
+   },
+   {
+    "q": "Kwiaty jakiego drzewa przedstawia zestaw?",
+    "a": "Kwitnącej wiśni, z białymi płatkami i różowymi pąkami."
+   },
+   {
+    "q": "Jaki jest rozmiar gotowej kompozycji?",
+    "a": "21 cm wysokości, 18 cm szerokości i 15 cm głębokości."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Do tej kategorii należą rośliny i kwiaty z klocków na półkę lub biurko, także te w zbudowanych wazonach. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11519": {
+  "seria": "Botanicals",
+  "nazwa": "Dzika orchidea",
+  "elementy": 606,
+  "akapity": [
+   "Orchidea Vanda coerulea ma intensywnie niebieskie kwiaty. Dzika orchidea 11519 z kolekcji LEGO Botanicals pokazuje ją razem z korzeniami powietrznymi i mchem na gałęzi, wśród drobnych elementów dzikiej przyrody, więc całość przypomina miniaturowy leśny ekosystem. Kwiaty są regulowane, można więc zmieniać ich ułożenie według własnego pomysłu.",
+   "Kompozycja osiąga 30 cm wysokości, 34 cm szerokości i 11 cm głębokości. LEGO proponuje ją do salonu, sypialni, gabinetu czy ogrodu zimowego. Seria Botanicals ma już kilka orchidei, a ta ma być bardziej naturalnym dodatkiem do kolekcji. Kwiat nie wymaga podlewania ani pielęgnacji i według LEGO symbolizuje nowy początek, dlatego bywa proponowany jako prezent dla dorosłych na różne okazje. LEGO opisuje go jako zestaw naturalnej wielkości, który ma dodać wnętrzu odrobinę natury.",
+   "Na całość składa się 606 elementów, a odbiorcami są dorośli. Premiera nastąpi 4 stycznia 2027, a uczestnicy programu LEGO Insiders będą mogli zdobyć orchideę wcześniej, od 1 stycznia, czyli trzy dni przed pozostałymi klientami.",
+   "Gdyby stanął obok 17 zestawów LEGO Botanicals z 2026 roku, byłby 4. co do wielkości. Za element płaci się tu katalogowo 0,43 zł, przy typowych dla serii 0,43 zł."
+  ],
+  "metryka": {
+   "Numer": "11519",
+   "Nazwa": "Dzika orchidea",
+   "Seria": "Botanicals",
+   "Premiera": "4 stycznia 2027",
+   "Liczba elementów": "606",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,43 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 4 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Dzika orchidea – jaka jest jej cena katalogowa?",
+    "a": "Orchidea będzie kosztować 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jaki gatunek przedstawia model?",
+    "a": "Orchideę Vanda coerulea o intensywnie niebieskich kwiatach."
+   },
+   {
+    "q": "Czym różni się ta orchidea od innych w serii?",
+    "a": "Według LEGO jest bardziej naturalnym dodatkiem do serii, która ma już kilka orchidei."
+   },
+   {
+    "q": "Kiedy orchidea będzie dostępna?",
+    "a": "4 stycznia 2027, a dla uczestników LEGO Insiders już od 1 stycznia."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Na liście podobnych są inne orchidee z serii Botanicals, a dalej pozostałe kwiaty i rośliny do wazonu. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11522": {
+  "seria": "Botanicals",
+  "nazwa": "Cudownie pastelowy bukiet kwiatów",
+  "elementy": 650,
+  "akapity": [
+   "Szesnaście łodyg z różnych stron świata tworzy Cudownie pastelowy bukiet kwiatów, zestaw LEGO Botanicals 11522 przeznaczony dla dorosłych. W bukiecie są lewkonia, dwa orliki, trzy herbaciane róże, płomyk, dwa zawilce, dwie wdówki, trzy jeżówki oraz paprotki. Kolory są delikatne i pastelowe, a płatki mają cieniowane, płynnie przechodzące odcienie i misterne detale, dzięki czemu całość działa jak wiosenna dekoracja przez cały rok.",
+   "Długość łodyg można zmieniać, a kwiaty układać według własnego pomysłu, więc każdy bukiet może wyglądać trochę inaczej. Gotowa kompozycja ma 40 cm wysokości, czyli tyle, ile bukiet prawdziwych kwiatów, ale nie wymaga pielęgnacji. Zestaw da się też połączyć z innymi bukietami Botanicals w większą, unikatową aranżację.",
+   "Na całość składa się 650 elementów, a zestaw ma oznaczenie 18+. Kwiaty mają wnieść naturalną elegancję i kolor do domu albo miejsca pracy, a LEGO proponuje je też jako upominek na Dzień Matki, Dzień Ojca, Walentynki czy urodziny. Bukiet trafi do sprzedaży 1 lutego 2027.",
+   "Gdyby stanął obok 17 zestawów LEGO Botanicals z 2026 roku, byłby 4. co do wielkości. Za element płaci się tu katalogowo 0,40 zł, przy typowych dla serii 0,43 zł."
+  ],
+  "metryka": {
+   "Numer": "11522",
+   "Nazwa": "Cudownie pastelowy bukiet kwiatów",
+   "Seria": "Botanicals",
+   "Premiera": "1 lutego 2027",
+   "Liczba elementów": "650",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,40 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 lutego 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie będzie Cudownie pastelowy bukiet kwiatów?",
+    "a": "Zestaw wyceniono na 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie kwiaty są w bukiecie?",
+    "a": "Lewkonia, dwa orliki, trzy herbaciane róże, płomyk, dwa zawilce, dwie wdówki, trzy jeżówki i paprotki, razem 16 łodyg."
+   },
+   {
+    "q": "Jak wysoki jest gotowy bukiet?",
+    "a": "Ma 40 cm, tyle co bukiet z prawdziwych kwiatów."
+   },
+   {
+    "q": "Ile kosztuje jeden element?",
+    "a": "Około 0,40 zł. To wskaźnik pomocniczy; o wartości zestawu decyduje raczej 16 łodyg i 40 cm gotowej kompozycji."
+   },
+   {
+    "q": "Na ile punktów LEGO Insiders można liczyć przy zakupie?",
+    "a": "Zakup daje 390 punktów."
+   },
+   {
+    "q": "Jaki zestaw LEGO Botanicals warto kupić zamiast tego modelu?",
+    "a": "Kto szuka czegoś mniejszego, może wybrać Kwiaty dzwonków (11534) za 20,99 zł: 57 elementów, 19 cm wysokości i jeden gatunek zamiast 16 łodyg różnych kwiatów. Oba zestawy można też połączyć w jeden bukiet. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11532": {
+  "seria": "Botanicals",
+  "nazwa": "Kwiaty jaskrów",
+  "elementy": 78,
+  "akapity": [
+   "Dwie łodygi jaskrów w różnych fazach kwitnienia, z jasnożółtymi płatkami, zielonymi liśćmi i świeżymi pąkami: tak wygląda 11532 Kwiaty jaskrów, mały zestaw z kolekcji wiosennych kwiatów LEGO Botanicals. Wystarczy 78 elementów, a kwiaty przekraczają 21 cm wysokości.",
+   "Jaskry można postawić osobno w wazonie, którego nie dołączono, albo połączyć z innymi kwiatami z tej kolekcji w jeden bukiet. Każdy z tych kwiatów niesie pozytywne znaczenie. Do zachowania świeżego wyglądu przez cały rok nie potrzebują wody, słońca ani nawozu.",
+   "W przeciwieństwie do bukietów oznaczonych 18+ ten nadaje się już dla ośmiolatków, np. jako ozdoba biurka czy szafki nocnej. Premiera przypada na Nowy Rok 2027."
+  ],
+  "metryka": {
+   "Numer": "11532",
+   "Nazwa": "Kwiaty jaskrów",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "78",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "20,99 zł",
+   "Cena katalogowa za element": "0,27 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals, kolekcja wiosennych kwiatów",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Kwiaty jaskrów – ile kosztuje ten zestaw?",
+    "a": "20,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Pąki czy rozkwitnięte kwiaty – co przedstawia zestaw?",
+    "a": "Jedno i drugie: dwie łodygi są w różnych fazach kwitnienia, z płatkami i pąkami."
+   },
+   {
+    "q": "Dla kogo przeznaczono jaskry?",
+    "a": "Dla dzieci od 8 lat i dorosłych, którzy lubią kwiaty."
+   },
+   {
+    "q": "Jaskry można łączyć z innymi kwiatami z serii?",
+    "a": "Tak, z pozostałymi wiosennymi kwiatami z kolekcji tworzą jeden bukiet."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "W kolekcji wiosennych kwiatów są też inne gatunki, które razem tworzą jeden bukiet. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11533": {
+  "seria": "Botanicals",
+  "nazwa": "Kwiaty malwy",
+  "elementy": 56,
+  "akapity": [
+   "Fioletoworóżowe płatki, zielone liście i pączki na regulowanych łodygach tworzą Kwiaty malwy 11533, małą kompozycję LEGO Botanicals. Ruchome łodygi pozwalają ułożyć kwiaty tak, by naśladowały naturalny cykl wzrostu malwy, a liliowe płatki nadają kompozycji wiosenny charakter.",
+   "Najwyższa łodyga ma 19 cm, więc kwiaty zmieszczą się w zwykłym wazonie. Małą kompozycję można postawić osobno albo dołożyć do bukietu z innych kwiatów Botanicals. Kwiaty nie potrzebują wody, słońca ani nawozu, a mimo to wyglądają świeżo przez cały rok.",
+   "Całość to zaledwie 56 elementów, a kategoria wiekowa 8+ sprawia, że zestaw nadaje się także do pokoju nastolatka. Do sprzedaży trafi pierwszego dnia 2027 roku jako ozdoba dla miłośników kwiatów."
+  ],
+  "metryka": {
+   "Numer": "11533",
+   "Nazwa": "Kwiaty malwy",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "56",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "20,99 zł",
+   "Cena katalogowa za element": "0,37 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile można kupić Kwiaty malwy?",
+    "a": "Za 20,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Łodygi malwy są ruchome?",
+    "a": "Tak, są regulowane i naśladują naturalny cykl rozwoju malwy."
+   },
+   {
+    "q": "Na jaką wysokość sięga bukiet?",
+    "a": "Najwyższa łodyga ma 19 cm."
+   },
+   {
+    "q": "Ile kosztuje jeden element?",
+    "a": "Około 0,37 zł. To wskaźnik pomocniczy, który przy tak małym zestawie niewiele mówi o jego wartości."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Ta sama seria obejmuje inne kwiaty Botanicals do łączenia w bukiet. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11534": {
+  "seria": "Botanicals",
+  "nazwa": "Kwiaty dzwonków",
+  "elementy": 57,
+  "akapity": [
+   "Dzwonki kwitną tu na kilku etapach naraz: obok rozwiniętych kwiatów są pąki, a delikatne pastelowe płatki opadają jak u prawdziwej rośliny. Zestaw LEGO Botanicals 11534 Kwiaty dzwonków ma regulowane łodygi i zielone liście, więc kompozycję da się ułożyć tak, by przypominała bukiet zerwanych na łące polnych kwiatów.",
+   "Niebieskie kwiaty mają 19 cm wysokości. Mogą stanąć na stoliku w salonie, na komodzie w sypialni albo na półce w łazience, a w większym bukiecie łączą się z innymi polnymi kwiatami Botanicals. Do zbudowania jest 57 elementów, zestaw oznaczono jako 8+ i będzie dostępny od 1 stycznia 2027. Dzwonki z klocków nie zwiędną i nie wymagają podlewania."
+  ],
+  "metryka": {
+   "Numer": "11534",
+   "Nazwa": "Kwiaty dzwonków",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "57",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "20,99 zł",
+   "Cena katalogowa za element": "0,37 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile kosztują Kwiaty dzwonków?",
+    "a": "20,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakiego koloru są dzwonki?",
+    "a": "Niebieskie, z delikatnie opadającymi pastelowymi płatkami i zielonymi liśćmi."
+   },
+   {
+    "q": "Gdzie najlepiej je postawić?",
+    "a": "Na stoliku w salonie, komodzie w sypialni albo półce w łazience."
+   },
+   {
+    "q": "Ile wychodzi za jeden element?",
+    "a": "Mniej więcej 0,37 zł. Traktuj to jako wskaźnik pomocniczy, bo przy 57 elementach o cenie decyduje raczej gotowa kompozycja niż liczba części."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Najbliżej są inne małe kwiaty Botanicals w tej samej cenie, np. groszek pachnący, nasturcja i cykoria, które razem z dzwonkami tworzą większy bukiet. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11535": {
+  "seria": "Botanicals",
+  "nazwa": "Kwiaty groszku pachnącego",
+  "elementy": 69,
+  "akapity": [
+   "Groszek pachnący kojarzy się z przydomowym ogródkiem i właśnie ten klimat ma wnieść do mieszkania zestaw LEGO Botanicals 11535 Kwiaty groszku pachnącego. Różowe kwiaty, subtelne pąki i realistyczna zieleń siedzą na regulowanych łodygach, dzięki którym kształt kompozycji można dopasować do miejsca. Bukiet ma 22 cm wysokości i zmieści się w standardowym wazonie.",
+   "Groszek można postawić samodzielnie albo dołożyć do innych kwiatów z serii, z którymi łatwo tworzy wspólną aranżację. Z klocków nie wyblaknie ani nie zwiędnie, niezależnie od tego, gdzie stanie. Zestaw obejmuje 69 elementów, ma oznaczenie 8+, a premierę wyznaczono na 1 stycznia 2027. LEGO proponuje go m.in. jako czuły upominek na Dzień Matki."
+  ],
+  "metryka": {
+   "Numer": "11535",
+   "Nazwa": "Kwiaty groszku pachnącego",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "69",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "20,99 zł",
+   "Cena katalogowa za element": "0,30 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena zestawu Kwiaty groszku pachnącego?",
+    "a": "Katalogowo 20,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "W jakim kolorze są kwiaty groszku?",
+    "a": "W różowym, z subtelnymi pąkami i zielonymi liśćmi na regulowanych łodygach."
+   },
+   {
+    "q": "Czy bukiet zmieści się w zwykłym wazonie?",
+    "a": "Tak, przy 22 cm wysokości pasuje do standardowego wazonu."
+   },
+   {
+    "q": "Od ilu lat jest ten zestaw?",
+    "a": "Od 8 lat. LEGO kieruje go zarówno do początkujących botaników, jak i do prawdziwych pasjonatów kwiatów."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Botanicals w podobnej cenie?",
+    "a": "Za te same 20,99 zł są Kwiaty dzwonków (11534) z 57 elementami i 19 cm wysokości oraz Kwiaty nasturcji (11536) z 75 elementami i 23 cm. Groszek z 69 elementami i 22 cm plasuje się pomiędzy nimi. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11536": {
+  "seria": "Botanicals",
+  "nazwa": "Kwiaty nasturcji",
+  "elementy": 75,
+  "akapity": [
+   "Pomarańczowe kwiaty, bujna zieleń i pączki na ruchomych łodygach składają się na zestaw LEGO Botanicals 11536 Kwiaty nasturcji. Kompozycja pokazuje roślinę na każdym etapie kwitnienia, a jej 23 cm wysokości odpowiada naturalnym rozmiarom nasturcji, więc pasuje do typowego wazonu.",
+   "Zestaw liczy 75 elementów i ma oznaczenie 8+, ale z budowy ucieszą się także dorośli miłośnicy roślin. Nasturcję można połączyć z innymi kwiatami z serii w spersonalizowany bukiet albo postawić osobno, na przykład na szafce nocnej czy biurku. LEGO podsuwa ją jako prezent na Dzień Matki i jako upominek dla dziewczynki sypiącej kwiaty na ślubie. Do sprzedaży wejdzie 1 stycznia 2027 jako jeden z kilku małych kwiatów Botanicals tej zimy."
+  ],
+  "metryka": {
+   "Numer": "11536",
+   "Nazwa": "Kwiaty nasturcji",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "75",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "20,99 zł",
+   "Cena katalogowa za element": "0,28 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile można kupić Kwiaty nasturcji?",
+    "a": "Cena katalogowa wynosi 20,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Na jakim etapie kwitnienia jest nasturcja?",
+    "a": "Na każdym naraz: są rozwinięte pomarańczowe kwiaty, liście i pączki."
+   },
+   {
+    "q": "Czy łodygi da się przestawiać?",
+    "a": "Tak, są ruchome i wytrzymałe, więc kwiaty można ustawiać w różnych pozycjach."
+   },
+   {
+    "q": "Czy to dobry prezent na Dzień Matki?",
+    "a": "LEGO wymienia go właśnie jako prezent na tę okazję, a także dla dziewczynki z kwiatami na ślubie."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Bliskie są małe kwiaty z tej samej serii, takie jak dzwonki, groszek pachnący i cykoria, z którymi nasturcja tworzy wspólny bukiet. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "11537": {
+  "seria": "Botanicals",
+  "nazwa": "Kwiaty cykorii",
+  "elementy": 73,
+  "akapity": [
+   "Cykoria to polny kwiat o jasnoniebieskich płatkach, a zestaw LEGO Botanicals 11537 Kwiaty cykorii zamienia ją w miniaturowy bukiet z klocków. Na dwóch solidnych łodygach rozkwitają niebieskofioletowe kwiaty i pąki w różnych fazach, otoczone realistycznymi liśćmi. Kompozycja osiąga 24 cm wysokości, więc można ją postawić w standardowym wazonie, osobno albo w leśnej aranżacji z innymi kwiatami serii.",
+   "Do budowy potrzeba 73 elementów. Zestaw jest kierowany zarówno do ośmiolatków i starszych dzieci, jak i do dorosłych, którzy lubią rośliny i kreatywne zajęcia. W sprzedaży pojawi się 1 stycznia 2027, tego samego dnia co dzwonki, groszek i nasturcja z tej serii. Cykoria z klocków nigdy nie straci koloru."
+  ],
+  "metryka": {
+   "Numer": "11537",
+   "Nazwa": "Kwiaty cykorii",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "73",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "20,99 zł",
+   "Cena katalogowa za element": "0,29 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Cykoria z klocków – ile kosztuje?",
+    "a": "Ten mały zestaw kosztuje 20,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z ilu łodyg składa się kompozycja?",
+    "a": "Z dwóch, każda z kwiatami w innej fazie kwitnienia."
+   },
+   {
+    "q": "Do jakiego wazonu pasują kwiaty cykorii?",
+    "a": "Do standardowego, bo kompozycja ma 24 cm wysokości."
+   },
+   {
+    "q": "Kiedy zestaw będzie dostępny?",
+    "a": "Od 1 stycznia 2027."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Pokrewne są pozostałe małe kwiaty z serii, czyli dzwonki, groszek pachnący i nasturcja, a do większej kompozycji także bukiety dla dorosłych. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "40976": {
+  "seria": "Seasonal",
+  "nazwa": "Lew dobrobytu",
+  "elementy": 411,
+  "akapity": [
+   "Sezonowy model 40976 Lew dobrobytu przedstawia figurkę lwa z klocków. Premiera zestawu przypada na 1 stycznia 2027. Do budowy przygotowano 411 elementów, a zestaw ma kategorię wiekową 9+."
+  ],
+  "metryka": {
+   "Numer": "40976",
+   "Nazwa": "Lew dobrobytu",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "411",
+   "Wiek": "9+",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,31 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "zestawy sezonowe LEGO",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027",
+   "Seria": "LEGO Seasonal"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę katalogową ma Lew dobrobytu?",
+    "a": "Zestaw będzie kosztować 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Do jakiej grupy zestawów należy lew?",
+    "a": "Do zestawów sezonowych LEGO."
+   },
+   {
+    "q": "Z ilu elementów składa się lew?",
+    "a": "Z 411."
+   },
+   {
+    "q": "Kiedy zestaw będzie dostępny?",
+    "a": "Od 1 stycznia 2027."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Seasonal?",
+    "a": "Kategoria obejmuje zestawy sezonowe LEGO. <a href=\"/serie/seasonal/\">Zobacz wszystkie zestawy LEGO Seasonal</a>"
+   }
+  ]
+ },
+ "40992": {
+  "seria": "BrickHeadz",
+  "nazwa": "Harry, Draco i Hagrid – figurki",
+  "elementy": 380,
+  "akapity": [
+   "Trzy figurki BrickHeadz w jednym pudełku: zestaw 40992 Harry, Draco i Hagrid – figurki przedstawia postacie wzorowane na serialu HBO Original o Harrym Potterze. Harry i Draco mają swetry z Hogwartu i różdżki, a Hagrid trzyma swoją charakterystyczną różową parasolkę.",
+   "Figurki stoją na płytkach konstrukcyjnych, do których dołączono złote płytki z okazji 10-lecia serii LEGO BrickHeadz. Hagrid jest wyraźnie wyższy od pozostałych: sięga 9 cm, a Harry i Draco po 6 cm. Taki komplet pozwala odtworzyć ulubione sceny z serialu albo ustawić trójkę na półce lub biurku.",
+   "Na zbudowanie całej trójki potrzeba 380 elementów. Zestaw przeznaczono dla fanów od 10 lat, a figurki pojawią się w sprzedaży w 2027 roku, w jubileuszowym roku serii BrickHeadz."
+  ],
+  "metryka": {
+   "Numer": "40992",
+   "Nazwa": "Harry, Draco i Hagrid – figurki",
+   "Seria": "BrickHeadz",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "380",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "3 figurki: Harry Potter, Draco Malfoy i Rubeus Hagrid",
+   "Cena katalogowa w Polsce": "104,99 zł",
+   "Cena katalogowa za element": "0,28 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO BrickHeadz, 10-lecie serii; licencja Harry Potter",
+   "Dystrybucja": "ekskluzywny produkt LEGO"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę LEGO podaje dla zestawu 40992?",
+    "a": "Na zestaw przewidziano 104,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czym wyróżniają się podstawki figurek?",
+    "a": "Do płytek dołączono złote płytki z okazji 10-lecia serii LEGO BrickHeadz."
+   },
+   {
+    "q": "Jakiej wysokości są figurki?",
+    "a": "Harry i Draco mają po 6 cm, a Hagrid 9 cm."
+   },
+   {
+    "q": "Czy zestaw będzie w szerokiej sprzedaży?",
+    "a": "Nie. LEGO oznacza go jako produkt ekskluzywny."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO BrickHeadz?",
+    "a": "Warto zajrzeć do innych figurek BrickHeadz z postaciami z Harry’ego Pottera. <a href=\"/serie/brickheadz/\">Zobacz wszystkie zestawy LEGO BrickHeadz</a>"
+   }
+  ]
+ },
+ "42254": {
+  "seria": "Technic",
+  "nazwa": "Planety Układu Słonecznego na orbitach",
+  "elementy": 572,
+  "akapity": [
+   "Osiem planet krążących wokół Słońca, każda z inną prędkością, poruszane jednym ręcznym mechanizmem: Planety Układu Słonecznego na orbitach to mechaniczny model LEGO Technic. Napęd z przekładniami porusza jednocześnie wszystkimi planetami, a żeby zacząć od nowa, ustawia się je ręcznie w jednej linii.",
+   "Do każdej planety dołączono osobną tabliczkę z ciekawostkami, więc model sprawdzi się jako pomoc przy nauce astronomii. To zabawka edukacyjna z zakresu STEM, która ożywia astronomię dzięki mechanicznym funkcjom. Producent zachęca, by zamienić naukę STEM w praktyczną podróż po kosmosie, a model przybliża przy tym także tajniki fizyki. Zestaw 42254 ma 572 elementy. Zalecany wiek to 10+.",
+   "Rozmiar zależy od położenia planet: gdy stoją w linii, model ma ponad 27 cm wysokości i 26 cm szerokości, a przy największym rozsunięciu szerokość przekracza 38 cm. Model będzie dostępny od 1 stycznia 2027, a jego zakup daje 645 punktów LEGO Insiders. LEGO poleca go też jako ozdobę pokoju miłośnika kosmosu.",
+   "Gdyby stanął obok 30 zestawów LEGO Technic z 2026 roku, byłby 18. co do wielkości. Za element płaci się tu katalogowo 0,75 zł, przy typowych dla serii 0,40 zł."
+  ],
+  "metryka": {
+   "Numer": "42254",
+   "Nazwa": "Planety Układu Słonecznego na orbitach",
+   "Seria": "Technic",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "572",
+   "Wiek": "10+",
+   "Cena katalogowa w Polsce": "429,99 zł",
+   "Cena katalogowa za element": "0,75 zł",
+   "Typ zestawu": "mechaniczny",
+   "Kolekcja / system": "LEGO Technic, modele STEM",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę ma zestaw Planety Układu Słonecznego na orbitach?",
+    "a": "Cena katalogowa wynosi 429,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak wprawia się planety w ruch?",
+    "a": "Ręcznie napędzanym mechanizmem z przekładniami, który porusza wszystkimi planetami naraz."
+   },
+   {
+    "q": "Czemu służą tabliczki przy planetach?",
+    "a": "Każda ma ciekawostki o jednej planecie, więc model może pomagać w nauce astronomii."
+   },
+   {
+    "q": "Do jakiej szerokości rozsuwa się model?",
+    "a": "Do ponad 38 cm, gdy planety są maksymalnie oddalone od siebie."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "Dobrym uzupełnieniem będą inne modele Technic z działającymi przekładniami i zestawy STEM. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42717": {
+  "seria": "Friends",
+  "nazwa": "Rodzinny domek",
+  "elementy": 212,
+  "akapity": [
+   "Różowy dom dla lalek w serii LEGO Friends ma otwartą konstrukcję typu „wnętrze na zewnątrz”, więc do pokoi zagląda się z każdej strony. Mieszka tu rodzina: rodzice Isabella i Brian, mała Chloe oraz kotek Shadow.",
+   "Na dole jest kuchnia z przekąskami i sokiem, a na piętrze łazienka i sypialnie z łóżkami dla każdej minilaleczki. W domu jest też toaletka. Z sypialni prowadzi zjeżdżalnia do ogrodu, a konewka przyda się tam do podlewania kwiatów i drzewa. Do zabawy z kotkiem są szczotka i kłębek włóczki.",
+   "Rodzinny domek 42717 ma premierę w Nowy Rok 2027. Zestaw ma 212 elementów, a gotowy dom jest wysoki na 18 cm i szeroki na 21 cm. LEGO poleca go dzieciom od 5 lat. Dom można łączyć z innymi budynkami z Heartlake."
+  ],
+  "metryka": {
+   "Numer": "42717",
+   "Nazwa": "Rodzinny domek",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "212",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "3 minilaleczki: Isabella, Brian i Chloe; kotek Shadow",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,83 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends, miasto Heartlake",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztował Rodzinny domek?",
+    "a": "Będzie kosztował 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie zwierzę mieszka z rodziną?",
+    "a": "Kotek Shadow, dla którego w zestawie są szczotka i kłębek włóczki."
+   },
+   {
+    "q": "Gdzie są sypialnie?",
+    "a": "Na piętrze; każda minilaleczka ma tam swoje łóżko, a z sypialni prowadzi zjeżdżalnia do ogrodu."
+   },
+   {
+    "q": "Ile kosztuje jeden element zestawu?",
+    "a": "Około 0,83 zł. To wskaźnik pomocniczy, bo w pudełku są też trzy minilaleczki i kotek."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Friends?",
+    "a": "Kategoria obejmuje inne domy i budynki z miasta Heartlake, które można stawiać obok siebie. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "67023": {
+  "seria": "Marvel",
+  "nazwa": "Marvel Rivals: Jeff the Land Shark",
+  "elementy": 495,
+  "akapity": [
+   "Jeff the Land Shark, lądowy rekin z gry wideo Marvel Rivals i komiksów Marvela, dostał w serii LEGO Marvel własną ruchomą figurkę. Model ma charakterystyczny uśmiech pełen zębów, wystający język, duże oczy i obróżkę z imieniem.",
+   "Głowę, nogi, ogon i płetwy można ustawiać, więc Jeff „idzie” albo „płynie” w stronę walki. Płetwę odłącza się, by pokazać jego ślizg po ziemi i ścianach znany z gry, a po wyjęciu języka rekin zamyka pysk, jak w trakcie walki z przeciwnikami.",
+   "Marvel Rivals: Jeff the Land Shark (67023) ma 495 elementów i mierzy 22 cm długości przy 13 cm wysokości. Figurka z kategorią wiekową 12+ trafi do sprzedaży na początku stycznia 2027 jako kolekcjonerski model do pokoju gracza lub fana komiksów."
+  ],
+  "metryka": {
+   "Numer": "67023",
+   "Nazwa": "Marvel Rivals: Jeff the Land Shark",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "495",
+   "Wiek": "12+",
+   "Cena katalogowa w Polsce": "219,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO Marvel, figurki do zbudowania; gra Marvel Rivals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest polska cena katalogowa figurki Jeffa?",
+    "a": "219,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z jakiej gry pochodzi Jeff the Land Shark?",
+    "a": "Z gry wideo Marvel Rivals; postać występuje też w komiksach Marvela."
+   },
+   {
+    "q": "Czy figurka jest ruchoma?",
+    "a": "Tak, można ustawiać głowę, nogi, ogon i płetwy."
+   },
+   {
+    "q": "Po co odłącza się płetwę?",
+    "a": "Żeby pokazać ślizg Jeffa po ziemi i ścianach, znany z gry."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Marvel?",
+    "a": "Inne propozycje to figurki postaci Marvela do zbudowania. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "71888": {
+  "seria": "Ninjago",
+  "nazwa": "Ivo i jego dojo dla ninja",
+  "elementy": 3495,
+  "akapity": [
+   "„To tu zaczyna się Twój trening” – tak LEGO zapowiada dojo Mistrza Ivo z serialu NINJAGO Legends Embers + Ashes. Ivo i jego dojo dla ninja (71888) producent przedstawia jako najlepszy model kolekcjonerski z tego serialu. To nowość na rok 2027 dla nastolatków i zagorzałych fanów (14+), którzy lubią składać skomplikowane modele.",
+   "Budowla ma kilka pomieszczeń i odłączane poziomy. Po ich zdjęciu odkrywa się ukryte elementy z serialu, m.in. lampiony żywiołów i broń. Są tu przesuwane drzwi, spadające elementy i mechanizmy walki, a przy dojo parkuje latający motocykl, osadzony na przezroczystych klockach tak, by wyglądał, jakby unosił się w powietrzu. Całość składa się z 3495 elementów i ma 37 cm wysokości, 40 cm szerokości oraz 26 cm głębokości.",
+   "Zestaw zawiera 12 minifigurek: Jina, Mirę, Nate’a, Tre’a, Mistrza Ivo, Mistrza Zane’a, Gigiego, Duncana, Madge, Rolanda, Imperatora Oni i Wojownika Oni. Postacie można wyposażyć w miecze, nunchaku, sai, pazur i włócznie, a potem rozstawić w dojo jako gotową scenę.",
+   "Gdyby stanął obok 41 zestawów LEGO Ninjago z 2026 roku, byłby 2. co do wielkości – więcej elementów ma tylko <a href=\"/zestaw/71861/\">LEGO 71861 Stare miasto – 15-lecie</a> (4851 el.). Za element płaci się tu katalogowo 0,36 zł, przy typowych dla serii 0,46 zł.",
+   "Jeśli budżet jest ustalony, naturalne punkty porównania w tej samej serii to <a href=\"/zestaw/71861/\">LEGO 71861 Stare miasto – 15-lecie</a> (1 299,99 zł katalogowo) i <a href=\"/zestaw/71872/\">LEGO 71872 Bitwa z ultrasmokiem</a> (869,99 zł)."
+  ],
+  "metryka": {
+   "Numer": "71888",
+   "Nazwa": "Ivo i jego dojo dla ninja",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "3495",
+   "Wiek": "14+",
+   "Minifigurki / postacie": "12 minifigurek: Jin, Mira, Nate, Tre, Mistrz Ivo, Mistrz Zane, Gigi, Duncan, Imperator Oni, Wojownik Oni, Madge i Roland",
+   "Cena katalogowa w Polsce": "1 249,99 zł",
+   "Cena katalogowa za element": "0,36 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Legends Embers + Ashes",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaki jest koszt zestawu Ivo i jego dojo dla ninja?",
+    "a": "1 249,99 zł w polskim cenniku LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z jakiego serialu pochodzi dojo?",
+    "a": "Z serialu NINJAGO Legends Embers + Ashes."
+   },
+   {
+    "q": "Którzy bohaterowie są w zestawie?",
+    "a": "Dwanaście postaci, m.in. Mistrz Ivo, Mistrz Zane, Jin i Mira oraz Imperator Oni."
+   },
+   {
+    "q": "Jakie mechanizmy ma dojo?",
+    "a": "Przesuwane drzwi, spadające elementy i mechanizmy walki w kilku pomieszczeniach."
+   },
+   {
+    "q": "Ile kosztuje jeden element tego zestawu?",
+    "a": "Około 0,36 zł. To przelicznik tylko pomocniczy."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Ninjago?",
+    "a": "Najbliżej są inne duże budowle Ninjago, które również łączą wiele minifigurek z rozbudowanym wnętrzem. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "75466": {
+  "seria": "Star Wars",
+  "nazwa": "Darth Vader – dekoracja ścienna 2 w 1",
+  "elementy": 628,
+  "akapity": [
+   "Z tych samych klocków powstaje jedna z dwóch dekoracji: hełm Dartha Vadera na podstawce albo kompozycja ścienna z cytatem „I am your father” i mieczem świetlnym w tle, który daje efekt trójwymiarowy. Darth Vader – dekoracja ścienna 2 w 1 o numerze 75466 należy do zestawów LEGO Star Wars przygotowanych na pół wieku sagi i będzie dostępna na początku stycznia 2027.",
+   "Hełm stawia się na stoliku, biurku lub regale; jest wysoki i szeroki na 25 cm. Wersja z napisem jest większa, bo zajmuje 46 na 41 cm, i wisi na ścianie dzięki dołączonemu wieszakowi. Aby ułatwić budowę wymagającego wzoru z cytatem, instrukcje do tego wariantu przygotowano wyłącznie w wersji cyfrowej. Trzeba jednak wybrać: obu modeli nie da się złożyć naraz.",
+   "Zestaw liczy 628 elementów i jest przeznaczony dla dorosłych fanów. Dodatkiem jest kolekcjonerska płytka z plakatem filmu Imperium kontratakuje. Podobne płytki z plakatami dołączono do zestawów 75467 i 75495, więc można je zbierać i ustawiać razem.",
+   "Gdyby stanął obok 43 zestawów LEGO Star Wars z 2026 roku, byłby 15. co do wielkości. Za element płaci się tu katalogowo 0,48 zł, przy typowych dla serii 0,53 zł."
+  ],
+  "metryka": {
+   "Numer": "75466",
+   "Nazwa": "Darth Vader – dekoracja ścienna 2 w 1",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "628",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "299,99 zł",
+   "Cena katalogowa za element": "0,48 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Star Wars, zestawy na 50-lecie Gwiezdnych Wojen",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na jaką kwotę wyceniono dekorację z Darthem Vaderem?",
+    "a": "Wyceniono ją na 299,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co można zbudować z tego zestawu?",
+    "a": "Hełm Dartha Vadera na podstawce albo dekorację ścienną z cytatem „I am your father”, jedno albo drugie."
+   },
+   {
+    "q": "Jakie wymiary ma wersja z cytatem?",
+    "a": "46 cm wysokości i 41 cm szerokości."
+   },
+   {
+    "q": "Gdzie znaleźć instrukcję do wersji z napisem?",
+    "a": "Wyłącznie w formie cyfrowej; według LEGO ma to ułatwić budowę wymagającego wzoru z cytatem."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Star Wars?",
+    "a": "Bliskie są pozostałe dekoracje przygotowane na 50-lecie sagi, także z kolekcjonerskimi płytkami z plakatami filmów. <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "75467": {
+  "seria": "Art",
+  "nazwa": "Nowa nadzieja – plakat filmowy",
+  "elementy": 3209,
+  "akapity": [
+   "Klasyczny plakat kinowy z 1977 roku, znany jako „Style A”, przenosi do klocków zestaw LEGO Art 75467 Nowa nadzieja – plakat filmowy. Luke Skywalker unosi miecz świetlny obok księżniczki Leii, a za nimi widać Gwiazdę Śmierci, myśliwce X-Wing i hełm Dartha Vadera. Na grafice pojawiają się też R2-D2 i C-3PO. Model z licencji Star Wars powstał z okazji 50-lecia sagi i nawiązuje do pierwszej kinowej premiery filmu.",
+   "To nie jest płaska mozaika: część elementów wystaje z tła, dzięki czemu grafika ma efekt trójwymiarowy, a detale zdają się wychodzić z obrazu. Obraz o wymiarach 59 na 40 cm zawiesza się na ścianie. Osobno buduje się kolekcjonerską płytkę z plakatem Nowej nadziei w stylu LEGO, którą stawia się na stole lub półce. Można ją zestawić z płytkami z innych zestawów jubileuszowych, np. z tą z dekoracji z Darthem Vaderem.",
+   "Obraz powstaje z 3209 elementów. Odbiorcami zestawu są dorośli, w tym zaawansowani konstruktorzy, a jego premiera nastąpi 4 stycznia 2027.",
+   "Gdyby stanął obok 43 zestawów LEGO Art z 2026 roku, byłby największy. Za element płaci się tu katalogowo 0,41 zł, przy typowych dla serii 0,53 zł.",
+   "Jeśli budżet jest ustalony, naturalne punkty porównania w tej samej serii to <a href=\"/zestaw/75442/\">LEGO 75442 Myśliwiec N-1 Mandalorianina</a> (1 079,99 zł katalogowo) i <a href=\"/zestaw/75453/\">LEGO 75453 Piaskoczołg wędrownych Jawów i bagnorożec</a> (869,99 zł)."
+  ],
+  "metryka": {
+   "Numer": "75467",
+   "Nazwa": "Nowa nadzieja – plakat filmowy",
+   "Seria": "Art",
+   "Premiera": "4 stycznia 2027",
+   "Liczba elementów": "3209",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "1 329,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Art; licencja Star Wars, 50-lecie Gwiezdnych Wojen",
+   "Dystrybucja": "sprzedaż detaliczna od 4 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile kosztuje LEGO 75467?",
+    "a": "Cena katalogowa wynosi 1 329,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jaki plakat odtwarza zestaw?",
+    "a": "Kinową grafikę promującą film Nowa nadzieja, znaną jako „Style A”."
+   },
+   {
+    "q": "Do jakiej serii należy plakat?",
+    "a": "LEGO umieszcza go w serii Art, choć przedstawia motyw z Gwiezdnych Wojen."
+   },
+   {
+    "q": "Ile kosztuje jeden element?",
+    "a": "Średnio 0,41 zł. To wskaźnik pomocniczy."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Art?",
+    "a": "Pokrewne są inne obrazy do zawieszenia na ścianie z serii LEGO Art. <a href=\"/serie/art/\">Zobacz wszystkie zestawy LEGO Art</a>"
+   }
+  ]
+ },
+ "75470": {
+  "seria": "Star Wars",
+  "nazwa": "Pojedynek na planecie Mustafar",
+  "elementy": 372,
+  "akapity": [
+   "Kulminacyjna walka z filmu Zemsta Sithów, w której Obi-Wan Kenobi staje naprzeciw Anakina Skywalkera, dostała osobny zestaw LEGO Star Wars. Pojedynek na planecie Mustafar ma dwie platformy zawieszone nad lawą, a obracanie trybów po bokach modelu sprawia, że minifigurki zderzają się mieczami świetlnymi. Scenę uzupełnia tabliczka z napisem „You were the chosen one”.",
+   "W pudełku jest też limitowana minifigurka Hana Solo w wersji z grafik koncepcyjnych Ralpha McQuarriego, ze zbudowaną z klocków podstawką do ustawienia obok głównego modelu.",
+   "Numer 75470 należy do zestawów na 50-lecie Gwiezdnych Wojen i ukaże się 1 stycznia 2027. Liczy 372 elementy, a gotowa scena zajmuje 21 cm szerokości przy 8 cm wysokości. Oznaczenie wiekowe to 9+."
+  ],
+  "metryka": {
+   "Numer": "75470",
+   "Nazwa": "Pojedynek na planecie Mustafar",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "372",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "3 minifigurki: Anakin Skywalker, Obi-Wan Kenobi i Han Solo (grafika koncepcyjna)",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,47 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Star Wars, zestawy na 50-lecie Gwiezdnych Wojen",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za jaką kwotę LEGO sprzedaje Pojedynek na planecie Mustafar?",
+    "a": "Kosztuje 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak uruchamia się walkę?",
+    "a": "Obracając tryby po obu stronach modelu, co sprawia, że Anakin i Obi-Wan wirują na platformach."
+   },
+   {
+    "q": "Kim jest dodatkowa minifigurka?",
+    "a": "To limitowany Han Solo w wersji z grafik koncepcyjnych Ralpha McQuarriego."
+   },
+   {
+    "q": "Z jakiego filmu pochodzi scena?",
+    "a": "Ze Zemsty Sithów."
+   },
+   {
+    "q": "Jaki zestaw LEGO Star Wars warto kupić zamiast tego modelu?",
+    "a": "Pojedynek na planecie Bespin (75480) pokazuje drugi słynny pojedynek sagi w większej i droższej scenie, a w zestawie jest koncepcyjny Darth Vader. <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "75480": {
+  "seria": "Star Wars",
+  "nazwa": "Pojedynek na planecie Bespin",
+  "elementy": 718,
+  "akapity": [
+   "W Mieście w Chmurach Darth Vader wyjawia Luke’owi Skywalkerowi prawdę o ich pokrewieństwie. Pojedynek na planecie Bespin, kolejna scena z jubileuszowej linii LEGO Star Wars, odtwarza walkę z filmu Imperium kontratakuje na schodach i moście, a jego premierę wyznaczono na pierwszy dzień 2027 roku.",
+   "Dźwignia na modelu obraca Darthem Vaderem i wyrzuca w powietrze antenę. Pociągając ją i pchając, można powtarzać kolejne fazy walki na miecze świetlne. Minifigurki ustawia się w kluczowym momencie: Vadera na skraju mostu, a Luke’a zawieszonego pod konstrukcją. Do sceny należą płytki z logo LEGO Star Wars i tekstem „No, I am your father!”, więc model może też służyć jako dekoracja sypialni.",
+   "Do kompletu dołączono limitowaną minifigurkę Dartha Vadera w wersji z grafik koncepcyjnych Ralpha McQuarriego, przygotowaną na pół wieku sagi. Łącznie w pudełku są trzy minifigurki, w tym dwie wersje Vadera. Zestaw jest przeznaczony dla dzieci od 9 lat. Model 75480 składa się z 718 elementów, a gotowa scena ma 22 cm wysokości i 36 cm szerokości.",
+   "Gdyby stanął obok 43 zestawów LEGO Star Wars z 2026 roku, byłby 12. co do wielkości. Za element płaci się tu katalogowo 0,49 zł, przy typowych dla serii 0,53 zł."
+  ],
+  "metryka": {
+   "Numer": "75480",
+   "Nazwa": "Pojedynek na planecie Bespin",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "718",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "3 minifigurki: Luke Skywalker, Darth Vader i Darth Vader (grafika koncepcyjna)",
+   "Cena katalogowa w Polsce": "349,99 zł",
+   "Cena katalogowa za element": "0,49 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Star Wars, zestawy na 50-lecie Gwiezdnych Wojen",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po ile LEGO sprzedaje zestaw 75480?",
+    "a": "Po 349,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co robi dźwignia w modelu?",
+    "a": "Obraca Darthem Vaderem i wyrzuca w powietrze antenę."
+   },
+   {
+    "q": "Dlaczego w pudełku są dwie minifigurki Vadera?",
+    "a": "Jedna służy do sceny pojedynku, a druga to limitowana wersja z grafik koncepcyjnych Ralpha McQuarriego, dodana na 50-lecie sagi."
+   },
+   {
+    "q": "W którym filmie dzieje się ta scena?",
+    "a": "W Gwiezdnych Wojnach: Imperium kontratakuje."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Star Wars?",
+    "a": "Podobnie zbudowane są inne sceny pojedynków z zestawów na 50-lecie, z ruchomymi elementami i minifigurkami z grafik koncepcyjnych. <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "75482": {
+  "seria": "Star Wars",
+  "nazwa": "Powiększona minifigurka Luke'a Skywalkera",
+  "elementy": 981,
+  "akapity": [
+   "Luke Skywalker w stroju pilota, zbudowany jak minifigurka, tylko w znacznie większej skali. Powiększona minifigurka Luke'a Skywalkera (75482), nowość LEGO Star Wars, jest wysoka na 26 cm i porusza się tak jak jej mała wersja: obraca się głowa, ręce i nogi, a lewe ramię zmienia ustawienie. Figurka trzyma blaster, a ramię z bronią można ustawiać w różnych pozycjach.",
+   "Postać da się postawić albo posadzić, tak jak standardową minifigurkę. Detale kombinezonu podkreślają kolorowe naklejki, które nakleja się w trakcie budowy. Producent przedstawia figurkę jako ambitny projekt do budowania, zabawy i ekspozycji, a model ma 981 elementów. Na pięćdziesięciolecie Gwiezdnych Wojen dołączono limitowaną minifigurkę księżniczki Lei w wersji z grafik koncepcyjnych Ralpha McQuarriego, z blasterem i mieczem świetlnym.",
+   "Figurka z kategorią wiekową 10+ może być prezentem urodzinowym lub świątecznym dla fana sagi, który chce mieć na półce efektowny model Luke’a w stroju pilota. Zestaw zadebiutuje w styczniu 2027, a jego zakup daje 645 punktów LEGO Insiders.",
+   "Gdyby stanął obok 43 zestawów LEGO Star Wars z 2026 roku, byłby 7. co do wielkości. Za element płaci się tu katalogowo 0,44 zł, przy typowych dla serii 0,53 zł."
+  ],
+  "metryka": {
+   "Numer": "75482",
+   "Nazwa": "Powiększona minifigurka Luke'a Skywalkera",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "981",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "1 minifigurka: księżniczka Leia (grafika koncepcyjna)",
+   "Cena katalogowa w Polsce": "429,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Star Wars, powiększone minifigurki; zestawy na 50-lecie",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką kwotę trzeba przygotować na powiększonego Luke’a Skywalkera?",
+    "a": "429,99 zł według cennika LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które części figurki są ruchome?",
+    "a": "Głowa, ręce, nogi i lewe ramię, jak w zwykłej minifigurce."
+   },
+   {
+    "q": "Czym uzbrojony jest Luke?",
+    "a": "Blasterem; ramię z bronią można ustawiać w różnych pozycjach."
+   },
+   {
+    "q": "Co dołączono z okazji 50-lecia sagi?",
+    "a": "Limitowaną minifigurkę księżniczki Lei z grafik koncepcyjnych, z blasterem i mieczem świetlnym."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Star Wars?",
+    "a": "Warto porównać go z innymi powiększonymi minifigurkami LEGO i figurami postaci z sagi. <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "75495": {
+  "seria": "Star Wars",
+  "nazwa": "Hełm szturmowca (grafika koncepcyjna)",
+  "elementy": 832,
+  "akapity": [
+   "Wczesne ilustracje koncepcyjne Ralpha McQuarriego posłużyły za wzór dla zestawu Hełm szturmowca (grafika koncepcyjna) z linii LEGO Star Wars. Trójwymiarowe elementy zbroi precyzyjnie odwzorowują oryginał, a model 75495 stoi na podstawce z tabliczką „LEGO Star Wars Stormtrooper (Concept Art)”.",
+   "Do zestawu dołączono też kolekcjonerską płytkę z plakatem filmu Łotr 1. Gwiezdne wojny – historie, odtworzonym z udziałem klasycznych minifigurek LEGO. Można ją połączyć z plakatami z innych zestawów. Hełm mierzy 18 cm wysokości, 12 cm szerokości i 14 cm głębokości, a podstawka pozwala wyeksponować każdy detal zbroi w domu lub biurze.",
+   "Ta kolekcjonerska pozycja na pięćdziesięciolecie Gwiezdnych Wojen będzie dostępna od Nowego Roku 2027, a jej odbiorcami mają być dorośli fani sagi. Hełm składa się z 832 elementów, czyli więcej niż dekoracja 75466 z tej samej jubileuszowej linii. Producent podkreśla, że to model kultowej postaci wzorowanej na wczesnych szkicach koncepcyjnych, oddający hołd filarowi armii Imperium. Zakup daje 525 punktów LEGO Insiders.",
+   "Gdyby stanął obok 43 zestawów LEGO Star Wars z 2026 roku, byłby 11. co do wielkości. Za element płaci się tu katalogowo 0,42 zł, przy typowych dla serii 0,53 zł."
+  ],
+  "metryka": {
+   "Numer": "75495",
+   "Nazwa": "Hełm szturmowca (grafika koncepcyjna)",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "832",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "349,99 zł",
+   "Cena katalogowa za element": "0,42 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Star Wars, zestawy na 50-lecie Gwiezdnych Wojen",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka cena obowiązuje w LEGO za Hełm szturmowca (grafika koncepcyjna)?",
+    "a": "349,99 zł według cennika LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Na czym opiera się wygląd hełmu?",
+    "a": "Na wczesnych ilustracjach koncepcyjnych Ralpha McQuarriego."
+   },
+   {
+    "q": "Z jakim plakatem jest płytka kolekcjonerska?",
+    "a": "Z plakatem filmu Łotr 1. Gwiezdne wojny – historie w wersji z klasycznymi minifigurkami LEGO."
+   },
+   {
+    "q": "Na ile punktów LEGO Insiders można liczyć przy tym zestawie?",
+    "a": "Zakup daje 525 punktów."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Star Wars w podobnej cenie?",
+    "a": "Pojedynek na planecie Bespin (75480) kosztuje tyle samo, 349,99 zł, ale to scena z minifigurkami do zabawy, a hełm jest modelem do ekspozycji. <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "76481": {
+  "seria": "Harry Potter",
+  "nazwa": "Privet Drive",
+  "elementy": 545,
+  "akapity": [
+   "Dom przy Privet Drive 4, czyli dom rodziny Dursleyów znany z serialu HBO Original, dołącza do zestawów LEGO Harry Potter. Dwupiętrowy budynek przenosi do nostalgicznych początków podróży Harry’ego, wiernie odwzorowuje jego rozpoznawalne miejsca i zachęca do wymyślania własnych historii. Premierę wyznaczono na styczeń 2027.",
+   "Górne piętro zdejmuje się w całości, co daje dostęp do wnętrz. Wewnątrz są salon, sypialnia Dudleya i komórka pod schodami, w której mieszka Harry. Do domu należy samochód rodziny, którym minifigurki mogą wyruszyć na przejażdżkę, a wśród akcesoriów są zabawki Dudleya i list o przyjęciu do Hogwartu. Ten ostatni pozwala odegrać scenę z początku przygody Harry’ego.",
+   "W zestawie są cztery minifigurki: Harry oraz Vernon, Petunia i Dudley Dursleyowie. Zalecany wiek to 8+, a fani mogą odtwarzać z zestawem ulubione sceny z serialu. Gdy nie służy do zabawy, może stać na półce każdego miłośnika Harry’ego Pottera jako ozdoba. Model 76481 liczy 545 elementów, a sam dom ma 18 cm wysokości i 16 cm szerokości.",
+   "Gdyby stanął obok 21 zestawów LEGO Harry Potter z 2026 roku, byłby 13. co do wielkości. Za element płaci się tu katalogowo 0,48 zł, przy typowych dla serii 0,46 zł."
+  ],
+  "metryka": {
+   "Numer": "76481",
+   "Nazwa": "Privet Drive",
+   "Seria": "Harry Potter",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "545",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "4 minifigurki: Harry Potter, Vernon Dursley, Petunia Dursley i Dudley Dursley",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,48 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Harry Potter, zestawy oparte na serialu HBO Original",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena katalogowa zestawu Privet Drive?",
+    "a": "259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kogo przedstawiają minifigurki?",
+    "a": "Harry’ego Pottera oraz Vernona, Petunię i Dudleya Dursleyów."
+   },
+   {
+    "q": "Gdzie w domu Dursleyów mieszka Harry?",
+    "a": "W komórce pod schodami, którą widać po zdjęciu górnego piętra."
+   },
+   {
+    "q": "Jaką liczbę punktów LEGO Insiders daje zakup?",
+    "a": "390 punktów."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Harry Potter w podobnej cenie?",
+    "a": "Pokój wspólny Gryffindoru (76482) ma pięć minifigurek i wnętrze Hogwartu, a Privet Drive jest tańszy o 130 zł i daje cały dom z samochodem. <a href=\"/serie/harry-potter/\">Zobacz wszystkie zestawy LEGO Harry Potter</a>"
+   }
+  ]
+ },
+ "76482": {
+  "seria": "Harry Potter",
+  "nazwa": "Pokój wspólny Gryffindoru",
+  "elementy": 738,
+  "akapity": [
+   "Wejście za portretem Grubej Damy, kominek i dormitoria na piętrze: Pokój wspólny Gryffindoru (76482) pokazuje wspólną przestrzeń domu, do którego trafia Harry w Hogwarcie. Ta nowość na rok 2027 z serii LEGO Harry Potter powstała na podstawie serialu HBO Original.",
+   "Wśród detali jest tablica ogłoszeń z ukrytymi niespodziankami oraz stół do quidditcha, który według LEGO występuje wyłącznie w serialu. Pokój wspólny można obracać, a meble przestawiać, tworząc różne układy wnętrza. Na piętrze są dwa dormitoria, chłopców i dziewcząt, a postacie mogą odpoczywać przed kominkiem albo zagrać przy stole. Obok znanego trio, czyli Harry’ego Pottera, Hermiony Granger i Rona Weasleya, są tu jeszcze Parvati Patil i Lavender Brown, co daje pięć minifigurek.",
+   "Model ma 738 elementów i zajmuje 27 cm szerokości przy 17 cm wysokości. Po zabawie może posłużyć jako dekoracja pokoju fana. W tej samej serialowej fali są Privet Drive i ekspres z peronem 9¾, więc pokój wspólny uzupełnia je o wnętrze samego Hogwartu.",
+   "Gdyby stanął obok 21 zestawów LEGO Harry Potter z 2026 roku, byłby 11. co do wielkości. Za element płaci się tu katalogowo 0,53 zł, przy typowych dla serii 0,46 zł."
+  ],
+  "metryka": {
+   "Numer": "76482",
+   "Nazwa": "Pokój wspólny Gryffindoru",
+   "Seria": "Harry Potter",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "738",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "5 minifigurek: Harry Potter, Hermiona Granger, Ron Weasley, Parvati Patil i Lavender Brown",
+   "Cena katalogowa w Polsce": "389,99 zł",
+   "Cena katalogowa za element": "0,53 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Harry Potter, zestawy oparte na serialu HBO Original",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie będzie Pokój wspólny Gryffindoru?",
+    "a": "389,99 zł w cenniku LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak wejść do pokoju wspólnego?",
+    "a": "Przez portret Grubej Damy, tak jak w serialu."
+   },
+   {
+    "q": "Które minifigurki są w zestawie?",
+    "a": "Harry Potter, Hermiona Granger, Ron Weasley, Parvati Patil i Lavender Brown."
+   },
+   {
+    "q": "Czym wyróżnia się stół w pokoju wspólnym?",
+    "a": "To stół do quidditcha, który według LEGO występuje wyłącznie w serialu HBO Original."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Harry Potter?",
+    "a": "Szukając innego zestawu opartego na serialu HBO Original, warto sięgnąć po Privet Drive (76481) albo Ekspres do Hogwartu i peron 9¾ (76487). <a href=\"/serie/harry-potter/\">Zobacz wszystkie zestawy LEGO Harry Potter</a>"
+   }
+  ]
+ },
+ "76487": {
+  "seria": "Harry Potter",
+  "nazwa": "Ekspres do Hogwartu i peron 9¾",
+  "elementy": 771,
+  "akapity": [
+   "Pierwsza podróż Harry’ego do szkoły magii zaczyna się na peronie 9¾ i tę chwilę odtwarza Ekspres do Hogwartu i peron 9¾ (76487). Model z serii LEGO Harry Potter oparto na serialu HBO Original. Zadebiutuje pierwszego dnia 2027 roku, a jego kultowy parowy pociąg po raz pierwszy przewiezie młodego czarodzieja i jego przyjaciół do Hogwartu.",
+   "Stacja w zestawie z oznaczeniem 9+ ma kilka detali do zabawy w odgrywanie ról: kawiarnię na peronie, poczekalnię i wózek bagażowy. Ekspres składa się z lokomotywy i wagonu, w którym zdejmuje się dach, żeby posadzić pasażerów. Cały skład osiąga 45 cm długości przy 10 cm wysokości.",
+   "Pięć minifigurek pozwala odtworzyć moment, w którym główni bohaterowie spotykają się po raz pierwszy i w którym według LEGO naprawdę zaczyna się ich przygoda. Są to Harry Potter, Hermiona Granger, Ron Weasley, Draco Malfoy i Molly Weasley. Do budowy przygotowano 771 elementów, a sam zestaw powstał z myślą o dzieciach, które uwielbiają magiczne opowieści.",
+   "Gdyby stanął obok 21 zestawów LEGO Harry Potter z 2026 roku, byłby 10. co do wielkości. Za element płaci się tu katalogowo 0,56 zł, przy typowych dla serii 0,46 zł."
+  ],
+  "metryka": {
+   "Numer": "76487",
+   "Nazwa": "Ekspres do Hogwartu i peron 9¾",
+   "Seria": "Harry Potter",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "771",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "5 minifigurek: Harry Potter, Hermiona Granger, Ron Weasley, Draco Malfoy i Molly Weasley",
+   "Cena katalogowa w Polsce": "429,99 zł",
+   "Cena katalogowa za element": "0,56 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Harry Potter, zestawy oparte na serialu HBO Original",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka cena obowiązuje za Ekspres do Hogwartu i peron 9¾?",
+    "a": "Polska cena katalogowa wynosi 429,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Którzy bohaterowie spotykają się na peronie?",
+    "a": "Harry Potter, Hermiona Granger, Ron Weasley i Draco Malfoy, a towarzyszy im Molly Weasley."
+   },
+   {
+    "q": "Na podstawie czego powstał zestaw?",
+    "a": "Serialu HBO Original o Harrym Potterze."
+   },
+   {
+    "q": "Czy pasażerowie mieszczą się w wagonie?",
+    "a": "Tak, po zdjęciu dachu wagonu minifigurki można posadzić w środku."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Harry Potter?",
+    "a": "Najbliżej są inne zestawy oparte na serialu HBO Original, np. Privet Drive (76481) i Pokój wspólny Gryffindoru (76482). <a href=\"/serie/harry-potter/\">Zobacz wszystkie zestawy LEGO Harry Potter</a>"
+   }
+  ]
+ },
+ "77084": {
+  "seria": "Fortnite",
+  "nazwa": "S-1000",
+  "elementy": 1103,
+  "akapity": [
+   "Skórek, bojowy banandroid z gry Fortnite, w stroju S-1000: tak wygląda nowość LEGO Fortnite zapowiedziana na styczeń 2027. Ruchoma figurka przekracza 36 cm wysokości i stoi na podstawce z tabliczką z nazwą. W dłoni trzyma słoik leczniczego Soku Siorb, a obok niej można postawić pasującą minifigurkę Skórka, która też ma słoik z sokiem.",
+   "Głowa przypomina blender i obraca się pokrętłem z tyłu modelu, pokazując dwie twarze z różnymi wyrazami. Ramiona da się unosić, zginać i obracać, palce ustawiać, a tułów skręcać, więc postać przyjmuje charakterystyczne pozy z gry. Jaskrawożółta figurka została zaprojektowana z myślą o ustawieniu na półce, biurku lub stole w pokoju gracza.",
+   "S-1000 77084 to kreatywny prezent dla fanów Fortnite i budowania z kategorii wiekowej 14+. Na figurkę składają się 1103 elementy, a w pudełku jest kod do odblokowania stroju S-1000 i wbudowanej emotki Koktajl Skórkowy w grach Fortnite i LEGO Fortnite Odyssey. Pozostałe zestawy serii przenoszą do klocków inne postacie i miejsca z gry."
+  ],
+  "metryka": {
+   "Numer": "77084",
+   "Nazwa": "S-1000",
+   "Seria": "Fortnite",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1103",
+   "Wiek": "14+",
+   "Minifigurki / postacie": "1 minifigurka: Skórek",
+   "Cena katalogowa w Polsce": "389,99 zł",
+   "Cena katalogowa za element": "0,35 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Fortnite",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena zestawu S-1000?",
+    "a": "Zestaw kosztuje 389,99 zł na polskiej stronie LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co odblokowuje kod z pudełka?",
+    "a": "Strój S-1000 i wbudowaną emotkę Koktajl Skórkowy w grach Fortnite i LEGO Fortnite Odyssey."
+   },
+   {
+    "q": "Jak zmienia się wyraz twarzy figurki?",
+    "a": "Obrót pokrętła z tyłu modelu kręci głową w kształcie blendera i odsłania drugą twarz."
+   },
+   {
+    "q": "Co trzyma w dłoni Skórek?",
+    "a": "Słoik leczniczego Soku Siorb; taki sam słoik ma dołączona minifigurka."
+   },
+   {
+    "q": "Jaki zestaw LEGO Fortnite warto kupić zamiast tego modelu?",
+    "a": "Dużo mniejszy i tańszy jest Taco Guaca (77088), również z kodem do gry, tym razem z emotką Czas na Taco. <a href=\"/serie/fortnite/\">Zobacz wszystkie zestawy LEGO Fortnite</a>"
+   }
+  ]
+ },
+ "77088": {
+  "seria": "Fortnite",
+  "nazwa": "Taco Guaca",
+  "elementy": 193,
+  "akapity": [
+   "W zestawie LEGO 77088 restauracja Taco Guaca z gry Fortnite kryje się w środku wielkiego taco z ruchomymi oczami. Wypełnia je fasola, pomidory, ser i sałata, wszystko zbudowane z klocków, a para zabawnych oczu wieńczy całość.",
+   "Po zdjęciu jednej ściany taco odsłania się miniaturowa restauracja, jeden z Punktów Zainteresowania (POI) znanych z gry, z płytką przedstawiającą jej otoczenie i maskotką Guaco. Model jest wysoki na ponad 9 cm i szeroki na 12 cm, a do jego budowy wystarczą 193 elementy.",
+   "Ta nowość LEGO Fortnite trafi do sprzedaży w 2027 roku i ma oznaczenie 14+. W pudełku jest kod odblokowujący emotkę Czas na Taco w grach Fortnite i LEGO Fortnite Odyssey."
+  ],
+  "metryka": {
+   "Numer": "77088",
+   "Nazwa": "Taco Guaca",
+   "Seria": "Fortnite",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "193",
+   "Wiek": "14+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO Fortnite",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile można będzie kupić Taco Guaca?",
+    "a": "Zestaw będzie kosztować 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co znajduje się wewnątrz taco?",
+    "a": "Miniaturowa restauracja z płytką przedstawiającą otoczenie i maskotką Guaco."
+   },
+   {
+    "q": "Którą emotkę odblokowuje kod?",
+    "a": "Emotkę Czas na Taco w grach Fortnite i LEGO Fortnite Odyssey."
+   },
+   {
+    "q": "Dla kogo przeznaczony jest zestaw?",
+    "a": "Dla nastolatków od 14 lat i graczy, którzy kolekcjonują gadżety z Fortnite."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Fortnite?",
+    "a": "Seria obejmuje też większe modele postaci z gry, np. S-1000 (77084), który także zawiera kod do gry. <a href=\"/serie/fortnite/\">Zobacz wszystkie zestawy LEGO Fortnite</a>"
+   }
+  ]
+ },
+ "77267": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Ferrari SF-26",
+  "elementy": 230,
+  "akapity": [
+   "Logo Cavallino Rampante, naklejki sponsorów oraz specjalnie zaprojektowane elementy, w tym system halo i wahacze, odtwarzają bolid Ferrari SF-26 przygotowany zgodnie z przepisami F1 na sezon 2026. Zestaw 77267 z serii LEGO Speed Champions dodaje do niego dwie minifigurki prawdziwych kierowców Ferrari, Lewisa Hamiltona i Charlesa Leclerca, każdą z własnym kaskiem. Za kierownicą siada jeden z nich, a na karoserię trafiają naklejki z jego numerem i kamerą.",
+   "Model liczy 230 elementów, a jego długość wynosi 19 cm. Zbudują go fani od 10 lat, a sprzedaż ruszy 1 marca 2027. Ferrari to jeden z 11 bolidów kolekcji obejmującej wszystkie zespoły sezonu 2026, w której każdy zespół ma osobny zestaw z dwoma kierowcami."
+  ],
+  "metryka": {
+   "Numer": "77267",
+   "Nazwa": "Bolid F1 Ferrari SF-26",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "230",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Lewis Hamilton i Charles Leclerc",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,55 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile kosztuje Bolid F1 Ferrari SF-26?",
+    "a": "126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Których kierowców Ferrari zawiera zestaw?",
+    "a": "Lewisa Hamiltona i Charlesa Leclerca, obu z własnymi kaskami."
+   },
+   {
+    "q": "Ile wynosi cena za element?",
+    "a": "Około 0,55 zł. To jedynie wskaźnik pomocniczy, przydatny raczej do porównania bolidów tej kolekcji, które mają tę samą cenę, a różną liczbę elementów."
+   },
+   {
+    "q": "Od kiedy zestaw będzie w sprzedaży?",
+    "a": "Od 1 marca 2027."
+   },
+   {
+    "q": "Jaki zestaw LEGO Speed Champions warto kupić zamiast tego modelu?",
+    "a": "Na przykład Bolid F1 McLaren Mastercard MCL40 (77269) w tej samej cenie: ma 198 elementów zamiast 230, a w kokpicie zasiadają Lando Norris albo Oscar Piastri. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77268": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Oracle Red Bull Racing RB22",
+  "elementy": 203,
+  "akapity": [
+   "Oracle Red Bull Racing RB22 w wersji LEGO jest skierowany do dorosłych kolekcjonerów: zestaw 77268 ma oznaczenie 18+ i składa się z 203 elementów. Bolid z serii Speed Champions odwzorowuje auto zespołu na sezon 2026, a specjalnie zaprojektowane części, takie jak system halo, wahacze i grafiki opon, oddają konstrukcję zgodną z przepisami F1.",
+   "Obok modelu stają minifigurki Maxa Verstappena i Isacka Hadjara w spersonalizowanych kaskach. Wybranego kierowcę sadza się w kokpicie, a na bolid nakleja się jego numer startowy. Model ma ozdobić dom albo biuro, a razem z dziesięcioma pozostałymi zestawami tej kolekcji pozwala ustawić całą stawkę startową sezonu 2026. Premiera wypada 1 marca 2027."
+  ],
+  "metryka": {
+   "Numer": "77268",
+   "Nazwa": "Bolid F1 Oracle Red Bull Racing RB22",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "203",
+   "Wiek": "18+",
+   "Minifigurki / postacie": "2 minifigurki: Max Verstappen i Isack Hadjar",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,63 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena bolidu Red Bull Racing RB22?",
+    "a": "Cena katalogowa wynosi 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy to zestaw dla dzieci?",
+    "a": "Nie. LEGO oznacza go jako 18+ i opisuje jako kolekcjonerski model dla dorosłych fanów, do ekspozycji w domu lub biurze."
+   },
+   {
+    "q": "Czy Max Verstappen jest w zestawie?",
+    "a": "Tak, jako minifigurka z własnym kaskiem, obok Isacka Hadjara."
+   },
+   {
+    "q": "Co wyróżnia model RB22?",
+    "a": "Grafiki opon, system halo i wahacze odtworzone specjalnie zaprojektowanymi elementami."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Speed Champions?",
+    "a": "Najbliżej są bolidy pozostałych dziesięciu zespołów F1 z sezonu 2026, każdy z dwoma kierowcami. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77269": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 McLaren Mastercard MCL40",
+  "elementy": 198,
+  "akapity": [
+   "Bolid F1 McLaren Mastercard MCL40 (77269) odtwarza auto zespołu na sezon 2026 z elementów zaprojektowanych tak, by konstrukcja była zgodna z przepisami technicznymi F1. Model ma ponad 4 cm wysokości, 19 cm długości i 6 cm szerokości, a jego opływowy kształt uzupełniają logo zespołu i naklejki sponsorów. W kokpicie zasiada do wyboru Lando Norris albo Oscar Piastri: obaj kierowcy są w zestawie jako minifigurki z indywidualnie ozdobionymi kaskami.",
+   "LEGO porównuje MCL40, znany z torów F1 w 2026 roku, do pomarańczowego pioruna, który mknie obok rywali. Budowę ze 198 elementów przewidziano dla dzieci od 10 lat. Zestaw będzie dostępny od 1 marca 2027."
+  ],
+  "metryka": {
+   "Numer": "77269",
+   "Nazwa": "Bolid F1 McLaren Mastercard MCL40",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "198",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Lando Norris i Oscar Piastri",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,64 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę będzie miał bolid McLaren MCL40?",
+    "a": "126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kogo można posadzić za kierownicą?",
+    "a": "Lando Norrisa albo Oscara Piastriego. Obaj są w zestawie jako minifigurki."
+   },
+   {
+    "q": "Dla jakiego wieku jest ten zestaw?",
+    "a": "Dla dzieci od 10 lat i starszych fanów Formuły 1."
+   },
+   {
+    "q": "Skąd wiadomo, czyj to bolid?",
+    "a": "Decydują o tym naklejki: na karoserię trafia numer i kamera wybranego kierowcy, Norrisa albo Piastriego."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Speed Champions?",
+    "a": "Bliskie są pozostałe bolidy F1 z sezonu 2026 w tej samej cenie, a dalej inne samochody wyścigowe z serii. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77270": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Mercedes-AMG PETRONAS W17",
+  "elementy": 216,
+  "akapity": [
+   "System halo, który chroni kierowcę, to jeden ze specjalnych elementów przygotowanych do modelu Mercedes-AMG PETRONAS W17. LEGO 77270 z linii Speed Champions odtwarza bolid zespołu z sezonu 2026 razem z logo i naklejkami sponsorów. Do kokpitu można posadzić George’a Russella albo Kimiego Antonellego, bo w pudełku są minifigurki obu kierowców w indywidualnie ozdobionych kaskach. Na karoserię trafia numer startowy i kamera wybranego zawodnika.",
+   "Bolid powstaje z 216 elementów, a zestaw ma oznaczenie 10+. Mercedes będzie dostępny w marcu 2027 i należy do kolekcji, w której każdy z 11 zespołów F1 sezonu 2026 ma własny model z dwoma kierowcami. Wszystkie razem pozwalają rozegrać większy wyścig albo przygotować ekspozycję."
+  ],
+  "metryka": {
+   "Numer": "77270",
+   "Nazwa": "Bolid F1 Mercedes-AMG PETRONAS W17",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "216",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: George Russell i Kimi Antonelli",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,59 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Mercedes W17 z klocków – ile kosztuje?",
+    "a": "Zestaw kosztuje 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Którzy kierowcy są w zestawie?",
+    "a": "George Russell i Kimi Antonelli, każdy z własnym kaskiem."
+   },
+   {
+    "q": "Do czego służy system halo w modelu?",
+    "a": "Odtwarza element bolidu chroniący kierowcę, wymagany przepisami F1."
+   },
+   {
+    "q": "Kiedy Mercedes trafi do sprzedaży?",
+    "a": "1 marca 2027."
+   },
+   {
+    "q": "Jaki zestaw LEGO Speed Champions warto kupić zamiast tego modelu?",
+    "a": "W tej samej cenie jest Bolid F1 Ferrari SF-26 (77267): ma 230 elementów, czyli o 14 więcej, i kierowców Lewisa Hamiltona oraz Charlesa Leclerca. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77271": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Aston Martin Aramco AMR26",
+  "elementy": 199,
+  "akapity": [
+   "Sezon 2026 otwiera w Formule 1 nową erę przepisów, a Bolid F1 Aston Martin Aramco AMR26 (77271) odwzorowuje zgodną z nimi konstrukcję specjalnymi elementami LEGO, w tym przeprojektowanymi wahaczami i systemem halo chroniącym kierowcę. Za kierownicą siada Fernando Alonso albo Lance Stroll: obaj są w zestawie jako minifigurki z indywidualnie ozdobionymi kaskami, a naklejki na bolidzie pokazują, który z nich akurat jedzie.",
+   "Bolid jest o centymetr szerszy od modeli Ferrari i McLarena z tej samej kolekcji: przy 19 cm długości mierzy 7 cm szerokości, a powstaje ze 199 elementów. Zestaw z linii LEGO Speed Champions jest przeznaczony dla dziesięciolatków i starszych, a w sprzedaży pojawi się 1 marca 2027."
+  ],
+  "metryka": {
+   "Numer": "77271",
+   "Nazwa": "Bolid F1 Aston Martin Aramco AMR26",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "199",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Fernando Alonso i Lance Stroll",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,64 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie jest Bolid F1 Aston Martin Aramco AMR26?",
+    "a": "LEGO wyceniło go na 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co pokazują naklejki z numerem?",
+    "a": "To, który kierowca prowadzi bolid: na karoserię nakleja się numer i kamerę Alonso albo Strolla."
+   },
+   {
+    "q": "Do zabawy czy na półkę?",
+    "a": "Do jednego i drugiego: dzieci mogą ścigać się nim z przyjaciółmi albo z dumą postawić go na półce."
+   },
+   {
+    "q": "Z ilu elementów buduje się AMR26?",
+    "a": "Ze 199."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Speed Champions w podobnej cenie?",
+    "a": "Wszystkie bolidy F1 sezonu 2026 kosztują po 126,99 zł. AMR26 ma 199 elementów, a Bolid F1 Atlassian Williams FW48 (77272) ma ich 231, przy tej samej długości 19 cm i szerokości 7 cm. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77272": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Atlassian Williams FW48",
+  "elementy": 231,
+  "akapity": [
+   "Mechanik, szef zespołu albo kierowca: w każdą z tych ról można się wcielić przy zestawie 77272 Bolid F1 Atlassian Williams FW48. Model z serii LEGO Speed Champions odtwarza auto na sezon 2026 przy użyciu specjalnie opracowanych elementów, takich jak system halo i wahacz, a logo zespołu i naklejki sponsorów uzupełniają wygląd. W zestawie są minifigurki Carlosa Sainza i Alexandra Albona, każda w spersonalizowanym kasku.",
+   "Na bolid przypada 231 elementów, najwięcej spośród 11 zestawów tej kolekcji. Gotowy model mierzy 19 cm długości i 7 cm szerokości. Zestaw dla dzieci od 10 lat trafi do sprzedaży 1 marca 2027, w tym samym czasie co bolidy pozostałych zespołów sezonu 2026."
+  ],
+  "metryka": {
+   "Numer": "77272",
+   "Nazwa": "Bolid F1 Atlassian Williams FW48",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "231",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Carlos Sainz i Alexander Albon",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,55 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile trzeba zapłacić za Bolid F1 Atlassian Williams FW48?",
+    "a": "126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "W jakiej skali jest model?",
+    "a": "W skali minifigurki, więc kierowca mieści się w kokpicie."
+   },
+   {
+    "q": "Ile kosztuje jeden element?",
+    "a": "Wychodzi 0,55 zł, najmniej wśród bolidów F1 sezonu 2026. To jednak wskaźnik pomocniczy, który nie mówi nic o wyglądzie modelu."
+   },
+   {
+    "q": "Czy to dobry prezent dla dziecka?",
+    "a": "Tak, jeśli ma co najmniej 10 lat i lubi Formułę 1. Bolid nadaje się zarówno do zabawy, jak i do ozdobienia pokoju."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Speed Champions?",
+    "a": "Najbliżej są pozostałe bolidy F1 z sezonu 2026, wszystkie z dwoma kierowcami i w tej samej cenie. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77273": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Visa Cash App RB VCARB 03",
+  "elementy": 206,
+  "akapity": [
+   "Bolid F1 Visa Cash App RB VCARB 03 o numerze 77273 to, podobnie jak model Oracle Red Bull Racing, zestaw Speed Champions oznaczony jako 18+. Odtwarza auto zespołu Visa Cash App Racing Bulls z 2026 roku, a specjalne elementy, w tym system halo i wahacze, oddają konstrukcję zgodną z przepisami F1. Wygląd uzupełniają logo zespołu i naklejki sponsorów.",
+   "Model wystawia się razem z minifigurkami Liama Lawsona i Arvida Lindblada, którzy mają własne kaski. Jednego z nich można posadzić w kokpicie i dokleić na karoserii jego oznaczenia startowe i kamerę. Zestaw składa się z 206 elementów, a gotowy bolid ma 19 cm długości i 7 cm szerokości. Premierę zaplanowano na marzec 2027 roku."
+  ],
+  "metryka": {
+   "Numer": "77273",
+   "Nazwa": "Bolid F1 Visa Cash App RB VCARB 03",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "206",
+   "Wiek": "18+",
+   "Minifigurki / postacie": "2 minifigurki: Liam Lawson i Arvid Lindblad",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,62 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile kosztuje LEGO 77273?",
+    "a": "126,99 zł w cenie katalogowej. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Dla kogo jest ten zestaw?",
+    "a": "LEGO kieruje go do dorosłych fanów F1 i kolekcjonerów gadżetów wyścigowych; ma oznaczenie 18+."
+   },
+   {
+    "q": "Kogo przedstawiają minifigurki?",
+    "a": "Liama Lawsona i Arvida Lindblada, kierowców zespołu Visa Cash App Racing Bulls."
+   },
+   {
+    "q": "Od kiedy będzie można go kupić?",
+    "a": "Od 1 marca 2027."
+   },
+   {
+    "q": "Jaki zestaw LEGO Speed Champions warto kupić zamiast tego modelu?",
+    "a": "Bolid F1 Oracle Red Bull Racing RB22 (77268) też ma oznaczenie 18+ i kosztuje tyle samo. Ma 203 elementy, a kierowcami są Max Verstappen i Isack Hadjar. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77274": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 BWT Alpine A526",
+  "elementy": 212,
+  "akapity": [
+   "Odważne barwy zespołu BWT Alpine wyróżniają zestaw 77274 Bolid F1 BWT Alpine A526 z serii LEGO Speed Champions. Model odtwarza auto przygotowane zgodnie z przepisami F1 na 2026 rok, a system halo chroniący kierowcę zbudowano ze specjalnych elementów. Do wyboru są dwie minifigurki kierowców zespołu, Franco Colapinto i Pierre Gasly, każda z własnym kaskiem. Po wybraniu jednego z nich i przyklejeniu jego naklejek startowych można zrobić kilka okrążeń, choćby po salonie.",
+   "LEGO poleca ten zestaw chłopcom, dziewczynkom i miłośnikom sportów motorowych w wieku 10+. Do budowy przygotowano 212 elementów, a gotowy bolid jest długi na 19 cm i szeroki na 6 cm. Premiera przypada na początek marca 2027."
+  ],
+  "metryka": {
+   "Numer": "77274",
+   "Nazwa": "Bolid F1 BWT Alpine A526",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "212",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Franco Colapinto i Pierre Gasly",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,60 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile można kupić Bolid F1 BWT Alpine A526?",
+    "a": "Za 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "W jakiej skali jest bolid?",
+    "a": "W skali minifigurki."
+   },
+   {
+    "q": "Od ilu lat jest ten bolid?",
+    "a": "Od 10 lat."
+   },
+   {
+    "q": "Jak odwzorowano system halo?",
+    "a": "Za pomocą specjalnych elementów LEGO, tak jak w prawdziwym bolidzie chroni on kierowcę."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Speed Champions?",
+    "a": "Pokrewne są bolidy pozostałych zespołów F1 sezonu 2026, sprzedawane osobno, które razem tworzą pełną stawkę. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77275": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 TGR Haas VF-26",
+  "elementy": 209,
+  "akapity": [
+   "Nawet opony mają tu własne grafiki: zestaw 77275 Bolid F1 TGR Haas VF-26 z linii LEGO Speed Champions odtwarza auto zespołu na sezon 2026 z detalami zgodnymi z przepisami technicznymi F1, w tym systemem halo. Logo zespołu i naklejki sponsorów dopełniają barwy. Za kierownicą może zasiąść Esteban Ocon lub Oliver Bearman, bo zestaw zawiera minifigurki obu kierowców TGR Haas F1 z indywidualnie zdobionymi kaskami.",
+   "Na bolid składa się 209 elementów, a gotowy model ma ponad 4 cm wysokości i 19 cm długości. Zestaw dla fanów od 10 lat zadebiutuje w marcu 2027 roku razem z bolidami pozostałych dziesięciu zespołów sezonu 2026."
+  ],
+  "metryka": {
+   "Numer": "77275",
+   "Nazwa": "Bolid F1 TGR Haas VF-26",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "209",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Esteban Ocon i Oliver Bearman",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,61 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena Bolidu F1 TGR Haas VF-26?",
+    "a": "Katalogowo 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czym wyróżnia się ten model?",
+    "a": "Grafikami na oponach i systemem halo odwzorowanym specjalnymi elementami."
+   },
+   {
+    "q": "Gdzie postawić gotowy model?",
+    "a": "LEGO proponuje go jako ozdobę półki lub biurka, a dzieciom jako bolid do zabawy w wyścigi F1."
+   },
+   {
+    "q": "Jakie wymiary ma VF-26 po złożeniu?",
+    "a": "Bolid ma 19 cm długości, 6 cm szerokości i ponad 4 cm wysokości."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Speed Champions?",
+    "a": "Najbliżej są inne bolidy F1 sezonu 2026, a szerzej wszystkie samochody wyścigowe Speed Champions w skali minifigurki. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77276": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Audi Revolut R26",
+  "elementy": 215,
+  "akapity": [
+   "Audi Revolut R26 to bolid zespołu Audi Revolut F1 na sezon 2026, a LEGO 77276 przenosi go do linii Speed Champions w skali minifigurki. Specjalnie zaprojektowane elementy, w tym wahacz i system halo, odwzorowują rozwiązania zgodne z oficjalnymi przepisami F1. W zestawie znalazły się minifigurki Nico Hülkenberga i Gabriela Bortoleto ze spersonalizowanymi kaskami.",
+   "Po wyborze kierowcy sadza się go w kokpicie, nakleja na karoserię jego numer startowy z kamerą, a potem pozostaje wcisnąć gaz do dechy. Budowa obejmuje 215 elementów i jest przewidziana dla osób od lat dziesięciu, a sprzedaż rozpocznie się pierwszego dnia marca 2027. Wygląd modelu dopełnia logo zespołu Audi Revolut F1."
+  ],
+  "metryka": {
+   "Numer": "77276",
+   "Nazwa": "Bolid F1 Audi Revolut R26",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "215",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Nico Hülkenberg i Gabriel Bortoleto",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,59 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Bolid Audi Revolut R26 – jaka jest cena?",
+    "a": "Cena katalogowa to 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie elementy odwzorowują przepisy F1?",
+    "a": "Specjalnie zaprojektowany wahacz i system halo."
+   },
+   {
+    "q": "Jaki jest koszt jednego elementu?",
+    "a": "Po przeliczeniu 0,59 zł. To przelicznik pomocniczy; najlepiej sprawdza się przy zestawianiu ze sobą bolidów z tej kolekcji, bo każdy kosztuje tyle samo."
+   },
+   {
+    "q": "Jak duży jest bolid?",
+    "a": "Ma ponad 4 cm wysokości, 19 cm długości i 6 cm szerokości."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Speed Champions w podobnej cenie?",
+    "a": "Kosztuje tyle samo co Bolid F1 Cadillac MAC-26 (77277), który ma 212 elementów, o trzy mniej, i te same wymiary. Różnią się zespołem i kierowcami. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "77277": {
+  "seria": "Speed Champions",
+  "nazwa": "Bolid F1 Cadillac MAC-26",
+  "elementy": 212,
+  "akapity": [
+   "Cadillac to najnowszy zespół w stawce Formuły 1, a jego bolid MAC-26 trafia do LEGO Speed Champions jako model 77277. Odtwarza auto, które w sezonie 2026 startowało na torach F1, a specjalne elementy, takie jak system halo i wahacze, oddają rozwiązania zgodne z przepisami. Kierowcami zespołu Cadillac Formula 1 są Sergio Pérez i Valtteri Bottas; obaj trafiają do zestawu jako minifigurki ze spersonalizowanymi kaskami.",
+   "Wybranego kierowcę sadza się w kokpicie, a potem można zrobić kilka okrążeń. Model o długości 19 cm powstaje z 212 elementów i jest przeznaczony dla osób od 10 lat. Sprzedaż ruszy na początku marca 2027. Gotowy Cadillac może też dołączyć do ekspozycji innych bolidów F1 z tej kolekcji."
+  ],
+  "metryka": {
+   "Numer": "77277",
+   "Nazwa": "Bolid F1 Cadillac MAC-26",
+   "Seria": "Speed Champions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "212",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Sergio Pérez i Valtteri Bottas",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,60 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Speed Champions, kolekcja bolidów F1 sezonu 2026",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Cadillac MAC-26 z klocków – jaka cena?",
+    "a": "126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak wybrać kierowcę bolidu?",
+    "a": "Wystarczy posadzić Péreza albo Bottasa w kokpicie i nakleić na karoserię jego numer oraz kamerę."
+   },
+   {
+    "q": "Czy Cadillac to nowy zespół w F1?",
+    "a": "Tak, według opisu LEGO to najnowszy zespół w stawce Formuły 1."
+   },
+   {
+    "q": "Z ilu elementów powstaje Cadillac?",
+    "a": "Z 212."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Speed Champions w podobnej cenie?",
+    "a": "Tyle samo kosztuje Bolid F1 TGR Haas VF-26 (77275), który ma 209 elementów, o trzy mniej niż Cadillac, i również 6 cm szerokości. Wybór zależy więc głównie od ulubionego zespołu. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "80122": {
+  "seria": "Seasonal",
+  "nazwa": "Pixiu pod drzewkiem szczęścia",
+  "elementy": 879,
+  "akapity": [
+   "Pixiu to mityczne stworzenie, które symbolizuje bogactwo i dobrobyt. W zestawie 80122 Pixiu pod drzewkiem szczęścia buduje się jego figurkę na podstawce oraz drzewko szczęścia z monetami do zerwania. Model należy do serii Spring Festival, która zachęca do celebrowania kulturowego dziedzictwa, i trafi do sprzedaży 1 stycznia 2027.",
+   "Figurkę da się zdjąć z podstawki i ustawiać jej kończyny w różnych pozycjach. Monety zrywa się z drzewka i wkłada stworzeniu do pyska, a po zdjęciu klapki na grzbiecie wyjmuje się je z brzucha, by potem wrócić po kolejne. Figurka jest bardzo szczegółowa i może stać w dowolnym pomieszczeniu, gdzie przez cały rok ma przypominać o dostatku, pomyślności i tradycji, a nie tylko w czasie noworocznych obchodów.",
+   "Kompozycja ma po 21 cm wysokości i głębokości oraz 23 cm szerokości, a cały zestaw obejmuje 879 elementów. Kategoria wiekowa zestawu to 9+. W tej samej serii pojawi się większa łódź z rodziną świętującą przy kolacji, więc oba modele można ustawić razem jako noworoczną dekorację.",
+   "Gdyby stanął obok 23 zestawów LEGO Seasonal z 2026 roku, byłby 6. co do wielkości. Za element płaci się tu katalogowo 0,34 zł, przy typowych dla serii 0,29 zł."
+  ],
+  "metryka": {
+   "Numer": "80122",
+   "Nazwa": "Pixiu pod drzewkiem szczęścia",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "879",
+   "Wiek": "9+",
+   "Cena katalogowa w Polsce": "299,99 zł",
+   "Cena katalogowa za element": "0,34 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Spring Festival",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027",
+   "Seria": "LEGO Seasonal"
+  },
+  "faq": [
+   {
+    "q": "Po jakiej cenie LEGO sprzedaje Pixiu pod drzewkiem szczęścia?",
+    "a": "Cena katalogowa wynosi 299,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Gdzie Pixiu przechowuje monety?",
+    "a": "W brzuchu. Monety wkłada się do pyska, a wyjmuje po zdjęciu klapki na grzbiecie figurki."
+   },
+   {
+    "q": "Kto zaprojektował ten zestaw?",
+    "a": "Leon Pijnenburg."
+   },
+   {
+    "q": "Czy figurka jest przymocowana do podstawki na stałe?",
+    "a": "Nie. Pixiu można zdjąć z podstawki i ustawiać jego kończyny w różnych pozach."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Seasonal?",
+    "a": "Pokrewne są pozostałe modele z serii Spring Festival oraz inne sezonowe dekoracje LEGO. <a href=\"/serie/seasonal/\">Zobacz wszystkie zestawy LEGO Seasonal</a>"
+   }
+  ]
+ },
+ "80123": {
+  "seria": "Seasonal",
+  "nazwa": "Rejs z okazji Święta Wiosny",
+  "elementy": 1529,
+  "akapity": [
+   "Na pokładzie odświętnie zdobionej łodzi cała rodzina zasiada do noworocznej kolacji. Rejs z okazji Święta Wiosny, numer 80123 w serii LEGO Spring Festival, zadebiutuje 1 stycznia 2027, a do jego budowy przygotowano 1529 elementów. Na żaglu widnieje napis „Pomyślne wiatry”, wyrażający życzenia dostatniej przyszłości, a cała łódź ma być jednocześnie zabawką i świąteczną dekoracją domu.",
+   "Model ma kilka ruchomych części. Gdy się go popycha, wiosła poruszają się w przód i w tył, a żagiel oraz ster można obracać i ustawiać. Po uniesieniu dachu i ściany odsłania się kuchnia, w której rodzina przygotowuje posiłek, a w górnym przedziale można szukać monet i czerwonych kopert. Przy stole na pokładzie wszyscy wspólnie zjadają sylwestrową kolację.",
+   "Do świętowania jest siedem minifigurek: tata, mama, syn, córka, dziadek, babcia i minifigurka roku kozy. Łódź jest długa na 36 cm i wysoka na 30 cm. Przeznaczono ją dla dzieci od 9 lat, a w serii Spring Festival towarzyszy jej mniejszy model z mitycznym Pixiu pod drzewkiem szczęścia. Razem tworzą komplet nawiązujący do tradycji Święta Wiosny.",
+   "Gdyby stanął obok 23 zestawów LEGO Seasonal z 2026 roku, byłby 3. co do wielkości – więcej elementów ma m.in. <a href=\"/zestaw/80119/\">LEGO 80119 Obraz z galopującymi końmi</a> (1650 el.). Za element płaci się tu katalogowo 0,28 zł, przy typowych dla serii 0,29 zł.",
+   "Jeśli budżet jest ustalony, naturalne punkty porównania w tej samej serii to <a href=\"/zestaw/80119/\">LEGO 80119 Obraz z galopującymi końmi</a> (419,99 zł katalogowo) i <a href=\"/zestaw/80121/\">LEGO 80121 Stary zajazd</a> (469,99 zł)."
+  ],
+  "metryka": {
+   "Numer": "80123",
+   "Nazwa": "Rejs z okazji Święta Wiosny",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1529",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "7 minifigurek: tata, mama, syn, córka, dziadek, babcia i minifigurka roku kozy",
+   "Cena katalogowa w Polsce": "429,99 zł",
+   "Cena katalogowa za element": "0,28 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Spring Festival",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027",
+   "Seria": "LEGO Seasonal"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić Rejs z okazji Święta Wiosny?",
+    "a": "LEGO wyceniło zestaw na 429,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto przygotował projekt łodzi?",
+    "a": "Chi Wing Lee."
+   },
+   {
+    "q": "Ile kosztuje jeden element w tym zestawie?",
+    "a": "Wychodzi około 0,28 zł na element. To jedynie wskaźnik pomocniczy."
+   },
+   {
+    "q": "Od kiedy zestaw będzie w sprzedaży?",
+    "a": "Od 1 stycznia 2027."
+   },
+   {
+    "q": "Jaki zestaw LEGO Seasonal warto kupić zamiast tego modelu?",
+    "a": "Z tej samej serii Spring Festival pochodzi tańszy Pixiu pod drzewkiem szczęścia (80122): zamiast łodzi z rodziną daje figurkę mitycznego stworzenia z drzewkiem pełnym monet. <a href=\"/serie/seasonal/\">Zobacz wszystkie zestawy LEGO Seasonal</a>"
    }
   ]
  }
