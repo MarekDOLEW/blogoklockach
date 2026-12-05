@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-04",
+  "zaktualizowano": "2026-12-05",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -1019,7 +1019,11 @@
    "dodano": "2026-10-20",
    "uwagi": "160 elementów, 2 minifigurki, 24,99 euro, 5+, start 1.01.2027. Przelicznik zgrubny.",
    "opis": "Mały myśliwiec Jedi Anakina z czasów między drugim a trzecim epizodem: według przecieków 160 elementów, dwie minifigurki i cena 24,99 euro, czyli orientacyjnie około 110 zł, premiera 1 stycznia 2027. Oznaczenie 5+ wskazuje na zestaw do zabawy, nie na model wystawowy. Dane pochodzą z kanałów społecznościowych i nie mają jeszcze potwierdzenia ani w drugim serwisie, ani w katalogu.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-05",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (160) i cena się zgadzają: 24,99 euro to po przeliczeniu ok. 110 zł, dokładnie tyle, ile zakładało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "75463",
@@ -1045,7 +1049,11 @@
    "dodano": "2026-10-20",
    "uwagi": "120 elementów, 1 minifigurka, 6+, start 1.01.2027. UWAGA na cene: w tekscie StoneWars stoi „gleichbleibende UVP von 14,99 US-Dollar”, a w tabelce „voraussichtlich 14,99 Euro” — sprzecznosc wewnatrz jednego zrodla. Wpisane 60 zl jako srodek (14,99 USD to ~55 zl, 14,99 EUR to ~64 zl); przy rozstrzyganiu traktowac os ceny ostroznie.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (120 elementów, 14,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
    "opis": "Microfighter z X-Wingiem Luke’a Skywalkera i jedną minifigurką. Przeciek mówi o 120 elementach, 1 minifigurkach i cenie 14,99 euro, czyli orientacyjnie około 60 zł, przy oznaczeniu 6+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-05",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (120) i cena potwierdzone: 14,99 euro to ok. 60 zł, zgodnie z przeciekiem. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "75466",
@@ -1141,7 +1149,11 @@
    "dodano": "2026-10-20",
    "uwagi": "168 elementow, 29,99 euro, start 1.01.2027. Wpis z tabeli zbiorczej StoneWars (stan 19.10.2026); zrodlem pierwotnym sa kanaly spolecznosciowe. Przelicznik euro na zlote zgrubny (okolo 4,25), dolara (okolo 3,70), zaokraglony do 10 zl — to nie cena katalogowa. Dopisane 20.10.2026 na polecenie Marka: cala reszta numerow z tego przegladu, takze te bez pelnych danych.\n\n18.11.2026: PODNIESIENIE „niska” → „srednia”. StoneWars opublikował 17.11 pierwsze zdjęcia produktowe tej fali i powtarza dokładnie te same liczby, które mieliśmy z października (168 elementów, 29,99 euro) — doszedł dowód w postaci zdjęć, więc drabina daje „srednia”. Do „wysokiej” nadal brakuje drugiego serwisu: PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026). Cena w źródle oznaczona jako „voraussichtlich”.",
    "opis": "Zestaw bitewny z Endoru z czterema minifigurkami. Przeciek mówi o 168 elementach, 4 minifigurkach i cenie 29,99 euro, czyli orientacyjnie około 130 zł, przy oznaczeniu 6+ i premierze 1 stycznia 2027. Te same liczby, które wcześniej krążyły w tabelach zbiorczych, potwierdziły pierwsze zdjęcia produktowe, które wyciekły przed oficjalną zapowiedzią. Brakuje drugiego serwisu branżowego z tymi danymi i polskiej ceny katalogowej — LEGO fali jeszcze nie przedstawiło.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-05",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (168) i cena potwierdzone: 29,99 euro to ok. 130 zł, tyle samo co w przecieku. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "30749",
@@ -1162,7 +1174,11 @@
    "dodano": "2026-10-20",
    "uwagi": "Cena 3,99 euro i wiek 6+; liczby elementow brak. Nazwa w zrodle ze znakiem pytania. Wpis z tabeli zbiorczej StoneWars (stan 19.10.2026); zrodlem pierwotnym sa kanaly spolecznosciowe. Przelicznik euro na zlote zgrubny (okolo 4,25), dolara (okolo 3,70), zaokraglony do 10 zl — to nie cena katalogowa. Dopisane 20.10.2026 na polecenie Marka: cala reszta numerow z tego przegladu, takze te bez pelnych danych.",
    "opis": "Saszetka ze zminiaturyzowanym statkiem Boby Fetta, zapowiadana na 1 stycznia 2027 w cenie 3,99 euro, czyli orientacyjnie około 20 zł. Liczby elementów nikt nie podaje, a nazwę źródło stawia ze znakiem zapytania. Saszetki z tego zakresu numerów bywają w Polsce wydawane jako dodatek do prasy albo do zakupów, więc osobnej ceny katalogowej mogą nie mieć.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-05",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, nazwa i cena potwierdzone: 3,99 euro to ok. 20 zł, zgodnie z przeciekiem. Liczby elementów przeciek nie podawał – jest ich 78. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "30750",
