@@ -1,4 +1,4 @@
-# Kolejka „Poproś o zindeksowanie" — 2026-12-04
+# Kolejka „Poproś o zindeksowanie" — 2026-12-05
 
 Plik generowany przez `scripts/kolejka-indeksacji.mjs` — nie edytować ręcznie.
 
@@ -15,26 +15,26 @@ Na koniec napisz w rozmowie: ile adresów zgłoszonych, na którym przerwał lim
 
 ## Adresy na dziś
 
-1. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-03, Google nie odwiedził)
-2. https://tylkoklocki.pl/zestaw/60492/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-03, Google nie odwiedził)
-3. https://tylkoklocki.pl/zestaw/43296/ — URL is unknown to Google (ponownie: w kolejce 2026-12-03, Google nie odwiedził)
-4. https://tylkoklocki.pl/zestaw/60481/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-03, Google nie odwiedził)
-5. https://tylkoklocki.pl/zestaw/60489/ — URL is unknown to Google (ponownie: w kolejce 2026-12-03, Google nie odwiedził)
-6. https://tylkoklocki.pl/artykuly/lego-10362-francuska-kawiarenka-recenzja/ — URL is unknown to Google
-7. https://tylkoklocki.pl/artykuly/lego-cutelings-szesc-zwierzakow-po-84-99-zl-od-1-stycznia-2027/ — URL is unknown to Google
-8. https://tylkoklocki.pl/artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/ — URL is unknown to Google
-9. https://tylkoklocki.pl/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/ — URL is unknown to Google
-10. https://tylkoklocki.pl/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/ — URL is unknown to Google
-11. https://tylkoklocki.pl/artykuly/male-gwiazdy-betlejemskie-40903-gratis-na-lego-pl-od-625-zl-i-podwojne/ — URL is unknown to Google
-12. https://tylkoklocki.pl/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/ — URL is unknown to Google
-13. https://tylkoklocki.pl/serie/cutelings/ — URL is unknown to Google
-14. https://tylkoklocki.pl/deale/deal-42240-aston-martin-f1-minimum/ — URL is unknown to Google
-15. https://tylkoklocki.pl/zestaw/43298/ — Discovered - currently not indexed
+1. https://tylkoklocki.pl/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/ — URL is unknown to Google (ponownie: w kolejce 2026-12-04, Google nie odwiedził)
+2. https://tylkoklocki.pl/serie/cutelings/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-04, Google nie odwiedził)
+3. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-04, Google nie odwiedził)
+4. https://tylkoklocki.pl/deale/deal-42240-aston-martin-f1-minimum/ — URL is unknown to Google (ponownie: w kolejce 2026-12-04, Google nie odwiedził)
+5. https://tylkoklocki.pl/zestaw/43298/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-04, Google nie odwiedził)
+6. https://tylkoklocki.pl/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/ — URL is unknown to Google
+7. https://tylkoklocki.pl/zestaw/60506/ — URL is unknown to Google
+8. https://tylkoklocki.pl/zestaw/60511/ — URL is unknown to Google
+9. https://tylkoklocki.pl/zestaw/71851/ — Discovered - currently not indexed
+10. https://tylkoklocki.pl/zestaw/71854/ — URL is unknown to Google
+11. https://tylkoklocki.pl/zestaw/71867/ — Discovered - currently not indexed
+12. https://tylkoklocki.pl/zestaw/71872/ — Discovered - currently not indexed
+13. https://tylkoklocki.pl/zestaw/72150/ — Discovered - currently not indexed
+14. https://tylkoklocki.pl/zestaw/72151/ — Discovered - currently not indexed
+15. https://tylkoklocki.pl/zestaw/72152/ — Discovered - currently not indexed
 
 ## Stan sprawdzonych adresów
 
-Sprawdzone dziś w API: 30. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 5. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
-- Submitted and indexed: 13
-- Discovered - currently not indexed: 5
-- URL is unknown to Google: 11
+Sprawdzone dziś w API: 35. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 5. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
+- Submitted and indexed: 18
+- URL is unknown to Google: 6
+- Discovered - currently not indexed: 10
 - Crawled - currently not indexed: 1
