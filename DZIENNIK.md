@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-05 14:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → karty zestawów (6d08a28):** 41 kart P07 na hubach `/zestaw/<nr>/`: 11227, 11515, 11516, 11519, 11522, 11532, 11533, 11534, 11535, 11536, 11537, 40976, 40992, 42254, 42717, 67023, 71888, 75466, 75467, 75470, 75480, 75482, 75495, 76481, 76482, 76487, 77084, 77088, 77267, 77268, 77269, 77270, 77271, 77272, 77273, 77274, 77275, 77276, 77277, 80122, 80123. Bez konfliktów cen katalogowych; 40976 ma tylko jeden akapit opisu (wgrane jako krótka karta), seria 40976, 80122 i 80123 uzupełniona z katalogu (Seasonal).
+**Kto:** — Code (automat skrzynki)
+
 ## 2026-12-05 08:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (7579383):** recenzja 030 [77259 Bolid Audi Revolut F1 Team R26](/artykuly/lego-77259-bolid-audi-revolut-f1-team-r26-recenzja/) (4 zdjęcia).
