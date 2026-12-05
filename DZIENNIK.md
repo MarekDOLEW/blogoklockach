@@ -168,6 +168,28 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-05 08:15 · RADAR · Do zrobienia
+
+**fanklockow.pl · 04.12** — ich poradnik do okna 2–8.12 dostał dopisek „AKTUALIZACJA z 4.12: doszło kilka nowych przecen" na LEGO.pl.
+**Mamy?** — tak, [kalendarz promocji](/kalendarz-promocji-lego/) z warunkami z regulaminu; dane cenowe LEGO.pl mamy z 01.12 i **to sprawdziłem, zanim zgłosiłem alarm**: dwie pierwsze strony `sales-and-deals` zaciągnięte dziś i przepuszczone naszym parserem dają 42 z 43 pozycji zgodne co do grosza, jeden numer (5006034) nie jest u nas śledzony. Alarmu nie ma.
+**Zrobić:** — zrobione, ale po naszej stronie: moje zdanie „rabatu w tym oknie nie ma żadnego" było nieprecyzyjne — okno faktycznie nie daje rabatu, ale niezależnie od niego działa stałe „Czyszczenie magazynu" do −40% (84 zestawy poniżej RRP w naszych danych). Zdanie poprawione; dopisana informacja, że ceny w wyprzedaży są 5.12 te same co 1.12.
+**Kto:** — Code (zrobione)
+
+**40904 · poprawka nazwy i źródła** — Scout wziął dane ze StoneWars (04.12): to **Piernikowy lampion świąteczny**, 126 elementów, 8+, wycena 17,99 euro, do koszyka od 9 grudnia — a nie „Świąteczny Lampion" z doniesienia polskich serwisów, które wczoraj przepisałem.
+**Mamy?** — tak: [/zestaw/40904/](/zestaw/40904/) z `bez_rrp`, i akapit w kalendarzu promocji przepisany na te dane.
+**Zrobić:** — sprawdzić regulamin LEGO.com **9 grudnia z rana**: progu nie podało żadne źródło dla Polski (StoneWars „prawdopodobnie 80 euro", polskie serwisy „około 310 zł" ze znakiem zapytania), a kwota jest tu całą stawką — przy 310 zł gratis zmienia arytmetykę małego zamówienia, przy 625 zł nie zmienia nic.
+**Kto:** — Code (weryfikacja 9.12)
+
+**fanklockow.pl · 04.12** — „Najlepsze oferty na LEGO – 4 grudnia 2026": jedna strona na miesiąc, odświeżana codziennie dopiskiem o aktualizacji, dziś prowadzi na **francuskiego Amazona**.
+**Mamy?** — nie: mamy huby zestawów i dział Deale, ale nie jednej strony „najlepsze oferty grudnia" zbierającej linki na bieżąco; Amazona nie mamy w ogóle.
+**Zrobić:** — decyzja: czy wchodzimy w format jednej żywej strony z ofertami miesiąca (SEO-owo zbiera link juice przez cały miesiąc, redakcyjnie wymaga codziennego dotknięcia), i czy Amazon wraca do rozmowy o afiliacji.
+**Kto:** — Marek (decyzja)
+
+**faniklockow.pl · 04.12** — największa w Europie wystawa budowli z klocków (20 mln elementów) w Polsce; trzeci sygnał w tym tygodniu, że wydarzenia są u nich osobną kategorią.
+**Mamy?** — nie: u nas wydarzenia to jedna sekcja w kalendarzu promocji i obejmują tylko akcje w salonach LEGO.
+**Zrobić:** — decyzja o osobnej stronie „Wydarzenia klockowe" (punkt wisi od 29.11); ruch zakupowy z tego zerowy, ale to stałe zapytania sezonowe typu „wystawa klocków", „gdzie z dzieckiem".
+**Kto:** — Marek (decyzja)
+
 ## 2026-12-04 14:55 · SKRZYNKA · Zrobione
 
 **GitHub (tylkoklocki-teksty) → opublikowane (58d8722):** nowe 0077 (Historyczne) [Historia świątecznych zestawów LEGO](/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/) (7 zdjęć); aktualizacje Piotra z 4 grudnia (blok „Aktualizacja” na górze, data pierwotna zostaje, `zaktualizowano: 04.12`): 0048 [Star Wars na 50-lecie](/artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/) (+75463, 75464, 75476), 0060 [Harry Potter HBO](/artykuly/lego-harry-potter-wedlug-serialu-hbo-cztery-zestawy-od-1-stycznia-2027/) (40992 na LEGO.pl), 0073 [Nowości 2027](/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/) (42245 od 1 stycznia), 0076 [Ferrari F80](/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/) (premiera 1 stycznia, ceny w euro). Przed nadpisaniem sprawdzone: żaden z czterech artykułów nie miał dopisków z sesji.

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-04",
-  "przebieg": "scheduled 2026-12-04 08:00",
+  "ostatnia_aktualizacja": "2026-12-05",
+  "przebieg": "scheduled 2026-12-05 08:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 469,
+  "liczba_wpisow": 473,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-04 (Radar): PRZEBIEG BEZ TEMATU. Jedyna nowa publikacja konkurencji od wczoraj to budowla fanowska (Maluch z 400 tys. klockow) - zapisana do bazy, zeby sie nie powtarzala, i nic poza tym. Reszta ruchu u nich to republikacje wlasnych stron stalych: fanklockow odswiezyl 03.12 swoje dwa kalendarze (promocje LEGO 2026/27 i wydarzenia), gazetki BlueOcean na grudzien, wyniki konkursu, Pantasy 2026 oraz serie 2027 ART, ICONS, Editions i Technic - wszystkie te adresy sa w bazie od wczesniejszych dat. promoklocki: ZERO zmian strukturalnych wobec 03.12 (ten sam zrzut menu i kategorii, zadnej nowej sekcji ani funkcji). zklockow: nie dodali bloku z 4 grudnia, a blok z 3 grudnia urosl z 26 do 27 pozycji - jedyny nowy numer to 42248. Postep po wczorajszym zgloszeniu: Scout przebiegiem 2705314 wziął cala styczniowa fale City (21 zestawow, 60513-60541 plus saszetka 30744), czyli z 93 brakujacych numerow zostaje 73. Tempo nadal jedna fala na przebieg - pytanie o hurt zostaje otwarte u Marka, dzisiejszy przebieg niczego do niego nie dodaje. Maila nie wysylam: nic nie zasluguje na piatke."
+  "obserwacje_biezace": "2026-12-05 (Radar): dwie rzeczy warte zapamietania. (1) SPRAWDZONY ALARM, KTORY SIE NIE POTWIERDZIL: fanklockow dopisal do swojego poradnika 'AKTUALIZACJA z 4.12: Doszlo kilka nowych przecen' na LEGO.pl, a nasza migawka cen lego jest z 01.12. Zamiast zglosic 'mamy nieswieze dane', zaciagnalem dwie pierwsze strony sales-and-deals (2 kredyty) i przepuscilem naszym wlasnym parserem: 42 z 43 pozycji zgadzaja sie co do grosza z nasza migawka, jeden numer nie jest u nas sledzony. Alarmu nie ma - i to jest tansze niz pelny zaciag katalogu (65 kredytow) uruchomiony w panice. (2) POPRAWKA U NAS, nie u nich: moje zdanie w kalendarzu promocji 'rabatu w tym oknie nie ma zadnego' bylo nieprecyzyjne. Okno 2-8.12 rzeczywiscie nie daje rabatu, ale niezaleznie od niego dziala stale 'Czyszczenie magazynu' do -40% (w naszych danych 84 zestawy ponizej RRP). Zdanie poprawione. Druga poprawka: 40904 to 'Piernikowy lampion swiateczny' (Scout wziął dane ze StoneWars 04.12: 126 el., 8+, 17,99 euro, do koszyka od 9.12), nie 'Swiateczny Lampion' z doniesienia polskich serwisow; prog nadal niepotwierdzony - StoneWars pisze o 'prawdopodobnie 80 euro', polskie serwisy o 310 zl ze znakiem zapytania. Regulamin LEGO.com (05.12) nic po 8.12 nie zna. Sprawdzic 9.12 z rana. POSTEP: z 93 brakujacych numerow fali styczniowej zostaje 62 (Scout wziął City 04.12, Minecraft i Star Wars 05.12). promoklocki: zero zmian strukturalnych trzeci dzien z rzedu."
  },
  "publikacje": [
   {
@@ -5547,6 +5547,54 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Budowla fanowska (Fiat 126p z 400 tys. klockow), nie zestaw LEGO. Zero przelozenia na ruch zakupowy - zapis tylko po to, zeby kolejny przebieg tego nie raportowal."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Poradnik LEGO.pl: Gwiazdy betlejemskie i punkty x2 od 2.12",
+   "url": "https://fanklockow.pl/poradnik-lego-pl-gwiazdy-betlejemskie-punkty-x2-od-2-12/",
+   "data_publikacji": "2026-12-04",
+   "data_wykrycia": "2026-12-05",
+   "typ": "promocja",
+   "ocena": "PRZEBIJAMY",
+   "sklepy_linkowane": [
+    "lego.com"
+   ],
+   "notatki": "Ich poradnik do tego samego okna, ktore mamy z regulaminu od 02.12, z dopiskiem 'AKTUALIZACJA z 4.12: Doszlo kilka nowych przecen'. Sprawdzilem to, zeby nie zglaszac falszywego alarmu o nieswiezych danych: pierwsze dwie strony lego.com/pl-pl/categories/sales-and-deals zaciagnalem 05.12 i przepuscilem naszym parserem - 42 z 43 pozycji ma cene CO DO GROSZA zgodna z nasza migawka z 01.12, jeden numer (5006034) nie jest u nas sledzony. Nasze dane nie sa wiec przestarzale, a ich 'nowe przeceny' nie dotykaja czolowki wyprzedazy. Powod do poprawki u nas byl inny: moje zdanie w kalendarzu 'rabatu w tym oknie nie ma zadnego' bylo nieprecyzyjne - okno faktycznie nie daje rabatu, ale rownolegle dziala stale 'Czyszczenie magazynu' do -40% (84 zestawy ponizej RRP w naszych danych). Zdanie poprawione."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Najlepsze oferty na LEGO – 4 grudnia 2026",
+   "url": "https://fanklockow.pl/najlepsze-oferty-na-lego-12-2026/",
+   "data_publikacji": "2026-12-04",
+   "data_wykrycia": "2026-12-05",
+   "typ": "deal",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "amazon.fr"
+   ],
+   "notatki": "Jedna strona na miesiac, odswiezana codziennie dopiskiem '[AKTUALIZACJA OFERT z 4.12]' - format, ktorego u nas nie ma (my mamy huby zestawow i dzial Deale, ale nie jednej strony 'najlepsze oferty grudnia' zbierajacej linki na biezaco). Dzisiejsza aktualizacja prowadzi na FRANCUSKIEGO Amazona, czyli do sklepu, ktorego u nas nie ma w ogole - pytanie o Amazona wisi u Marka od listopada."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Największa w Europie wystawa budowli z klocków LEGO jest u nas. 20 000 000 klocków w jednym miejscu",
+   "url": "https://faniklockow.pl/2026/12/04/najwieksza-w-europie-wystawa-budowli-z-klockow-lego-jest-u-nas-20-000-000-klockow-w-jednym-miejscu/",
+   "data_publikacji": "2026-12-04",
+   "data_wykrycia": "2026-12-05",
+   "typ": "news",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [],
+   "notatki": "Trzeci sygnal w tym tygodniu, ze wydarzenia sa u nich osobna kategoria (29.11 kalendarz eventow 2027, 03.12 ich wlasny kalendarz wydarzen 2026/27, dzis wystawa). U nas wydarzenia to jedna sekcja w kalendarzu promocji i obejmuja tylko akcje w salonach LEGO. Ruch zakupowy z tego zerowy, ale to stale zapytania sezonowe ('wystawa klockow', 'gdzie z dzieckiem')."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Podsumowanie LEGO IDEAS – listopad 2026 (plus premiery COBI i Pantasy na 12.2026)",
+   "url": "https://fanklockow.pl/podsumowanie-lego-ideas-listopad-2026/",
+   "data_publikacji": "2026-12-04",
+   "data_wykrycia": "2026-12-05",
+   "typ": "news",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Trzy cykliczne zestawienia tego samego dnia: podsumowanie LEGO IDEAS za listopad oraz aktualizowane premiery COBI i Pantasy na grudzien. Marki alternatywne i IDEAS-owe glosowania sa poza naszym zakresem (decyzja o podrobkach i markach obcych juz byla) - zapis, zeby kolejne przebiegi tego nie raportowaly."
   }
  ],
  "obserwacje_strategiczne": {
