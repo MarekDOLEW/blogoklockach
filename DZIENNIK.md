@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-05 08:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (7579383):** recenzja 030 [77259 Bolid Audi Revolut F1 Team R26](/artykuly/lego-77259-bolid-audi-revolut-f1-team-r26-recenzja/) (4 zdjęcia).
+**Kto:** — Code (automat skrzynki)
+
 ## 2026-12-05 08:15 · RADAR · Do zrobienia
 
 **fanklockow.pl · 04.12** — ich poradnik do okna 2–8.12 dostał dopisek „AKTUALIZACJA z 4.12: doszło kilka nowych przecen" na LEGO.pl.
