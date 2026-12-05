@@ -466,6 +466,8 @@ Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez w
 ↻ 2026-12-01 (Dane wt): nadal aktualne, trzy dni później — krok 2a (sprawdzenie 3 nowych rozbieżności ekskluzywów: 40725, 40743, 31163) odrzucony tym samym komunikatem „connected again with its existing sign-in and was refused". Flagi `ekskluzyw` dla tych trzech numerów zostają niesprawdzone do następnego przebiegu.
 ↻ 2026-12-01 (Kontroler): Marek 01.12 zaakceptował decyzję 1 z raportu 30.11 (logowanie konektora); sesja Kontrolera nadal widzi konektor Firecrawl jako „wymaga logowania" — pozycję zamknie Radar albo Łowca po pierwszym działającym odczycie przez MCP.
 
+→ zamknięte 05.12.2026: konektor Firecrawl znów wpuszcza sesję (przelogowanie Marka dotarło) — ręczna weryfikacja kart ME przez MCP przywrócona.
+
 ## 2026-11-28 08:30 · RADAR · Do zrobienia
 
 **nasze dane · 28.11** — **W weekend Black Friday tabele hubów pokazują ceny LEGO.com z 24 listopada.** Wszystkie 933 oferty `lego` w `sety.json` i w feedzie mają tę jedną datę, bo listing LEGO.pl odświeża się raz w tygodniu (Routine „Dane wt"). Dla [75192](/zestaw/75192/) mamy u siebie 3599,99 zł (cennik), a wczoraj na karcie BF było 2519,99 zł.
