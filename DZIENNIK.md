@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-06 08:10 · RADAR · Do zrobienia
+
+**faniklockow.pl · 05.12** — zapowiedź „Zbuduj i Zabierz" z mikromodelem Ferrari F80 w salonach LEGO: 13–14 stycznia 2027, 15:00–17:00, ograniczona liczba sztuk.
+**Mamy?** — tak, od dziś: [sekcja wydarzeń](/kalendarz-promocji-lego/#wydarzenia) ma ten termin jako „przewidywane", z adnotacją o źródle. Ustalenie techniczne do zapamiętania: adres `lego.com/pl-pl/stores/events`, który 7.11 zwracał 404, **teraz odpowiada, ale oddaje samą stronę zgód bez listy wydarzeń** (7,7 tys. znaków, zaciąg 06.12) — czyli „nie potwierdziliśmy", a nie „LEGO nie ogłosiło".
+**Zrobić:** — zrobione; przy kolejnym evencie warto spróbować tego adresu z dłuższym `waitFor`, bo lista może dociągać się skryptem.
+**Kto:** — Code (zrobione)
+
+**faniklockow.pl · 05.12** — tekst o 21330 Kevin sam w domu: gdzie kupić najtaniej i kiedy film leci na Polsacie.
+**Mamy?** — częściowo: zestaw jest w danych (Ideas, 3955 elementów, RRP 1299,99) i ma hub z czterema ofertami — najtaniej **1079 zł** w Ceneo, Allegro 1149 zł, x-kom 1199,90 zł, LEGO.com 1299,99 zł — ale tekstu sezonowego nie mamy; 21330 występuje u nas tylko jako jedna z dziesięciu pozycji w historii zestawów świątecznych.
+**Zrobić:** — krótka forma dealowa „21330 Kevin sam w domu: ile kosztuje przed świętami i czy warto czekać" (standard sprzedażowy, nie redakcyjny). Zestawu **nie ma na liście wycofań**, więc kąt „ostatnia szansa" jest wykluczony; zostaje cenowy (17% pod katalogową) i kalendarzowy (emisja filmu). Ceny do treści nie wchodzą — bierze je komponent z huba.
+**Kto:** — Piotr (tekst)
+
 ## 2026-12-06 05:20 · SCOUT · Do zrobienia
 
 **Styczniowa fala Disneya to jedenaście zestawów i nie ma o nich u nas ani jednego tekstu — od saszetki 30745 za 3,99 euro do 43340 Sulley, Mike i Boo (1052 elementy, 99,99 euro).**

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-05",
-  "przebieg": "scheduled 2026-12-05 08:00",
+  "ostatnia_aktualizacja": "2026-12-06",
+  "przebieg": "scheduled 2026-12-06 08:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 473,
+  "liczba_wpisow": 477,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-05 (Radar): dwie rzeczy warte zapamietania. (1) SPRAWDZONY ALARM, KTORY SIE NIE POTWIERDZIL: fanklockow dopisal do swojego poradnika 'AKTUALIZACJA z 4.12: Doszlo kilka nowych przecen' na LEGO.pl, a nasza migawka cen lego jest z 01.12. Zamiast zglosic 'mamy nieswieze dane', zaciagnalem dwie pierwsze strony sales-and-deals (2 kredyty) i przepuscilem naszym wlasnym parserem: 42 z 43 pozycji zgadzaja sie co do grosza z nasza migawka, jeden numer nie jest u nas sledzony. Alarmu nie ma - i to jest tansze niz pelny zaciag katalogu (65 kredytow) uruchomiony w panice. (2) POPRAWKA U NAS, nie u nich: moje zdanie w kalendarzu promocji 'rabatu w tym oknie nie ma zadnego' bylo nieprecyzyjne. Okno 2-8.12 rzeczywiscie nie daje rabatu, ale niezaleznie od niego dziala stale 'Czyszczenie magazynu' do -40% (w naszych danych 84 zestawy ponizej RRP). Zdanie poprawione. Druga poprawka: 40904 to 'Piernikowy lampion swiateczny' (Scout wziął dane ze StoneWars 04.12: 126 el., 8+, 17,99 euro, do koszyka od 9.12), nie 'Swiateczny Lampion' z doniesienia polskich serwisow; prog nadal niepotwierdzony - StoneWars pisze o 'prawdopodobnie 80 euro', polskie serwisy o 310 zl ze znakiem zapytania. Regulamin LEGO.com (05.12) nic po 8.12 nie zna. Sprawdzic 9.12 z rana. POSTEP: z 93 brakujacych numerow fali styczniowej zostaje 62 (Scout wziął City 04.12, Minecraft i Star Wars 05.12). promoklocki: zero zmian strukturalnych trzeci dzien z rzedu."
+  "obserwacje_biezace": "2026-12-06 (Radar): dwie rzeczy z wagi, oba z faniklockow. (1) PIERWSZY TERMIN PO SWIETACH: 'Zbuduj i Zabierz' z mikromodelem Ferrari F80 w salonach LEGO 13-14 stycznia 2027, 15:00-17:00. Wpisane do sekcji wydarzen w kalendarzu promocji jako przewidywane, z adnotacja o zrodle - i z nowym ustaleniem technicznym: adres lego.com/pl-pl/stores/events, ktory 7.11 zwracal 404, teraz ODPOWIADA, ale oddaje nam 7,7 tys. znakow samego banera zgod, bez listy wydarzen. To nie jest 'LEGO nie oglosilo' - to 'nie potwierdzilismy', i tak to w tekscie stoi. (2) SEZONOWA LUKA: ich tekst o 21330 Kevin sam w domu ('gdzie najtaniej i kiedy film na Polsacie') trafia w fraze, ktorej u nas nie obsluguje zaden tekst - zestaw mamy w danych z czterema ofertami (najtaniej 1079 zl wobec 1299,99 RRP), ale wystepuje tylko jako jedna z dziesieciu pozycji w historii zestawow swiatecznych. POSTEP fali styczniowej: z 93 brakujacych numerow zostaje 43 (Scout wziął Friends i Disney 06.12). promoklocki: czwarty dzien bez zmian strukturalnych."
  },
  "publikacje": [
   {
@@ -5595,6 +5595,54 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Trzy cykliczne zestawienia tego samego dnia: podsumowanie LEGO IDEAS za listopad oraz aktualizowane premiery COBI i Pantasy na grudzien. Marki alternatywne i IDEAS-owe glosowania sa poza naszym zakresem (decyzja o podrobkach i markach obcych juz byla) - zapis, zeby kolejne przebiegi tego nie raportowaly."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "LEGO Store Event – Mini Ferrari F80 (13–14 stycznia)",
+   "url": "https://faniklockow.pl/2026/12/05/lego-store-event-mini-ferrari-f80/",
+   "data_publikacji": "2026-12-05",
+   "data_wykrycia": "2026-12-06",
+   "typ": "kalendarz",
+   "ocena": "PRZEBIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Akcja 'Zbuduj i Zabierz' z mikromodelem Ferrari F80 w salonach LEGO, 13-14 stycznia 2027, 15:00-17:00, ograniczona liczba sztuk. Jedno zrodlo (ich zapowiedz), brak potwierdzenia u LEGO: adres lego.com/pl-pl/stores/events po listopadowym 404 znowu odpowiada, ale oddaje nam sama strone zgod bez listy wydarzen (zaciag 06.12 - 7727 znakow samego banera). Wpisane do sekcji wydarzen w kalendarzu promocji jako 'przewidywane' z ta adnotacja. Pierwszy termin, jaki mamy po swietach."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "LEGO 21330 Sam w domu – Kevin powraca na święta! Gdzie kupić zestaw najtaniej i kiedy oglądać film?",
+   "url": "https://faniklockow.pl/2026/12/05/lego-21330-sam-w-domu-kevin-powraca-na-swieta-gdzie-kupic-zestaw-najtaniej-i-kiedy-ogladac-film/",
+   "data_publikacji": "2026-12-05",
+   "data_wykrycia": "2026-12-06",
+   "typ": "deal",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "lego.com"
+   ],
+   "notatki": "Sezonowy tekst pod fraze 'kevin sam w domu lego' spiety z emisja filmu na Polsacie. U nas 21330 jest w danych (Ideas, 3955 el., RRP 1299,99) i ma huba z czterema ofertami - najtaniej 1079 zl w Ceneo (data 27.10), Allegro 1149 zl (05.12), x-kom 1199,90 zl, LEGO.com 1299,99 zl - ale tekstu sezonowego nie mamy, zestaw pojawia sie tylko jako jeden z dziesieciu w historii zestawow swiatecznych. Nie jest na liscie wycofan, wiec kat 'ostatnia szansa' nie wchodzi w gre; kat jest cenowy (17% pod katalogowa) i kalendarzowy (emisja filmu)."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Zapowiedzi serii LEGO Sanrio (Hello Kitty) na 2027 rok",
+   "url": "https://faniklockow.pl/2026/12/05/zapowiedzi-serii-lego-sanrio-hello-kitty-na-2027-rok/",
+   "data_publikacji": "2026-12-05",
+   "data_wykrycia": "2026-12-06",
+   "typ": "premiera",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Kolejny odcinek ich cyklu seria-po-serii; fanklockow ma swoja wersje Hello Kitty od 04.12. Numery ida do Scouta normalna sciezka."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "LEGO 1680 do kupienia na eBayu!",
+   "url": "https://fanklockow.pl/lego-1680-do-kupienia-na-ebayu/",
+   "data_publikacji": "2026-12-05",
+   "data_wykrycia": "2026-12-06",
+   "typ": "historia",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [
+    "ebay"
+   ],
+   "notatki": "Kolekcjonerska ciekawostka o zestawie z lat 80. na rynku wtornym. Poza naszym zakresem - nie prowadzimy rynku wtornego ani eBaya."
   }
  ],
  "obserwacje_strategiczne": {

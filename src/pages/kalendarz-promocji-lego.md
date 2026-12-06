@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-05"
+zaktualizowano: "2026-12-06"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -723,6 +723,15 @@ Tu zbieramy to, czego nie da się kupić taniej w internecie, bo liczy się term
 i miejsce, a nie cena: akcje w salonach stacjonarnych i wymiany na stanowiskach
 Build a Minifigure. Jeśli nie masz salonu w mieście, całą tę sekcję możesz
 pominąć.
+
+**13–14 stycznia 2027: „Zbuduj i Zabierz" z mikromodelem Ferrari F80.** Pierwszy
+termin, jaki znamy po świętach: model składany na miejscu w salonach LEGO
+w godzinach 15:00–17:00, w ograniczonej liczbie sztuk. Tym razem to model
+licencyjny, więc kolejka będzie dłuższa niż po tramwaj. **Termin mamy z jednego
+polskiego serwisu branżowego (zapowiedź z 5 grudnia) i nie potwierdziliśmy go
+u LEGO**: adres lego.com/pl-pl/stores/events po listopadowym 404 znowu odpowiada,
+ale oddaje nam samą stronę zgód bez listy wydarzeń (sprawdzone 6.12). Przed
+wyjazdem potwierdź w swoim salonie. <span class="status status--maybe">przewidywane</span>
 
 **18–19 listopada: „Zbuduj i Zabierz" z mikromodelem tramwaju.** Listopadowy
 odpowiednik wrześniowej akcji z popiersiem Batmana: model składany na miejscu
