@@ -2078,3 +2078,12 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .set-hero .deal-meta { color: var(--granat); }
 .set-hero .deal-meta strong { color: var(--granat); }
 .set-hero .pasek-ceny--gora { background: #fff; }
+
+/* --- Hub zestawu (Marek 06.12.2026): boks cen jako osobna kolumna obok żółtej karty hero,
+   poza nią – jak pasek przy artykułach. Karta ma wtedy dwie kolumny (zdjęcie, tekst). */
+@media (min-width: 1100px) {
+  .set-hero-wiersz { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; align-items: start; margin-top: 24px; }
+  .set-hero-wiersz .set-hero { grid-template-columns: minmax(260px, 360px) minmax(0, 1fr); margin-top: 0; }
+  .set-hero-wiersz .set-boks { top: calc(var(--h-naglowek) + 16px); }
+  .set-hero-wiersz .set-hero .pasek-ceny--gora { display: none; }
+}
