@@ -539,30 +539,6 @@ const opisMeta = najlepsza
 
     {najlepsza && !przeciek && !wkrotce && <PasekCeny nr={nr} oferty={ofertyBezCeneo} cenaKatalogowa={cenaKatalogowa} wariant="dol" />}
 
-    {podobne.length > 0 && (
-      <section class="sekcja podobne" id="podobne" style="margin-top:28px" aria-label={`Podobne zestawy z serii ${seria}`}>
-        <div class="sekcja-head sekcja-head--z-linkiem">
-          <span class="studs studs--granat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <h2>Podobne zestawy z serii {seria}</h2>
-          {/* link do serii w wierszu nagłówka, po prawej, bez powtórki nazwy (Marek 20.11.2026) */}
-          {sciezkaSerii && <a class="podobne-cala-seria" href={sciezkaSerii}>Zobacz całą serię →</a>}
-        </div>
-        <div class="siatka siatka--podobne">
-          {podobne.map((z) => (
-            <a class="karta set-karta set-karta--mini" href={`/zestaw/${z.nr}/`} target="_blank" rel="noopener">
-              {z.zdjecie
-                ? <img class="miniatura" {...obrazStaly(z.zdjecie, 440, 880)} alt={`LEGO ${z.nr} ${z.nazwa}`} loading="lazy" width="300" height="225" />
-                : <span class="foto-brak" aria-hidden="true"><span class="studs studs--granat"><i></i><i></i><i></i><i></i></span></span>}
-              <span class="nr">LEGO {z.nr}{z.eolLego && <> <span class="tag-eol" title={z.eolPewny ? 'EOL – LEGO zakończyło produkcję' : 'brak w sklepie lego.pl'}>{z.eolPewny ? 'EOL' : 'brak w lego.pl'}</span></>}</span>
-              <h3>{z.nazwa}</h3>
-              <div class="cena-linia">
-                <span class="cena">{z.cena ? `od ${fmtCena(z.cena)}` : z.cenaKatalogowa && !z.eolLego ? fmtCena(z.cenaKatalogowa) : 'sprawdź cenę'}</span>
-              </div>
-            </a>
-          ))}
-        </div>
-      </section>
-    )}
 
     {s ? (
       <div class="persony persony--hub">
@@ -597,7 +573,6 @@ const opisMeta = najlepsza
             <li><a href="#ceny">Porównanie cen</a></li>
             {karta?.faq?.length > 0 && <li><a href="#pytania">Najczęstsze pytania</a></li>}
             {!przeciek && <li><a href="#obserwuj">Obserwuj cenę</a></li>}
-            {podobne.length > 0 && <li><a href="#podobne">Podobne zestawy</a></li>}
           </ol>
         </nav>
         {naszeArtykuly.length > 0 && (
@@ -607,6 +582,28 @@ const opisMeta = najlepsza
               {naszeArtykuly.map((a) => <li><a href={a.url}>{a.tytul}</a><span>{a.etykieta}</span></li>)}
             </ul>
           </nav>
+        )}
+        {podobne.length > 0 && (
+          <section class="karta pasek-podobne" id="podobne" aria-label={`Podobne zestawy z serii ${seria}`}>
+            <p class="pasek-tytul">Podobne zestawy z serii {seria}</p>
+            <ul>
+              {podobne.map((z) => (
+                <li>
+                  <a href={`/zestaw/${z.nr}/`} target="_blank" rel="noopener">
+                    {z.zdjecie
+                      ? <img {...obrazStaly(z.zdjecie, 130, 260)} alt="" loading="lazy" width="64" height="64" />
+                      : <span class="pasek-podobne__brak" aria-hidden="true"><span class="studs studs--granat"><i></i><i></i><i></i><i></i></span></span>}
+                    <span class="pasek-podobne__tresc">
+                      <span class="pasek-podobne__nr">LEGO {z.nr}{z.eolLego && <> · <span class="tag-eol">{z.eolPewny ? 'EOL' : 'brak w lego.pl'}</span></>}</span>
+                      <span class="pasek-podobne__nazwa">{z.nazwa}</span>
+                      <span class="pasek-podobne__cena">{z.cena ? `od ${fmtCena(z.cena)}` : z.cenaKatalogowa && !z.eolLego ? fmtCena(z.cenaKatalogowa) : 'sprawdź cenę'}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            {sciezkaSerii && <p class="pasek-podobne__seria"><a class="podobne-cala-seria" href={sciezkaSerii}>Zobacz całą serię →</a></p>}
+          </section>
         )}
       </div>
     </aside>
