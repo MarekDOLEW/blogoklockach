@@ -300,6 +300,9 @@ const opisMeta = najlepsza
 <Base title={tytul} description={opisMeta} jsonld={[jsonld, okruszki, ...(faqJsonld ? [faqJsonld] : [])]} ogImage={foto?.url ?? undefined} noindex={!indeksowalny} preloadObrazu={foto?.url ? obrazPlynny(foto.url, [440, 880], '(max-width: 760px) calc(100vw - 40px), 360px') : null}>
   <Okruszki sciezka={sciezkaOkruszkow} />
   <article>
+    {/* Hero (Marek 06.12.2026): żółta karta ze zdjęciem i tekstem + boks cen jako OSOBNA kolumna obok,
+        poza kartą – jak pasek przy artykułach. Poniżej 1100 px boks znika, zostaje pasek ceny pod tytułem. */}
+    <div class="set-hero-wiersz">
     <div class="set-hero">
       <div>
         {galeriaSlajder.length > 0 ? (
@@ -400,9 +403,10 @@ const opisMeta = najlepsza
           </p>
         )}
       </div>
-      {najlepsza && !przeciek && !wkrotce && (
-        <BoksCenyZestawu nr={nr} oferty={ofertyBezCeneo} cenaKatalogowa={cenaKatalogowa} />
-      )}
+    </div>
+    {najlepsza && !przeciek && !wkrotce && (
+      <BoksCenyZestawu nr={nr} oferty={ofertyBezCeneo} cenaKatalogowa={cenaKatalogowa} />
+    )}
     </div>
 
     {naszeArtykuly.length > 0 && (
