@@ -2145,3 +2145,9 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .hub-foto .foto-przelacz .fp-obraz { transform: scale(0.88); }
 .hub-foto .foto-przelacz .fp-obraz--pudelko { transform: scale(0.88); }
 .hub-meta { border-top: 0; padding-top: 4px; }
+/* persony w prawym pasku huba (Marek 06.12.2026): jedna pod drugą, mniejsza czcionka */
+.persony--pasek { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 0; }
+.persony--pasek .persona { padding: 16px 18px; }
+.persony--pasek .persona h3 { font-size: 1rem; margin: 0 0 6px; }
+.persony--pasek .persona p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+@media (max-width: 1099px) { .hub-pasek .persony--pasek { margin-top: 24px; } }
