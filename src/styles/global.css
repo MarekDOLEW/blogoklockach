@@ -2078,3 +2078,22 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .set-hero .deal-meta { color: var(--granat); }
 .set-hero .deal-meta strong { color: var(--granat); }
 .set-hero .pasek-ceny--gora { background: #fff; }
+
+/* --- Hub zestawu, hero w dwóch kolumnach (Marek 06.12.2026): tekst po lewej, zdjęcie po
+   prawej na połowie szerokości, bez karty i bez cen (boks i pasek ceny ukryte; ceny są
+   w tabeli niżej i na belce „Najtaniej dziś"). Zdjęcie bez białego pola: pakshot ma białe
+   tło w pliku, wygasza je tryb mieszania. */
+.set-hero--bez-cen { background: transparent; border: 0; box-shadow: none; padding: 0; }
+.set-hero--bez-cen .set-boks, .set-hero--bez-cen .pasek-ceny--gora { display: none !important; }
+.set-hero--bez-cen .foto-okno { background: transparent; border: 0; box-shadow: none; border-radius: 0; }
+.set-hero--bez-cen .foto-okno img { mix-blend-mode: multiply; }
+.set-hero--bez-cen .set-plakietki .badge-seria { background: #fff; border-color: var(--linia); color: var(--granat); }
+.set-hero--bez-cen .set-plakietki .badge-tag { background: var(--granat); color: #fff; border-color: var(--granat); }
+@media (min-width: 761px) {
+  .set-hero--bez-cen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .set-hero--bez-cen .set-hero__foto { order: 2; }
+  .set-hero--bez-cen .set-hero__tresc { order: 1; display: block; }
+  .set-hero--bez-cen .set-hero__tresc .deal-meta--pionowo { margin-top: 22px; padding-top: 0; }
+}
+/* w szerokiej kolumnie pudełko nie potrzebuje powiększenia (ucinało górny róg) */
+.set-hero--bez-cen .foto-przelacz .fp-obraz--pudelko { transform: none; }
