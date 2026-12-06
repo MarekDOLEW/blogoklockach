@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-06 21:55 · SKRZYNKA · 69 kart P07 z GitHuba (nowości styczeń 2027)
+
+**Źródło: repo tylkoklocki-teksty (do-publikacji/), commit 905a843, powiadomienie wysłane, źródła przeniesione do opublikowane/.** Karty do zestawów Minecraft 21599–21606, Cutelings 34101–34106, 40903, Technic 42249–42250, Friends 42706–42728, Disney 43308–43340, City 60513–60541 (w tym F1 60526–60530), Ninjago 71876–71889, Star Wars 75463/75464/75476 i Speed 77280 — każda pod `https://tylkoklocki.pl/zestaw/<nr>/`. Importer zgłosił serię Cutelings jako nieznaną w `katalog.json`; `/serie/cutelings/` odpowiada 200, więc linki z kart działają. Lista „Nowości od Scouta — do opisania” w panelu spadła z 79 do 10.
+
 ## 2026-12-06 · Panel: token „Claude Piotr” tylko do odczytu (sesja Marka, claude.ai)
 
 **Zrobione:**
