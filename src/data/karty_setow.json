@@ -3,7 +3,7 @@
   "opis": "Karty katalogowo-sprzedażowe zestawów: akapity opisu + FAQ. Renderowane na /zestaw/<nr>/ POD tabelą cen.",
   "zrodlo": "teksty Piotra Maculewicza (docx), przetworzone: usunięte odwołania do danych historycznych (nie mamy ich), dopisane akapity redakcyjne wg progu elementów (501-1200: +1, 1201+: +2), placeholdery zamienione na linki wewnętrzne",
   "pola": "akapity[] (HTML z linkami), faq[{q,a}], metryka{}, elementy, seria, nazwa",
-  "zaktualizowano": "2026-12-05",
+  "zaktualizowano": "2026-12-06",
   "serie_wgrane": [
    "Animal Crossing",
    "Architecture",
@@ -18,6 +18,7 @@
    "City",
    "Classic",
    "Creator",
+   "Cutelings",
    "DOTS",
    "DREAMZzz",
    "DUPLO",
@@ -120339,6 +120340,3149 @@
    {
     "q": "Jaki zestaw LEGO Seasonal warto kupić zamiast tego modelu?",
     "a": "Z tej samej serii Spring Festival pochodzi tańszy Pixiu pod drzewkiem szczęścia (80122): zamiast łodzi z rodziną daje figurkę mitycznego stworzenia z drzewkiem pełnym monet. <a href=\"/serie/seasonal/\">Zobacz wszystkie zestawy LEGO Seasonal</a>"
+   }
+  ]
+ },
+ "21599": {
+  "seria": "Minecraft",
+  "nazwa": "Atak w lesie",
+  "elementy": 66,
+  "akapity": [
+   "Mały brzozowy biom z kwiatami i oczkiem wodnym to scena walki o przetrwanie. Alex w diamentowej zbroi i z żelaznym toporem staje naprzeciw zombie w diamentowym hełmie. Obok kręcą się dwa moby: wilczek i kurczątko.",
+   "Najwięcej frajdy w LEGO 21599 Atak w lesie daje blok TNT. Wsuwa się go pod drzewo i wywołuje „wybuch”, który przewraca brzozę. Scenę buduje się z 66 elementów. Instrukcja jest prosta, więc budowa obywa się bez frustracji. Zestaw przeznaczono dla graczy, którzy skończyli 6 lat.",
+   "Wysokość sceny przekracza 8 cm, szerokość wynosi 9 cm, a głębokość 7 cm. Od 1 stycznia 2027 zestaw będzie dostępny w sprzedaży. Scenę można łączyć z innymi zestawami Minecraft i przebudowywać pod nowe przygody."
+  ],
+  "metryka": {
+   "Numer": "21599",
+   "Nazwa": "Atak w lesie",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "66",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "4 postacie: Alex, zombie, wilczek i kurczątko",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,64 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować Atak w lesie?",
+    "a": "Zestaw będzie kosztować 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Do czego służy blok TNT?",
+    "a": "Do „wybuchu”, który przewraca brzozę."
+   },
+   {
+    "q": "Jaką broń ma Alex?",
+    "a": "Żelazny topór; nosi też diamentową zbroję."
+   },
+   {
+    "q": "W jakim biomie toczy się akcja?",
+    "a": "W brzozowym lesie z kwiatami i oczkiem wodnym."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Minecraft?",
+    "a": "Najbliżej są małe sceny Minecraft z jednym bohaterem i kilkoma mobami. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "21600": {
+  "seria": "Minecraft",
+  "nazwa": "Atak szkieletów na fort w dżungli",
+  "elementy": 175,
+  "akapity": [
+   "Fort w dżungli jest pod ostrzałem szkieletów, a bramy broni Jungle Warrior w zaklętej zbroi, z diamentowym mieczem i tarczą. Przeciw niemu ruszają pajęczy dżokej z zaklętym łukiem oraz dwa szkielety z łukami.",
+   "Zestaw LEGO Minecraft 21600 Atak szkieletów na fort w dżungli odtwarza biom dżungli z drzewem, bambusem i strąkami kakaowca. Przy forcie stoją kowadło i kompostownik z nasionami, którymi można „karmić” szarą papugę. Brama fortu się otwiera.",
+   "Fort składa się ze 175 elementów. Budowa jest szybka, więc walka zaczyna się prawie od razu. Wysokość i szerokość modelu wynoszą po około 12 cm. Do sprzedaży fort trafi 1 stycznia 2027. Między bitwami zajmie niewiele miejsca na półce."
+  ],
+  "metryka": {
+   "Numer": "21600",
+   "Nazwa": "Atak szkieletów na fort w dżungli",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "175",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "Jungle Warrior, pajęczy dżokej, 2 szkielety i szara papuga",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,36 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena fortu w dżungli?",
+    "a": "Cena wyniesie 62,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto broni fortu?",
+    "a": "Jungle Warrior w zaklętej zbroi, z diamentowym mieczem i tarczą."
+   },
+   {
+    "q": "Czym można nakarmić papugę?",
+    "a": "Nasionami z kompostownika."
+   },
+   {
+    "q": "Z jakim biomem związany jest zestaw?",
+    "a": "Z dżunglą: jest drzewo, bambus i strąki kakaowca."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Minecraft?",
+    "a": "Pokrewne są niewielkie zestawy Minecraft z budowlą i walką z wrogimi mobami. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "21601": {
+  "seria": "Minecraft",
+  "nazwa": "Domek wilczka",
+  "elementy": 205,
+  "akapity": [
+   "Budynek w kształcie wilka stoi w zalesionych Badlandach. To nowy dom dla wilczka, którego najpierw trzeba tu zaprowadzić. Steve dostaje diamentowy hełm i łuk, a przeciwko niemu staje utopiec z trójzębem.",
+   "W środku są łóżko, stół warsztatowy i kociołek, a ściany zdobią malowidła z wilkami. Dach się zdejmuje, co ułatwia zabawę we wnętrzu. Kością można oswoić dorosłego wilka. Złoty mniszek lekarski to z kolei przysmak dla wilczka, który dzięki niemu nie dorośnie.",
+   "Domek wilczka to zestaw 21601 dla fanów od 7 lat. Model powstaje z 205 elementów. Do zabawy są cztery postacie z gry: Steve, utopiec, wilk i wilczek. Data premiery to 1 stycznia 2027. Badlandy mają 11 cm wysokości i 19 cm szerokości."
+  ],
+  "metryka": {
+   "Numer": "21601",
+   "Nazwa": "Domek wilczka",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "205",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "4 postacie: Steve, utopiec, wilk i wilczek",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić Domek wilczka?",
+    "a": "Domek będzie kosztować 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Przy pomocy czego oswaja się wilka?",
+    "a": "Przy pomocy kości dołączonej do zestawu."
+   },
+   {
+    "q": "Po co wilczkowi złoty mniszek?",
+    "a": "Po jego „zjedzeniu” wilczek nie dorośnie."
+   },
+   {
+    "q": "Jakiego przeciwnika ma Steve?",
+    "a": "Utopca uzbrojonego w trójząb."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Minecraft?",
+    "a": "Bliskie są zestawy Minecraft z domem w kształcie zwierzęcia. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "21602": {
+  "seria": "Minecraft",
+  "nazwa": "Arena walki Płomyków",
+  "elementy": 182,
+  "akapity": [
+   "Pojedynek gracza z graczem toczy się tu w Netherze. Dwie minifigurki, Warped Warrior i Crimson Challenger, dostają zaklęte zbroje i broń. Skaczą między słupami z płomiennych prętów ustawionymi nad jeziorem lawy, wśród pokładów karmazynowego i spaczonego nylium.",
+   "Przewagę dają mikstury: odporności na ogień, szybkości, widzenia w ciemności i skoku. Na zwycięzcę czeka skrzynia z łupem w budowli w kształcie głowy Płomyka. W łupie są dwie śnieżki, którymi można strącić rywala ze słupa albo bronić się przed Płomykiem z wirującymi prętami.",
+   "Arena walki Płomyków o numerze 21602 ma 182 elementy i 20 cm szerokości. Ukaże się 1 stycznia 2027. Na arenie czai się też kostka magmy, kolejny wrogi mob z Netheru."
+  ],
+  "metryka": {
+   "Numer": "21602",
+   "Nazwa": "Arena walki Płomyków",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "182",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "Warped Warrior, Crimson Challenger, Płomyk i kostka magmy",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,47 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę ustaliło LEGO dla Areny walki Płomyków?",
+    "a": "Arena będzie kosztować 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie mikstury można znaleźć na arenie?",
+    "a": "Odporności na ogień, szybkości, widzenia w ciemności i skoku."
+   },
+   {
+    "q": "Do czego przydają się śnieżki?",
+    "a": "Do strącania przeciwnika ze słupa albo obrony przed Płomykiem."
+   },
+   {
+    "q": "Gdzie leży nagroda za zwycięstwo?",
+    "a": "W skrzyni w budowli w kształcie głowy Płomyka."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Minecraft w podobnej cenie?",
+    "a": "Tyle samo kosztuje Domek wilczka (21601), spokojniejsza scena z domem i oswajaniem wilka. Arena stawia na walkę dwóch graczy w Netherze. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "21603": {
+  "seria": "Minecraft",
+  "nazwa": "Wyprawa do jaskini w kopalni",
+  "elementy": 347,
+  "akapity": [
+   "Leśny biom ma pod spodem szyb kopalni, a w nim rudy do wydobycia. Mineshaft Explorer z zaklętym kilofem wyjmuje z jaskini bloki lapis lazuli, węgla i miedzi, tak jak w grze. Zaklęty hełm chroni go w trakcie pracy.",
+   "Wyprawę do jaskini w kopalni (21603) utrudniają wrogie moby: creeper, pająk jaskiniowy i szlam. Pokonać je pomagają netherytowy miecz i pułapka z piaskiem uruchamiana dźwignią. Wybuch TNT rozrzuca kamienie. Skrzynię z pszenicą i sztabką złota przewozi się po torach wagonikiem.",
+   "Zabawę urozmaicają lama, krowa i kurczątko. Razem z bohaterem i wrogimi mobami daje to siedem postaci. Komplet liczy 347 elementów i ma 16 cm wysokości. Od 1 stycznia 2027 zestaw będzie dostępny dla ośmiolatków i starszych graczy."
+  ],
+  "metryka": {
+   "Numer": "21603",
+   "Nazwa": "Wyprawa do jaskini w kopalni",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "347",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "7 postaci: Mineshaft Explorer, creeper, pająk jaskiniowy, szlam, lama, krowa i kurczątko",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,37 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Czy znana jest już cena wyprawy do kopalni?",
+    "a": "Tak, polska cena katalogowa wyniesie 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie rudy można wydobyć?",
+    "a": "Lapis lazuli, węgiel i miedź."
+   },
+   {
+    "q": "Od czego zależy działanie pułapki z piaskiem?",
+    "a": "Od dźwigni: jej przesunięcie uruchamia pułapkę."
+   },
+   {
+    "q": "Po czym jeździ wagonik ze skrzynią?",
+    "a": "Po torach; wiezie skrzynię z pszenicą i sztabką złota."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Minecraft?",
+    "a": "Kategoria Minecraft zawiera też inne sceny z kopalniami, rudami i wagonikami. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "21604": {
+  "seria": "Minecraft",
+  "nazwa": "Świnia",
+  "elementy": 397,
+  "akapity": [
+   "Świnia to jeden z pokojowych mobów, które w Minecrafcie spacerują po trawiastym biomie. Klocki z zestawu 21604 odtwarzają ją jako model do pokoju gracza, z charakterystycznym pyskiem i kanciastym tułowiem z gry.",
+   "Nogi da się ustawiać tak, jakby zwierzę szło, a głowę można przechylać i obracać. Dzięki temu figura nie musi stać sztywno, tylko dostaje różne pozy na półce lub biurku. Świnię buduje się z 397 elementów. Model ma oznaczenie wiekowe 10+.",
+   "Gotowa Świnia ma ponad 12 cm wysokości i 18 cm długości. Zadebiutuje 1 stycznia 2027. Według LEGO dobrze wygląda obok modeli innych zwierzęcych mobów w tej samej skali, sprzedawanych osobno."
+  ],
+  "metryka": {
+   "Numer": "21604",
+   "Nazwa": "Świnia",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "397",
+   "Wiek": "10+",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Minecraft, modele mobów",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na jaką kwotę wyceniono model świni?",
+    "a": "LEGO wyceniło go na 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy model ma ruchome części?",
+    "a": "Tak, nogi i głowę."
+   },
+   {
+    "q": "Dla kogo jest ten zestaw?",
+    "a": "Dla fanów od 10 lat; to model do ustawienia na półce."
+   },
+   {
+    "q": "Skąd pochodzi pierwowzór?",
+    "a": "Pierwowzorem jest świnia z gry Minecraft, chodząca po trawiastym biomie."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Minecraft?",
+    "a": "Bliskie są modele innych mobów w tej samej skali. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "21605": {
+  "seria": "Minecraft",
+  "nazwa": "Forteca Netheru",
+  "elementy": 433,
+  "akapity": [
+   "Wyprawa zaczyna się na granicy bazaltowych delt i spaczonego lasu. Alex i Alchemist muszą przejść przez most nad jeziorem lawy do głównej wieży fortecy, gdzie warzą się mikstury i czeka skrzynia z diamentami oraz sztabką złota.",
+   "Po drodze atakują ich dwa szkielety witherowe i kostka magmy. Trzeba też uważać na Endermana. Groźnym przeciwnikiem jest Płomyk, którego pręty wirują tak, jak porusza się ten mob w grze. Alex walczy z nim łukiem lub buzdyganem. Blok TNT i dźwignia pozwalają „wysadzić” część mostu.",
+   "Forteca Netheru pod numerem 21605 ma 433 elementy. Zestaw przeznaczono dla ośmiolatków i starszych graczy. Szerokość budowli sięga 30 cm, wysokość przekracza 16 cm, a głębokość wynosi 12 cm. Forteca trafi do sprzedaży 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "21605",
+   "Nazwa": "Forteca Netheru",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "433",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "Alex, Alchemist, Enderman, 2 szkielety witherowe, kostka magmy i Płomyk",
+   "Cena katalogowa w Polsce": "219,99 zł",
+   "Cena katalogowa za element": "0,51 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować Forteca Netheru?",
+    "a": "Za fortecę trzeba będzie zapłacić 219,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co można wysadzić w zestawie?",
+    "a": "Część mostu, za pomocą bloku TNT i dźwigni."
+   },
+   {
+    "q": "Czym Alex pokonuje Płomyka?",
+    "a": "Łukiem albo buzdyganem."
+   },
+   {
+    "q": "Co kryje skrzynia w wieży?",
+    "a": "Diamenty i sztabkę złota."
+   },
+   {
+    "q": "Jaki zestaw LEGO Minecraft warto kupić zamiast tego modelu?",
+    "a": "Arena walki Płomyków (21602) jest mniejsza i skupia się na pojedynku dwóch graczy, a Forteca Netheru ma most, wieżę i więcej mobów. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "21606": {
+  "seria": "Minecraft",
+  "nazwa": "Pojedynek na zamku",
+  "elementy": 442,
+  "akapity": [
+   "Średniowieczny zamek w śnieżnym biomie broni się przed atakiem zombie. Jedna z wież ma „wyrzeźbioną” twarz zombie. Obrońcy mają do dyspozycji dwie wyrzutnie pocisków i blok TNT.",
+   "Główną atrakcją jest turniej. Royal Knight wsiada na konia i staje do pojedynku z jednym z zombie, używając kopii wbudowanych w zamek. W obronie pomaga mu legendarny Bigfoot. Zestaw Pojedynek na zamku nosi numer 21606 i ma 8 postaci, w tym śnieżną świnię, na której można jeździć w siodle.",
+   "Zamek powstaje z 442 elementów i ma 39 cm szerokości. Zamek ukaże się 1 stycznia 2027. Kategoria wiekowa to 8+. Śnieżną świnię prowadzi się marchewką na kiju. Skrzynia ze złotem i śnieżkami oraz skrzynka marchewek czekają w zamku na graczy."
+  ],
+  "metryka": {
+   "Numer": "21606",
+   "Nazwa": "Pojedynek na zamku",
+   "Seria": "Minecraft",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "442",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "8 postaci, w tym Bigfoot, Royal Knight, koń, zombie i śnieżna świnia",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,59 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić Pojedynek na zamku?",
+    "a": "Polska strona LEGO podaje 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto staje do pojedynku konnego?",
+    "a": "Royal Knight i jeden z zombie."
+   },
+   {
+    "q": "Jakiej broni używają obrońcy zamku?",
+    "a": "Dwóch wyrzutni pocisków i bloku TNT."
+   },
+   {
+    "q": "Przy użyciu czego prowadzi się śnieżną świnię?",
+    "a": "Przy użyciu marchewki na kiju."
+   },
+   {
+    "q": "Jaki zestaw LEGO Minecraft warto kupić zamiast tego modelu?",
+    "a": "Fanom Netheru bardziej spodoba się Forteca Netheru (21605) z mostem nad lawą, a miłośnikom kopania Wyprawa do jaskini w kopalni (21603). <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
+   }
+  ]
+ },
+ "34101": {
+  "seria": "Cutelings",
+  "nazwa": "Melodii – muzyczny jednorożec",
+  "elementy": 146,
+  "akapity": [
+   "W zestawie Melodii – muzyczny jednorożec (34101) powstaje figurka jednorożca z pastelową grzywą, błyszczącymi oczami i szerokim uśmiechem. Do kompletu należą mikrofon, boombox, telefon i keyboard, więc scenka karaoke jest gotowa od razu po budowie. Głowę, nogi i ogon można ustawiać. Jest też kwiatek w kolorze pasującym do grzywy.",
+   "Zawieszka w kształcie serca podkreśla miłość postaci do muzyki. Dołączona karta kolekcjonerska opisuje wesoły charakter Melodii i można ją pokazać przyjaciołom. Figurka ze 146 elementów ma 10 cm wysokości i 11 cm długości. Melodii należy do linii LEGO Cutelings, w której każde zwierzątko ma własne zainteresowania – tutaj są nimi śpiew i taniec. Zestaw będzie można kupić od 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "34101",
+   "Nazwa": "Melodii – muzyczny jednorożec",
+   "Seria": "Cutelings",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "146",
+   "Wiek": "5+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,58 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Cutelings",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować Melodii?",
+    "a": "84,99 zł według cennika LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które instrumenty i sprzęt dostaje Melodii?",
+    "a": "Mikrofon, boombox, telefon i keyboard."
+   },
+   {
+    "q": "Co opisuje karta kolekcjonerska?",
+    "a": "Osobowość jednorożca i jego zamiłowanie do muzyki."
+   },
+   {
+    "q": "Jakimi częściami figurki można poruszać?",
+    "a": "Głową, nogami i ogonem."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Cutelings?",
+    "a": "Najbliżej są pozostałe zwierzątka z tej linii, każde z własnymi akcesoriami i kartą kolekcjonerską. <a href=\"/serie/\">Zobacz wszystkie serie LEGO</a>"
+   }
+  ]
+ },
+ "34102": {
+  "seria": "Cutelings",
+  "nazwa": "Sunnii – kwiatowy króliczek",
+  "elementy": 146,
+  "akapity": [
+   "Radość z uprawy roślin wyróżnia Sunnii, króliczka z serii LEGO Cutelings. Konewka, kwiaty w doniczkach, talerz i marchewka, czyli ulubiony przysmak postaci z własnej uprawy, to wyposażenie zestawu 34102 Sunnii – kwiatowy króliczek. Na głowie króliczek nosi kwiatową koronę; można ją zamienić na kwiaty z doniczki i w ten sposób odświeżyć jego wygląd.",
+   "Debiut króliczka wyznaczono na 1 stycznia 2027. Zabawkę przygotowano z myślą o pięciolatkach i starszych dzieciach, które lubią przyrodę i zwierzęta. Pudełko mieści 146 elementów. Złożona figurka mierzy 12 cm wysokości oraz po 7 cm długości i szerokości. Ustawiając nóżki, uszka i głowę, można włączyć króliczka do zabawy wśród kwiatów. Serce zawieszane na jego szyi symbolizuje miłość do kwiatów. Więcej o osobowości postaci mówi karta kolekcjonerska."
+  ],
+  "metryka": {
+   "Numer": "34102",
+   "Nazwa": "Sunnii – kwiatowy króliczek",
+   "Seria": "Cutelings",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "146",
+   "Wiek": "5+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,58 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Cutelings",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena króliczka Sunnii?",
+    "a": "Za Sunnii trzeba zapłacić 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czym króliczek podlewa kwiaty?",
+    "a": "Konewką z zestawu. Kwiaty stoją w doniczkach."
+   },
+   {
+    "q": "Którą część stroju Sunnii można wymienić?",
+    "a": "Kwiatową koronę – zastępuje się ją kwiatami z doniczki."
+   },
+   {
+    "q": "Co je króliczek?",
+    "a": "Marchewkę, którą mu się podaje na talerzu."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Cutelings w podobnej cenie?",
+    "a": "Melodii – muzyczny jednorożec (34101) zamiast ogrodu proponuje scenkę karaoke z mikrofonem, boomboxem i keyboardem. <a href=\"/serie/\">Zobacz wszystkie serie LEGO</a>"
+   }
+  ]
+ },
+ "34103": {
+  "seria": "Cutelings",
+  "nazwa": "Charlii – modny kotek",
+  "elementy": 135,
+  "akapity": [
+   "Różowy kotek Charlii to w świecie LEGO Cutelings ikona mody. Charlii – modny kotek (34103) składa się ze 135 elementów, z których powstaje ruchoma figurka z pastelowo-niebieską kokardką i zawieszką w kształcie serca. Kotek ma też torebkę, lusterko, zabawkowy flakon perfum i telefon do kontaktu z przyjaciółmi.",
+   "Nogi, głowę i ogon można ustawiać, więc Charlii pozuje jak na pokazie. Karta kolekcjonerska opisuje upodobania postaci i jej poczucie stylu. Wysokość figurki to 10 cm, długość 7 cm, a szerokość 6 cm. Kotka można zabrać na krótką wycieczkę albo dłuższe wakacje, by pochwalić się jego stylem i odkrywać ciekawe miejsca. Pomyślano go dla dzieci, które uwielbiają urocze zwierzątka i przebieranki. Kotek trafi do sprzedaży pierwszego dnia 2027 roku."
+  ],
+  "metryka": {
+   "Numer": "34103",
+   "Nazwa": "Charlii – modny kotek",
+   "Seria": "Cutelings",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "135",
+   "Wiek": "5+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,63 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Cutelings",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować Charlii?",
+    "a": "Kotek będzie kosztował 84,99 zł w polskim katalogu LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które dodatki ma kotek do dyspozycji?",
+    "a": "Torebkę, lusterko, flakon perfum i telefon."
+   },
+   {
+    "q": "Jaką ozdobę nosi Charlii?",
+    "a": "Pastelowo-niebieską kokardkę i zawieszkę w kształcie serca."
+   },
+   {
+    "q": "Za ile wychodzi jeden element?",
+    "a": "Około 0,63 zł. Przy figurce tej wielkości to wskaźnik czysto pomocniczy."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Cutelings?",
+    "a": "Pokrewne są inne zwierzątka tej linii, np. jednorożec, króliczek, szczeniak, panda i słonik. <a href=\"/serie/\">Zobacz wszystkie serie LEGO</a>"
+   }
+  ]
+ },
+ "34104": {
+  "seria": "Cutelings",
+  "nazwa": "Swiftii – aktywny szczeniaczek",
+  "elementy": 137,
+  "akapity": [
+   "Deskorolka, plecak, pamiętnik, medal i puchar – takie wyposażenie dostaje Swiftii, sportowy szczeniak z linii LEGO Cutelings. Na zestaw Swiftii – aktywny szczeniaczek (34104) składa się 137 elementów. Ozdobne gwiazdki na uszach podkreślają duże oczy i radosny uśmiech psa.",
+   "Sprzedaż szczeniaka ruszy 1 stycznia 2027. Pamiętnik chowa się do plecaka, by zapisywać w nim wspomnienia z przejażdżek, a medal i puchar pozwalają świętować zwycięstwa. Ruchoma figurka psa mierzy 8 cm wysokości, 9 cm długości i 11 cm szerokości. Swiftii może towarzyszyć dziecku na krótkiej wycieczce, podczas długich wakacji albo w wymyślonych zawodach sportowych. Karta kolekcjonerska przedstawia energiczną osobowość szczeniaka i jego zamiłowanie do sportu."
+  ],
+  "metryka": {
+   "Numer": "34104",
+   "Nazwa": "Swiftii – aktywny szczeniaczek",
+   "Seria": "Cutelings",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "137",
+   "Wiek": "5+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,62 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Cutelings",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Czy znana jest cena Swiftii?",
+    "a": "Tak, szczeniak kosztuje 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Gdzie Swiftii chowa pamiętnik?",
+    "a": "Chowa go do plecaka i zapisuje w nim wspomnienia z przejażdżek."
+   },
+   {
+    "q": "Czym ozdobiono uszy psa?",
+    "a": "Ozdobnymi gwiazdkami."
+   },
+   {
+    "q": "Kiedy zestaw trafi do sprzedaży?",
+    "a": "1 stycznia 2027."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Cutelings?",
+    "a": "Kategoria zbiera urocze zwierzątka z akcesoriami do zabawy w odgrywanie ról, każde z inną pasją. <a href=\"/serie/\">Zobacz wszystkie serie LEGO</a>"
+   }
+  ]
+ },
+ "34105": {
+  "seria": "Cutelings",
+  "nazwa": "Yummii – piknikowa panda",
+  "elementy": 139,
+  "akapity": [
+   "Kosz piknikowy, koc zbudowany z klocków, plasterek arbuza i babeczka tworzą piknik pandy Yummii. Na polanę przylatuje też motyl, który dołącza do uczty. Zestaw Yummii – piknikowa panda z linii LEGO Cutelings nosi numer 34105. Na figurkę i akcesoria składa się 139 elementów. Sprzedaż ruszy w styczniu 2027.",
+   "Głowę pandy ozdabia świeży kwiat, a zawieszka ma kształt arbuza, jednego z ulubionych przysmaków postaci. Karta kolekcjonerska zdradza zamiłowanie Yummii do jedzenia. Panda może towarzyszyć dziecku nie tylko na pikniku, ale też przy kuchennym stole, w restauracji czy w szkole. Figurka o wymiarach 10 × 8 × 6 cm (wysokość, długość, szerokość) ma ruchome części i łatwo ją zabrać ze sobą."
+  ],
+  "metryka": {
+   "Numer": "34105",
+   "Nazwa": "Yummii – piknikowa panda",
+   "Seria": "Cutelings",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "139",
+   "Wiek": "5+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,61 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Cutelings",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie będzie panda Yummii?",
+    "a": "Cena wyniesie 84,99 zł według polskiego cennika LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Gdzie rozkłada się koc piknikowy?",
+    "a": "Na polanie; sam koc jest zbudowany z klocków."
+   },
+   {
+    "q": "Dlaczego zawieszka ma kształt arbuza?",
+    "a": "Arbuz to jeden z ulubionych przysmaków Yummii."
+   },
+   {
+    "q": "Który owad dołącza do pikniku?",
+    "a": "Motyl, który też jest w zestawie."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Cutelings?",
+    "a": "Najwięcej wspólnego ma Spriinkles – urodzinowy słonik, bo też obraca się wokół jedzenia: tortu z posypką podawanego na talerzach. <a href=\"/serie/\">Zobacz wszystkie serie LEGO</a>"
+   }
+  ]
+ },
+ "34106": {
+  "seria": "Cutelings",
+  "nazwa": "Spriinkles – urodzinowy słonik",
+  "elementy": 149,
+  "akapity": [
+   "Fioletowy słonik obchodzi urodziny i potrzebuje gości. Spriinkles – urodzinowy słonik (34106) z linii LEGO Cutelings liczy 149 elementów. Tort z posypką i świeczką dzieli się na cztery kawałki, które podaje się na talerzach, a solenizant dostaje czapeczkę, balon i paczuszkę z kwiatową ozdobą.",
+   "Zawieszka w kształcie serca nawiązuje do ulubionego jedzenia postaci, a karta kolekcjonerska podsuwa pomysły na opowieści o Spriinkles. Ruchomą figurkę o wysokości 8 cm, długości 10 cm i szerokości 11 cm łatwo zabrać na wycieczkę. Ta nowość zadebiutuje na Nowy Rok 2027. Przyjęcie można poszerzyć o kolejne zwierzątka Cutelings, sprzedawane osobno, i urządzić urodziny z większą liczbą gości."
+  ],
+  "metryka": {
+   "Numer": "34106",
+   "Nazwa": "Spriinkles – urodzinowy słonik",
+   "Seria": "Cutelings",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "149",
+   "Wiek": "5+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,57 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Cutelings",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować słonik Spriinkles?",
+    "a": "Słonik będzie kosztować 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Na ile kawałków dzieli się tort?",
+    "a": "Na cztery; podaje się je na talerzach."
+   },
+   {
+    "q": "Którymi prezentami można obdarować słonika?",
+    "a": "Czapeczką urodzinową, balonem i paczuszką z kwiatową ozdobą."
+   },
+   {
+    "q": "Z ilu elementów składa się zestaw?",
+    "a": "Ze 149."
+   },
+   {
+    "q": "Jaki zestaw LEGO Cutelings warto kupić zamiast tego modelu?",
+    "a": "Jeśli bliżej dziecku do pikników niż przyjęć, Yummii – piknikowa panda (34105) kosztuje tyle samo i ma 139 elementów, w tym kosz, koc i arbuza. <a href=\"/serie/\">Zobacz wszystkie serie LEGO</a>"
+   }
+  ]
+ },
+ "40903": {
+  "seria": "Botanicals",
+  "nazwa": "Małe gwiazdy betlejemskie",
+  "elementy": 232,
+  "akapity": [
+   "W zestawie LEGO Botanicals Małe gwiazdy betlejemskie są dwie gwiazdy betlejemskie, czerwona i kremowa, w doniczkach w kolorze terakoty. Każdy kwiat zdobi złoty płatek śniegu, a całość to miniaturowa wersja popularnych świątecznych roślin.",
+   "To upominek przy zakupie, a nie zestaw ze zwykłej sprzedaży. LEGO dołącza go do zamówień złożonych od 2 do 8 grudnia 2026 roku na LEGO.com, w sklepach LEGO Store i telefonicznie, jeśli ich wartość osiągnie próg akcji. Upominek wydawany jest do wyczerpania zapasów, a jedno gospodarstwo domowe może otrzymać jeden egzemplarz.",
+   "Na całość składają się 232 elementy. Każda roślina mierzy 13 cm wysokości, 9 cm długości i 6 cm głębokości. Kompozycję można postawić na stoliku kawowym, półce albo biurku, w domu lub w biurze. Oznaczenie 18+ wskazuje na dorosłych miłośników roślin, a budowanie może być wspólnym świątecznym zajęciem dla rodziny lub przyjaciół."
+  ],
+  "metryka": {
+   "Numer": "40903",
+   "Nazwa": "Małe gwiazdy betlejemskie",
+   "Seria": "Botanicals",
+   "Premiera": "grudzień 2026",
+   "Liczba elementów": "232",
+   "Wiek": "18+",
+   "Sposób uzyskania": "upominek do zamówienia o wartości co najmniej 625 zł złożonego od 2 do 8 grudnia 2026 na LEGO.com, w LEGO Store lub telefonicznie, do wyczerpania zapasów",
+   "Typ zestawu": "GWP",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "upominek przy zakupie w sklepach LEGO; akcja 2–8 grudnia 2026"
+  },
+  "faq": [
+   {
+    "q": "Jak można otrzymać Małe gwiazdy betlejemskie?",
+    "a": "Jako upominek do zamówienia złożonego od 2 do 8 grudnia 2026 roku na LEGO.com, w LEGO Store albo telefonicznie, jeśli jego wartość osiągnie próg akcji podany przez LEGO. Obecne oferty: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
+   },
+   {
+    "q": "W jakich kolorach są kwiaty?",
+    "a": "Jedna gwiazda betlejemska jest czerwona, a druga kremowa."
+   },
+   {
+    "q": "Jaki detal zdobi każdą roślinę?",
+    "a": "Złoty płatek śniegu. Doniczki mają kolor terakoty."
+   },
+   {
+    "q": "Dla kogo jest ten zestaw?",
+    "a": "Dla dorosłych miłośników roślin, bo ma oznaczenie 18+."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Najbliżej są małe roślinne kompozycje Botanicals, na przykład 11534 Kwiaty dzwonków, nowość zapowiedziana na 2027 rok. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "42249": {
+  "seria": "Technic",
+  "nazwa": "Monster Jam Grave Digger Wheelie",
+  "elementy": 410,
+  "akapity": [
+   "Grave Digger z Monster Jam dostaje w zestawie 42249 Monster Jam Grave Digger Wheelie własny ruchomy tor. Kręcenie korbką umieszczoną na jego końcu wprawia tor w ruch, a zawieszenie auta pracuje na wybojach. Wystarczy kręcić dalej, by monster truck uniósł przód i stanął na tylnych kołach – stąd słowo „Wheelie” w nazwie.",
+   "Zestaw obejmuje 410 elementów. Gotowy monster truck ma ponad 14 cm wysokości, 23 cm długości oraz 11 cm szerokości. Karoserię zdobią upiorna grafika oraz jasnozielone płomienie na masce i dachu. Monster truck będzie dostępny od 1 marca 2027. Należy do kolekcji Technic z licencją Monster Jam, w której są też modele z napędem pull-back – takie auta ruszają po odciągnięciu do tyłu i puszczeniu."
+  ],
+  "metryka": {
+   "Numer": "42249",
+   "Nazwa": "Monster Jam Grave Digger Wheelie",
+   "Seria": "Technic",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "410",
+   "Wiek": "9+",
+   "Cena katalogowa w Polsce": "219,99 zł",
+   "Cena katalogowa za element": "0,54 zł",
+   "Typ zestawu": "mechaniczny",
+   "Kolekcja / system": "LEGO Technic, modele z licencją Monster Jam",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztował Grave Digger z serii Technic?",
+    "a": "Polski cennik LEGO podaje kwotę 219,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co robi korbka na końcu toru?",
+    "a": "Wprawia tor w ruch. Przy dalszym kręceniu Grave Digger staje na tylnych kołach."
+   },
+   {
+    "q": "Czym ozdobiono karoserię?",
+    "a": "Jasnozielonymi płomieniami na masce i dachu oraz upiorną grafiką."
+   },
+   {
+    "q": "Skąd w nazwie słowo Wheelie?",
+    "a": "Od jazdy na tylnych kołach, którą model wykonuje na ruchomym torze."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "Najbliżej są pozostałe modele Monster Jam z tej serii, w tym monster trucki z napędem pull-back. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42250": {
+  "seria": "Technic",
+  "nazwa": "Motocykl BMW M 1000 RR",
+  "elementy": 675,
+  "akapity": [
+   "Czterocylindrowy silnik rzędowy, dwubiegowa skrzynia i zawieszenie obu kół to główne mechanizmy, które buduje się w zestawie LEGO Technic 42250 Motocykl BMW M 1000 RR. Odwzorowuje on opływową sylwetkę i mechanikę prawdziwego superbike’a. Po wrzuceniu biegu i zakręceniu tylnym kołem widać, jak w silniku pracują tłoki, a cylindry odpalają we właściwej kolejności.",
+   "Przednie koło skręca dzięki działającemu układowi kierowniczemu, a po podniesieniu nóżki i wrzuceniu pierwszego biegu motocykl jest gotowy do jazdy. Aktywne zawieszenie z przodu i z tyłu ugina się na nierównościach, więc motocykl można prowadzić po podłodze, pokonując progi i zakręty. Producent porównuje składanie układu kierowniczego, silnika, zawieszenia i skrzyni z kłową zmianą biegów do pracy technika BMW. Po jeździe wystarczy rozłożyć boczną nóżkę i odstawić motocykl na półkę lub biurko.",
+   "Motocykl trafi do sprzedaży 1 marca 2027. Komplet zawiera 675 elementów i ma oznaczenie wiekowe 10+. Adresatami są miłośnicy motocykli i kolekcjonerzy gadżetów BMW. Gotowy jednoślad mierzy ponad 20 cm wysokości, 31 cm długości i 11 cm szerokości."
+  ],
+  "metryka": {
+   "Numer": "42250",
+   "Nazwa": "Motocykl BMW M 1000 RR",
+   "Seria": "Technic",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "675",
+   "Wiek": "10+",
+   "Cena katalogowa w Polsce": "349,99 zł",
+   "Cena katalogowa za element": "0,52 zł",
+   "Typ zestawu": "mechaniczny",
+   "Kolekcja / system": "LEGO Technic",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić motocykl BMW M 1000 RR?",
+    "a": "Motocykl wyceniono na 349,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Iloma biegami dysponuje skrzynia w modelu?",
+    "a": "Dwoma. Skrzynia jest połączona z czterocylindrowym silnikiem rzędowym."
+   },
+   {
+    "q": "Czy tłoki w silniku się poruszają?",
+    "a": "Tak, ruszają się po wrzuceniu biegu i zakręceniu tylnym kołem."
+   },
+   {
+    "q": "Na czym stoi motocykl po jeździe?",
+    "a": "Na rozkładanej nóżce bocznej."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "Pokrewne są inne pojazdy Technic, w których buduje się działające mechanizmy, a także maszyny budowlane z tej serii. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42706": {
+  "seria": "Friends",
+  "nazwa": "Plac zabaw dla małych pand",
+  "elementy": 81,
+  "akapity": [
+   "Aliya i Nova opiekują się dwiema małymi pandami, Baobao i Qui Qui, w ich bambusowym wybiegu, gdzie zaczynają się przygody w Mieście Heartlake. Pandy można czesać szczotką i karmić z butelki.",
+   "Plac zabaw dla małych pand to zestaw LEGO Friends 42706 z kilkoma atrakcjami: sekretną zjeżdżalnią przy wodospadzie, ruchomą huśtawką do przechylania i wózkiem transportowym z logo pandy z przodu. Do wózka ładuje się zapasy i zwierzęta przed wyjazdem na wybieg.",
+   "Całość tworzy 81 elementów. Plac zabaw ma 12 cm szerokości, nieco ponad 7 cm wysokości i 6 cm głębokości. Sprzedaż ruszy 1 stycznia 2027. Plac zabaw jest przeznaczony dla pięciolatków i starszych dzieci, które lubią zwierzęta. Gotowy model może też zdobić dziecięcy pokój."
+  ],
+  "metryka": {
+   "Numer": "42706",
+   "Nazwa": "Plac zabaw dla małych pand",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "81",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "2 minilaleczki: Aliya i Nova; 2 figurki małych pand: Baobao i Qui Qui",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,52 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena placu zabaw dla pand?",
+    "a": "Cena katalogowa wyniesie 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie imiona mają małe pandy?",
+    "a": "Baobao i Qui Qui."
+   },
+   {
+    "q": "Czym opiekunki dbają o pandy?",
+    "a": "Szczotką i butelką do karmienia."
+   },
+   {
+    "q": "Gdzie jest sekretna zjeżdżalnia?",
+    "a": "Przy wodospadzie w bambusowym lesie."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Friends?",
+    "a": "Najbliżej są zestawy Friends z opieką nad zwierzętami. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42708": {
+  "seria": "Friends",
+  "nazwa": "Króliczkowy piknik wiosenny",
+  "elementy": 184,
+  "akapity": [
+   "Dwie minilaleczki, Liann i Autumn, oraz cztery figurki zwierząt wchodzą w skład zestawu LEGO Friends Króliczkowy piknik wiosenny. Bohaterki jeżdżą na rowerach z koszykami, w których mieszczą się drobne części.",
+   "Scenka ma huśtawkę i liście lilii wodnej, które da się przesuwać. Na jednym z nich siedzi żaba Hopper. Wśród akcesoriów są dodatkowy liść lilii, marchewka, babeczki i kwiat.",
+   "Zestaw ze 184 elementami pojawi się 1 stycznia 2027. Gotowa scenka ma 14 cm wysokości, a jej podstawa zajmuje 8 na 8,6 cm."
+  ],
+  "metryka": {
+   "Numer": "42708",
+   "Nazwa": "Króliczkowy piknik wiosenny",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "184",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "2 minilaleczki: Liann i Autumn; 4 figurki zwierząt, w tym żaba Hopper",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,46 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę ma mieć Króliczkowy piknik wiosenny?",
+    "a": "Cena katalogowa w Polsce wyniesie 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakimi pojazdami poruszają się Liann i Autumn?",
+    "a": "Rowerami z koszykami, w których mieszczą się drobne części."
+   },
+   {
+    "q": "Co można przesuwać w scence?",
+    "a": "Liście lilii wodnej, na których siada żaba Hopper."
+   },
+   {
+    "q": "Czy w zestawie są zwierzęta?",
+    "a": "Tak, cztery figurki zwierząt, a jedną z nich jest żaba Hopper."
+   },
+   {
+    "q": "Jaki zestaw LEGO Friends warto kupić zamiast tego modelu?",
+    "a": "Tańszą opcją ze zwierzętami jest 42706 Plac zabaw dla małych pand: 41,99 zł, 81 elementów i dwie pandy pod opieką Aliyi i Novy. Piknik ma więcej elementów, 184, i aż cztery figurki zwierząt. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42711": {
+  "seria": "Friends",
+  "nazwa": "Sklep z torebkami i dodatkami",
+  "elementy": 110,
+  "akapity": [
+   "Sklep z torebkami i dodatkami z linii LEGO Friends mieści w niewielkim, zamykanym budynku butik z torebką i wymiennymi zawieszkami. Do zestawu należą minilaleczki Aliya i Paisley, a jednym z akcesoriów jest telefon komórkowy, którym Aliya płaci za torebkę.",
+   "Zawieszki są wymienne, dzięki czemu wygląd torebki można zmieniać. Bohaterki mogą pozować z nimi przed sklepem. Sklepik ma 8,6 cm wysokości, a jego podstawa zajmuje 7,7 na 5,5 cm.",
+   "W komplecie jest 110 elementów, a budować mogą już sześciolatki. Na rynek wejdzie 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "42711",
+   "Nazwa": "Sklep z torebkami i dodatkami",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "110",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "2 minilaleczki: Aliya i Paisley",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,38 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena Sklepu z torebkami i dodatkami?",
+    "a": "Na premierę LEGO przewidziało cenę 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czym płaci Aliya w butiku?",
+    "a": "Telefonem komórkowym, którym opłaca torebkę."
+   },
+   {
+    "q": "Do czego służą zawieszki?",
+    "a": "Do ozdabiania torebki. Są wymienne, więc jej wygląd można zmieniać."
+   },
+   {
+    "q": "Które minilaleczki są w zestawie?",
+    "a": "Aliya i Paisley."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Friends w podobnej cenie?",
+    "a": "Tyle samo, 41,99 zł, kosztuje 42706 Plac zabaw dla małych pand z 81 elementów. Sklep z torebkami ma ich więcej, 110, i zamiast zwierząt stawia na modę i zakupy. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42712": {
+  "seria": "Friends",
+  "nazwa": "Pokaz psiej mody",
+  "elementy": 225,
+  "akapity": [
+   "Sędzią na tym wybiegu jest Churro, zrzędliwy kot, którego trudno czymkolwiek zachwycić. Pokaz psiej mody o numerze 42712 prowadzą Aliya i Olly, a przed jury prezentują się psy Bella, Beau i Chip.",
+   "Wybieg jest wysuwany, a odłączane elementy i boczne konstrukcje pozwalają przestawić scenę i wydzielić miejsce na pielęgnację oraz ocenianie. Psy czesze się szczotką i suszy suszarką, a potem dostają kokardkę albo wianek z kwiatów. Zwycięzcę ogłasza się przez mikrofon na podium i wręcza mu puchar w kształcie złotej kości. Wśród akcesoriów są też smakołyki dla zwierząt, aparat fotograficzny i korona.",
+   "Pokaz wejdzie do sprzedaży 1 stycznia 2027. Rozstawiona scena zajmuje 13 cm szerokości i 15 cm głębokości przy wysokości 10 cm."
+  ],
+  "metryka": {
+   "Numer": "42712",
+   "Nazwa": "Pokaz psiej mody",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "225",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "2 minilaleczki: Aliya i Olly; figurki zwierząt: psy Bella, Beau i Chip oraz kot Churro",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,38 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić Pokaz psiej mody?",
+    "a": "Pokaz psiej mody wyceniono na 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto ocenia psy na pokazie?",
+    "a": "Kot Churro, który pełni rolę sędziego."
+   },
+   {
+    "q": "Czym nagradza się zwycięzcę?",
+    "a": "Pucharem w kształcie złotej kości, wręczanym na podium."
+   },
+   {
+    "q": "Do czego służą szczotka i suszarka?",
+    "a": "Do pielęgnacji psów przed wyjściem na wybieg."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Friends w podobnej cenie?",
+    "a": "Tyle samo, 84,99 zł, kosztują 42713 Pączkowy food truck (94 elementy) i 42714 Urodzinowa babeczka (158 elementów). Pokaz psiej mody ma z tej trójki najwięcej elementów, 225, i aż cztery zwierzęta. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42713": {
+  "seria": "Friends",
+  "nazwa": "Pączkowy food truck",
+  "elementy": 94,
+  "akapity": [
+   "Pączkowy food truck LEGO Friends o numerze 42713 jeździ na obracających się kołach, a pączki sprzedają z niego Aliya i Nova. Budowę ułatwia duży klocek startowy.",
+   "Po zdjęciu dachu jedną z bohaterek można posadzić za kierownicą albo zamienić wnętrze w piekarnię. W menu są pączki truskawkowe i czekoladowe z kolorową posypką, które można też lukrować, a klientów rozlicza się przy kasie fiskalnej z pieniędzmi. Szyld z pączkiem jest obrotowy.",
+   "Całość liczy 94 elementy i trafi do sprzedaży 1 stycznia 2027. Furgonetka przekracza 11 cm wysokości, a budowany osobno kącik wypoczynkowy z parasolem 7 cm. Pod parasolem kotka Ginger je karmę z miseczki."
+  ],
+  "metryka": {
+   "Numer": "42713",
+   "Nazwa": "Pączkowy food truck",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "94",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "2 minilaleczki: Aliya i Nova; figurka kotki Ginger",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,90 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie wejdzie do sprzedaży Pączkowy food truck?",
+    "a": "Food truck będzie kosztował 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z jakimi smakami są pączki?",
+    "a": "Truskawkowe i czekoladowe, z kolorową posypką."
+   },
+   {
+    "q": "Kim jest Ginger?",
+    "a": "To kotka, która w kąciku wypoczynkowym je karmę z miseczki pod parasolem."
+   },
+   {
+    "q": "Czy budowę ułatwia klocek startowy?",
+    "a": "Tak, zestaw zawiera duży klocek startowy, od którego zaczyna się budowanie."
+   },
+   {
+    "q": "Jaki zestaw LEGO Friends warto kupić zamiast tego modelu?",
+    "a": "Przy mniejszym budżecie: 42706 Plac zabaw dla małych pand za 41,99 zł, z 81 elementów i dwiema pandami pod opieką Aliyi i Novy. Pączkowy food truck daje za to pojazd i zabawę w sprzedaż. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42714": {
+  "seria": "Friends",
+  "nazwa": "Urodzinowa babeczka",
+  "elementy": 158,
+  "akapity": [
+   "W zestawie LEGO Friends Urodzinowa babeczka model w kształcie dużej babeczki ze świeczką na szczycie otwiera się i odsłania małą kuchnię z piekarnikiem, trzepaczką i miską do mieszania. Nova i Paisley przygotowują tam przyjęcie dla szczeniaka Chipa.",
+   "Pies dostaje czapeczkę urodzinową i pudełko z prezentem, w którym kryją się okulary przeciwsłoneczne, a dla całej ekipy są babeczki. Po zabawie konstrukcję się zamyka, a akcesoria zostają w środku, dzięki czemu zestaw łatwo zabrać ze sobą. Zamknięta babeczka służy też jako ozdoba na półkę, a otwarta pozwala piec i dekorować przysmaki.",
+   "Babeczka zadebiutuje 1 stycznia 2027, a komplet obejmuje 158 elementów. Po otwarciu zajmuje 17 cm głębokości i 5 cm szerokości przy wysokości 14 cm."
+  ],
+  "metryka": {
+   "Numer": "42714",
+   "Nazwa": "Urodzinowa babeczka",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "158",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "2 minilaleczki: Nova i Paisley; figurka szczeniaka Chipa",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,54 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Przy jakiej cenie zadebiutuje Urodzinowa babeczka?",
+    "a": "Za zestaw trzeba będzie zapłacić 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co kryje się w środku babeczki?",
+    "a": "Mała kuchnia z piekarnikiem, trzepaczką i miską do mieszania."
+   },
+   {
+    "q": "Czyje urodziny świętują Nova i Paisley?",
+    "a": "Szczeniaka Chipa, dla którego przygotowały czapeczkę i prezent z okularami."
+   },
+   {
+    "q": "Dlaczego babeczkę łatwo zabrać ze sobą?",
+    "a": "Jest zamykana, więc wszystkie akcesoria zostają w środku."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Friends?",
+    "a": "Pokrewne są zestawy Friends o tematyce urodzinowej, np. 42726 Urodzinowa nocowanka. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42715": {
+  "seria": "Friends",
+  "nazwa": "Sklep z cukierkami i czekoladą w Heartlake",
+  "elementy": 372,
+  "akapity": [
+   "W Heartlake otwiera się sklep ze słodyczami, a przy kasie staje mistrzyni czekolady Lucie z lśniącymi, perłowymi włosami. Sklep z cukierkami i czekoladą w Heartlake (42715) ma maszynę do czekolady, obrotowy mikser uruchamiany kołem i wirującą fontannę czekolady.",
+   "Oprócz Lucie są tu minilaleczka Liann i mikrolaleczka Victoria, stała klientka, którą łatwo poznać po buzi umazanej czekoladą. Słodycze pakuje się do pudełek albo ładuje na mobilny wózek, żeby dowieźć je klientom.",
+   "Komplet 372 elementów będzie miał premierę 1 stycznia 2027. Model ma ponad 12 cm wysokości, 21 cm szerokości i 10 cm głębokości. Sklepik można ustawiać w dowolnym układzie, tworząc własną ekspozycję."
+  ],
+  "metryka": {
+   "Numer": "42715",
+   "Nazwa": "Sklep z cukierkami i czekoladą w Heartlake",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "372",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "2 minilaleczki: Liann i Lucie; mikrolaleczka Victoria",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,34 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować sklep ze słodyczami z Heartlake?",
+    "a": "Polska cena katalogowa wyniesie 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które postacie są w zestawie?",
+    "a": "Minilaleczki Liann i Lucie oraz mikrolaleczka Victoria."
+   },
+   {
+    "q": "Czym uruchamia się mikser?",
+    "a": "Kołem, którym trzeba zakręcić."
+   },
+   {
+    "q": "Jaka jest cena jednego elementu?",
+    "a": "Około 0,34 zł (126,99 zł za 372 elementy). To pomocnicza miara, która nie uwzględnia maszyny do czekolady ani fontanny."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Friends w podobnej cenie?",
+    "a": "Za 126,99 zł LEGO oferuje też 42726 Urodzinową nocowankę z 313 elementów i trzema minilaleczkami. Sklep ze słodyczami ma więcej elementów, 372, i ruchome funkcje związane z czekoladą. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42726": {
+  "seria": "Friends",
+  "nazwa": "Urodzinowa nocowanka",
+  "elementy": 313,
+  "akapity": [
+   "Trzy łóżka, miękkie materiałowe kocyki i pasujące bluzy z kapturem czekają na Aliyę, Autumn i Liann w zestawie LEGO Friends Urodzinowa nocowanka. Przyjaciółki zamieniają sypialnię w miejsce urodzinowej imprezy z tortem, muzyką i przekąskami.",
+   "Boczne panele można zdjąć, żeby powiększyć pokój i urządzić w nim karaoke albo tor wrotkarski. Tort i babeczki dekoruje się wymiennymi dodatkami, są też balony. Przed snem przyjaciółki karmią gekona Popcorna przekąskami w kształcie much, a na torcie może się znaleźć dekoracja z muchą.",
+   "Zbudowany pokój jest szeroki na 28 cm, głęboki na 9 cm i ma ponad 10 cm wysokości. Zestaw trafi do sprzedaży 1 stycznia 2027 i ma 313 elementów."
+  ],
+  "metryka": {
+   "Numer": "42726",
+   "Nazwa": "Urodzinowa nocowanka",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "313",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "3 minilaleczki: Aliya, Autumn i Liann; figurka gekona Popcorna",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena katalogowa nocowanki?",
+    "a": "Zestaw wyceniono na 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Ile minilaleczek jest w zestawie?",
+    "a": "Trzy: Aliya, Autumn i Liann."
+   },
+   {
+    "q": "Z czego są kocyki?",
+    "a": "Z miękkiego materiału, a nie z klocków."
+   },
+   {
+    "q": "Czym karmi się gekona Popcorna?",
+    "a": "Przekąskami w kształcie much."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Friends?",
+    "a": "Najbliżej są zestawy Friends z pokojami i imprezami w Heartlake. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "42728": {
+  "seria": "Friends",
+  "nazwa": "Szkoła sztuki i projektowania w Heartlake",
+  "elementy": 711,
+  "akapity": [
+   "Szkoła sztuki i projektowania w Heartlake z serii LEGO Friends ma dwa piętra i wielki napis „ART”. Nauczycielka Lola oprowadza po niej Liann, a Ryan w słuchawkach z redukcją szumów łapie własny rytm.",
+   "W pracowni obraca się koło garncarskie i działa piec do wypalania gliny. Uczniowie sięgają po pędzle, a modelami do szkiców są pies corgi Waffles i ptak Sunny. Po zajęciach uczniowie mogą zajrzeć do szkolnej stołówki na popcorn, lody i pączki. Liann, Ryan i Lola zajmują się też organizacją szkolnej galerii i opieką nad obydwoma zwierzakami.",
+   "Trzy ramki da się powiesić na ścianie. W jedną wkłada się dołączoną folię, a w dwie pozostałe własne rysunki, które trzeba narysować i przyciąć, żeby urządzić małą galerię we własnym pokoju. Dwupiętrowy model liczy 711 elementów, jest dla dzieci od 8 lat i wejdzie na rynek 1 stycznia 2027. Zbudowana szkoła mierzy ponad 21 cm wysokości, 21 cm szerokości i 10 cm głębokości."
+  ],
+  "metryka": {
+   "Numer": "42728",
+   "Nazwa": "Szkoła sztuki i projektowania w Heartlake",
+   "Seria": "Friends",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "711",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "3 minilaleczki: Liann, Ryan i nauczycielka Lola; figurki zwierząt: pies corgi Waffles i ptak Sunny",
+   "Cena katalogowa w Polsce": "329,99 zł",
+   "Cena katalogowa za element": "0,46 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jakiej ceny można się spodziewać za Szkołę sztuki i projektowania w Heartlake?",
+    "a": "LEGO wyceniło zestaw na 329,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Ile kosztuje jeden element?",
+    "a": "Około 0,46 zł przy 711 elementach. Przy dwupiętrowym budynku z wieloma akcesoriami to orientacyjna miara, a nie ocena opłacalności."
+   },
+   {
+    "q": "Do czego służą trzy ramki?",
+    "a": "Do wieszania prac na ścianie: w jednej jest dołączona folia, w dwóch pozostałych mieszczą się własne rysunki."
+   },
+   {
+    "q": "Kto zajmuje się galerią w szkole?",
+    "a": "Liann, Ryan i nauczycielka Lola."
+   },
+   {
+    "q": "Jaki zestaw LEGO Friends warto kupić zamiast tego modelu?",
+    "a": "Przy mniejszym budżecie są 42715 Sklep z cukierkami i czekoladą w Heartlake (126,99 zł, 372 elementy) i 42726 Urodzinowa nocowanka (126,99 zł, 313 elementów). Oba mają oznaczenie 6+, a szkoła jest pomyślana dla dzieci od 8 lat i ma dwa piętra. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
+   }
+  ]
+ },
+ "43308": {
+  "seria": "Disney",
+  "nazwa": "Wirująca Elza i bałwanek",
+  "elementy": 98,
+  "akapity": [
+   "Wirująca Elza i bałwanek z linii LEGO Disney (numer 43308) przenosi bohaterkę Krainy lodu na podstawkę pokrytą kryształkami lodu. Po przekręceniu dużego kluczyka Elza zaczyna się obracać, a zestaw jest dla dzieci od 5 lat.",
+   "Minilaleczkę Elzy z magiczną mocą lodu i bałwanki można odczepić od modelu i bawić się nimi osobno. Bałwanki da się też ustawić z boku albo na szczycie modelu razem z Elzą, a kryształki lodu obracać i układać w nową kompozycję. Po zakończonym tańcu Elza może wyruszyć z bałwankami na własne przygody poza podstawką.",
+   "Model o wysokości 9 cm ma po 5 cm szerokości i głębokości i zmieści się na stoliku nocnym. Komplet 98 elementów zadebiutuje 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "43308",
+   "Nazwa": "Wirująca Elza i bałwanek",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "98",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "minilaleczka Elzy; figurki bałwanków",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,43 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Disney Kraina lodu",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić Wirującą Elzę i bałwanka?",
+    "a": "Kwota ustalona przez LEGO to 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co wprawia Elzę w ruch?",
+    "a": "Duży kluczyk, który przekręca się ręcznie."
+   },
+   {
+    "q": "Czy figurki można odłączyć od modelu?",
+    "a": "Tak, minilaleczkę Elzy i bałwanki da się odczepić."
+   },
+   {
+    "q": "Na jakim meblu zmieści się gotowy model?",
+    "a": "Przy 9 cm wysokości wystarczy mu miejsce na stoliku nocnym albo półce."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Disney?",
+    "a": "Najbliżej jest 43309 Wirujący Olaf i Bruni z takim samym mechanizmem kluczyka. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43309": {
+  "seria": "Disney",
+  "nazwa": "Wirujący Olaf i Bruni",
+  "elementy": 97,
+  "akapity": [
+   "Uśmiechnięta minilaleczka Olafa kręci się pod drzewkami, gdy dziecko przekręci łatwy w obsłudze kluczyk. Zestaw LEGO Disney 43309 Wirujący Olaf i Bruni przenosi postacie z disnejowskiej Krainy lodu do małego modelu z ręcznym mechanizmem obrotu.",
+   "Olafa, salamandrę Bruniego i babeczkę można łatwo odłączyć od głównego modelu. Bruniego da się postawić z boku konstrukcji albo na jej szczycie, razem z Olafem, i w ten sposób zmienić wygląd całej dekoracji. Do zestawu wchodzi 97 elementów, a postacie po odłączeniu nadają się do zabawy w zimowe przygody z filmu.",
+   "Olaf z Brunim zadebiutują 1 stycznia 2027, z oznaczeniem wiekowym 5+. Konstrukcja wysoka na 10 cm ma 8 cm szerokości i 5 cm głębokości."
+  ],
+  "metryka": {
+   "Numer": "43309",
+   "Nazwa": "Wirujący Olaf i Bruni",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "97",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "minilaleczka Olafa; figurka salamandry Bruniego",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,43 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Disney Kraina lodu",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena zestawu z Olafem i Brunim?",
+    "a": "W polskiej ofercie LEGO zestaw pojawi się za 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kim jest Bruni?",
+    "a": "To salamandra z filmu Kraina lodu, przyjaciel Olafa."
+   },
+   {
+    "q": "Jaką ozdobę poza postaciami da się odłączyć?",
+    "a": "Babeczkę, którą zdejmuje się tak samo jak Olafa i Bruniego."
+   },
+   {
+    "q": "Z ilu elementów składa się model?",
+    "a": "Z 97, a sama konstrukcja ma 10 cm wysokości."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Disney w podobnej cenie?",
+    "a": "Tyle samo kosztuje 43308 Wirująca Elza i bałwanek (98 elementów, 9 cm wysokości). Oba działają na kluczyk, a Olaf z Brunim ma o centymetr więcej wysokości i o jeden element mniej. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43310": {
+  "seria": "Disney",
+  "nazwa": "Miniaturowy zamek Aurory",
+  "elementy": 132,
+  "akapity": [
+   "Zamykany zamek Śpiącej Królewny z zestawu LEGO Disney Miniaturowy zamek Aurory otwiera się magicznym kluczem. W środku czekają postacie w miniaturowej skali: Aurora, Książę Filip i koń.",
+   "Po otwarciu widać sypialnię, w której Aurora przygotowuje się o poranku, balkon na dachu i stajnię dla konia. Do zabawy służą korona, szczotka, jabłko i babeczka. Gdy przygoda się kończy, zamek się zamyka, a klucz przypina z boku, żeby się nie zgubił.",
+   "Po rozłożeniu zamek sięga 13 cm wysokości i zajmuje 15 na 6 cm, a złożony zajmuje niewiele miejsca, więc nadaje się do zabawy w podróży i łatwo go przechować. Będzie dostępny od 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "43310",
+   "Nazwa": "Miniaturowy zamek Aurory",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "132",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "postacie w miniaturowej skali: Aurora, Książę Filip i koń",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,64 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Disney Princess",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie będzie Miniaturowy zamek Aurory?",
+    "a": "Przy starcie sprzedaży zamek będzie kosztować 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co znajduje się w środku zamku?",
+    "a": "Sypialnia Aurory i stajnia, a na dachu jest balkon."
+   },
+   {
+    "q": "Którzy bohaterowie są w zestawie?",
+    "a": "Aurora, Książę Filip i koń, w miniaturowej skali."
+   },
+   {
+    "q": "Gdzie chowa się klucz?",
+    "a": "Przypina się go z boku zamku."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Disney w podobnej cenie?",
+    "a": "W tej samej cenie, 84,99 zł, są 43311 Miniaturowy pałac Dżasminy (116 elementów) i 43315 Przygoda Elzy i Nokka (97 elementów). Pałac działa tak samo jak zamek Aurory: otwiera się kluczykiem i składa do przenoszenia. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43311": {
+  "seria": "Disney",
+  "nazwa": "Miniaturowy pałac Dżasminy",
+  "elementy": 116,
+  "akapity": [
+   "Miniaturowy pałac Dżasminy z serii LEGO Disney, numer 43311, pokryto imitacją złota i kamieni szlachetnych. Pałac otwiera się, odsłaniając pomieszczenia do zabawy, a potem zamyka do przenoszenia. Bohaterami są księżniczka Dżasmina, Aladyn i tygrys Radża.",
+   "Na dachu jest fontanna, a we wnętrzu są przytulna sypialnia i pokój z przekąskami. Akcesoria to magiczna lampa i dwuosobowy magiczny dywan. W każdym pomieszczeniu można zacząć inną historię: Dżasmina przygotowuje się w sypialni, a z Aladynem i Radżą spotyka się niżej, w pałacu.",
+   "Po rozłożeniu konstrukcja ze 116 elementów ma 16 cm szerokości, 9 cm wysokości i 6 cm głębokości. Zestaw trafi do sprzedaży 1 stycznia 2027. Kluczyk do pałacu przypina się z boku modelu, żeby nie zginął między zabawami."
+  ],
+  "metryka": {
+   "Numer": "43311",
+   "Nazwa": "Miniaturowy pałac Dżasminy",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "116",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "Dżasmina, Aladyn i tygrys Radża",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,73 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Disney Princess",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na jaką kwotę wyceniono Miniaturowy pałac Dżasminy?",
+    "a": "LEGO ustaliło cenę na 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z jakimi postaciami bawi się Dżasmina?",
+    "a": "Z Aladynem i tygrysem Radżą."
+   },
+   {
+    "q": "Czy pałac można zamknąć?",
+    "a": "Można: po zabawie składa się go i zamyka kluczykiem."
+   },
+   {
+    "q": "Na czym latają bohaterowie?",
+    "a": "Na dwuosobowym magicznym dywanie."
+   },
+   {
+    "q": "Jaki zestaw LEGO Disney warto kupić zamiast tego modelu?",
+    "a": "Ten sam mechanizm z kluczykiem i tę samą cenę, 84,99 zł, ma 43310 Miniaturowy zamek Aurory ze 132 elementów. Pałac Dżasminy liczy 116 elementów i ma magiczny dywan dla dwojga. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43313": {
+  "seria": "Disney",
+  "nazwa": "Podwodny pałac Arielki pełen magii",
+  "elementy": 117,
+  "akapity": [
+   "Arielka kręci się i śpiewa na scenie, Florek gra na pianinie, a Sebastian na perkusji. Podwodny pałac Arielki pełen magii (43313) z linii LEGO Disney Princess zamienia podwodny koncert w zabawę dla dzieci od 4 lat, a czwartą postacią w zestawie jest delfin.",
+   "Po występie bohaterowie zjeżdżają po zjeżdżalni prosto do morza. Pałac składa się ze 117 elementów i wejdzie do oferty 1 stycznia 2027. Wysokość budowli to 19 cm, szerokość 23 cm, a głębokość 9 cm.",
+   "Kryształową jaskinię z ukrytymi skarbami można odłączyć od pałacu, a przy toaletce czesze się Arielkę. Duży klocek startowy ułatwia rozpoczęcie budowy nawet małym rączkom, a znane postacie zachęcają do zabawy zaraz po otwarciu pudełka."
+  ],
+  "metryka": {
+   "Numer": "43313",
+   "Nazwa": "Podwodny pałac Arielki pełen magii",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "117",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "Arielka, Sebastian, Florek i delfin",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "1,09 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Disney Princess",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile pojawi się w sprzedaży pałac Arielki?",
+    "a": "Za 126,99 zł w cenie katalogowej. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto towarzyszy Arielce?",
+    "a": "Sebastian, Florek i delfin."
+   },
+   {
+    "q": "Czy jaskinia jest osobną częścią?",
+    "a": "Tak, kryształową jaskinię można odłączyć od pałacu."
+   },
+   {
+    "q": "Na czym gra Florek?",
+    "a": "Na pianinie, podczas gdy Sebastian gra na perkusji."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Disney?",
+    "a": "Pokrewne są zestawy Disney Princess z dużym klockiem startowym dla młodszych dzieci, np. 43315 Przygoda Elzy i Nokka. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43314": {
+  "seria": "Disney",
+  "nazwa": "Magiczny zamek dla kotów i psów",
+  "elementy": 283,
+  "akapity": [
+   "Magiczny zamek dla kotów i psów to dom czterech zwierzaków z filmów Disneya, zbudowanych z klocków: Lady z Zakochanego kundla, Ciapek ze 101 dalmatyńczyków, Figaro z Pinokia i Marie z Aryskotratów. Każde z nich ma tu swoje miejsce i własne akcesoria.",
+   "W kuchni gotuje się spaghetti z Lady, Marie gra na instrumentach, a obrócenie stolika pozwala Figaro obserwować pływające rybki. Ciapek dostaje kąpiel z mydłem. Zabawę na świeżym powietrzu zapewnia huśtawka w ogrodzie. Każdy zakątek zamku ma więc inne zajęcie.",
+   "Zamek z 283 elementów osiąga 21 cm wysokości przy 25 cm szerokości i 9 cm głębokości. Pojawi się 1 stycznia 2027. Budowę zaczyna się od dużego klocka startowego, więc zabawa rusza zaraz po wyjęciu zestawu z pudełka."
+  ],
+  "metryka": {
+   "Numer": "43314",
+   "Nazwa": "Magiczny zamek dla kotów i psów",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "283",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "4 postacie zbudowane z klocków: psy Lady i Ciapek, koty Figaro i Marie",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,62 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Disney",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena Magicznego zamku dla kotów i psów?",
+    "a": "Zamek będzie kosztował 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które zwierzęta z filmów Disneya są w zestawie?",
+    "a": "Psy Lady i Ciapek oraz koty Figaro i Marie."
+   },
+   {
+    "q": "Dzięki czemu Figaro może obserwować rybki?",
+    "a": "Dzięki stolikowi, który się obraca."
+   },
+   {
+    "q": "Gdzie odbywa się zabawa na świeżym powietrzu?",
+    "a": "W ogrodzie, w którym stoi huśtawka."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Disney?",
+    "a": "Najbliżej są zestawy Disney z postaciami zwierząt zbudowanymi z klocków, w tym 43324 Zakochany kundel z Lady i Trampem. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43315": {
+  "seria": "Disney",
+  "nazwa": "Przygoda Elzy i Nokka",
+  "elementy": 97,
+  "akapity": [
+   "Elza opiekuje się Nokkiem nad skutymi lodem wodami zaczarowanego lasu i buduje mroźny plac zabaw dla salamandry Bruniego. Zestaw 43315 Przygoda Elzy i Nokka należy do linii LEGO Disney Princess i nawiązuje do filmu Kraina lodu 2.",
+   "Składa się z trzech osobnych części, które można łączyć i rozłączać: przezroczystej jaskini z kryjówką, placu zabaw z rampą, zjeżdżalnią i karuzelą oraz stanowiska do pielęgnacji konia ze szczotką, marchewką i poidłem.",
+   "Samo stanowisko dla Nokka ma 13 cm wysokości, 6 cm szerokości i 6 cm głębokości. Do budowy przewidziano 97 elementów, a sprzedaż ruszy 1 stycznia 2027. Jaskinię, plac i stanowisko można ustawić obok siebie albo osobno i za każdym razem ułożyć inaczej."
+  ],
+  "metryka": {
+   "Numer": "43315",
+   "Nazwa": "Przygoda Elzy i Nokka",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "97",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "Elza, koń Nokk i salamandra Bruni",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,88 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Disney Princess, Kraina lodu 2",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować Przygoda Elzy i Nokka?",
+    "a": "Na ten zestaw trzeba będzie przeznaczyć 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakim zwierzęciem jest Nokk?",
+    "a": "Koniem, którym Elza opiekuje się na stanowisku do pielęgnacji."
+   },
+   {
+    "q": "Z ilu części składa się zestaw?",
+    "a": "Z trzech: jaskini, placu zabaw i stanowiska do pielęgnacji, które można łączyć w różny sposób."
+   },
+   {
+    "q": "Czym Elza dba o Nokka?",
+    "a": "Szczotką, marchewką i poidłem."
+   },
+   {
+    "q": "Jaki zestaw LEGO Disney warto kupić zamiast tego modelu?",
+    "a": "Dla tej samej grupy wiekowej (4+) jest 43313 Podwodny pałac Arielki pełen magii za 126,99 zł, ze 117 elementów i czterema postaciami. Elza z Nokkiem jest tańsza i składa się z trzech przestawianych części. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43324": {
+  "seria": "Disney",
+  "nazwa": "Zakochany kundel",
+  "elementy": 1044,
+  "akapity": [
+   "Zakochany kundel (43324) to kolekcjonerski model LEGO Disney dla dorosłych, odtwarzający kultową scenę kolacji przy świecach z filmu o tym samym tytule. Lady i Tramp jedzą spaghetti z klopsikami przy stole zrobionym z beczki.",
+   "Obie figurki psów zbudowano z klocków i można je ustawiać w różnych pozycjach: mają ruchome głowy i uszy, a Tramp także ruchome przednie łapy. Nitkę spaghetti da się połączyć z pyszczkami obu postaci, co pozwala odtworzyć moment, w którym psy zbliżają się do siebie. Jedną scenę da się w ten sposób pokazać w dwóch wersjach.",
+   "Beczka, która służy jako stół do romantycznej kolacji, ma podnoszony blat. Pod nim jest skrytka na drobiazgi i niespodzianka w postaci ozdobnego serduszka. Zestaw składa się z 1044 elementów i ma oznaczenie 18+, a sprzedaż ruszy 1 stycznia 2027. Gotowa kompozycja ma 22 cm głębokości i 18 cm szerokości, a jej wysokość wynosi 17 cm. Według LEGO to model dla dorosłych fanów i kolekcjonerów gadżetów Disneya."
+  ],
+  "metryka": {
+   "Numer": "43324",
+   "Nazwa": "Zakochany kundel",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1044",
+   "Wiek": "18+",
+   "Minifigurki / postacie": "2 figurki zbudowane z klocków: Lady i Tramp",
+   "Cena katalogowa w Polsce": "349,99 zł",
+   "Cena katalogowa za element": "0,34 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Disney",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę LEGO ustaliło dla Zakochanego kundla?",
+    "a": "Zakochanego kundla wyceniono na 349,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Ile wypada za jeden element?",
+    "a": "Około 0,34 zł przy 1044 elementach. To wskaźnik orientacyjny, który nie mówi nic o ruchomych figurkach ani skrytce w beczce."
+   },
+   {
+    "q": "Które części figurek są ruchome?",
+    "a": "Głowy i uszy obu psów, a u Trampa także przednie łapy."
+   },
+   {
+    "q": "Co kryje beczka?",
+    "a": "Pod podnoszonym blatem jest skrytka na drobiazgi i ozdobne serduszko."
+   },
+   {
+    "q": "Jaki zestaw LEGO Disney warto kupić zamiast tego modelu?",
+    "a": "Alternatywą jest 43340 Sulley, Mike i Boo za 429,99 zł: 1052 elementy i trzy ruchome figurki z filmu Potwory i spółka, z oznaczeniem 9+. Zakochany kundel jest tańszy i skierowany do dorosłych. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43332": {
+  "seria": "Disney",
+  "nazwa": "Judy i Nick ze Zwierzogrodu",
+  "elementy": 560,
+  "akapity": [
+   "Judy i Nick ze Zwierzogrodu (43332) to według LEGO pierwszy zestaw z tego disnejowskiego filmu z w pełni ruchomymi modelami dwóch bohaterów. Oboje stają na ozdobnej podstawce z charakterystyczną latarnią z nazwą miasta, przejściem dla pieszych i miejskim szyldem, inspirowanej plakatem filmowym.",
+   "Lis Nick Bajer ma ruchomą głowę, pyszczek, uszy, ramiona i łapki, co pozwala odtworzyć swobodną pozę Nicka z jego Lodołapką. Judy Hopps, królicza policjantka, ma ruchomą głowę, uszy i ramiona oraz obracaną talię. W łapkach trzyma swój marchewkowy długopis oraz notatnik.",
+   "Ruchome stawy pozwalają oddać charaktery obojga: przebiegły urok lisa i zapał policjantki, która zawsze jest gotowa do działania. Zbudowany Nick sięga 16 cm, a Judy 13 cm; para może ozdobić dziecięcy pokój. LEGO przedstawia zestaw jako przedmiot kolekcjonerski dla fanów Disneya w wieku od 9 lat. Ustawione na podstawce pod latarnią postacie tworzą razem pełną życia ekspozycję, którą można zmieniać, poprawiając pozy obojga bohaterów. Komplet 560 elementów jest zapowiedziany na 1 marca 2027."
+  ],
+  "metryka": {
+   "Numer": "43332",
+   "Nazwa": "Judy i Nick ze Zwierzogrodu",
+   "Seria": "Disney",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "560",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "2 figurki zbudowane z klocków: Nick Bajer i Judy Hopps",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,46 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Disney Zwierzogród",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Kiedy zestaw trafi do sprzedaży?",
+    "a": "Premierę zaplanowano na 1 marca 2027."
+   },
+   {
+    "q": "Za jaką kwotę będzie dostępny zestaw z Judy i Nickiem?",
+    "a": "Cena katalogowa w Polsce ma wynieść 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Za ile wypada jeden element?",
+    "a": "Około 0,46 zł (259,99 zł za 560 elementów). Wskaźnik jest pomocniczy i nie uwzględnia ruchomości figurek."
+   },
+   {
+    "q": "Jakimi akcesoriami dysponuje Judy Hopps?",
+    "a": "Marchewkowym długopisem i notatnikiem."
+   },
+   {
+    "q": "Jaki zestaw LEGO Disney warto kupić zamiast tego modelu?",
+    "a": "Wcześniej, bo 1 stycznia 2027, ukaże się 43340 Sulley, Mike i Boo: 1052 elementy, trzy ruchome figurki i cena 429,99 zł przy tym samym oznaczeniu 9+. Judy i Nick to mniejszy i tańszy wybór dla fanów figurek do ustawiania. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "43340": {
+  "seria": "Disney",
+  "nazwa": "Sulley, Mike i Boo",
+  "elementy": 1052,
+  "akapity": [
+   "Sulley, Mike i Boo z filmu Potwory i spółka studia Disney i Pixar to trzy figurki z klocków, które można budować, ustawiać w różnych pozach i eksponować, przenosząc bohaterów z Monstropolis do domu. Zestaw 43340 pozwala odtworzyć m.in. wzruszający uścisk Sulley’ego i Boo albo ułożyć z trójką bohaterów własną, nową scenę.",
+   "Sulley ma ruchome ramiona, głowę, palce i ogon. Mike Wazowski porusza ramionami i stopami, a Boo w stroju potwora ma ruchome ramiona i otwierane nakrycie głowy, dzięki czemu z figlarnego malucha zmienia się w potężnego potwora.",
+   "Filmowy świat przypominają pojemnik na wrzaski Sulley’ego, skarpetka na jego plecach, rysunek Boo na podkładce i zdjęcie Celii należące do Mike’a. W zestawie z 1052 elementów Sulley ma 19 cm wysokości, Mike 11 cm, a przebrana Boo 10 cm. Sulley może trzymać Boo na rękach, a Mike’a da się ustawić z rękami uniesionymi nad głową. Na rynek trafi 1 stycznia 2027. LEGO kieruje zestaw do dzieci i fanów animacji Disneya od 9 lat."
+  ],
+  "metryka": {
+   "Numer": "43340",
+   "Nazwa": "Sulley, Mike i Boo",
+   "Seria": "Disney",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1052",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "3 figurki zbudowane z klocków: Sulley, Mike Wazowski i Boo",
+   "Cena katalogowa w Polsce": "429,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Disney i Pixar, Potwory i spółka",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Przy jakiej cenie wejdzie do sprzedaży zestaw Sulley, Mike i Boo?",
+    "a": "Przy premierze zestaw będzie kosztował 429,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Po ile wychodzi jeden element?",
+    "a": "Około 0,41 zł. Przy trzech dużych, ruchomych figurkach to jedynie orientacyjna liczba."
+   },
+   {
+    "q": "W co przebrana jest Boo?",
+    "a": "W strój potwora z otwieranym nakryciem głowy."
+   },
+   {
+    "q": "Jakimi filmowymi detalami uzupełniono figurki?",
+    "a": "Pojemnikiem na wrzaski, skarpetką na plecach Sulley’ego, rysunkiem Boo na podkładce i zdjęciem Celii."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Disney w podobnej cenie?",
+    "a": "Najbliżej cenowo są 43324 Zakochany kundel (349,99 zł, 1044 elementy, 18+) i 43332 Judy i Nick ze Zwierzogrodu (259,99 zł, 560 elementów, 9+). Sulley, Mike i Boo ma z nich najwięcej elementów i jako jedyny trzy ruchome figurki. <a href=\"/serie/disney/\">Zobacz wszystkie zestawy LEGO Disney</a>"
+   }
+  ]
+ },
+ "60513": {
+  "seria": "City",
+  "nazwa": "Pojazdy – Furgonetka LEGO",
+  "elementy": 70,
+  "akapity": [
+   "Furgonetka z logo LEGO przewozi miniaturowe pudełko z klockami LEGO. Pojazdy – Furgonetka LEGO (60513) to mały samochód dostawczy z serii City, który ukaże się 1 stycznia 2027. Tylne drzwi się otwierają, więc paczkę można załadować i dowieźć pod wskazany adres.",
+   "Dach zdejmuje się, by posadzić za kierownicą minifigurkę małego kierowcy. Auto o wymiarach 6 × 8 × 5 cm (wysokość, długość, szerokość) powstaje z 70 elementów. Z myślą o 5-latkach i starszych dzieciach przygotowano prostą, solidną konstrukcję, przy której młodsi fani szybko przechodzą do zabawy. Furgonetka należy do linii Pojazdy, w której jest też zielona ciężarówka recyklingowa. Pasuje do pozostałych zestawów LEGO City, sprzedawanych osobno."
+  ],
+  "metryka": {
+   "Numer": "60513",
+   "Nazwa": "Pojazdy – Furgonetka LEGO",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "70",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "1 minifigurka kierowcy",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,60 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, linia Pojazdy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę ma furgonetka LEGO?",
+    "a": "41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Przez które drzwi ładuje się paczkę?",
+    "a": "Przez tylne; ładunkiem jest miniaturowe pudełko z klockami LEGO."
+   },
+   {
+    "q": "Od jakiego wieku jest zestaw?",
+    "a": "Od 5 lat."
+   },
+   {
+    "q": "Skąd nazwa furgonetki?",
+    "a": "Od logo LEGO na karoserii i ładunku z klockami LEGO."
+   },
+   {
+    "q": "Jaki zestaw LEGO City warto kupić zamiast tego modelu?",
+    "a": "W tej samej cenie jest Pojazdy – Ciężarówka recyklingowa (60514): ma 62 elementy i zamiast dostaw daje zabawę w wywóz odpadów. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60514": {
+  "seria": "City",
+  "nazwa": "Pojazdy – Ciężarówka recyklingowa",
+  "elementy": 62,
+  "akapity": [
+   "Zielona śmieciarka z linii Pojazdy jest mała: Pojazdy – Ciężarówka recyklingowa (60514) z serii LEGO City składa się z 62 elementów. Gotowy pojazd ma 5 cm wysokości, 8 cm długości i 5 cm szerokości. Jego koła się obracają, więc po budowie od razu można ruszyć na trasę.",
+   "Kierowca to minifigurka, którą sadza się w kabinie po zdjęciu dachu, by wyruszył w kolejny kurs. Zabawa polega na zbieraniu i wywożeniu odpadów do recyklingu, czyli opowiadaniu o ludziach pomagających swojej okolicy. Konstrukcja jest prosta i solidna, przygotowana dla dzieci w wieku od 5 lat, które lubią praktyczną zabawę pojazdami. Premiera ciężarówki wypada 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "60514",
+   "Nazwa": "Pojazdy – Ciężarówka recyklingowa",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "62",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "1 minifigurka kierowcy",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,68 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, linia Pojazdy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena ciężarówki recyklingowej?",
+    "a": "Taka sama jak cena furgonetki LEGO z tej linii: 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "W jakim kolorze jest śmieciarka?",
+    "a": "W zielonym."
+   },
+   {
+    "q": "Jakiej pracy dotyczy zabawa?",
+    "a": "Zbierania i wywożenia odpadów do recyklingu."
+   },
+   {
+    "q": "Kiedy ciężarówka będzie dostępna?",
+    "a": "1 stycznia 2027."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO City w podobnej cenie?",
+    "a": "Za podobne pieniądze Zielony samolot akrobacyjny (60516) przenosi zabawę w powietrze, a Tuk-tuk z popcornem (60515) – do ulicznego stoiska z przekąskami. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60515": {
+  "seria": "City",
+  "nazwa": "Tuk-tuk z popcornem",
+  "elementy": 136,
+  "akapity": [
+   "Pociągnięcie dźwigni sprawia, że popcorn „strzela” w pojemniku przyczepy. LEGO nazywa tuk-tuk najszybszym stoiskiem z popcornem w City. Maszynę do popcornu można odczepić i ustawić jako osobne stoisko.",
+   "W zestawie Tuk-tuk z popcornem (60515) sprzedawczyni podaje gorący popcorn z masłem klientowi, a pudełko na przekąskę uzupełnia scenkę. Po zdjęciu dachu sprzedawczyni siada na fotelu kierowcy i rusza w dalszą trasę. Dwie minifigurki pozwalają odgrywać zabawy w sprzedawanie przekąsek. Komplet z oznaczeniem 5+ ma 136 elementów. Sam tuk-tuk to mały food truck, który można połączyć z innymi zestawami LEGO City. Sprzedaż ruszy 1 stycznia 2027 roku. Tuk-tuk jest niewielki: 9 cm wysokości, 9 cm długości i 4 cm szerokości."
+  ],
+  "metryka": {
+   "Numer": "60515",
+   "Nazwa": "Tuk-tuk z popcornem",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "136",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "2 minifigurki: sprzedawczyni i klient",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,31 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jakiej ceny spodziewać się za tuk-tuk z popcornem?",
+    "a": "Tuk-tuk będzie kosztować 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Dzięki czemu kukurydza „strzela” w pojemniku?",
+    "a": "Dzięki dźwigni, którą się pociąga."
+   },
+   {
+    "q": "Od czego można odłączyć maszynę do popcornu?",
+    "a": "Od tuk-tuka; wtedy stoi jako osobne stoisko."
+   },
+   {
+    "q": "Za ile wypada jeden element?",
+    "a": "Niecałe 0,31 zł. To tylko orientacyjny przelicznik."
+   },
+   {
+    "q": "Jaki zestaw LEGO City warto kupić zamiast tego modelu?",
+    "a": "Kto woli lody od popcornu, może sięgnąć po Furgonetkę z lodami (60519) z odłączaną budką i trzema okienkami. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60516": {
+  "seria": "City",
+  "nazwa": "Zielony samolot akrobacyjny",
+  "elementy": 79,
+  "akapity": [
+   "Pętle nad LEGO City to zadanie dla pilota zielonego samolotu akrobacyjnego. W zestawie Zielony samolot akrobacyjny (60516) kokpit zdejmuje się, by posadzić w nim minifigurkę, a śmigło obraca się w czasie lotu. Dwukołowe podwozie pozwala bezpiecznie wylądować po pokazie.",
+   "Maszyna jest wysoka na 7 cm, długa na 17 cm i szeroka na 16 cm. Do zbudowania samolotu wystarczy 79 elementów. Samolot pasuje do innych zestawów miasta, sprzedawanych osobno. Debiut zaplanowano na styczeń 2027 roku. Wykonując pętle, pilot może odgrywać pokazy lotnicze. Prosta, solidna konstrukcja powstała z myślą o początkujących pilotach, którzy mają co najmniej 5 lat i lubią samoloty oraz pełne akcji zabawy."
+  ],
+  "metryka": {
+   "Numer": "60516",
+   "Nazwa": "Zielony samolot akrobacyjny",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "79",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "1 minifigurka pilota",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,53 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po ile będzie samolot akrobacyjny?",
+    "a": "Po 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakim podwoziem ląduje samolot?",
+    "a": "Dwukołowym."
+   },
+   {
+    "q": "Gdzie siada pilot?",
+    "a": "W kokpicie, który zdejmuje się, by umieścić minifigurkę."
+   },
+   {
+    "q": "Dla kogo przeznaczono samolot?",
+    "a": "Dla dzieci od 5 lat, które lubią zabawę w latanie."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Najbliżej są inne małe pojazdy City z jedną minifigurką i prostą konstrukcją. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60517": {
+  "seria": "City",
+  "nazwa": "Wywrotka, spychacz i betoniarka",
+  "elementy": 107,
+  "akapity": [
+   "Trzy maszyny budowlane mieszczą się w jednym pudełku z serii LEGO City, przygotowanym dla czterolatków i starszych dzieci. Spychaczem zbiera się gruz i ładuje go do żółtej wywrotki, której skrzynia się przechyla. Betoniarkę doczepia się do spychacza, a jej bęben obraca się podczas jazdy.",
+   "Na plac budowy z zestawu Wywrotka, spychacz i betoniarka (60517) przyjeżdża dwoje pracowników – minifigurki mężczyzny i kobiety, które siadają w wywrotce i spychaczu. Do zabawy są znak drogowy, klucz i łopata, a na przerwę kubek i hot dog. Początkującym pomaga klocek startowy oraz proste, ilustrowane instrukcje. Wywrotka mierzy 8 cm wysokości i 14 cm długości. Na cały zestaw przypada 107 elementów. Premiera: 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "60517",
+   "Nazwa": "Wywrotka, spychacz i betoniarka",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "107",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "2 minifigurki pracowników budowy",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "1,19 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką kwotę trzeba wydać na trzy maszyny budowlane?",
+    "a": "Cena wynosi 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Do czego służy klocek startowy?",
+    "a": "Ułatwia młodszym dzieciom rozpoczęcie budowy razem z ilustrowanymi instrukcjami."
+   },
+   {
+    "q": "Dzięki czemu wywrotka wysypuje ładunek?",
+    "a": "Dzięki przechylanej skrzyni ładunkowej."
+   },
+   {
+    "q": "Kiedy bęben betoniarki się obraca?",
+    "a": "Podczas jazdy; betoniarkę doczepia się do spychacza."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Bliskie są inne zestawy budowlane City z kilkoma pojazdami i maszynami do robót. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60518": {
+  "seria": "City",
+  "nazwa": "Ciężarówka terenowa",
+  "elementy": 118,
+  "akapity": [
+   "Ognisty motyw lawy i regulowane strumienie płomieni z tyłu wyróżniają terenową ciężarówkę z serii LEGO City. Masywne koła pokonują przeszkody i pozwalają na akrobacje w każdym terenie.",
+   "W zestawie Ciężarówka terenowa (60518) za kierownicą siada brawurowy kierowca w ognistym kombinezonie i kasku ozdobionym płomieniami, gotowy do zapierających dech wyczynów; jego minifigurkę umieszcza się w fotelu po otwarciu dachu. Wymiary ciężarówki to 11 cm wysokości, 16 cm długości i 11 cm szerokości. Pojazd składa się ze 118 elementów i powstał z myślą o fanach wyścigów, którzy mają co najmniej 5 lat. Sprzedaż ruszy z pierwszym dniem 2027 roku. Producent opisuje model także jako monster trucka."
+  ],
+  "metryka": {
+   "Numer": "60518",
+   "Nazwa": "Ciężarówka terenowa",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "118",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "1 minifigurka kierowcy-kaskadera",
+   "Cena katalogowa w Polsce": "75,99 zł",
+   "Cena katalogowa za element": "0,64 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile wyniesie cena ciężarówki terenowej?",
+    "a": "Ciężarówka będzie kosztować 75,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakim motywem ozdobiono pojazd?",
+    "a": "Motywem lawy z płomieniami wydobywającymi się z tyłu."
+   },
+   {
+    "q": "Od kiedy będzie można kupić ciężarówkę?",
+    "a": "Sprzedaż ruszy 1 stycznia 2027."
+   },
+   {
+    "q": "Jaki strój nosi kierowca?",
+    "a": "Ognisty kombinezon wyścigowy i kask ozdobiony płomieniami."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Pokrewne są inne pojazdy City do akrobacji i wyścigów, w tym zestawy kaskaderskie. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60519": {
+  "seria": "City",
+  "nazwa": "Furgonetka z lodami",
+  "elementy": 215,
+  "akapity": [
+   "Przed letnimi upałami mieszkańców LEGO City ratuje furgonetka z lodami. Kolorową budkę, ozdobioną dekoracyjnymi gałkami lodów, odłącza się od pojazdu i ustawia obok; sprzedawca obsługuje klientów przy trzech okienkach. Budka ma też tylne drzwiczki, a dach furgonetki się zdejmuje, co ułatwia dostęp do wnętrza.",
+   "Wyposażenie budki to kasa fiskalna, witryna i trzy rożki z lodami do wyboru. Lody podaje się minifigurce strażaka, a sprzedawcę można posadzić za kierownicą albo w budce. Zestaw Furgonetka z lodami (60519) zawiera 215 elementów i trafi do sprzedaży 1 stycznia 2027 roku. Furgonetkę można połączyć z innymi zestawami LEGO City, by urozmaicić zabawę. Wysokość modelu wynosi 13 cm, długość 14 cm, a szerokość 8 cm."
+  ],
+  "metryka": {
+   "Numer": "60519",
+   "Nazwa": "Furgonetka z lodami",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "215",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "2 minifigurki: sprzedawca lodów i strażak",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,40 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena furgonetki z lodami?",
+    "a": "84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Od czego odłącza się budka z lodami?",
+    "a": "Od furgonetki; potem stoi obok jako osobne stoisko."
+   },
+   {
+    "q": "Przy ilu okienkach sprzedaje się lody?",
+    "a": "Przy trzech."
+   },
+   {
+    "q": "Jakimi drobiazgami urządzono budkę?",
+    "a": "Kasą fiskalną, witryną i trzema rożkami z lodami."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO City w podobnej cenie?",
+    "a": "Tańsza Ciężarówka terenowa (60518) za 75,99 zł ma 118 elementów i jedną minifigurkę, a furgonetka daje 215 elementów, dwie postacie i osobne stoisko. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60520": {
+  "seria": "City",
+  "nazwa": "Pandowy autokar",
+  "elementy": 309,
+  "akapity": [
+   "Kierowca tego autobusu nosi zdejmowaną maskę pandy i w zabawie może zostać przewodnikiem wycieczki. Pandowy autokar (60520) wiezie po LEGO City trzech turystów z telefonami i aparatami fotograficznymi. Jeden z podróżnych ma na szyi smycz z motywem słonecznika.",
+   "Dach jest zdejmowany, więc pasażerów i kierowcę łatwo posadzić na miejscach. Po otwarciu tylnej klapy widać silnik elektryczny. We wnętrzu autobusu stoi ekspres do kawy dla turystów. Model z 309 elementów ma 20 cm długości, 8 cm wysokości i 6 cm szerokości.",
+   "Autokar da się połączyć z innymi zestawami City, żeby wycieczka miała dokąd jechać. Model trafi do sprzedaży 1 stycznia 2027 i jest skierowany do dzieci od 6 lat."
+  ],
+  "metryka": {
+   "Numer": "60520",
+   "Nazwa": "Pandowy autokar",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "309",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "4 minifigurki: kierowca w masce pandy i 3 turystów",
+   "Cena katalogowa w Polsce": "149,99 zł",
+   "Cena katalogowa za element": "0,49 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować Pandowy autokar?",
+    "a": "Cena katalogowa w Polsce wyniesie 149,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co kryje się pod tylną klapą autokaru?",
+    "a": "Silnik elektryczny, który można obejrzeć po jej otwarciu."
+   },
+   {
+    "q": "Którędy sadza się pasażerów na miejscach?",
+    "a": "Przez zdejmowany dach autokaru."
+   },
+   {
+    "q": "Czym mogą się orzeźwić pasażerowie?",
+    "a": "Kawą z ekspresu we wnętrzu autobusu."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Najbliżej są inne pojazdy City, którymi podróżuje kilka minifigurek. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60521": {
+  "seria": "City",
+  "nazwa": "Wyścigówka kontra motorówka",
+  "elementy": 249,
+  "akapity": [
+   "Wyścig toczy się tu jednocześnie na lądzie i na wodzie. Za kierownicą podrasowanego samochodu rajdowego siada legendarny kierowca Rocket Racer, a jego rywalka z konkurencyjnej drużyny LEGO City startuje superszybką motorówką.",
+   "Oba pojazdy z zestawu 60521 Wyścigówka kontra motorówka mają zdejmowane dachy, dzięki czemu kierowców w kombinezonach i kaskach łatwo umieścić w środku. Pod maską auta widać silnik elektryczny. Motorówka ma ładownię z gaśnicą i kluczem, a po zwodowaniu naprawdę unosi się na wodzie. Łódź ma 24 cm długości i 6 cm szerokości.",
+   "Komplet liczy 249 elementów. Sprzedaż wystartuje 1 stycznia 2027. Zestaw jest przeznaczony dla dzieci, które skończyły 6 lat i lubią wyścigi oraz akrobacje. Oba pojazdy można połączyć z innymi zestawami City."
+  ],
+  "metryka": {
+   "Numer": "60521",
+   "Nazwa": "Wyścigówka kontra motorówka",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "249",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "2 minifigurki: kierowca rajdowy Rocket Racer i kierowczyni motorówki",
+   "Cena katalogowa w Polsce": "149,99 zł",
+   "Cena katalogowa za element": "0,60 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena katalogowa zestawu 60521?",
+    "a": "Polska cena katalogowa to 149,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Która maszyna unosi się na wodzie?",
+    "a": "Motorówka; po zwodowaniu naprawdę pływa."
+   },
+   {
+    "q": "Które pojazdy mają zdejmowane dachy?",
+    "a": "Oba: samochód rajdowy i motorówka."
+   },
+   {
+    "q": "Co przewozi motorówka w ładowni?",
+    "a": "Gaśnicę i klucz."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO City w podobnej cenie?",
+    "a": "Tyle samo kosztuje Pandowy autokar (60520), ale to jeden pojazd do wożenia czterech minifigurek. Tutaj są dwie maszyny do wyścigu, w tym łódź pływająca po wodzie. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60526": {
+  "seria": "City",
+  "nazwa": "Bolidy F1 Alpine i Cadillac",
+  "elementy": 99,
+  "akapity": [
+   "Dwa proste bolidy Formuły 1 to dobry start dla najmłodszych fanów wyścigów. Każdy model ma klocek startowy, który przyspiesza budowę. Koła bolidów się obracają. Kierowcy noszą kombinezony w barwach zespołów Alpine F1 i Cadillac F1 i siadają w kokpitach.",
+   "LEGO City 60526 Bolidy F1 Alpine i Cadillac zawiera też klucz do przygotowania auta przed startem oraz podium z pucharem dla zwycięzcy. Dzięki temu w zabawie mieści się cały dzień wyścigowy, od przygotowania auta po dekorację. Cały zestaw ma 99 elementów. Kategoria wiekowa zestawu to 4+. Każdy bolid mierzy 11 cm długości i 3 cm wysokości.",
+   "W sprzedaży bolidy pojawią się 1 stycznia 2027. Należą do grupy zestawów City z licencją Formuły 1, w której są też większe modele z ekipą i sprzętem zespołów."
+  ],
+  "metryka": {
+   "Numer": "60526",
+   "Nazwa": "Bolidy F1 Alpine i Cadillac",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "99",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "2 minifigurki kierowców w barwach Alpine F1 i Cadillac F1",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,86 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, licencja Formuła 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić bolidy Alpine i Cadillac?",
+    "a": "Za 84,99 zł według polskiej strony LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Do czego służy klocek startowy?",
+    "a": "Ułatwia początek budowy; ma go każdy z dwóch bolidów."
+   },
+   {
+    "q": "W jakich barwach jeżdżą kierowcy?",
+    "a": "Zespołów Alpine F1 i Cadillac F1."
+   },
+   {
+    "q": "Czego potrzeba do dekoracji zwycięzcy?",
+    "a": "Podium i pucharu, które są w zestawie."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO City w podobnej cenie?",
+    "a": "Za te same 84,99 zł dostępna będzie Furgonetka z lodami (60519), czyli jeden pojazd z miejskiej codzienności. Bolidy Alpine i Cadillac dają w zamian wyścig dwóch aut z podium. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60527": {
+  "seria": "City",
+  "nazwa": "F1 Pit Wall i bolidy F1 Williams i Aston Martin",
+  "elementy": 528,
+  "akapity": [
+   "Stanowisko dowodzenia zespołu przy torze jest tu równie ważne jak same samochody. Pit wall to w Formule 1 centrum dowodzenia, z którego ekipa obserwuje wyścig. Dwie minifigurki członków ekipy serwisowej siadają na obrotowych fotelach i analizują strategię wyścigu na czterech ekranach umieszczonych za ogrodzeniem. Nad torem wisi zestaw sygnałów startowych, które można włączać i wyłączać.",
+   "Na torze rywalizują bolidy dwóch zespołów Formuły 1, Williamsa i Aston Martina. Ich kierowcy w barwach drużyn siadają w kokpitach. Wyścig zaczyna się od wyrzutni: auto wjeżdża do niej tyłem, a po naciśnięciu spustu rusza z dużym przyspieszeniem. Z wyrzutni korzystają oba samochody.",
+   "Zestaw 60527 F1 Pit Wall i bolidy F1 Williams i Aston Martin składa się z 528 elementów. Minifigurki są cztery: dwie przedstawiają kierowców, a dwie członków ekipy serwisowej. Sam model pit wallu ma 13 cm wysokości, 16 cm długości i 25 cm szerokości. Zestaw należy do linii City z licencją Formuły 1 i zadebiutuje 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "60527",
+   "Nazwa": "F1 Pit Wall i bolidy F1 Williams i Aston Martin",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "528",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "4 minifigurki: 2 kierowców w barwach Williams i Aston Martin oraz 2 członków ekipy serwisowej",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,49 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, licencja Formuła 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę katalogową ma zestaw 60527?",
+    "a": "LEGO podaje 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Na ilu ekranach ekipa śledzi wyścig?",
+    "a": "Na czterech, ustawionych za ogrodzeniem."
+   },
+   {
+    "q": "Dzięki czemu bolidy ruszają z dużym przyspieszeniem?",
+    "a": "Dzięki wyrzutni: auto wjeżdża do niej tyłem, a spust wypycha je do przodu."
+   },
+   {
+    "q": "Które zespoły Formuły 1 reprezentują bolidy?",
+    "a": "Williams i Aston Martin."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO City w podobnej cenie?",
+    "a": "W tej samej cenie, 259,99 zł, mieści się Policyjna ciężarówka i nieoznakowany radiowóz (60534) z trzema pojazdami do pościgu. Pit wall stawia zamiast tego na wyścig i pracę zespołu przy torze. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60528": {
+  "seria": "City",
+  "nazwa": "Ciężarówka F1 z bolidami F1 RB22, VCARB i Haas",
+  "elementy": 1276,
+  "akapity": [
+   "Transport bolidów między torami to temat tego zestawu City z licencją Formuły 1. Ciężarówka ciągnie przyczepę z dwoma poziomami: górną platformę podnosi się i opuszcza, by załadować dwa auta, a trzecie wjeżdża po dolnej rampie.",
+   "LEGO City 60528 Ciężarówka F1 z bolidami F1 RB22, VCARB i Haas zawiera trzy samochody zespołów Formuły 1 i trzy minifigurki ich kierowców. Za kierownicą ciężarówki siada osobna postać. Przyczepę można odłączyć, a po wysunięciu jej boku pojawia się podium z trzema pucharami.",
+   "Dekorację zwycięzców filmuje członek ekipy z kamerą. Statyw chowa się w dodatkowym schowku ciężarówki. Zestaw ma też osobne miejsce do przechowywania sprzętu ekipy. Pięć minifigurek pozwala odegrać zarówno przejazd, jak i ceremonię na mecie. Całość obejmuje 1276 elementów. Ciężarówka z przyczepą ma 52 cm długości, 13 cm wysokości i 8 cm szerokości. Oznaczenie 8+ wskazuje na nieco starszych fanów wyścigów niż w mniejszych zestawach z bolidami. Od 1 stycznia 2027 będzie można kupić zestaw w zwykłej sprzedaży."
+  ],
+  "metryka": {
+   "Numer": "60528",
+   "Nazwa": "Ciężarówka F1 z bolidami F1 RB22, VCARB i Haas",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1276",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "5 minifigurek: 3 kierowców bolidów, kierowca ciężarówki i członek ekipy z kamerą",
+   "Cena katalogowa w Polsce": "539,99 zł",
+   "Cena katalogowa za element": "0,42 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, licencja Formuła 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Czy cena ciężarówki F1 jest już znana?",
+    "a": "Tak. Na polskiej stronie LEGO zestaw ma cenę 539,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Na ilu poziomach przewozi się bolidy?",
+    "a": "Na dwóch: dwa auta stoją na górnej platformie, a trzecie wjeżdża po dolnej rampie."
+   },
+   {
+    "q": "Gdzie ukryto podium z pucharami?",
+    "a": "W boku odłączanej przyczepy, który się wysuwa."
+   },
+   {
+    "q": "Kim jest postać z kamerą?",
+    "a": "Członkiem ekipy, który filmuje dekorację zwycięzców."
+   },
+   {
+    "q": "Jaki zestaw LEGO City warto kupić zamiast tego modelu?",
+    "a": "Przy mniejszym budżecie alternatywą jest F1 Pit Wall i bolidy F1 Williams i Aston Martin (60527) z wyrzutnią i stanowiskiem ekipy albo Bolidy F1 Alpine i Cadillac (60526) z podium. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60530": {
+  "seria": "City",
+  "nazwa": "Kierowca F1 w bolidzie Mercedes-AMG",
+  "elementy": 86,
+  "akapity": [
+   "Jeden bolid i jeden kierowca wystarczą, żeby zacząć zabawę w Formułę 1. Samochód zespołu Mercedes-AMG ma aerodynamiczny kształt, opony typu slick oraz barwy i oznaczenia tej drużyny.",
+   "Najciekawszy detal modelu 60530 Kierowca F1 w bolidzie Mercedes-AMG to pałąk ochronny halo. Podnosi się go, by posadzić minifigurkę w kokpicie, a potem opuszcza przed startem, żeby zabezpieczyć kierowcę w kokpicie. Całość obejmuje 86 elementów. Długość bolidu to 14 cm, szerokość 5 cm, a wysokość 3 cm. Opony typu slick są gładkie, bez bieżnika. Zabawa jest przewidziana dla dzieci od 6 lat.",
+   "Premierę bolid będzie miał 1 stycznia 2027. Po zbudowaniu można od razu odgrywać szybkie wyścigi."
+  ],
+  "metryka": {
+   "Numer": "60530",
+   "Nazwa": "Kierowca F1 w bolidzie Mercedes-AMG",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "86",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "1 minifigurka kierowcy zespołu Mercedes-AMG",
+   "Cena katalogowa w Polsce": "54,99 zł",
+   "Cena katalogowa za element": "0,64 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, licencja Formuła 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena zestawu z bolidem Mercedes-AMG?",
+    "a": "Wyniesie ona 54,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Po co jest pałąk halo?",
+    "a": "Zabezpiecza kierowcę w kokpicie; podnosi się go i opuszcza."
+   },
+   {
+    "q": "Jakie opony ma bolid?",
+    "a": "Gładkie opony typu slick."
+   },
+   {
+    "q": "Po czym poznać bolid zespołu Mercedes-AMG?",
+    "a": "Po barwach i oznaczeniach zespołu Mercedes-AMG."
+   },
+   {
+    "q": "Jaki zestaw LEGO City warto kupić zamiast tego modelu?",
+    "a": "Do zabawy w wyścig dwóch aut lepsze będą Bolidy F1 Alpine i Cadillac (60526) z podium i pucharem, a do rozbudowanej sceny przy torze F1 Pit Wall i bolidy F1 Williams i Aston Martin (60527). <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60532": {
+  "seria": "City",
+  "nazwa": "Pościg radiowozem",
+  "elementy": 103,
+  "akapity": [
+   "Policjant goni uciekającego złodziejaszka ulicami LEGO City. Gdy zbieg zostanie złapany i skuty kajdankami, dach radiowozu się podnosi i odsłania celę w tylnej części auta, do której trafia zatrzymany.",
+   "Zestaw Pościg radiowozem (60532) zawiera dwie minifigurki, policjanta i przestępcę, oraz kajdanki. Pod podnoszoną maską widać silnik elektryczny samochodu. Radiowóz mierzy 14 cm długości, 5 cm wysokości i 5 cm szerokości.",
+   "Całość to 103 elementy. Ten policyjny zestaw jest przeznaczony dla pięciolatków i starszych dzieci, które lubią historie o pościgach. Radiowóz zadebiutuje 1 stycznia 2027. Policjant należy tu do bohaterów życia codziennego w LEGO City. Radiowóz można połączyć z innymi zestawami City, żeby rozbudować miejską akcję."
+  ],
+  "metryka": {
+   "Numer": "60532",
+   "Nazwa": "Pościg radiowozem",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "103",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "2 minifigurki: policjant i złodziejaszek",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, policja",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Czy cena radiowozu jest już znana?",
+    "a": "Tak, LEGO podało kwotę 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Gdzie trafia złapany złodziejaszek?",
+    "a": "Do celi w tylnej części radiowozu, odsłanianej przez podniesienie dachu."
+   },
+   {
+    "q": "Pod czym kryje się silnik radiowozu?",
+    "a": "Pod podnoszoną maską."
+   },
+   {
+    "q": "Jakie akcesoria ma policjant?",
+    "a": "Kajdanki."
+   },
+   {
+    "q": "Jaki zestaw LEGO City warto kupić zamiast tego modelu?",
+    "a": "Ucieczka z policyjnego helikoptera (60533) oferuje śmigłowiec z wypadającymi drzwiami celi i trzy minifigurki zamiast jednego auta i dwóch postaci. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60533": {
+  "seria": "City",
+  "nazwa": "Ucieczka z policyjnego helikoptera",
+  "elementy": 211,
+  "akapity": [
+   "Złapany złodziejaszek siedzi w celi policyjnego śmigłowca, ale jego wspólnik już leci mu na ratunek z plecakiem odrzutowym i palnikiem. Wynik tej akcji zależy od dziecka, które może pomóc pilotowi albo uciekinierom.",
+   "Helikopter z zestawu Ucieczka z policyjnego helikoptera (60533) ma obracające się łopaty wirnika, obrotowy reflektor i podwozie. Najważniejsza funkcja to ucieczka: po obróceniu kamery z boku maszyny drzwi celi wypadają. Długość śmigłowca wynosi 26 cm, wysokość 11 cm, a szerokość 7 cm.",
+   "Trzy minifigurki to pilot, więzień i latający złodziejaszek. Zestaw obejmuje 211 elementów. Helikopter pojawi się 1 stycznia 2027 obok mniejszego radiowozu i większych policyjnych modeli City."
+  ],
+  "metryka": {
+   "Numer": "60533",
+   "Nazwa": "Ucieczka z policyjnego helikoptera",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "211",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "3 minifigurki: pilot policyjny, więzień i latający złodziejaszek z plecakiem odrzutowym",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,40 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, policja",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na jaką kwotę wyceniono helikopter?",
+    "a": "Helikopter będzie kosztować 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Dzięki czemu więzień może uciec z celi?",
+    "a": "Dzięki kamerze z boku helikoptera: po jej obróceniu drzwi celi wypadają."
+   },
+   {
+    "q": "Czym leci wspólnik złodziejaszka?",
+    "a": "Plecakiem odrzutowym; ma też palnik."
+   },
+   {
+    "q": "Które części śmigłowca się obracają?",
+    "a": "Łopaty wirnika, reflektor i kamera z boku."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Kategoria policyjna City obejmuje też radiowóz, ciężarówkę z ukrytym autem i modułowy posterunek. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60534": {
+  "seria": "City",
+  "nazwa": "Policyjna ciężarówka i nieoznakowany radiowóz",
+  "elementy": 563,
+  "akapity": [
+   "Szef złodziejaszków ucieka na motocyklu, ale policja ma w zanadrzu tajną broń. Wewnątrz dużej ciężarówki czeka nieoznakowany radiowóz, gotowy do pościgu po ulicach LEGO City.",
+   "Policyjna ciężarówka i nieoznakowany radiowóz, zestaw o numerze 60534, obejmuje trzy pojazdy. Po otwarciu tylnych drzwi ciężarówki opuszcza się rampę, po której szybkie auto wyjeżdża i wjeżdża z powrotem. Dachy obu policyjnych pojazdów można zdjąć, żeby posadzić za kierownicą kierowcę ciężarówki i funkcjonariusza pod przykrywką, który prowadzi nieoznakowane auto.",
+   "Akcesoria to krótkofalówka, laptop, kajdanki i tajne dokumenty. Z ich pomocą łatwo odegrać pełne napięcia scenariusze policyjnej akcji pod przykrywką. Po akcji chowa się je w schowkach, które mają oba pojazdy policji. Trzecim pojazdem jest motocykl uciekiniera, a jego kierowca, szef złodziejaszków, to trzecia minifigurka zestawu. Ciężarówka ma 24 cm długości i 11 cm wysokości. Zestaw ma 563 elementy. Sprzedaż zacznie się 1 stycznia 2027 roku. Zabawa jest przewidziana dla dzieci w wieku od 7 lat."
+  ],
+  "metryka": {
+   "Numer": "60534",
+   "Nazwa": "Policyjna ciężarówka i nieoznakowany radiowóz",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "563",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "3 minifigurki: kierowca policyjnej ciężarówki, funkcjonariusz pod przykrywką i szef złodziejaszków",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "0,46 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, policja",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na jaką kwotę wyceniono ciężarówkę z ukrytym radiowozem?",
+    "a": "Kwota dla tego zestawu to 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Którędy radiowóz wyjeżdża z ciężarówki?",
+    "a": "Przez tylne drzwi, po opuszczonej rampie."
+   },
+   {
+    "q": "Na czym ucieka szef złodziejaszków?",
+    "a": "Na motocyklu."
+   },
+   {
+    "q": "Gdzie chowa się akcesoria po pościgu?",
+    "a": "W schowkach obu policyjnych pojazdów."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Pokrewne są policyjne zestawy City z kilkoma pojazdami i akcesoriami do pościgów. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60535": {
+  "seria": "City",
+  "nazwa": "Modułowy posterunek policji z radiowozem",
+  "elementy": 1124,
+  "akapity": [
+   "Komendę policji składa się tu z osobnych sekcji, które można budować i przestawiać na nowo. W skład posterunku wchodzą więzienie, wydział z psami, pomieszczenie techniczne i motoryzacyjne oraz biuro z recepcją i magazynem dowodów rzeczowych.",
+   "Psy policyjne trenuje się za pomocą specjalnej wyrzutni. W warsztacie można podrasować radiowóz. Złodziejaszek ma do dyspozycji helikopter z chwytakiem: podniesienie muru celi powoduje zawalenie się podłogi i otwiera drogę ucieczki z powietrza.",
+   "Oprócz helikoptera i radiowozu zestaw 60535 Modułowy posterunek policji z radiowozem zawiera policyjny dron i motocykl. Postaci jest dziesięć: 8 minifigurek i 2 figurki psów. Zestaw liczy 1124 elementy. Sam posterunek ma 29 cm wysokości i tyle samo szerokości przy 17 cm długości. Posterunek trafi do sprzedaży 1 stycznia 2027. Siedmiolatki i starsze dzieci dostaną duży model do zabawy na wiele scenariuszy, od szkolenia psów po pilotowanie drona."
+  ],
+  "metryka": {
+   "Numer": "60535",
+   "Nazwa": "Modułowy posterunek policji z radiowozem",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1124",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "8 minifigurek i 2 figurki psów",
+   "Cena katalogowa w Polsce": "429,99 zł",
+   "Cena katalogowa za element": "0,38 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, policja",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować modułowy posterunek policji?",
+    "a": "Na polskiej stronie LEGO podano 429,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z jakich sekcji składa się posterunek?",
+    "a": "Z więzienia, wydziału z psami, pomieszczenia technicznego i motoryzacyjnego oraz biura z recepcją i magazynem dowodów."
+   },
+   {
+    "q": "Którędy złodziejaszek ucieka z więzienia?",
+    "a": "Po podniesieniu muru celi zapada się podłoga, a złodziejaszek odlatuje helikopterem z chwytakiem."
+   },
+   {
+    "q": "Dzięki czemu można trenować psy policyjne?",
+    "a": "Dzięki specjalnej wyrzutni."
+   },
+   {
+    "q": "Jaki zestaw LEGO City warto kupić zamiast tego modelu?",
+    "a": "Komu wystarczy pościg bez budynku komendy, może wybrać Policyjną ciężarówkę i nieoznakowany radiowóz (60534) albo mniejszą Ucieczkę z policyjnego helikoptera (60533). <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60536": {
+  "seria": "City",
+  "nazwa": "Szybki elektryczny pociąg pasażerski",
+  "elementy": 1205,
+  "akapity": [
+   "Szybki elektryczny pociąg pasażerski to zasilany skład z trzema wagonami połączonymi magnesami. Jeździ sterowany pilotem albo przenośnym urządzeniem z aplikacją LEGO Powered Up, więc dziecko samo kieruje jazdą.",
+   "Wagony mają otwierane drzwi i zdejmowane sekcje dachu, przez które sadza się kierowcę i pasażerów. W środku są podwójne siedzenia, kawiarnia, stojak na rowery i toaleta. Pięć minifigurek, figurka psa przewodnika, ciasteczko i rowerowe akcesoria pozwalają ułożyć historie z życia podróżnych.",
+   "Do torów przymocowuje się peron z ekranami informacyjnymi. Wysuwane rampy ułatwiają pasażerom wsiadanie. Cały pociąg mierzy 81 cm długości, 11 cm wysokości i 6 cm szerokości. Budowa zestawu pod numerem 60536 wymaga 1205 elementów. Pociąg odpowiada dzieciom, które skończyły 7 lat i interesują się koleją. Pociąg wejdzie do sprzedaży 1 stycznia 2027. Należy do pociągów City z technologią Powered Up i można go połączyć z innymi zestawami City."
+  ],
+  "metryka": {
+   "Numer": "60536",
+   "Nazwa": "Szybki elektryczny pociąg pasażerski",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1205",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "5 minifigurek i figurka psa przewodnika",
+   "Cena katalogowa w Polsce": "789,99 zł",
+   "Cena katalogowa za element": "0,66 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, pociągi z technologią Powered Up",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena katalogowa szybkiego pociągu pasażerskiego?",
+    "a": "Cena katalogowa w Polsce wynosi 789,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Za pomocą czego steruje się pociągiem?",
+    "a": "Za pomocą pilota albo urządzenia przenośnego z aplikacją LEGO Powered Up."
+   },
+   {
+    "q": "Co znajduje się w wagonach?",
+    "a": "Podwójne siedzenia, kawiarnia, stojak na rowery i toaleta."
+   },
+   {
+    "q": "W jaki sposób połączono wagony?",
+    "a": "Magnesami; skład ma trzy wagony."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Pokrewne są inne pociągi City. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60539": {
+  "seria": "City",
+  "nazwa": "Międzygwiezdny prom kosmiczny",
+  "elementy": 263,
+  "akapity": [
+   "Badaczka kosmosu z LEGO City wyrusza tym statkiem do odległych galaktyk. Regulowane klapy skrzydeł ustawia się przed odlotem w pozycji startowej.",
+   "Prom kosmiczny, czyli model 60539, ma otwierany kokpit. Mieści on minifigurkę badaczki, daje dostęp do komory akumulatorowej i pozwala schować próbkę skały. Tylna komora transportowa otwiera się i odsłania łazik, którym badaczka porusza się po powierzchni planety podczas zbierania próbek.",
+   "Całość liczy 263 elementy. Przy 21 cm długości i 17 cm szerokości statek jest wysoki na zaledwie 4 cm. Prom zadebiutuje 1 stycznia 2027 i należy do kategorii wiekowej 6+. Po każdej misji może wrócić do LEGO City albo polecieć na kolejną wyprawę."
+  ],
+  "metryka": {
+   "Numer": "60539",
+   "Nazwa": "Międzygwiezdny prom kosmiczny",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "263",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "1 minifigurka badaczki kosmosu",
+   "Cena katalogowa w Polsce": "104,99 zł",
+   "Cena katalogowa za element": "0,40 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City, kosmos",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić Międzygwiezdny prom kosmiczny?",
+    "a": "Przewidziana cena to 104,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co kryje tylna komora promu?",
+    "a": "Łazik do poruszania się po powierzchni planety."
+   },
+   {
+    "q": "Skąd jest dostęp do komory akumulatorowej?",
+    "a": "Dostęp do niej daje otwierany kokpit."
+   },
+   {
+    "q": "Do czego służą regulowane klapy skrzydeł?",
+    "a": "Ustawia się je w pozycji startowej przed lotem."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO City?",
+    "a": "Pokrewne są kosmiczne zestawy City z pojazdami do badania planet. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "60541": {
+  "seria": "City",
+  "nazwa": "Ciężarówka – straż, policja i budowa",
+  "elementy": 274,
+  "akapity": [
+   "Karnawał w LEGO City świętuje bohaterów codziennej pracy. Wóz strażacki ciągnie dwie platformy, policyjną i budowlaną, i tak powstaje parada trzech służb.",
+   "Wysuwana drabina strażacka podnosi się i opuszcza. Balony umieszcza się na policyjnej platformie. Dźwig budowlany obraca się w trakcie jazdy pojazdów. Ciężarówka – straż, policja i budowa, czyli zestaw o numerze 60541, obejmuje 274 elementy. Długość całej parady sięga 33 cm, a wysokość 10 cm.",
+   "Minifigurki policjanta, strażaka i pracownika budowy dostają do zabawy psa policyjnego, równoważnię i akcesoria z placu budowy. Premiera przypada na 1 stycznia 2027. Trzy pojazdy łączy się ze sobą, a całość można dołączyć do innych zestawów City."
+  ],
+  "metryka": {
+   "Numer": "60541",
+   "Nazwa": "Ciężarówka – straż, policja i budowa",
+   "Seria": "City",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "274",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "3 minifigurki: policjant, strażak i pracownik budowy",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,46 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO City",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę katalogową ma Ciężarówka - straż, policja i budowa?",
+    "a": "Zestaw ma kosztować 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które pojazdy tworzą paradę?",
+    "a": "Wóz strażacki z drabiną oraz platformy policyjna i budowlana z dźwigiem."
+   },
+   {
+    "q": "Kiedy obraca się dźwig budowlany?",
+    "a": "Podczas jazdy pojazdów."
+   },
+   {
+    "q": "Oprócz minifigurek, co jeszcze jest w zestawie?",
+    "a": "Pies policyjny, balony, równoważnia i akcesoria z placu budowy."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO City w podobnej cenie?",
+    "a": "Wywrotka, spychacz i betoniarka (60517) ma tę samą cenę, ale skupia się na maszynach budowlanych. Tu budowa jest jedną z trzech służb na paradzie. <a href=\"/serie/city/\">Zobacz wszystkie zestawy LEGO City</a>"
+   }
+  ]
+ },
+ "71876": {
+  "seria": "Ninjago",
+  "nazwa": "Czerwony smok ognia Kaia",
+  "elementy": 191,
+  "akapity": [
+   "Kai siada na grzbiecie smoka i wypatruje z góry Złego Zane’a. Czerwony smok ognia Kaia (71876) pozwala odtwarzać takie sceny z serialu NINJAGO Dragons’ Fury albo wymyślać nowe przygody bohatera. Każda z postaci ma miecz, ale oba ostrza można też połączyć w jedną megabroń i dać przewagę jednej ze stron.",
+   "Smok jest ruchomy: skrzydłami macha się ręcznie, głowę obraca w kilku kierunkach, ogon przesuwa na boki, a nogi ustawia w różnych pozycjach. Stojący smok sięga ponad 12 cm wysokości, a jego długość wynosi 27 cm, szerokość zaś 35 cm. Jego budowa wymaga 191 elementów. Smok pojawi się w sprzedaży 1 stycznia 2027. Czerwony smok należy do grupy smoków NINJAGO w różnych kolorach, z których każdy ma własne moce."
+  ],
+  "metryka": {
+   "Numer": "71876",
+   "Nazwa": "Czerwony smok ognia Kaia",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "191",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "2 minifigurki: Kai i Zły Zane",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Dragons’ Fury",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie czerwony smok Kaia?",
+    "a": "Za 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z kim walczy Kai?",
+    "a": "Ze Złym Zane’em, który też ma miecz."
+   },
+   {
+    "q": "Którymi częściami smoka można poruszać?",
+    "a": "Skrzydłami, głową, ogonem i nogami."
+   },
+   {
+    "q": "Czy miecze da się połączyć?",
+    "a": "Tak, dwa ostrza tworzą jedną megabroń."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Ninjago?",
+    "a": "Najbliżej są pozostałe smoki NINJAGO, różniące się kolorem i mocą. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71877": {
+  "seria": "Ninjago",
+  "nazwa": "Wielofunkcyjny odrzutowiec Jaya",
+  "elementy": 365,
+  "akapity": [
+   "Jedno pociągnięcie kokpitu obraca skrzydła o 180 stopni i przełącza maszynę z trybu światła w tryb cienia. Tak działa Wielofunkcyjny odrzutowiec Jaya (71877) z serialu NINJAGO Dragons’ Fury. W środku siada Jay albo jego mroczna wersja, Zły Jay, więc ten sam samolot służy raz bohaterowi, raz przeciwnikowi.",
+   "Druga minifigurka dostaje dodatkowy pojazd z dwiema zamontowanymi broniami, a Nya pomaga Jayowi w starciu z sobowtórem. Ostrza Równowagi można połączyć w Ikonę Równowagi, a broń zbudowaną z klocków przekazać Nyi. Odrzutowiec jest niski, bo ma 6 cm wysokości, ale za to szeroki na 24 cm i długi na 26 cm. Całość liczy 365 elementów. Premiera: 1 stycznia 2027; oznaczenie 8+. Transformacja odwraca się w każdej chwili, więc strona konfliktu zmienia się w trakcie zabawy."
+  ],
+  "metryka": {
+   "Numer": "71877",
+   "Nazwa": "Wielofunkcyjny odrzutowiec Jaya",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "365",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "3 minifigurki: Jay, Zły Jay i Nya",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,48 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Dragons’ Fury",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka cena obowiązuje za odrzutowiec Jaya?",
+    "a": "174,99 zł w cenniku LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "O ile stopni obracają się skrzydła?",
+    "a": "O 180 stopni, co zmienia jasną wersję samolotu w mroczną."
+   },
+   {
+    "q": "Do czego służy dodatkowy pojazd?",
+    "a": "Do walki dla drugiej minifigurki; ma dwie zamontowane bronie."
+   },
+   {
+    "q": "Skąd pochodzi ten odrzutowiec?",
+    "a": "Z serialu animowanego NINJAGO Dragons’ Fury."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Ninjago?",
+    "a": "Pokrewne są pozostałe transformujące się pojazdy z serialu Dragons’ Fury, np. mech Zane’a i motocykl Arina. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71879": {
+  "seria": "Ninjago",
+  "nazwa": "Wielofunkcyjny mech Zane'a",
+  "elementy": 491,
+  "akapity": [
+   "Obrót w pasie i kilka odwróconych paneli na nogach oraz plecaku odrzutowym wystarczą, by mech z serialu NINJAGO Dragons’ Fury przeszedł na stronę zła. Ten robot to Wielofunkcyjny mech Zane’a (71879), a w jego kokpicie zmieści się każda z czterech minifigurek: Zane, Zły Zane, Sora i Zły Cole.",
+   "Mech porusza talią, ramionami, łokciami, nadgarstkami, palcami, biodrami i kostkami. Na jego obudowie chowają się 2 złote lub 2 srebrne shurikeny. Zły Cole dostaje młot bojowy, a dwa Ostrza Równowagi łączą się w Ikonę Równowagi, która daje przewagę w walce. Robot bojowy jest wysoki na 19 cm. Budowa wymaga 491 elementów. Przemianę z dobrej postaci w złą dziecko przeprowadzi w kilku prostych krokach. Mech z kategorią wiekową 7+ zadebiutuje 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "71879",
+   "Nazwa": "Wielofunkcyjny mech Zane'a",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "491",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "4 minifigurki: Zane, Zły Zane, Sora i Zły Cole",
+   "Cena katalogowa w Polsce": "219,99 zł",
+   "Cena katalogowa za element": "0,45 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Dragons’ Fury",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po ile będzie mech Zane’a?",
+    "a": "Mech Zane’a wyceniono na 219,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Którzy bohaterowie są w zestawie?",
+    "a": "Zane, Zły Zane, Sora i Zły Cole."
+   },
+   {
+    "q": "W jaki sposób mech zmienia stronę?",
+    "a": "Po obróceniu w pasie i odwróceniu paneli na nogach oraz plecaku odrzutowym."
+   },
+   {
+    "q": "Gdzie mech przechowuje shurikeny?",
+    "a": "Na obudowie – mieszczą się tam 2 złote lub 2 srebrne."
+   },
+   {
+    "q": "Jaki zestaw LEGO Ninjago warto kupić zamiast tego modelu?",
+    "a": "Wielofunkcyjny odrzutowiec Jaya (71877) również przechodzi na drugą stronę, tyle że zamiast robota daje samolot z obracanymi skrzydłami. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71880": {
+  "seria": "Ninjago",
+  "nazwa": "Wielofunkcyjny motocykl Arina",
+  "elementy": 108,
+  "akapity": [
+   "Motocykl ze 108 elementów ma dwie twarze. Obrócenie przedniej części zmienia Wielofunkcyjny motocykl Arina (71880) z linii NINJAGO z jasnej wersji w mroczną – wtedy jednoślad należy do czarnego charakteru. Zestaw odwołuje się do serialu Dragons’ Fury, ale pozwala też wymyślać własne historie.",
+   "Arin celuje w przeciwnika z dwóch miotaczy klocków umieszczonych po obu stronach motocykla. Zła Nya ma do wyboru opalizujący przezroczysty miecz, czarną włócznię albo tytanowy miotacz, a stawką pojedynku jest sam motocykl – zwycięzca odjeżdża nim w chwale. Długość pojazdu to 14 cm, wysokość 4 cm, a szerokość 5 cm. Premierę zaplanowano na 1 stycznia 2027. Zestaw jest przeznaczony dla siedmiolatków i starszych dzieci, które lubią pojazdy i mogą zaprosić do zabawy rodzeństwo oraz przyjaciół."
+  ],
+  "metryka": {
+   "Numer": "71880",
+   "Nazwa": "Wielofunkcyjny motocykl Arina",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "108",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "2 minifigurki: Arin i Zła Nya",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,39 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Dragons’ Fury",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę ma motocykl Arina?",
+    "a": "Zestaw kosztuje 41,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Po co obraca się przednią część motocykla?",
+    "a": "Żeby zamienić jasną wersję motocykla w mroczną, którą jeździ czarny charakter."
+   },
+   {
+    "q": "Z ilu miotaczy strzela Arin?",
+    "a": "Z dwóch, po obu stronach motocykla."
+   },
+   {
+    "q": "Jakiej broni używa Zła Nya?",
+    "a": "Przezroczystego miecza, czarnej włóczni lub tytanowego miotacza."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Ninjago?",
+    "a": "W tej samej konwencji jasnej i mrocznej wersji są większe pojazdy i mechy z serialu Dragons’ Fury. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71881": {
+  "seria": "Ninjago",
+  "nazwa": "Dwie wyścigówki Kaia z napędem typu pull-back",
+  "elementy": 370,
+  "akapity": [
+   "Wyścigówka uliczna Kaia staje do rywalizacji z pustynnym pojazdem terenowym Złego Kaia, ozdobionym głową smoka. Oba auta z zestawu Dwie wyścigówki Kaia z napędem typu pull-back (71881), opartego na serialu NINJAGO Dragons’ Fury, mają napęd, który po odciągnięciu do tyłu i puszczeniu wypycha je do przodu, więc wyścig można rozegrać naprawdę.",
+   "Za kierownicami siadają minifigurki Kaia, Złego Kaia, Jaya lub Złego Jaya. Do walki służą dwa miecze i dwa nunchaku, a dwa Ostrza Równowagi łączą się w Ikonę Równowagi. Wyścigówka uliczna jest wysoka na 6 cm i długa na 18 cm, a terenówka przy tej samej wysokości ma 19 cm długości. Oba pojazdy powstają z 370 elementów. Premiera przypada na 1 stycznia 2027. Z myślą o siedmiolatkach i starszych dzieciach przygotowano zabawę, do której można zaprosić rodzeństwo lub przyjaciół."
+  ],
+  "metryka": {
+   "Numer": "71881",
+   "Nazwa": "Dwie wyścigówki Kaia z napędem typu pull-back",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "370",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "4 minifigurki: Kai, Zły Kai, Jay i Zły Jay",
+   "Cena katalogowa w Polsce": "279,99 zł",
+   "Cena katalogowa za element": "0,76 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Dragons’ Fury",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na jaki wydatek trzeba się przygotować przy dwóch wyścigówkach Kaia?",
+    "a": "Zestaw wyceniono na 279,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy oba auta mają ten sam napęd?",
+    "a": "Tak, oba mają napęd pull-back i ruszają po odciągnięciu do tyłu."
+   },
+   {
+    "q": "Do kogo należy pojazd z głową smoka?",
+    "a": "Do Złego Kaia; Kai prowadzi wyścigówkę uliczną."
+   },
+   {
+    "q": "Jakimi broniami walczą postacie?",
+    "a": "Dwoma mieczami i dwoma nunchaku. Ostrza Równowagi można połączyć w Ikonę Równowagi."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Ninjago w podobnej cenie?",
+    "a": "Bojowy mech ziemny (71889) w zbliżonej cenie zamiast wyścigu stawia na walkę mechów: ma tylko dwie minifigurki, za to mały mech mieści się w dużym. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71882": {
+  "seria": "Ninjago",
+  "nazwa": "Transformujący smok Gardoz",
+  "elementy": 757,
+  "akapity": [
+   "Jeden smok wystarcza, by odegrać obie strony konfliktu: raz wspiera ninja, a raz utrudnia im zadanie. Przemiana smoka z zestawu Transformujący smok Gardoz (71882), opartego na serialu NINJAGO Dragons’ Fury, polega na odwróceniu go, zmianie ułożenia nóg i skrzydeł oraz zamknięciu i otwarciu oczu. Przemianę da się w kilka chwil odwrócić.",
+   "Nogi, łapy, głowa, ogon i skrzydła poruszają się w różnych kierunkach, dzięki czemu smoka można ustawić w dynamicznej pozie albo wysłać na zwiad z powietrza. Sześć minifigurek – Naomi, Arin, Nya, Zła Nya, Zły Kai i Lord Ras – dzieli między siebie 2 Ostrza Równowagi, 2 katany, 2 włócznie i 1 pryzmatyczny miecz. Połączone Ostrza tworzą Ikonę Równowagi, która daje przewagę bohaterowi albo złoczyńcy.",
+   "Smok zadebiutuje 1 stycznia 2027. Oznaczenie wiekowe to 8+. Z 757 elementów powstaje model o wymiarach 17 cm wysokości, 47 cm długości i 43 cm szerokości. Ustawiony w efektownej pozie może też posłużyć jako przyciągająca wzrok ozdoba."
+  ],
+  "metryka": {
+   "Numer": "71882",
+   "Nazwa": "Transformujący smok Gardoz",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "757",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "6 minifigurek: Naomi, Arin, Nya, Zła Nya, Zły Kai i Lord Ras",
+   "Cena katalogowa w Polsce": "389,99 zł",
+   "Cena katalogowa za element": "0,52 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Dragons’ Fury",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za jaką kwotę będzie Transformujący smok Gardoz?",
+    "a": "389,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Na czym polega transformacja smoka?",
+    "a": "Smoka się odwraca, zmienia ułożenie nóg i skrzydeł oraz zamyka i otwiera oczy."
+   },
+   {
+    "q": "Przeciw komu walczą ninja?",
+    "a": "Po stronie zła stoją m.in. Zła Nya i Zły Kai, mroczne wersje bohaterów."
+   },
+   {
+    "q": "Jaką broń dostają minifigurki?",
+    "a": "2 Ostrza Równowagi, 2 katany, 2 włócznie i pryzmatyczny miecz."
+   },
+   {
+    "q": "Jaki zestaw LEGO Ninjago warto kupić zamiast tego modelu?",
+    "a": "Za mniej, bo 84,99 zł, Czerwony smok ognia Kaia (71876) daje mniejszego smoka ze 191 elementów i dwie minifigurki, bez przemiany w mroczną wersję. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71883": {
+  "seria": "Ninjago",
+  "nazwa": "Perła Przeznaczenia",
+  "elementy": 1282,
+  "akapity": [
+   "Kultowy latający okręt bohaterów NINJAGO odtworzono z 1282 elementów. Wymiary modelu Perła Przeznaczenia (71883) to 25 cm wysokości, 43 cm długości i 16 cm szerokości. Kolekcjonerski zestaw jest skierowany do fanów od 9 lat, którzy lubią zabawki z ninja i podniebne przygody.",
+   "Żagle się składają i rozkładają, tylne łopaty wirnika zamykają się i otwierają, a z przodu działa miotacz klocków. Celę więzienną można założyć lub zdjąć, a dwa wewnętrzne przedziały pozwalają zabrać ekipę na pokład i odgrywać scenki w środku statku. Jedna z postaci może też wyruszyć na samotną misję na deskolotce zabranej z pokładu.",
+   "Załogę tworzy siedmioro ninja: Zane, Kai, Jay, Nya, Lloyd, Cole i Sora, a przeciwko nim staje Entity – razem osiem minifigurek. Bohaterowie mają miecze, a dwa Ostrza Równowagi łączą się w Ikonę Równowagi. Między przygodami statek może służyć jako ozdoba pokoju. Okręt ukaże się 1 stycznia 2027. Pozwoli przeżyć na nowo wiele scen z serialu NINJAGO."
+  ],
+  "metryka": {
+   "Numer": "71883",
+   "Nazwa": "Perła Przeznaczenia",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1282",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "8 minifigurek: Zane, Kai, Jay, Nya, Lloyd, Cole, Sora i Entity",
+   "Cena katalogowa w Polsce": "629,99 zł",
+   "Cena katalogowa za element": "0,49 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena Perły Przeznaczenia?",
+    "a": "Statek kosztuje 629,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto należy do załogi statku?",
+    "a": "Zane, Kai, Jay, Nya, Lloyd, Cole i Sora; przeciwnikiem jest Entity."
+   },
+   {
+    "q": "Z czego strzela statek?",
+    "a": "Z przedniego miotacza klocków."
+   },
+   {
+    "q": "Na czym ninja wyrusza na samotną misję?",
+    "a": "Na deskolotce zabranej z pokładu."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Ninjago?",
+    "a": "Duże pojazdy bohaterów z wnętrzem do zabawy, takie jak statki i mechy z wieloma minifigurkami. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71887": {
+  "seria": "Ninjago",
+  "nazwa": "Demoniczny mech Oni",
+  "elementy": 1326,
+  "akapity": [
+   "Imperator Oni, którego LEGO przedstawia jako największego przeciwnika ninja z serialu NINJAGO Legends Embers + Ashes, zasiada w kokpicie ogromnej maszyny. Masywną zbroję, budzące grozę pazury i powiewającą pelerynę dostał Demoniczny mech Oni (71887), sięgający 39 cm wysokości. Uzbrojenie występuje w dwóch wariantach: parę mieczy do walki wręcz da się zastąpić łukiem ze strzałami, który zmienia mecha w łucznika.",
+   "Ruchome ramiona, nogi i biodra pozwalają ustawić figurę w bojowej pozie i odegrać chaos na polu bitwy. Naprzeciw maszyny staje minifigurka Mistrza Zane’a, więc łatwo odtworzyć pojedynek z serialu: mała postać kontra olbrzym, który doprowadza bohatera do granic wytrzymałości. Gdy zabawa się kończy, broń i obie minifigurki można ustawić na dołączonej podstawce. Mecha można też wykorzystać do wymyślania nowych starć z ninja, spoza scen z serialu.",
+   "Całość składa się z 1326 elementów. Mech pojawi się 1 marca 2027. Ten sam przeciwnik występuje w Bojowym mechu ziemnym (71889), innym zestawie opartym na serialu Legends Embers + Ashes. Producent nazywa konstrukcję wymagającą i nadaje jej kategorię wiekową 12+."
+  ],
+  "metryka": {
+   "Numer": "71887",
+   "Nazwa": "Demoniczny mech Oni",
+   "Seria": "Ninjago",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "1326",
+   "Wiek": "12+",
+   "Minifigurki / postacie": "2 minifigurki: Imperator Oni i Mistrz Zane",
+   "Cena katalogowa w Polsce": "579,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Legends Embers + Ashes",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie będzie Demoniczny mech Oni?",
+    "a": "LEGO wyceniło go na 579,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto siedzi w kokpicie mecha?",
+    "a": "Imperator Oni. Drugą minifigurką jest Mistrz Zane."
+   },
+   {
+    "q": "Czym można zastąpić miecze mecha?",
+    "a": "Łukiem ze strzałami, który zmienia go w łucznika."
+   },
+   {
+    "q": "Do czego służy podstawka?",
+    "a": "Rozstawia się na niej broń i obie minifigurki, gdy mech stoi jako ozdoba."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Ninjago w podobnej cenie?",
+    "a": "Perła Przeznaczenia (71883) kosztuje 629,99 zł i ma 1282 elementy, ale zamiast jednego wielkiego przeciwnika daje latający statek i 8 minifigurek. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "71889": {
+  "seria": "Ninjago",
+  "nazwa": "Bojowy mech ziemny",
+  "elementy": 733,
+  "akapity": [
+   "Mech w mechu – tak można streścić Bojowy mech ziemny (71889) z serialu NINJAGO Legends Embers + Ashes. Minifigurka Nate’a siada w kokpicie małego mecha, ten mieści się w dużym, a połączona jednostka rusza do walki z Imperatorem Oni. Broń Nate’a chowa się w schowku pod kokpitem.",
+   "Każdy z mechów ma ruchome ramiona, nogi, dłonie i stopy. Duży robot dostaje obrotowe wiertło, a po uniesieniu płyt pancerza odsłania ukryte wyrzutnie pocisków. Gdy walka robi się trudniejsza, dużego mecha przebudowuje się w tryb wieżyczki z potężnym działem i inaczej rozmieszczonym uzbrojeniem, by zmierzyć się z mocniejszymi przeciwnikami.",
+   "Wysokość modelu sięga 23 cm. Mech trafi do sprzedaży 1 stycznia 2027 z kategorią wiekową 10+. Małego mecha można też używać osobno, gdy Nate rusza na inne wyzwania bez wsparcia większej maszyny, więc w jednym pudełku są dwa modele do zabawy. Całość obejmuje 733 elementy i jest skierowana do fanów, którzy chcą rozbudować kolekcję mechów o bardziej złożony zestaw."
+  ],
+  "metryka": {
+   "Numer": "71889",
+   "Nazwa": "Bojowy mech ziemny",
+   "Seria": "Ninjago",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "733",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 minifigurki: Nate i Imperator Oni",
+   "Cena katalogowa w Polsce": "299,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Ninjago, serial NINJAGO Legends Embers + Ashes",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Czy cena Bojowego mecha ziemnego jest już znana?",
+    "a": "Tak, 299,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kiedy duży mech odsłania wyrzutnie?",
+    "a": "Po uniesieniu płyt pancerza."
+   },
+   {
+    "q": "Do jakiej formy można przebudować dużego mecha?",
+    "a": "Do trybu wieżyczki z potężnym działem."
+   },
+   {
+    "q": "Gdzie Nate chowa broń?",
+    "a": "W schowku pod kokpitem małego mecha."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Ninjago?",
+    "a": "Pokrewne są inne mechy z serialu Legends Embers + Ashes, np. Demoniczny mech Oni z tym samym przeciwnikiem. <a href=\"/serie/ninjago/\">Zobacz wszystkie zestawy LEGO Ninjago</a>"
+   }
+  ]
+ },
+ "75463": {
+  "seria": "Star Wars",
+  "nazwa": "Mikromyśliwiec X-Wing Luke'a Skywalkera",
+  "elementy": 120,
+  "akapity": [
+   "Małą wersję X-Winga Luke'a Skywalkera łatwo zabrać ze sobą w podróż. Skrzydła rozkłada się do walki, żeby celować z dwóch miotaczy klocków, a składa do szybkiego lotu przez galaktykę.",
+   "Mikromyśliwiec X-Wing Luke'a Skywalkera, numer 75463, ma kokpit z minifigurką Luke'a, z którego wystaje głowa R2-D2 gotowego do nawigacji. Miecz świetlny bohatera przypina się z tyłu myśliwca na czas lotu i odpina po wylądowaniu, przed starciem z ciemną stroną.",
+   "Budowa ze 120 elementów jest przyjazna początkującym. Myśliwiec mierzy 9 cm długości i tyle samo szerokości, przy 4 cm wysokości. Trafi do sprzedaży 1 stycznia 2027 dla dzieci, które skończyły 6 lat."
+  ],
+  "metryka": {
+   "Numer": "75463",
+   "Nazwa": "Mikromyśliwiec X-Wing Luke'a Skywalkera",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "120",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "Luke Skywalker; R2-D2 jako element myśliwca",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,52 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Star Wars, mikromyśliwce",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę ustaliło LEGO dla mikromyśliwca X-Wing?",
+    "a": "Mikromyśliwiec będzie kosztować 62,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "W którym miejscu przypina się miecz świetlny Luke'a?",
+    "a": "Z tyłu X-Winga, na czas lotu."
+   },
+   {
+    "q": "Do czego służy rozkładanie skrzydeł?",
+    "a": "Do celowania z dwóch miotaczy klocków; po złożeniu skrzydeł myśliwiec szybciej przemierza galaktykę."
+   },
+   {
+    "q": "Kiedy odpina się miecz świetlny?",
+    "a": "Gdy myśliwiec wyląduje, przed starciem z ciemną stroną."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Star Wars?",
+    "a": "Kategoria Star Wars obejmuje też inne małe statki do zabawy w podróży. <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "75464": {
+  "seria": "Star Wars",
+  "nazwa": "Myśliwiec Jedi Anakina Skywalkera",
+  "elementy": 160,
+  "akapity": [
+   "Anakin Skywalker z serialu Gwiezdne Wojny: Wojny klonów dostaje statek w zestawie z oznaczeniem 5+, do samodzielnej budowy przez najmłodszych. Kokpit podnosi się, by posadzić w środku minifigurkę pilota. Miecz świetlny przypina się do kadłuba.",
+   "Model 75464 Myśliwiec Jedi Anakina Skywalkera ma z przodu dwa miotacze klocków do kontrataku na przeciwników. Na górze maszyny mocuje się głowę R2-D2, który pomaga w walce. Długość statku to 20 cm, a szerokość 11 cm. Rozmiar dobrano do małych rąk.",
+   "Ten 160-elementowy zestaw ma premierę 1 stycznia 2027. Jest wyraźnie większy od Mikromyśliwca X-Wing Luke'a Skywalkera, ale nadal na tyle mały, że można go zabrać w długą podróż."
+  ],
+  "metryka": {
+   "Numer": "75464",
+   "Nazwa": "Myśliwiec Jedi Anakina Skywalkera",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "160",
+   "Wiek": "5+",
+   "Minifigurki / postacie": "Anakin Skywalker; głowa R2-D2 jako element myśliwca",
+   "Cena katalogowa w Polsce": "104,99 zł",
+   "Cena katalogowa za element": "0,66 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Star Wars",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Czy cena myśliwca Anakina jest już znana?",
+    "a": "Tak, wynosi ona 104,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z jakiego serialu pochodzi ten statek?",
+    "a": "Z Gwiezdnych Wojen: Wojen klonów."
+   },
+   {
+    "q": "W jaki sposób pilot trafia do kokpitu?",
+    "a": "Po podniesieniu osłony kokpitu."
+   },
+   {
+    "q": "Skąd strzelają miotacze klocków?",
+    "a": "Z przodu statku; są dwa."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Star Wars?",
+    "a": "Pokrewne są statki Star Wars dla młodszych dzieci, na przykład Mikromyśliwiec X-Wing Luke'a Skywalkera (75463). <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "75476": {
+  "seria": "Star Wars",
+  "nazwa": "Endor – zestaw bitewny",
+  "elementy": 168,
+  "akapity": [
+   "Ten zestaw odtwarza leśny pościg z filmu Gwiezdne Wojny: Powrót Jedi. Ścigacz zabiera jedną lub dwie minifigurki, a ruchoma kierownica pozwala lawirować między drzewem a barykadami.",
+   "Endor – zestaw bitewny (75476) zawiera cztery minifigurki. Dwóch żołnierzy sił specjalnych Rebelii staje naprzeciw szturmowca i zwiadowcy szturmowców. Elementy leśnej fortyfikacji są na zawiasach, więc przy każdej zabawie można je rozstawić inaczej. Do walki służą cztery rodzaje broni, osłonę dają skały i zdejmowana tarcza, a obrotowy miotacz klocków celuje w pędzący ścigacz.",
+   "Zestaw liczy 168 elementów. Długość ścigacza wynosi 14 cm, a wysokość fortyfikacji 8 cm. Od 1 stycznia 2027 zestaw będzie dostępny dla dzieci od 6 lat. Cztery minifigurki mają charakter kolekcjonerski."
+  ],
+  "metryka": {
+   "Numer": "75476",
+   "Nazwa": "Endor – zestaw bitewny",
+   "Seria": "Star Wars",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "168",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "4 minifigurki: 2 żołnierzy sił specjalnych Rebelii, szturmowiec i zwiadowca szturmowców",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,76 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Star Wars, zestawy bitewne",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować zestaw bitewny z Endoru?",
+    "a": "Na polskiej stronie LEGO cena wynosi 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które strony konfliktu są w zestawie?",
+    "a": "Rebelia i Imperium: dwóch żołnierzy sił specjalnych przeciw szturmowcowi i zwiadowcy."
+   },
+   {
+    "q": "Ile minifigurek mieści ścigacz?",
+    "a": "Jedną lub dwie."
+   },
+   {
+    "q": "Z jakiego filmu pochodzi ta scena?",
+    "a": "Z Gwiezdnych Wojen: Powrotu Jedi."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Star Wars?",
+    "a": "Bliskie są inne zestawy bitewne Star Wars z minifigurkami żołnierzy obu stron. <a href=\"/serie/star-wars/\">Zobacz wszystkie zestawy LEGO Star Wars</a>"
+   }
+  ]
+ },
+ "77280": {
+  "seria": "Speed Champions",
+  "nazwa": "Supersamochód sportowy Lamborghini Fenomeno",
+  "elementy": 280,
+  "akapity": [
+   "Lamborghini Fenomeno to auto z hybrydowym silnikiem V12, zbudowane w zaledwie 29 egzemplarzach. Do skali minifigurek LEGO Speed Champions przenosi tę rzadką maszynę zestaw Supersamochód sportowy Lamborghini Fenomeno (77280). LEGO przedstawia auto jako symbol designu, osiągów i ekskluzywności. Ostry, opływowy przód odtworzono za pomocą specjalnie zaprojektowanych łukowych klocków, a kołpaki mają nadrukowaną tarczę z logo marki.",
+   "Kierowcę można posadzić za kierownicą albo ustawić obok auta na półce, biurku lub szafce nocnej. Minifigurka trzyma w ręku miniaturę pudełka tego zestawu. Komplet obejmuje 280 elementów. Auto będzie dostępne od 1 stycznia 2027. Długość gotowego modelu to 16 cm, szerokość 7 cm, a wysokość przekracza 4 cm."
+  ],
+  "metryka": {
+   "Numer": "77280",
+   "Nazwa": "Supersamochód sportowy Lamborghini Fenomeno",
+   "Seria": "Speed Champions",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "280",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "1 minifigurka kierowcy",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,45 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO Speed Champions",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jakiej kwoty trzeba na Lamborghini Fenomeno z klocków?",
+    "a": "Zestaw będzie kosztować 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co tworzy ostry przód auta?",
+    "a": "Specjalnie zaprojektowane łukowe klocki."
+   },
+   {
+    "q": "W ilu egzemplarzach powstało prawdziwe auto?",
+    "a": "Powstało tylko 29 egzemplarzy."
+   },
+   {
+    "q": "Czym wyróżniają się koła modelu?",
+    "a": "Kołpakami z nadrukowaną tarczą Lamborghini."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Speed Champions?",
+    "a": "Bliskie są inne supersamochody w skali minifigurek z linii Speed Champions. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
    }
   ]
  }
