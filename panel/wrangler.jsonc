@@ -35,6 +35,11 @@
     "ACCESS_TEAM": "shiny-hill-469d",
     "ACCESS_AUD": "bbf4627fd8617223f279da3befede0f0fe4007c4d05a274b02939062c6b64447",
     // Druga zapora poza polityką Access (adresy po przecinku).
-    "DOZWOLENI": "marek.dolewski@gmail.com,piotrmaculewicz@interia.pl"
+    "DOZWOLENI": "marek.dolewski@gmail.com,piotrmaculewicz@interia.pl",
+    // Tokeny usług Access z dostępem TYLKO DO ODCZYTU (Client ID po przecinku; to
+    // identyfikator, nie sekret — sekret tokenu zna tylko jego właściciel).
+    // 06.12.2026: „Claude Piotr” (skrypty Claude Code Piotra), ważny do 06.12.2027.
+    // W aplikacji Access wpuszcza go polityka „Claude Piotr - token” (Service Auth).
+    "TOKENY_ODCZYT": "ec2998d110e63b3d22b19a561cb672e4.access"
   }
 }

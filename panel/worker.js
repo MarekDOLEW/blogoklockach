@@ -9,6 +9,9 @@
 //    _panel/wplywy/ — trasa /img/ serwisu takich kluczy nie wydaje). Pliki
 //    odbiera automat skrzynki tekstów (scripts/panel-wplywy.mjs).
 // 3. Reszta to strony z panel/dist (build: node panel/build.mjs).
+// 4. Tokeny usług Cloudflare Access (skrypty, bez e-maila w tokenie) wchodzą tylko
+//    wtedy, gdy ich Client ID jest w TOKENY_ODCZYT — i tylko do odczytu wybranych
+//    zakładek (ODCZYT_SCIEZKI). Wgrywanie i reszta panelu są dla nich zamknięte.
 
 const PREFIKS = '_panel/wplywy/';
 const ROZSZERZENIA = /\.(zip|md|docx|doc|pdf|jpe?g|png|webp)$/i;
@@ -22,6 +25,21 @@ const NAGLOWKI = {
   'x-robots-tag': 'noindex, nofollow',
   'cache-control': 'private, no-store',
 };
+
+// Rola „tylko odczyt” dla tokenów usług: zakładki Runnery, Opisy, Artykuły,
+// Statystyki, Ceny, Dziennik oraz pliki, z których te strony korzystają.
+// Lista dozwolonych, nie zakazanych — nowa zakładka jest dla tokenu zamknięta,
+// dopóki ktoś jej tu świadomie nie dopisze.
+const ODCZYT_STRONY = new Set(['runnery', 'opisy', 'artykuly', 'statystyki', 'ceny', 'dziennik']);
+const ODCZYT_PREFIKSY = ['/static/', '/dane/', '/pliki/'];
+export function odczytDozwolony(metoda, pathname) {
+  if (metoda !== 'GET' && metoda !== 'HEAD') return false;
+  if (pathname === '/api/ja') return true;
+  if (ODCZYT_PREFIKSY.some((p) => pathname.startsWith(p))) return true;
+  const m = /^\/([a-z]+)(?:\.html|\/)?$/.exec(pathname);
+  return Boolean(m && ODCZYT_STRONY.has(m[1]));
+}
+const idTokenu = (x) => String(x ?? '').trim().toLowerCase().replace(/\.access$/, '');
 
 const odpJson = (dane, status = 200) => new Response(JSON.stringify(dane), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...NAGLOWKI } });
 const odpTekst = (t, status) => new Response(t, { status, headers: { 'content-type': 'text/plain; charset=utf-8', ...NAGLOWKI } });
@@ -55,6 +73,14 @@ async function uzytkownik(request, env) {
     const aud = Array.isArray(dane.aud) ? dane.aud : [dane.aud];
     if (!ok || !aud.includes(env.ACCESS_AUD) || !(dane.exp * 1000 > Date.now())) return { blad: 'Token nieważny.', status: 401 };
     const email = String(dane.email ?? '').toLowerCase();
+    // Token usługi (Service Auth) nie ma e-maila — Access wpisuje jego Client ID
+    // do common_name. Wchodzi wyłącznie z listy TOKENY_ODCZYT i tylko do odczytu.
+    if (!email) {
+      const id = idTokenu(dane.common_name);
+      const tokeny = String(env.TOKENY_ODCZYT ?? '').split(',').map(idTokenu).filter(Boolean);
+      if (!id || !tokeny.includes(id)) return { blad: 'Ten token nie ma dostępu do panelu.', status: 403 };
+      return { email: `token ${id.slice(0, 8)} (tylko odczyt)`, odczyt: true };
+    }
     // Druga zapora poza polityką Access: lista adresów w zmiennej DOZWOLENI (jeśli ustawiona)
     const lista = String(env.DOZWOLENI ?? '').toLowerCase().split(',').map((x) => x.trim()).filter(Boolean);
     if (lista.length && !lista.includes(email)) return { blad: 'Ten adres nie ma dostępu do panelu.', status: 403 };
@@ -129,6 +155,9 @@ export default {
     const kto = await uzytkownik(request, env);
     if (kto.blad) return odpTekst(kto.blad, kto.status);
     const { pathname } = new URL(request.url);
+    if (kto.odczyt && !odczytDozwolony(request.method, pathname)) {
+      return odpTekst('Token tylko do odczytu: dostępne są /runnery, /opisy, /artykuly, /statystyki, /ceny, /dziennik.', 403);
+    }
 
     if (pathname === '/api/ja') return odpJson({ email: kto.email });
     if (pathname === '/api/wgraj') return request.method === 'POST' ? wgraj(request, env, kto.email) : odpJson({ blad: 'Tylko POST.' }, 405);

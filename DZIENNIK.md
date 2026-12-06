@@ -168,6 +168,19 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-06 · Panel: token „Claude Piotr” tylko do odczytu (sesja Marka, claude.ai)
+
+**Zrobione:**
+- Cloudflare Access: token usługi „Claude Piotr” (ważny do 06.12.2027) i polityka
+  „Claude Piotr - token” (Service Auth) w aplikacji „Panel tylkoklocki”; sesja
+  logowania aplikacji wydłużona z 24 h do 1 miesiąca.
+- `panel/worker.js`: token z listy `TOKENY_ODCZYT` (`panel/wrangler.jsonc`) wchodzi
+  bez e-maila, wyłącznie GET/HEAD i wyłącznie na Runnery, Opisy, Artykuły, Statystyki,
+  Ceny, Dziennik (+ `/static/`, `/dane/`, `/pliki/`). Wgraj, Dziś, Social, Afiliacje
+  i całe `/api/` poza `/api/ja` — 403. Opis w `panel/README.md`.
+- Powód: prośba Piotra (sprawdzanie przed paczką P07, które zestawy mają opis,
+  statystyki przy tekstach, wpisy „Do zrobienia”). Publikacja dalej przez GitHub.
+
 ## 2026-12-06 08:10 · RADAR · Do zrobienia
 
 **faniklockow.pl · 05.12** — zapowiedź „Zbuduj i Zabierz" z mikromodelem Ferrari F80 w salonach LEGO: 13–14 stycznia 2027, 15:00–17:00, ograniczona liczba sztuk.

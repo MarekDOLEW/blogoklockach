@@ -17,6 +17,15 @@ z panelu publikują się od razu (jak teksty z maila), bez przychodów na razie.
   przechodzi przez sprawdzenie tokenu Cloudflare Access (podpis RS256, `aud`,
   ważność). Bez `ACCESS_TEAM` i `ACCESS_AUD` panel odpowiada 503 każdemu.
   Adresy `*.workers.dev` i podglądy wersji są wyłączone.
+- **Tokeny usług (skrypty):** token Cloudflare Access z listy `TOKENY_ODCZYT`
+  w `panel/wrangler.jsonc` (Client ID, nie sekret) wchodzi bez e-maila, ale **tylko
+  do odczytu**: `/runnery`, `/opisy`, `/artykuly`, `/statystyki`, `/ceny`, `/dziennik`
+  oraz `/static/`, `/dane/`, `/pliki/`. Wszystko inne (Dziś, Social, Afiliacje, Wgraj,
+  `/api/wgraj`, `/api/wgrane`, każda metoda poza GET/HEAD) kończy się 403. Lista jest
+  w `panel/worker.js` (`ODCZYT_STRONY`); nowa zakładka jest dla tokenu zamknięta,
+  dopóki się jej tam nie dopisze. Od 06.12.2026: token „Claude Piotr” (ważny do
+  06.12.2027), w Access polityka „Claude Piotr - token” (Service Auth). Odwołanie:
+  usunąć Client ID z `TOKENY_ODCZYT` albo wyłączyć token w Zero Trust.
 - **Wgrywanie:** `POST /api/wgraj` zapisuje pliki w R2 (`tylkoklocki-obrazy`,
   prefiks `_panel/wplywy/<id>/`; publiczna trasa `/img/` serwisu takich kluczy
   nie wydaje). Automat „Skrzynka tekstów Piotra” (8:52, 14:52) odbiera je przez
