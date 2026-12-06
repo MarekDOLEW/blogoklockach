@@ -591,7 +591,7 @@ const opisMeta = najlepsza
                 <li>
                   <a href={`/zestaw/${z.nr}/`} target="_blank" rel="noopener">
                     {z.zdjecie
-                      ? <img {...obrazStaly(z.zdjecie, 130, 260)} alt="" loading="lazy" width="64" height="64" />
+                      ? <img {...obrazStaly(z.zdjecie, 260, 600)} alt="" loading="lazy" width="264" height="198" />
                       : <span class="pasek-podobne__brak" aria-hidden="true"><span class="studs studs--granat"><i></i><i></i><i></i><i></i></span></span>}
                     <span class="pasek-podobne__tresc">
                       <span class="pasek-podobne__nr">LEGO {z.nr}{z.eolLego && <> · <span class="tag-eol">{z.eolPewny ? 'EOL' : 'brak w lego.pl'}</span></>}</span>
