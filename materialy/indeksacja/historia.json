@@ -1,7 +1,7 @@
 {
  "_meta": {
   "opis": "Adresy, które scripts/kolejka-indeksacji.mjs dał do „Poproś o zindeksowanie\" w GSC, według dnia (zgloszenia), oraz ostatni odczyt stanu z URL Inspection API per adres (stany: v = werdykt, s = coverageState, c = ostatni crawl, d = dzień odczytu; od 06.11.2026). Skrypt nie wybiera ponownie adresu przez 14 dni, chyba że Google go od tego dnia nie odwiedził (wtedy wraca następnego dnia); adresu z PASS nie sprawdza przez 30 dni. Plik generowany — nie edytować ręcznie.",
-  "zaktualizowano": "2026-12-05"
+  "zaktualizowano": "2026-12-06"
  },
  "zgloszenia": {
   "2026-10-14": [
@@ -835,6 +835,23 @@
    "https://tylkoklocki.pl/zestaw/72150/",
    "https://tylkoklocki.pl/zestaw/72151/",
    "https://tylkoklocki.pl/zestaw/72152/"
+  ],
+  "2026-12-06": [
+   "https://tylkoklocki.pl/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/",
+   "https://tylkoklocki.pl/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/",
+   "https://tylkoklocki.pl/serie/cutelings/",
+   "https://tylkoklocki.pl/serie/the-lego-movie/",
+   "https://tylkoklocki.pl/deale/deal-42240-aston-martin-f1-minimum/",
+   "https://tylkoklocki.pl/zestaw/60506/",
+   "https://tylkoklocki.pl/zestaw/60511/",
+   "https://tylkoklocki.pl/zestaw/71854/",
+   "https://tylkoklocki.pl/zestaw/43298/",
+   "https://tylkoklocki.pl/zestaw/71851/",
+   "https://tylkoklocki.pl/zestaw/71867/",
+   "https://tylkoklocki.pl/zestaw/71872/",
+   "https://tylkoklocki.pl/zestaw/72150/",
+   "https://tylkoklocki.pl/zestaw/72151/",
+   "https://tylkoklocki.pl/zestaw/72152/"
   ]
  },
  "stany": {
@@ -1016,7 +1033,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/deale/deal-42689-domek-klubu-heartlake-minimum/": {
    "v": "PASS",
@@ -4368,9 +4385,9 @@
   },
   "https://tylkoklocki.pl/serie/cutelings/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/": {
    "v": "PASS",
@@ -4392,15 +4409,15 @@
   },
   "https://tylkoklocki.pl/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/deale/deal-42240-aston-martin-f1-minimum/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/42650/": {
    "v": "PASS",
@@ -4412,7 +4429,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/60496/": {
    "v": "PASS",
@@ -4434,9 +4451,9 @@
   },
   "https://tylkoklocki.pl/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/42661/": {
    "v": "PASS",
@@ -4452,9 +4469,9 @@
   },
   "https://tylkoklocki.pl/zestaw/60506/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/60508/": {
    "v": "PASS",
@@ -4464,15 +4481,15 @@
   },
   "https://tylkoklocki.pl/zestaw/60511/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/71851/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/71853/": {
    "v": "PASS",
@@ -4482,9 +4499,9 @@
   },
   "https://tylkoklocki.pl/zestaw/71854/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/71858/": {
    "v": "PASS",
@@ -4508,13 +4525,13 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/71872/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/72050/": {
    "v": "PASS",
@@ -4526,19 +4543,19 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/72151/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/72152/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-05"
+   "d": "2026-12-06"
   },
   "https://tylkoklocki.pl/zestaw/72160/": {
    "v": "NEUTRAL",
