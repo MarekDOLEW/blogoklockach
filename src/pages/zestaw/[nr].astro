@@ -540,22 +540,6 @@ const opisMeta = najlepsza
     {najlepsza && !przeciek && !wkrotce && <PasekCeny nr={nr} oferty={ofertyBezCeneo} cenaKatalogowa={cenaKatalogowa} wariant="dol" />}
 
 
-    {s ? (
-      <div class="persony persony--hub">
-        <div class="karta persona">
-          <h3>Dla rodzica</h3>
-          <p>{s.dla_rodzica}</p>
-        </div>
-        <div class="karta persona afol">
-          <h3>Dla kolekcjonera</h3>
-          <p>{s.dla_afol}</p>
-        </div>
-      </div>
-    ) : (
-      seria && (
-        <p style="margin-top: 20px"><a href={`/serie/${seria.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-')}/`}>← Wszystkie zestawy serii {seria}</a></p>
-      )
-    )}
     {(oferty.length > 0 || cenaKatalogowa) && !(wkrotce && oferty.length === 0) && (
       <p class="disclosure disclosure--stopka">Przyciski ze strzałką to linki afiliacyjne – nie zmieniają ani ceny, ani kolejności: najtańszy sklep zawsze stoi na górze.{oferty.some((o) => o.sklep === 'ceneo') && ' Ceneo to porównywarka, nie sklep, dlatego ma osobny wiersz na końcu.'}</p>
     )}
@@ -604,6 +588,18 @@ const opisMeta = najlepsza
             </ul>
             {sciezkaSerii && <p class="pasek-podobne__seria"><a class="podobne-cala-seria" href={sciezkaSerii}>Zobacz całą serię →</a></p>}
           </section>
+        )}
+        {s && (
+          <div class="persony persony--hub persony--pasek">
+            <div class="karta persona">
+              <h3>Dla rodzica</h3>
+              <p>{s.dla_rodzica}</p>
+            </div>
+            <div class="karta persona afol">
+              <h3>Dla kolekcjonera</h3>
+              <p>{s.dla_afol}</p>
+            </div>
+          </div>
         )}
       </div>
     </aside>
