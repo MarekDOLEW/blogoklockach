@@ -2087,3 +2087,36 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
   .set-hero-wiersz .set-boks { top: calc(var(--h-naglowek) + 16px); }
   .set-hero-wiersz .set-hero .pasek-ceny--gora { display: none; }
 }
+
+/* --- Hub zestawu w układzie artykułu (Marek 06.12.2026): kolumna treści + przyklejony pasek
+   300 px po prawej (jak .artykul-uklad). Hero: plakietki i tytuł, zdjęcie na całą szerokość
+   kolumny, dane techniczne w jednej linii. Wcześniejsze reguły .set-hero nie mają tu
+   zastosowania (hero nie jest już kartą). */
+.hub-uklad { margin-top: 20px; }
+.hub-pasek { display: none; }
+@media (min-width: 1100px) {
+  .hub-uklad { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
+  .hub-glowna { min-width: 0; }
+  .hub-pasek { display: block; min-width: 0; }
+  .hub-pasek .set-boks { position: static; display: flex; }
+  .hub-glowna .pasek-ceny--gora { display: none; }
+}
+.hub-naglowek .set-plakietki { margin: 0 0 10px; }
+.hub-naglowek h1 { margin: 0 0 18px; }
+.hub-foto .foto-okno { aspect-ratio: 16 / 9; background: #fff; border: 1px solid var(--linia); border-radius: var(--radius); box-shadow: var(--shadow); }
+.hub-foto .foto-okno img { mix-blend-mode: normal; }
+.hub-foto .foto-przelacz .fp-obraz--pudelko { transform: none; }
+.hub-foto .foto-okno.slajder { aspect-ratio: 16 / 9; }
+@media (max-width: 600px) { .hub-foto .foto-okno { aspect-ratio: 1 / 1; } }
+.hub-meta { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 16px 0 0; padding: 14px 0; border-top: 1px solid var(--linia); border-bottom: 1px solid var(--linia); font-size: 0.95rem; }
+.hub-glowna .pasek-ceny--gora { margin-top: 16px; }
+/* w wąskiej kolumnie tekst karty na całą szerokość; model widać w hero */
+.hub-glowna .karta-tekst--z-modelem { display: block; }
+.hub-glowna .karta-tekst__model { display: none; }
+.hub-glowna .karta-setu { margin-top: 36px !important; }
+@media (min-width: 1000px) { .hub-glowna .siatka--podobne { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.hub-pasek .spis ol { counter-reset: none; }
+/* boks w pasku 300 px: cena i przycisk w jednej linii */
+.hub-pasek .set-boks { padding: 18px; gap: 10px; }
+.hub-pasek .set-boks__cena { font-size: 1.7rem; }
+.hub-pasek .set-boks .cta { padding: 11px 12px; font-size: 0.92rem; }
