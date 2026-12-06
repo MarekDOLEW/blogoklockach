@@ -2120,3 +2120,20 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .hub-pasek .set-boks { padding: 18px; gap: 10px; }
 .hub-pasek .set-boks__cena { font-size: 1.7rem; }
 .hub-pasek .set-boks .cta { padding: 11px 12px; font-size: 0.92rem; }
+/* podobne zestawy w prawym pasku huba (Marek 06.12.2026) – zamiast siatki pod treścią */
+.pasek-podobne { padding: 16px 18px; }
+.pasek-podobne ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.pasek-podobne li a { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; align-items: center; padding: 6px 0; text-decoration: none; border-top: 1px solid var(--linia); }
+.pasek-podobne li:first-child a { border-top: 0; }
+.pasek-podobne img, .pasek-podobne__brak { width: 64px; height: 64px; object-fit: contain; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; }
+.pasek-podobne__tresc { display: grid; gap: 1px; min-width: 0; }
+.pasek-podobne__nr { font-size: 0.72rem; font-weight: 700; color: var(--granat-60); }
+.pasek-podobne__nazwa { font-weight: 600; font-size: 0.88rem; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.pasek-podobne__cena { font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; color: var(--czerwien); }
+.pasek-podobne__seria { margin: 10px 0 0; font-size: 0.88rem; }
+/* poniżej 1100 px pasek jest ukryty – podobne zestawy wracają pod treść jako zwykła sekcja */
+@media (max-width: 1099px) {
+  .hub-pasek { display: block; }
+  .hub-pasek .set-boks, .hub-pasek .spis, .hub-pasek .pasek-teksty { display: none; }
+  .hub-pasek .pasek-podobne { margin-top: 28px; }
+}
