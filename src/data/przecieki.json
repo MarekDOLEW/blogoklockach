@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-05",
+  "zaktualizowano": "2026-12-06",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -2391,7 +2391,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 9,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Najmniejszy i najtańszy zestaw ze styczniowej fali Friends: według przecieków 81 elementów za 9,99 euro, czyli orientacyjnie około 40 zł. Pozycja wejściowa, jakich w tej serii co roku jest kilka — zwierzak, mały element otoczenia i jedna minilalka, choć składu nikt jeszcze nie podał. Dane pochodzą z tabeli niemieckiego serwisu branżowego, a nie od producenta: LEGO pokazało na razie trzy zestawy z tej fali i tego nie ma wśród nich.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (81) i cena potwierdzone: 9,99 euro to po przeliczeniu około 42 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42708",
@@ -2412,7 +2416,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 19,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Wiosenny piknik z króliczkami: według przecieków 184 elementy za 19,99 euro, orientacyjnie około 80 zł, z premierą w styczniu 2027. Rozmiar wskazuje na zestaw do zabawy w przedziale, w którym Friends sprzedaje najwięcej — kilkadziesiąt złotych i jedna scenka. Informacja pochodzi z tabeli niemieckiego serwisu branżowego; LEGO zestawu nie zapowiedziało ani nie pokazało zdjęć.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (184) i cena potwierdzone: 19,99 euro to po przeliczeniu około 85 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42711",
@@ -2433,7 +2441,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 9,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Mały butik z torebkami i akcesoriami: według przecieków 110 elementów za 9,99 euro, czyli orientacyjnie około 40 zł. To jeden z dwóch najtańszych zestawów zapowiadanej fali styczniowej, a takie pozycje w Friends zwykle składają się z jednego stoiska i jednej minilalki. Zdjęć ani opisu producenta nie ma — dane pochodzą wyłącznie z tabeli niemieckiego serwisu branżowego.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (110) i cena potwierdzone: 9,99 euro to po przeliczeniu około 42 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42712",
@@ -2454,7 +2466,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 19,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Pokaz mody dla psów: według przecieków 225 elementów za 19,99 euro, orientacyjnie około 80 zł, premiera w styczniu 2027. Zwierzęta są stałym motywem serii, a przy takiej liczbie elementów można oczekiwać wybiegu, kilku psów i jednej lub dwóch minilalek. Producent zestawu nie pokazał, więc zarówno nazwa, jak i zawartość mogą się jeszcze zmienić.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (225) i cena potwierdzone: 19,99 euro to po przeliczeniu około 85 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42713",
@@ -2475,7 +2491,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 19,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Uliczny wózek z pączkami: według przecieków 94 elementy za 19,99 euro, czyli orientacyjnie około 80 zł. Jak na tę kwotę elementów jest mało, co w Friends zwykle oznacza duże, odlewane części i dodatki w rodzaju zwierzaka albo figurki ze słodyczami. Zestaw nie został pokazany przez LEGO — dane są z tabeli niemieckiego serwisu branżowego.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (94) i cena potwierdzone: 19,99 euro to po przeliczeniu około 85 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42714",
@@ -2496,7 +2516,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 19,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Urodzinowa babeczka jako zestaw do zabawy: według przecieków 158 elementów za 19,99 euro, orientacyjnie około 80 zł, z premierą w styczniu 2027. Takie pozycje w Friends są zwykle rozkładanymi scenkami, które po zamknięciu wyglądają jak sam przedmiot z nazwy. Potwierdzenia producenta nie ma, a nazwa jest tłumaczeniem niemieckiej nazwy z tabeli serwisu branżowego.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (158) i cena potwierdzone: 19,99 euro to po przeliczeniu około 85 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42715",
@@ -2517,7 +2541,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 29,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Sklep ze słodyczami w Heartlake City: według przecieków 372 elementy za 29,99 euro, orientacyjnie około 130 zł. To już zestaw średniej wielkości, z własnym budynkiem i prawdopodobnie kilkoma minilalkami, czyli typowy trzon fali styczniowej. LEGO pokazało z niej na razie trzy zestawy i tego nie ma wśród nich, więc dane pochodzą wyłącznie z tabeli niemieckiego serwisu branżowego.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (372) i cena potwierdzone: 29,99 euro to po przeliczeniu około 127 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42717",
@@ -2568,7 +2596,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 29,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Urodzinowe przyjęcie piżamowe: według przecieków 313 elementów za 29,99 euro, orientacyjnie około 130 zł, z premierą w styczniu 2027. Przy tej liczbie elementów to zestaw na pogranicze zabawy i wystawki, zwykle z pokojem, meblami i dwiema minilalkami. Zdjęć i opisu producenta nie ma, a nazwa jest tłumaczeniem roboczym z niemieckiej tabeli.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (313) i cena potwierdzone: 29,99 euro to po przeliczeniu około 127 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "42728",
@@ -2589,7 +2621,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". 74,99 euro przeliczone zgrubno (4,25) i zaokraglone do 10 zl — to nie cena katalogowa. Kalibracja z fali Ninjago: 19,99 euro ma polska cene 84,99 zl, czyli nasze zaokraglenie bywa o kilka procent nizsze od drabiny LEGO. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Największy nieujawniony zestaw styczniowej fali Friends: według przecieków 711 elementów za 74,99 euro, czyli orientacyjnie około 320 zł. Razem z galerią handlową 42719 to jedyne dwie pozycje tej fali powyżej 60 euro, więc szkoła sztuki i designu będzie drugim dużym budynkiem sezonu. LEGO jej jeszcze nie pokazało, a wszystkie liczby pochodzą z tabeli niemieckiego serwisu branżowego.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (711) i cena potwierdzone: 74,99 euro to po przeliczeniu około 319 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "30742",
@@ -2631,7 +2667,11 @@
    "dodano": "2026-11-05",
    "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". Elementow i ceny zrodlo nie podaje; nazwa w tabeli stoi w nawiasie ze znakiem zapytania. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
    "opis": "Druga saszetka Friends zapowiadana na styczeń 2027, prawdopodobnie z samochodem jednej z bohaterek serii. Nazwa pochodzi z tabeli niemieckiego serwisu branżowego i jest tam opatrzona znakiem zapytania, czyli to przypuszczenie, nie informacja. Elementów, ceny ani zdjęć nikt nie podał.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer i premiera potwierdzone, nazwa też: „Samochód Liann i piesek”. Liczby elementów ani ceny przeciek nie podawał – jest ich 65, a zestaw kosztuje 3,99 euro."
+   }
   },
   {
    "id": "77084",
@@ -2811,7 +2851,11 @@
    "dodano": "2026-11-18",
    "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali Disney. Dane ze źródła: 1052 elementów, 0 minifigurek, 99,99 euro, 9+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
    "opis": "Trójka bohaterów „Potworów i spółki” w jednym zestawie wystawowym, bez minifigurek — Sulley, Mike i mała Boo zbudowani z klocków. Według przecieku 1052 elementów, cena 99,99 euro (orientacyjnie około 420 zł) i oznaczenie 9+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (1052) i cena potwierdzone: 99,99 euro to po przeliczeniu około 425 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "43324",
@@ -2832,7 +2876,11 @@
    "dodano": "2026-11-18",
    "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali Disney. Dane ze źródła: 1044 elementów, 0 minifigurek, 79,99 euro, 18+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
    "opis": "Para psów z „Zakochanego kundla” jako model dla dorosłych: oznaczenie 18+ i żadnych minifigurek, więc to pozycja na półkę, nie do zabawy. Według przecieku 1044 elementów, cena 79,99 euro (orientacyjnie około 340 zł) i oznaczenie 18+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (1044) i cena potwierdzone: 79,99 euro to po przeliczeniu około 340 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "43315",
@@ -2853,7 +2901,11 @@
    "dodano": "2026-11-18",
    "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali Disney. Dane ze źródła: 97 elementów, 1 minifigurek, 19,99 euro, 4+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
    "opis": "Mały zestaw z Elsą i wodnym koniem Nokkiem z „Krainy lodu”, w kategorii 4+, czyli z dużymi, prostymi elementami startowymi. Według przecieku 97 elementów, cena 19,99 euro (orientacyjnie około 80 zł) i oznaczenie 4+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (97) i cena potwierdzone: 19,99 euro to po przeliczeniu około 85 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "43310",
@@ -2874,7 +2926,11 @@
    "dodano": "2026-11-18",
    "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali Disney. Dane ze źródła: 132 elementów, 2 minifigurek, 19,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
    "opis": "Miniaturowa wersja zamku Aurory z dwiema minifigurkami — ta sama formuła, co wcześniejsze mini-zamki Disneya. Według przecieku 132 elementów, cena 19,99 euro (orientacyjnie około 80 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (132) i cena potwierdzone: 19,99 euro to po przeliczeniu około 85 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "43309",
@@ -2895,7 +2951,11 @@
    "dodano": "2026-11-18",
    "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali Disney. Dane ze źródła: 97 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
    "opis": "Obrotowa figurka Olafa z jaszczurką Bruni — model na podstawce, który obraca się wokół własnej osi. Według przecieku 97 elementów, cena 9,99 euro (orientacyjnie około 40 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (97) i cena potwierdzone: 9,99 euro to po przeliczeniu około 42 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "43308",
@@ -2916,7 +2976,11 @@
    "dodano": "2026-11-18",
    "uwagi": "18.11.2026: wpis z materiału StoneWars z 17.11.2026 o styczniowej fali Disney. Dane ze źródła: 98 elementów, 1 minifigurek, 9,99 euro, 5+, start 1.01.2027. Serwis oznacza cenę jako „voraussichtlich”, czyli spodziewaną — to nie jest ogłoszona cena katalogowa. Przelicznik euro na złote zgrubny (4,25), zaokrąglony do 10 zł. Pewność „srednia”: jedno źródło branżowe plus dowód w postaci zdjęć produktowych. PromoBricks o tej fali nie pisał (strona główna sprawdzona 18.11.2026), więc do „wysokiej” brakuje drugiego serwisu.",
    "opis": "Druga obrotowa figurka z tej samej pary: Elsa ze śnieżkiem, czyli małym bałwankiem z „Przygody Olafa”. Według przecieku 98 elementów, cena 9,99 euro (orientacyjnie około 40 zł) i oznaczenie 5+, z premierą 1 stycznia 2027. Dane i pierwsze zdjęcia produktowe opublikował jeden serwis branżowy, powołując się na materiały, które wyciekły przed oficjalną zapowiedzią. LEGO fali jeszcze nie przedstawiło, więc cena jest wyliczeniem ze stawki niemieckiej, a nie ceną katalogową.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-06",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, liczba elementów (98) i cena potwierdzone: 9,99 euro to po przeliczeniu około 42 zł, zgodnie z tym, co podawało źródło. Premiera 1 stycznia 2027 zgodna."
+   }
   },
   {
    "id": "60515",
@@ -3960,6 +4024,27 @@
    "dodano": "2026-12-01",
    "uwagi": "Wpis zakłada Scout 01.12.2026, żeby tablica trafności nie rozjechała się z działem Artykuły: tekst o tym zestawie stoi na produkcji od 30.11, a numeru nie było w przecieki.json. Dane z tekstu: 3142 elementy, około 270 dolarów, premiera 1 marca 2027. Pewność „niska” wprost z drabiny — jedno źródło społecznościowe (informator), bez zdjęć, bez listingu sklepu i bez karty w katalogu. Kanały RSS StoneWars i PromoBricks czytane 01.12.2026 nie mają tego tematu, Brickset też go nie zapowiadał. cena_wg_zrodla przeliczona z 270 dolarów kursem 4,25 i zaokrąglona do 10 zł (1150 zł) — dolar nie jest tu dobrą podstawą dla polskiej drabiny, więc liczbę trzymać jako orientacyjną, a nie prognozę ceny katalogowej.",
    "opis": "Zestaw z serii Architecture przedstawiający kompleks świątynny Angkor Wat w Kambodży. Według nieoficjalnych informacji ma mieć numer 21070, liczyć 3142 elementy i trafić do sprzedaży 1 marca 2027, a cena w Stanach Zjednoczonych ma wynieść około 270 dolarów. Informacja pochodzi z jednego źródła ze środowiska fanów — zdjęć, nazwy w ostatecznym brzmieniu ani polskiej ceny nie ma, a LEGO niczego nie potwierdziło. Z taką liczbą elementów byłby to jeden z największych modeli serii, obok Sagrady Família 21065.",
+   "rozstrzygniecie": null
+  },
+  {
+   "id": "42720",
+   "numer": "42720",
+   "nazwa": "Nowoczesny dom Olivii (15 lat serii)",
+   "seria": "Friends",
+   "elementy": 1122,
+   "cena_wg_zrodla": null,
+   "premiera_wg_zrodla": "2027",
+   "pewnosc": "niska",
+   "zrodla": [
+    {
+     "nazwa": "StoneWars",
+     "url": "https://www.stonewars.de/news/lego-friends-neuheiten-januar-2027/",
+     "data": "2026-12-06"
+    }
+   ],
+   "dodano": "2026-12-06",
+   "uwagi": "06.12.2026: w tabeli zbiorczej StoneWars o styczniowej fali Friends numer 42720 stoi z liczbą elementów 1122, ale bez ceny i bez miesiąca premiery (serwis wpisał znaki zapytania), a nazwa „Olivia’s Modern House (15th Anniversary)” jest u nich w nawiasie kwadratowym ze znakiem zapytania. Bricksetu dla tego numeru nie ma w liście Friends 2027. Jedno źródło branżowe plus sama liczba elementów, więc pewność niska.",
+   "opis": "Serię Friends czeka w 2027 roku piętnasta rocznica, a w zestawieniu styczniowych nowości pojawił się numer 42720 z 1122 elementami i roboczą nazwą wskazującą na nowoczesny dom Olivii w wersji rocznicowej. Ceny ani miesiąca premiery nie podało żadne źródło, a nazwa jest na razie przypuszczeniem serwisu, nie oficjalną. Przy tej liczbie elementów byłby to największy zestaw Friends od lat – na razie jednak tylko numer w tabeli.",
    "rozstrzygniecie": null
   }
  ]
