@@ -88,6 +88,12 @@ const weryfikacja = json('src/data/weryfikacja_ofert.json');
 // — te same dwie drogi, którymi hub wychodzi z noindex z powodu treści (src/lib/seo.js).
 const bezHtml = (s) => String(s ?? '').replace(/<[^>]+>/g, '').trim();
 const maOpis = (nr) => NUMERY_KART.has(nr) || bezHtml(sety[nr]?.opis).length + bezHtml(sety[nr]?.dla_rodzica).length + bezHtml(sety[nr]?.dla_afol).length > 300;
+// Nowości dnia od Scouta (scripts/nowosci-do-panelu.mjs) — lista dla Piotra, do czego pisać opisy
+const NOWOSCI = istnieje('materialy/nowosci-do-opisania.json') ? json('materialy/nowosci-do-opisania.json').pozycje ?? [] : [];
+const NOWOSCI_DNI = 14;
+const nowosciOkno = NOWOSCI.filter((p) => dni(p.dodano) <= NOWOSCI_DNI);
+const nowosciBezOpisu = nowosciOkno.filter((p) => !NUMERY_KART.has(String(p.nr))); // dla Piotra liczy się karta P07, nie krótki opis Scouta
+const OSTATNI_DZIEN_NOWOSCI = NOWOSCI.reduce((m, p) => (p.dodano > m ? p.dodano : m), '');
 const kody = json('src/data/kody_rabatowe.json');
 const skrzynka = json('redakcja/skrzynka.json');
 const social = istnieje('materialy/social/rejestr.json') ? json('materialy/social/rejestr.json') : { wpisy: [] };
@@ -263,6 +269,7 @@ function stronaDzis() {
     kafel('Łowca (ceny z feedów)', lowca?.dzien === DZIS ? `dziś ${lowca.godz}` : lowca ? dataPL(lowca.dzien) : 'brak w historii', lowca ? esc(lowca.temat) : 'git niedostępny w buildzie', lowca?.dzien === DZIS ? 'ok' : 'uwaga'),
     kafel('Weryfikacja ofert', wer.czas ? `${wer.czas.slice(11)} · ${wer.sprawdzono} kart` : '—', wer.wyniki ? Object.entries(wer.wyniki).map(([k, v]) => `${k}: ${v}`).join(' · ') : '', wer.czas?.startsWith(DZIS) ? 'ok' : 'uwaga'),
     kafel('Opisy zestawów (karty)', licz(kart), `z ${licz(KATALOG.size)} zestawów w katalogu`),
+    kafel('Nowości do opisania', String(nowosciBezOpisu.length), `${OSTATNI_DZIEN_NOWOSCI === DZIS ? `dziś od Scouta: ${NOWOSCI.filter((p) => p.dodano === DZIS).length}` : `ostatnie od Scouta: ${dataPL(OSTATNI_DZIEN_NOWOSCI)}`} · <a href="/opisy#nowosci">lista →</a>`, nowosciBezOpisu.length ? 'uwaga' : 'ok'),
     kafel('Ostatni tekst', ostatniTekst ? dataPL(ostatniTekst.aktualizacja || ostatniTekst.data) : '—', ostatniTekst ? link(`${SITE}/artykuly/${ostatniTekst.slug}/`, ostatniTekst.tytul.slice(0, 70)) : ''),
     kafel('Social — do zdjęcia', String(doZdjecia.length), doZdjecia.length ? doZdjecia.map((w) => esc(w.temat.slice(0, 50))).join('<br>') : 'nic po terminie', doZdjecia.length ? 'stare' : 'ok'),
     kafel('Aktywne kody rabatowe', String(kodyAktywne.length), kodyAktywne.map((k) => `${sklep(k.sklep)} ${esc(k.kod ?? '')} do ${dataPL(k.do)}`).join('<br>')),
@@ -370,12 +377,25 @@ function stronaOpisy() {
 
   const zKarta = NUMERY_KART.size;
   const dostepneBez = [...KATALOG.entries()].filter(([nr, e]) => e.status === 'dostepny' && !maOpis(nr)).length;
+  // Nowości od Scouta — ostatnie 14 dni, pogrupowane po dniu dopisania
+  const statusOpisu = (nr) => (NUMERY_KART.has(nr) ? '<span class="kropka ok"></span>karta wgrana' : '<span class="kropka uwaga"></span><strong>do opisania</strong>');
+  const dniNowosci = [...new Set(nowosciOkno.map((p) => p.dodano))].sort().reverse();
+  const nowosciHtml = dniNowosci.length ? dniNowosci.map((d) => {
+    const lista = nowosciOkno.filter((p) => p.dodano === d);
+    const bez = lista.filter((p) => !NUMERY_KART.has(String(p.nr))).length;
+    return `<details class="partia"${d === dniNowosci[0] ? ' open' : ''}><summary><span>${d === DZIS ? 'Dziś' : dataPL(d)}</span><span class="szary">${ileTemu(d)}</span><span class="liczba">${lista.length - bez}/${lista.length}</span><div class="pasek"><span style="width:${Math.round((100 * (lista.length - bez)) / lista.length)}%"></span></div></summary>
+      <div class="tabela"><table><thead><tr><th>Numer</th><th>Nazwa</th><th>Seria</th><th>Premiera</th><th>Opis</th></tr></thead><tbody>${lista.map((p) => `<tr class="${NUMERY_KART.has(String(p.nr)) ? 'zrobione' : ''}"><td><a href="${SITE}/zestaw/${p.nr}/">${p.nr}</a></td><td>${esc(p.nazwa)}</td><td>${esc(p.seria)}</td><td>${p.premiera ? esc(p.premiera) : '—'}</td><td>${statusOpisu(String(p.nr))}</td></tr>`).join('')}</tbody></table></div></details>`;
+  }).join('') : '<p class="szary">Brak nowości z ostatnich dni.</p>';
+
   return strona('opisy.html', 'Opisy zestawów', `
 <div class="kafle">
   ${kafel('Zestawów w katalogu', licz(KATALOG.size))}
   ${kafel('Z opisem (karta Piotra)', licz(zKarta), `${Math.round((100 * zKarta) / KATALOG.size)}% katalogu`, 'ok')}
   ${kafel('W sprzedaży bez opisu', licz(dostepneBez), 'ani karty, ani własnego opisu — w tym gadżety i części', dostepneBez ? 'uwaga' : 'ok')}
 </div>
+<section class="karta" id="nowosci"><h2>Nowości od Scouta — do opisania (${nowosciBezOpisu.length})</h2>
+<p class="szary">Zestawy, które Scout (codziennie o 5:00) dopisał do serwisu w ostatnich ${NOWOSCI_DNI} dniach, według dnia dopisania. „Do opisania” znika samo, gdy karta Piotra (P07) trafi do <code>karty_setow.json</code> — krótki opis, który Scout dopisuje przy zestawie, się nie liczy. Najnowszy dzień jest rozwinięty.</p>
+${nowosciHtml}</section>
 <section class="karta"><h2>Lista dla Piotra</h2><p>${listaInfo}</p>
 <p class="szary">Partie po 25. Status „wgrana” liczy się sam: zestaw ma kartę w <code>karty_setow.json</code>. Przed nową serią paczek odśwież listę (sesja Code: <code>scripts/noindex-do-opisania.py</code>), żeby nie pisać opisów, które już są.</p>
 ${partie}</section>

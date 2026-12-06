@@ -43,6 +43,11 @@ z panelu publikują się od razu (jak teksty z maila), bez przychodów na razie.
    `materialy/zadania-cykliczne.md`) **nie trafiają** do panelu.
 5. Nowa zakładka = nowa funkcja w `panel/build.mjs` + wpis w `ZAKLADKI`.
 
+**Nowości do opisania** (od 06.12.2026): Scout po dopisaniu zestawów do `sety.json` uruchamia
+`scripts/nowosci-do-panelu.mjs`, który dopisuje je z datą do `materialy/nowosci-do-opisania.json`.
+Zakładka Opisy (sekcja „Nowości od Scouta”, 14 dni wstecz) i kafel na stronie Dziś pokazują Piotrowi,
+które z nich nie mają jeszcze karty P07.
+
 ## Stan
 
 Wdrożony 01.11.2026: worker `tylkoklocki-panel` (Workers Builds z repo, gałąź `main`),

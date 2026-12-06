@@ -180,6 +180,9 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
   tego samego dnia decyzją Marka). Wgraj, Dziś, Social i całe `/api/` poza `/api/ja` — 403. Opis w `panel/README.md`.
 - Powód: prośba Piotra (sprawdzanie przed paczką P07, które zestawy mają opis,
   statystyki przy tekstach, wpisy „Do zrobienia”). Publikacja dalej przez GitHub.
+## 2026-12-06 · CODE · Panel: nowości od Scouta do opisania dla Piotra
+
+**Prośba Marka: Piotr ma widzieć w panelu, do jakich nowych zestawów pisać opisy.** Scout po dopisaniu zestawów do `sety.json` uruchamia `node scripts/nowosci-do-panelu.mjs` (dopisuje numery z dniem do `materialy/nowosci-do-opisania.json`, append-only) i commituje plik razem z „Scout: nowości”. Panel: zakładka Opisy → „Nowości od Scouta — do opisania” (ostatnie 14 dni, po dniach; „do opisania” znika, gdy karta P07 trafi do `karty_setow.json`), kafel na stronie Dziś. Historię od 06.11 odtworzyłem z gita: 204 nowości, w oknie 14 dni 79 bez karty. Reguła dopisana do promptu Scouta (punkt 3).
 
 ## 2026-12-06 08:10 · RADAR · Do zrobienia
 
