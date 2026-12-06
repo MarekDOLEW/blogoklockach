@@ -3,14 +3,13 @@
   "opis": "Wyniki sprawdzenia kart produktów (scripts/weryfikacja-ofert.mjs, Firecrawl 1 kredyt na kartę) dla ofert sklepów z cenami tygodniowymi (Empik, x-kom, Ceneo, LEGO.com, Smyk, Lidl, MediaMarkt). Klucz „<numer>|<sklep>”, wpis nadpisywany przy każdym sprawdzeniu — klucze się nie kasują. Czyta src/lib/weryfikacja.js: do slajderów i „Dziś w dobrej cenie” wchodzi oferta takiego sklepu tylko ze statusem ok/zmiana, sprawdzona dziś albo wczoraj, z tą samą ceną. Decyzja Marka 26.10.2026.",
   "statusy": "ok = cena na karcie jak w danych (±1%); zmiana = inna cena na karcie, dane poprawione na nią; niedostepne = karta mówi, że brak w magazynie; nieodczytane = karta bez ceny albo błąd pobrania; brak_linku = nie znamy adresu karty",
   "ostatni_przebieg": {
-   "czas": "2026-12-05 08:18",
+   "czas": "2026-12-06 08:17",
    "sprawdzono": 20,
    "kredyty": 22,
    "wyniki": {
-    "niedostepne": 3,
-    "ok": 10,
-    "zmiana": 5,
-    "nieodczytane": 2
+    "niedostepne": 4,
+    "ok": 12,
+    "zmiana": 4
    }
   }
  },
@@ -25,8 +24,8 @@
   },
   "60339|empik": {
    "cena": 348.98,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 349
   },
@@ -38,10 +37,10 @@
   },
   "10326|xkom": {
    "cena": 1139,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
-   "status": "nieodczytane",
-   "blad": "Firecrawl /scrape → 500: {\"success\":false,\"code\":\"SCRAPE_ALL_ENGINES_FAILED\",\"error\":\"All scraping engines failed to retrieve content from this URL. Engines tri"
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
+   "status": "ok",
+   "cena_strony": 1139
   },
   "76156|empik": {
    "cena": 242,
@@ -60,8 +59,8 @@
   },
   "76437|xkom": {
    "cena": 999.9,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 999.9
   },
@@ -75,8 +74,8 @@
   },
   "42211|lego": {
    "cena": 263.99,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "niedostepne",
    "cena_strony": 263.99
   },
@@ -946,8 +945,8 @@
   },
   "42644|empik": {
    "cena": 48.98,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 48.97
   },
@@ -1060,8 +1059,8 @@
   },
   "42215|smyk": {
    "cena": 1199,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 1199
   },
@@ -1205,17 +1204,19 @@
   },
   "60481|empik": {
    "cena": 35.99,
-   "sprawdzono": "2026-11-16",
-   "czas": "2026-11-16 08:19",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "zmiana",
    "cena_danych": 24.99,
    "cena_strony": 35.99
   },
   "60482|empik": {
-   "cena": 24.99,
-   "sprawdzono": "2026-11-15",
-   "czas": "2026-11-15 08:17",
-   "status": "nieodczytane"
+   "cena": 35.99,
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
+   "status": "zmiana",
+   "cena_danych": 24.99,
+   "cena_strony": 35.99
   },
   "42705|empik": {
    "cena": 299.99,
@@ -1383,8 +1384,8 @@
   },
   "10461|lego": {
    "cena": 203.99,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 203.99
   },
@@ -1619,9 +1620,10 @@
   },
   "76474|empik": {
    "cena": 239,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
-   "status": "nieodczytane"
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
+   "status": "ok",
+   "cena_strony": 239
   },
   "42182|empik": {
    "cena": 585.97,
@@ -1686,8 +1688,8 @@
   },
   "77055|empik": {
    "cena": 98.88,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 98.88
   },
@@ -1890,16 +1892,16 @@
   },
   "43258|lego": {
    "cena": 251.99,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "niedostepne",
    "cena_strony": 251.99
   },
   "71499|lego": {
    "cena": 251.99,
-   "sprawdzono": "2026-11-30",
-   "czas": "2026-11-30 08:18",
-   "status": "ok",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
+   "status": "niedostepne",
    "cena_strony": 251.99
   },
   "71500|lego": {
@@ -1911,8 +1913,8 @@
   },
   "10450|lego": {
    "cena": 101.99,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 101.99
   },
@@ -1947,8 +1949,8 @@
   },
   "42172|smyk": {
    "cena": 1349,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 1349
   },
@@ -2001,8 +2003,8 @@
   },
   "75367|lego": {
    "cena": 2239.99,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "niedostepne",
    "cena_strony": 2799.99
   },
@@ -2016,15 +2018,15 @@
   },
   "76474|smyk": {
    "cena": 249,
-   "sprawdzono": "2026-12-05",
-   "czas": "2026-12-05 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 249
   },
   "42177|xkom": {
    "cena": 837.9,
-   "sprawdzono": "2026-12-04",
-   "czas": "2026-12-04 08:18",
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
    "status": "ok",
    "cena_strony": 837.9
   },
@@ -2059,6 +2061,22 @@
    "status": "zmiana",
    "cena_danych": 74.99,
    "cena_strony": 94.99
+  },
+  "76454|empik": {
+   "cena": 837.06,
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
+   "status": "zmiana",
+   "cena_danych": 809,
+   "cena_strony": 837.06
+  },
+  "60483|empik": {
+   "cena": 35.99,
+   "sprawdzono": "2026-12-06",
+   "czas": "2026-12-06 08:17",
+   "status": "zmiana",
+   "cena_danych": 24.99,
+   "cena_strony": 35.99
   }
  }
 }
