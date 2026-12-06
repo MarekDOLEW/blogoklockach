@@ -176,8 +176,8 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
   logowania aplikacji wydłużona z 24 h do 1 miesiąca.
 - `panel/worker.js`: token z listy `TOKENY_ODCZYT` (`panel/wrangler.jsonc`) wchodzi
   bez e-maila, wyłącznie GET/HEAD i wyłącznie na Runnery, Opisy, Artykuły, Statystyki,
-  Ceny, Dziennik (+ `/static/`, `/dane/`, `/pliki/`). Wgraj, Dziś, Social, Afiliacje
-  i całe `/api/` poza `/api/ja` — 403. Opis w `panel/README.md`.
+  Ceny, Dziennik, Afiliacje (+ `/static/`, `/dane/`, `/pliki/`; Afiliacje dopisane
+  tego samego dnia decyzją Marka). Wgraj, Dziś, Social i całe `/api/` poza `/api/ja` — 403. Opis w `panel/README.md`.
 - Powód: prośba Piotra (sprawdzanie przed paczką P07, które zestawy mają opis,
   statystyki przy tekstach, wpisy „Do zrobienia”). Publikacja dalej przez GitHub.
 

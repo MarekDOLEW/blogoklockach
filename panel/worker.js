@@ -27,10 +27,10 @@ const NAGLOWKI = {
 };
 
 // Rola „tylko odczyt” dla tokenów usług: zakładki Runnery, Opisy, Artykuły,
-// Statystyki, Ceny, Dziennik oraz pliki, z których te strony korzystają.
+// Statystyki, Afiliacje, Ceny, Dziennik oraz pliki, z których te strony korzystają.
 // Lista dozwolonych, nie zakazanych — nowa zakładka jest dla tokenu zamknięta,
 // dopóki ktoś jej tu świadomie nie dopisze.
-const ODCZYT_STRONY = new Set(['runnery', 'opisy', 'artykuly', 'statystyki', 'ceny', 'dziennik']);
+const ODCZYT_STRONY = new Set(['runnery', 'opisy', 'artykuly', 'statystyki', 'afiliacje', 'ceny', 'dziennik']);
 const ODCZYT_PREFIKSY = ['/static/', '/dane/', '/pliki/'];
 export function odczytDozwolony(metoda, pathname) {
   if (metoda !== 'GET' && metoda !== 'HEAD') return false;
@@ -156,7 +156,7 @@ export default {
     if (kto.blad) return odpTekst(kto.blad, kto.status);
     const { pathname } = new URL(request.url);
     if (kto.odczyt && !odczytDozwolony(request.method, pathname)) {
-      return odpTekst('Token tylko do odczytu: dostępne są /runnery, /opisy, /artykuly, /statystyki, /ceny, /dziennik.', 403);
+      return odpTekst('Token tylko do odczytu: dostępne są /runnery, /opisy, /artykuly, /statystyki, /afiliacje, /ceny, /dziennik.', 403);
     }
 
     if (pathname === '/api/ja') return odpJson({ email: kto.email });

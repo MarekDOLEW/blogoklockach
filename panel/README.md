@@ -19,8 +19,8 @@ z panelu publikują się od razu (jak teksty z maila), bez przychodów na razie.
   Adresy `*.workers.dev` i podglądy wersji są wyłączone.
 - **Tokeny usług (skrypty):** token Cloudflare Access z listy `TOKENY_ODCZYT`
   w `panel/wrangler.jsonc` (Client ID, nie sekret) wchodzi bez e-maila, ale **tylko
-  do odczytu**: `/runnery`, `/opisy`, `/artykuly`, `/statystyki`, `/ceny`, `/dziennik`
-  oraz `/static/`, `/dane/`, `/pliki/`. Wszystko inne (Dziś, Social, Afiliacje, Wgraj,
+  do odczytu**: `/runnery`, `/opisy`, `/artykuly`, `/statystyki`, `/afiliacje`, `/ceny`, `/dziennik`
+  oraz `/static/`, `/dane/`, `/pliki/`. Wszystko inne (Dziś, Social, Wgraj,
   `/api/wgraj`, `/api/wgrane`, każda metoda poza GET/HEAD) kończy się 403. Lista jest
   w `panel/worker.js` (`ODCZYT_STRONY`); nowa zakładka jest dla tokenu zamknięta,
   dopóki się jej tam nie dopisze. Od 06.12.2026: token „Claude Piotr” (ważny do
