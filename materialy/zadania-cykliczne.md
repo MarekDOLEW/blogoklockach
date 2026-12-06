@@ -67,7 +67,7 @@ z odpowiedzi `list_triggers`, a uruchamia sesja Code Routine „Harmonogram z ko
 | LEGO pon 07:45 — Harmonogram z konta (sesja Code, list_triggers) | `CRON_TZ=Europe/Warsaw 45 7 * * 1` | pon 07:45 | ✅ | 30.11 07:46 | ✅ SUCCEEDED | `trig_01LU2xZxWqyCmNYv7rPyik3x` |
 | LEGO 09:45 — Zdjęcia → R2, drugi przebieg po Łowcy (stała sesja z repo) | `CRON_TZ=Europe/Warsaw 45 9 * * *` | 09:45 | ✅ | 29.11 09:45 | ✅ SUCCEEDED | `trig_017c1bZvdNiBr3dKZnGqNZ5R` |
 | LEGO 20. dnia miesiąca — lista linków do przeglądarki (Kontroler, push) | `CRON_TZ=Europe/Warsaw 49 7 20 * *` | 07:49 | ✅ | 20.11 07:49 | ✅ SUCCEEDED | `trig_01EePabyXvKUkSkb4bjMoayw` |
-| Skrzynka tekstów Piotra | `CRON_TZ=Europe/Warsaw 52 8,14 * * *` | 08:52 / 14:52 | ✅ | 29.11 14:52 | ✅ SUCCEEDED | `trig_011U7xwBt1Mp16jRhaMMaiFJ` |
+| Skrzynka tekstów Piotra | `CRON_TZ=Europe/Warsaw 52 8,14,21 * * *` | 08:52 / 14:52 / 21:52 | ✅ | 29.11 14:52 | ✅ SUCCEEDED | `trig_011U7xwBt1Mp16jRhaMMaiFJ` |
 | Kolejka indeksacji 01:57 — lista do „Poproś o zindeksowanie” (runner z pushem) | `CRON_TZ=Europe/Warsaw 57 1 * * *` | 01:57 | ✅ | 30.11 01:57 | ✅ SUCCEEDED | `trig_01Gh6Payj9QVGDkrKXNzkbCX` |
 
 ### Pozostałe Routines na tym samym koncie
@@ -421,6 +421,10 @@ linii SMART Play, 559,99 dla zapowiedzi Icons) — obsługuje je Łowca regułą
   skasowany, nowy **`trig_011U7xwBt1Mp16jRhaMMaiFJ`**, ta sama stała sesja
   i godziny (08:52/14:52 PL). Tabela „Zrzut" nadrobi ID przy poniedziałkowym
   przebiegu „Harmonogram z konta".
+
+**06.12.2026 (Skrzynka tekstów Piotra — trzeci przebieg dziennie)**
+- Na prośbę Marka dodany przebieg 21:52 PL: `update_trigger` na `trig_011U7xwBt1Mp16jRhaMMaiFJ`,
+  cron `CRON_TZ=Europe/Warsaw 52 8,14,21 * * *`. Prompt bez zmian.
 
 **24.10.2026 (Skrzynka tekstów Piotra — decyzja Marka: publikacja bez przeglądu)**
 - Nowe zadanie w stałej sesji Code (`session_011GrNNd6UVQFF1NamoPaQMS`, ma konektor Gmail
