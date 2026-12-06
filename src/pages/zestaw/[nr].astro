@@ -300,11 +300,31 @@ const opisMeta = najlepsza
 <Base title={tytul} description={opisMeta} jsonld={[jsonld, okruszki, ...(faqJsonld ? [faqJsonld] : [])]} ogImage={foto?.url ?? undefined} noindex={!indeksowalny} preloadObrazu={foto?.url ? obrazPlynny(foto.url, [440, 880], '(max-width: 760px) calc(100vw - 40px), 360px') : null}>
   <Okruszki sciezka={sciezkaOkruszkow} />
   <article>
-    {/* Hero (Marek 06.12.2026): żółta karta ze zdjęciem i tekstem + boks cen jako OSOBNA kolumna obok,
-        poza kartą – jak pasek przy artykułach. Poniżej 1100 px boks znika, zostaje pasek ceny pod tytułem. */}
-    <div class="set-hero-wiersz">
-    <div class="set-hero">
-      <div>
+    {/* Hub w układzie artykułu (Marek 06.12.2026): kolumna treści + przyklejony pasek po prawej.
+        Hero: plakietki i tytuł → zdjęcie na całą szerokość kolumny (pudełko / model na zmianę)
+        → dane techniczne w jednej linii. Boks cen, spis sekcji i teksty w pasku (≥1100 px);
+        niżej pasek ceny pod danymi. */}
+    <div class="hub-uklad">
+    <div class="hub-glowna">
+    <header class="hub-naglowek">
+        <p class="set-plakietki">
+          {seria && <a class="badge-seria" href={sciezkaSerii}>{seria}</a>}
+          {wkrotce && !przeciek && <span class="badge-wkrotce">wkrótce – zapowiedź potwierdzona przez LEGO</span>}
+          {wPrzedsprzedazy && <span class="badge-przedsprzedaz">przedsprzedaż na LEGO.com{premieraSlownie ? ` – premiera: ${premieraSlownie}` : ''}</span>}
+          {przeciek && <a class="badge-przeciek" href="/przecieki/" title="Informacja nieoficjalna – LEGO nie potwierdziło jeszcze tego zestawu; źródło i ocena pewności w dziale Przecieki">zapowiedź – przeciek z rynku</a>}
+          {ekskluzyw && <span class="badge-ex">ekskluzyw LEGO.com</span>}
+          {wyprzedaneLego && <span class="badge-status badge-status--wyprzedane" title="Listing lego.pl oznacza ten zestaw jako „Niedostępne” – w sklepie LEGO chwilowo go nie kupisz. Inne sklepy mogą mieć zapasy.">wyprzedane w LEGO.com</span>}
+          {eol && (eolPewny
+            ? <span class="badge-status badge-status--eol" title="End of life – LEGO zakończyło produkcję i sprzedaż tego zestawu">EOL – koniec produkcji w LEGO</span>
+            : <span class="badge-status badge-status--eol" title="Zestawu nie ma w sklepie lego.pl; inne sklepy mogą mieć zapasy">brak w lego.pl</span>)}
+          {wycof && wycof.etap !== 'wycofany' && (
+            <span class={`badge-status ${wycof.etap === 'potwierdzone' ? 'badge-status--pewny' : 'badge-status--prognoza'}`}>wycofanie: {wycof.etykieta}</span>
+          )}
+          {tagi.map((t) => <span class="badge-tag">{t}</span>)}
+        </p>
+        <h1>LEGO {nazwa} <span class="h1-numer">({nr})</span></h1>
+    </header>
+    <div class="hub-foto">
         {galeriaSlajder.length > 0 ? (
           <figure class="foto-okno slajder" aria-label={`Zdjęcia zestawu LEGO ${nr}`}>
             <div class="slajder-tasma" id={`tasma-${nr}`}>
@@ -349,26 +369,8 @@ const opisMeta = najlepsza
             <p class="slajder-info">{galeriaSlajder.length + 1} {odmien(galeriaSlajder.length + 1, 'zdjęcie', 'zdjęcia', 'zdjęć')} – przesuń palcem lub kliknij miniaturę</p>
           </>
         )}
-      </div>
-      <div class="set-hero__tresc">
-        <p style="margin-top:0" class="set-plakietki">
-          {seria && <a class="badge-seria" href={sciezkaSerii}>{seria}</a>}
-          {wkrotce && !przeciek && <span class="badge-wkrotce">wkrótce – zapowiedź potwierdzona przez LEGO</span>}
-          {wPrzedsprzedazy && <span class="badge-przedsprzedaz">przedsprzedaż na LEGO.com{premieraSlownie ? ` – premiera: ${premieraSlownie}` : ''}</span>}
-          {przeciek && <a class="badge-przeciek" href="/przecieki/" title="Informacja nieoficjalna – LEGO nie potwierdziło jeszcze tego zestawu; źródło i ocena pewności w dziale Przecieki">zapowiedź – przeciek z rynku</a>}
-          {ekskluzyw && <span class="badge-ex">ekskluzyw LEGO.com</span>}
-          {wyprzedaneLego && <span class="badge-status badge-status--wyprzedane" title="Listing lego.pl oznacza ten zestaw jako „Niedostępne” – w sklepie LEGO chwilowo go nie kupisz. Inne sklepy mogą mieć zapasy.">wyprzedane w LEGO.com</span>}
-          {eol && (eolPewny
-            ? <span class="badge-status badge-status--eol" title="End of life – LEGO zakończyło produkcję i sprzedaż tego zestawu">EOL – koniec produkcji w LEGO</span>
-            : <span class="badge-status badge-status--eol" title="Zestawu nie ma w sklepie lego.pl; inne sklepy mogą mieć zapasy">brak w lego.pl</span>)}
-          {wycof && wycof.etap !== 'wycofany' && (
-            <span class={`badge-status ${wycof.etap === 'potwierdzone' ? 'badge-status--pewny' : 'badge-status--prognoza'}`}>wycofanie: {wycof.etykieta}</span>
-          )}
-          {tagi.map((t) => <span class="badge-tag">{t}</span>)}
-        </p>
-        <h1>LEGO {nazwa} <span class="h1-numer">({nr})</span></h1>
-        {/* Pięć wierszy (Marek 20.11.2026): cena katalogowa · premiera · wiek · elementy · cena za klocek; blok dobity do dołu kolumny (CSS .set-hero__tresc) */}
-        <div class="deal-meta deal-meta--pionowo">
+    </div>
+        <div class="deal-meta hub-meta">
           {cenaKatalogowa
             ? <span>cena katalogowa <strong>{fmt(cenaKatalogowa)}</strong></span>
             : bezRrp
@@ -402,13 +404,6 @@ const opisMeta = najlepsza
                 : ' Żaden ze śledzonych sklepów nie ma go dziś w cenniku – zostaje rynek wtórny (Allegro, OLX).'}
           </p>
         )}
-      </div>
-    </div>
-    {najlepsza && !przeciek && !wkrotce && (
-      <BoksCenyZestawu nr={nr} oferty={ofertyBezCeneo} cenaKatalogowa={cenaKatalogowa} />
-    )}
-    </div>
-
     {naszeArtykuly.length > 0 && (
       <p class="karta odsylacz-artykul">
         {naszeArtykuly.map((a, i) => (
@@ -436,7 +431,7 @@ const opisMeta = najlepsza
     )}
 
     {karta && (
-      <section class="sekcja karta-setu" style="margin-top:24px">
+      <section class="sekcja karta-setu" id="opis" style="margin-top:24px">
         <h2>LEGO {nr} {bezPlaceholdera(karta.nazwa) ?? nazwa}</h2>
         {/* Tekst na całą szerokość; gdy mamy zdjęcie złożonego modelu (zdjecia_modeli.json),
             stoi po prawej obok tekstu (Marek 20.11.2026). */}
@@ -452,7 +447,7 @@ const opisMeta = najlepsza
         </div>
         {karta.metryka && Object.keys(karta.metryka).length > 0 && (
           <>
-            <h3 style="margin-top:22px">Metryka zestawu</h3>
+            <h3 style="margin-top:22px" id="metryka">Metryka zestawu</h3>
             <div class="metryka-wrap">
               <table class="metryka-setu">
                 <tbody>
@@ -527,7 +522,7 @@ const opisMeta = najlepsza
     )}
 
     {karta?.faq?.length > 0 && (
-      <section class="sekcja karta-setu karta-setu--faq" style="margin-top:24px">
+      <section class="sekcja karta-setu karta-setu--faq" id="pytania" style="margin-top:24px">
         <h2>Najczęstsze pytania</h2>
         <dl class="faq-setu">
           {karta.faq.map((f) => (
@@ -545,7 +540,7 @@ const opisMeta = najlepsza
     {najlepsza && !przeciek && !wkrotce && <PasekCeny nr={nr} oferty={ofertyBezCeneo} cenaKatalogowa={cenaKatalogowa} wariant="dol" />}
 
     {podobne.length > 0 && (
-      <section class="sekcja podobne" style="margin-top:28px" aria-label={`Podobne zestawy z serii ${seria}`}>
+      <section class="sekcja podobne" id="podobne" style="margin-top:28px" aria-label={`Podobne zestawy z serii ${seria}`}>
         <div class="sekcja-head sekcja-head--z-linkiem">
           <span class="studs studs--granat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <h2>Podobne zestawy z serii {seria}</h2>
@@ -588,6 +583,34 @@ const opisMeta = najlepsza
     {(oferty.length > 0 || cenaKatalogowa) && !(wkrotce && oferty.length === 0) && (
       <p class="disclosure disclosure--stopka">Przyciski ze strzałką to linki afiliacyjne – nie zmieniają ani ceny, ani kolejności: najtańszy sklep zawsze stoi na górze.{oferty.some((o) => o.sklep === 'ceneo') && ' Ceneo to porównywarka, nie sklep, dlatego ma osobny wiersz na końcu.'}</p>
     )}
+    </div>
+    <aside class="hub-pasek" aria-label="Ceny i nawigacja">
+      <div class="artykul-pasek__sticky">
+        {najlepsza && !przeciek && !wkrotce && (
+          <BoksCenyZestawu nr={nr} oferty={ofertyBezCeneo} cenaKatalogowa={cenaKatalogowa} />
+        )}
+        <nav class="karta spis" aria-labelledby="hub-spis-naglowek">
+          <p class="pasek-tytul" id="hub-spis-naglowek">Na tej stronie</p>
+          <ol>
+            {karta && <li><a href="#opis">O zestawie</a></li>}
+            {karta?.metryka && Object.keys(karta.metryka).length > 0 && <li><a href="#metryka">Metryka zestawu</a></li>}
+            <li><a href="#ceny">Porównanie cen</a></li>
+            {karta?.faq?.length > 0 && <li><a href="#pytania">Najczęstsze pytania</a></li>}
+            {!przeciek && <li><a href="#obserwuj">Obserwuj cenę</a></li>}
+            {podobne.length > 0 && <li><a href="#podobne">Podobne zestawy</a></li>}
+          </ol>
+        </nav>
+        {naszeArtykuly.length > 0 && (
+          <nav class="karta pasek-teksty" aria-labelledby="hub-teksty-naglowek">
+            <p class="pasek-tytul" id="hub-teksty-naglowek">Nasze teksty o tym zestawie</p>
+            <ul>
+              {naszeArtykuly.map((a) => <li><a href={a.url}>{a.tytul}</a><span>{a.etykieta}</span></li>)}
+            </ul>
+          </nav>
+        )}
+      </div>
+    </aside>
+    </div>
 </article>
   <script is:inline>
     // Hero: pudełko / złożony model na zmianę co 2,5 s (Marek 20.11.2026);
