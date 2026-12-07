@@ -1929,6 +1929,9 @@ wyprzedane — nie wiemy z góry, które), czyli ~2 800 na miesiąc z puli 5 000
 **raz w tygodniu** (wtorek, „Dane wt") — piątkowy trigger `trig_01SLg8WTqDmV7GW29RJKpgpG`
 wyłączony 01.12 (`enabled: false`, nie skasowany — do włączenia, gdy blokada minie).
 Gdy blokada minie, próbka curl-em przejdzie i skrypt wróci do 0 kredytów sam.
+**Tak się stało 04–07.12**: Łowca 04.12 odczytał Smyka curl-em (470 ofert), próbka 07.12 dała
+0 blokad na 12 kart; piątkowy trigger włączony z powrotem 07.12. Jedyny przebieg przez
+Firecrawl: 01.12 (704 kredyty, 487 cen).
 **`--stare` w trybie Firecrawl kosztuje:** zestaw wyprzedany traci `daty.smyk` razem
 z ceną, więc `--stare` czyta ponownie wszystkie wyprzedane (01.12: 216) plus błędy —
 ~217 kredytów za domknięcie jednego błędu. Do czasu poprawki (pozycja Code 01.12)

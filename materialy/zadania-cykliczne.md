@@ -353,6 +353,15 @@ linii SMART Play, 559,99 dla zapowiedzi Icons) — obsługuje je Łowca regułą
 
 ## Historia zmian harmonogramu
 
+**07.12.2026 (Smyk — piątkowy odczyt włączony z powrotem)**
+- Blokada bota Smyka puściła: Łowca 04.12 (krok Smyka w `feedy-lego.py`: 470 ofert ze
+  świeżą datą) i próbka Kontrolera 07.12 (`smyk-odswiez.mjs --limit 12 --sucho
+  --bez-firecrawl`: 0 blokad na 12 kart). Zgodnie z zapisem z 01.12 piątkowy
+  `trig_01SLg8WTqDmV7GW29RJKpgpG` **włączony** (`update_trigger enabled=true`), pierwszy
+  przebieg pt 11.12; koszt znów 0 kredytów. Przy nawrocie blokady skrypt sam przełączy się
+  na Firecrawl (do 31.12) — wtedy piątek trzeba wyłączyć ponownie, żeby nie podwajać kosztu.
+- Termin bez zmian: po 31.12.2026 skasować albo przedłużyć decyzją Marka.
+
 **01.12.2026 (Smyk — piątkowy odczyt wyłączony na czas blokady bota, Firecrawl we wtorki)**
 - Powód: decyzja Marka 01.12 (raport Kontrolera 30.11, decyzja 2) — smyk.com blokuje
   ruch z kontenera od 17.11 (cztery pomiary: 67–83 karty z ceną na 704), ceny Smyka

@@ -260,3 +260,126 @@ Pierwszy przebieg zatrzymała cena 40646 Żonkile (Piotr 69,99 zł, katalog 59,9
 - 0043 → https://tylkoklocki.pl/artykuly/trzy-upominki-na-lego-pl-od-9-do-15-listopada-batman-z-retro-gry-wideo/
 - Recenzje_019 (42682) → https://tylkoklocki.pl/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/
 Pierwszy przebieg zatrzymał recenzję („brak pliku None_zdjecie_1.jpg”): zdjęcia recenzji przychodzą jako `019_zdjecie_K.jpg`, a importer znał tylko `NNNN_`. `numer_pliku()` w `scripts/import-artykul-md.py` rozumie teraz też `Recenzje_NNN_`.
+
+## 2026-11-21 14:58 · SKRZYNKA · GitHub: 0056, 0057, Recenzje_024
+Źródło: repo tylkoklocki-teksty, commit 9b26303.
+- 0056 → https://tylkoklocki.pl/artykuly/bricklink-znow-niedostepny-powrot-planowany-na-wtorek-24-listopada/ (1 zdjęcie)
+- 0057 → https://tylkoklocki.pl/artykuly/weekend-lego-insiders-podwojne-i-poczworne-punkty-ceny-insiders/
+- Recenzje_024 (75441) → https://tylkoklocki.pl/artykuly/lego-75441-krazownik-szturmowy-typu-venator-recenzja/ (5 zdjęć). Tytuł ma 107 znaków, a blok nie podaje „Tytuł SEO” — uwaga, nie blokuje.
+
+## 2026-11-20 14:58 · SKRZYNKA · GitHub: 0055 + karty 21241 i 41379 (poprawione)
+Źródło: repo tylkoklocki-teksty, commit c997a048.
+- 0055 → https://tylkoklocki.pl/artykuly/historia-kalendarzy-adwentowych-lego-od-jednego-pudelka-w-1998-roku/ (6 zdjęć)
+- 21241 Pszczeli ul i 41379 Restauracja w Heartlake — Piotr poprawił ceny na 99,99 zł i 259,99 zł, zgodne z katalogiem. Karty są na hubach, a stare wersje usunięte z `do-poprawki/` (commit bde3622 w repo tekstów).
+
+## 2026-11-19 14:58 · SKRZYNKA · GitHub: 0052–0054 (aktualizacje ze zdjęciami) + 124 karty; 41379 i 21241 wstrzymane
+Źródło: repo tylkoklocki-teksty, commit 48a53e30.
+- Artykuły 0052, 0053 i 0054 dostały poprawioną wersję i 4 zdjęcia Piotra.
+- 124 karty P07 na hubach /zestaw/<nr>/.
+Wstrzymane, obie w `do-poprawki/` (commit e5f583b w repo tekstów), Piotr dostał mail:
+- 41379 Restauracja w Heartlake — drugi raz z ceną 269,99 zł (katalog i promoklocki.pl: 259,99 zł).
+- 21241 Pszczeli ul — Piotr 89,99 zł, katalog i promoklocki.pl 99,99 zł, zklockow.pl 89,99 zł. Rozbieżność do rozstrzygnięcia przez Marka.
+Uwagi bez blokady:
+- Liczba elementów: 10996 (29 vs 23), 41803 (115 vs 105), 41807 (388 vs 379), 75397 (3943 vs 3942), 80047 (605 vs 612).
+- 31 kart krótkich (1 akapit).
+
+## 2026-11-19 08:58 · SKRZYNKA · GitHub: 0054
+Źródło: repo tylkoklocki-teksty, commit 059404c9.
+- 0054 → https://tylkoklocki.pl/artykuly/lego-speed-champions-f1-2027-jedenascie-bolidow-z-dwoma-kierowcami/
+
+## 2026-11-19 05:15 · SCOUT · Do zrobienia
+
+**Sklep Smyths Toys wystawił przed zapowiedzią LEGO całą falę Speed Champions 2027: jedenaście bolidów Formuły 1 na 1 marca (77267–77277) i Lamborghini Fenomeno na 1 stycznia (77280), wszystkie po 29,99 euro — i każdy bolid ma teraz DWIE minifigurki kierowców zamiast jednej.**
+**Mamy?** — częściowo: wszystkie dwanaście numerów stoi od dziś w `src/data/przecieki.json` i na `/przecieki/` z pewnością „średnią" (jedno źródło branżowe plus listing sklepu), z liczbami elementów, nazwiskami kierowców i oznaczeniami wiekowymi. W dziale Artykuły nie ma o tym nic.
+**Zrobić:** — napisać tekst „nieoficjalnie" o fali Speed Champions 2027 na podstawie tych dwunastu wpisów. Teza odróżniająca: para kierowców w każdym pudełku to zmiana formuły serii (dotąd jeden bolid = jedna figurka), a cena 29,99 euro jest **jednakowa dla całej jedenastki**, więc jedyne, co różnicuje bolidy, to liczba elementów (198 przy McLarenie, 231 przy Williamsie). Wart wzmianki wyjątek: 77280 Lamborghini Fenomeno ma 280 elementów w tej samej cenie i wchodzi dwa miesiące wcześniej.
+**Kto:** — Piotr (tekst)
+→ zamknięte 20.11.2026: Piotr napisał ten tekst tego samego dnia — https://tylkoklocki.pl/artykuly/lego-speed-champions-f1-2027-jedenascie-bolidow-z-dwoma-kierowcami/ (kategoria Premiery, wszystkie jedenaście numerów w metadanych). Jedenaście bolidów jest od dziś także w `sety.json`, a przecieki o nich rozstrzygnięte jako potwierdzone.
+
+## 2026-11-18 14:58 · SKRZYNKA · GitHub: 0052, 0053, Recenzje_023
+Źródło: repo tylkoklocki-teksty, commit b62dfd79.
+- 0052 → https://tylkoklocki.pl/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/ (tytuł SEO 62 znaki, limit 60 — uwaga, nie blokuje)
+- 0053 → https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-city-na-styczen-2027-modulowy-posterunek-policji/
+- Recenzje_023 (76463) → https://tylkoklocki.pl/artykuly/lego-76463-zamek-hogwart-skrzydlo-szpitalne-recenzja/ (bez zdjęć Piotra)
+
+## 2026-11-18 08:58 · SKRZYNKA · GitHub: 124 karty P07 (41379 do poprawki)
+Źródło: repo tylkoklocki-teksty, commit f5288c35 — 124 karty na hubach /zestaw/<nr>/.
+- Pierwszy przebieg zatrzymały dwie ceny katalogowe:
+  - 31058 Potężne dinozaury: Piotr 64,99 zł, katalog 69,99 zł (RK). Rację miał Piotr (promoklocki.pl i zklockow.pl: 64,99 zł) — poprawiony `katalog.json`.
+  - 41379 Restauracja w Heartlake: Piotr 269,99 zł, katalog 259,99 zł. Rację ma katalog (promoklocki.pl: 259,99 zł) — karta w `do-poprawki/` z uwagami (commit 3ddfb30 w repo tekstów), Piotr dostał mail.
+- Uwagi bez blokady:
+  - Seria „Avatar” (75575–75578) i „Unikitty!” (41452) nie ma w katalogu, więc linki do tych serii mogą prowadzić donikąd.
+  - Liczba elementów różni się o 1–3 przy 10786, 41452, 60215, 60229, 70419, 70420, 75575, 75576, 75578 i 76054.
+  - Krótkie karty (1 akapit): 30545, 30630, 30639, 30640, 40616–40618, 5008897, 562401, 562406 i 912510.
+
+## 2026-11-17 14:58 · SKRZYNKA · GitHub: 50 kart P07
+Źródło: repo tylkoklocki-teksty, commit ff2c74d7. 50 kart na hubach /zestaw/<nr>/ (m.in. 10270, 10273, 21051, 21052, 75978, 76191, 76193).
+Uwagi bez blokady — liczba elementów u Piotra i w katalogu różni się dla:
+- 41916 (109 vs 99)
+- 71741 (5686 vs 5685)
+- serii VIDIYO 43102–43107, 43113 i 43114 — wszędzie u Piotra o 13–14 więcej (najpewniej liczone z kafelkami BeatBit)
+Do sprawdzenia w Bricksecie.
+
+## 2026-11-17 08:58 · SKRZYNKA · GitHub: 0050, 0051
+Źródło: repo tylkoklocki-teksty, commit 47cf6610.
+- 0050 → https://tylkoklocki.pl/artykuly/weekend-lego-insiders-21-22-listopada-upominki-40914-szafa-grajaca/
+- 0051 → https://tylkoklocki.pl/artykuly/smart-play-czy-super-mario-jak-zmienilo-sie-interaktywne-lego/ (2 zdjęcia)
+
+## 2026-11-17 08:50 · ŁOWCA · Do zrobienia
+
+**43018 Lionel Messi — cieszynka spadł w Media Expert do 349 zł (−55% od RRP 779,99) — pierwszy raz regularny sklep schodzi poniżej 50% RRP na tym zestawie; strona ukrywa ofertę do potwierdzenia.**
+**Mamy?** — częściowo: cena w danych i w hubie /zestaw/43018/, ale blok ofert ukrywa ją jako niepotwierdzoną (<50% RRP)
+**Zrobić:** — potwierdzić ofertę w panelu (deale_potwierdzone), link w dzisiejszym mailu „podejrzany rynek"; po potwierdzeniu to mocny kandydat na post dealowy (kryterium a)
+**Kto:** — Marek (decyzja, panel)
+↻ 2026-11-23 (Kontroler): nadal aktualne, szósty dzień — **decyzja 3 w raporcie 23.11**; hub dalej ukrywa 349 zł, ME dokłada 43018 jako gratis od 2 000 zł (Radar 15.11), Black Friday za cztery dni.
+↻ 2026-11-30 (Kontroler): nadal aktualne, trzynasty dzień — ME 299 zł (−62%), hub dalej ukrywa ofertę; w tygodniu BF to był jedyny regularny sklep poniżej 50% RRP na tym zestawie i nie napisaliśmy o tym ani zdania.
+
+↻ 2026-11-25: nadal aktualne — ME zszedł do 299 zł (−62%, rabat urósł z 431 do 481 zł), karta zweryfikowana; dziewiąty dzień bez decyzji w panelu.
+
+→ zamknięte 01.12.2026: promocja wygasła bez potwierdzenia — karta ME wróciła do 550,51 zł (z 299), oferta nie jest już <50% RRP, więc strona pokazuje ją normalnie. Przy następnym zjeździe poniżej ~390 zł mail „podejrzany rynek" wyśle się ponownie.
+
+## 2026-11-17 08:30 · RADAR · Do zrobienia
+
+**`smyk-odswiez.mjs` · 17.11** — Zadanie z dzisiejszego wpisu DANE WT (adresowane do „Code") **zrobione**: skrypt rozpoznaje stronę blokady bota (`Gcore`, „Browser Validation Page", „Please enable cookies") i zwraca ją jako **błąd**, nie jako „niedostępny" — cena z poprzedniego przebiegu zostaje, oferta nie znika.
+**Mamy?** — zmierzone na próbce 12 kart: przed poprawką takie karty dałyby **8 „niedostępnych"** (osiem zdjętych ofert), po poprawce idą jako 8 błędów i **0 zdjętych**.
+**Zrobić:** — druga sugestia z tamtego wpisu, mniejsza równoległość, **nie pomaga** i to też jest zmierzone: dodałem flagę `--rownolegle N`, przy 2 było 7 blokad na 12, przy 1 pięć. Domyślne 6 zostaje. Zostaje decyzja, jak czytać Smyka na czas blokady: **Firecrawl z proxy „basic" przechodzi** (12.11 karta 42240 odczytała się z ceną 675 zł), ale 5 kredytów za kartę × 704 to za dużo na cały katalog — albo punktowe sprawdzenia wybranych zestawów, albo zrzut z przeglądarki jak przy Empiku i x-komie.
+**Kto:** — Marek (decyzja)
+↻ 2026-11-20 (pierwszy piątkowy przebieg „Smyk: drugi odczyt"): gorzej, nie lepiej — 604/704 blokad, tylko **83 kart z ceną** (bramka tego zadania to 400 — 12.11 było 569). `--stare` dobił resztę: 621/621 ponownych prób, 0 sukcesów, 100% blokady. Bramka nie przeszła, przebieg NIE commitowany (dane zostają takie, jak po ostatnim dobrym odczycie) — decyzja nadal czeka na Marka, teraz z mocniejszym dowodem, że to nie jest zjawisko przejściowe.
+↻ 2026-11-23 (Kontroler): nadal aktualne — **decyzja 1 w raporcie 23.11**: proponuję odczyt przez Firecrawl raz w tygodniu (ok. 570 kart; koszt 570–2 850 kredytów zależnie od stawki za kartę — Radar liczył 5, zmierzyć na 10 kartach; pula 5 000 odnawia się dziś), do końca blokady albo do 31.12; Code dopisze tryb `--firecrawl` do `smyk-odswiez.mjs`. Ceny Smyka w hubach stoją na 12–13.11, Smyk ma 18 polskich kliknięć w 30 dni.
+↻ 2026-11-24 (Dane wt, zwykły wtorkowy przebieg): nadal aktualne, bez poprawy — 618/704 błędów (blokada), 67 kart z ceną, `--stare` dobił 637/637 ponownych prób i 0 sukcesów. Tryb `--firecrawl` z decyzji Kontrolera jeszcze nie wdrożony. Dane bezpieczne (błąd nie usuwa starej ceny), więc przebieg wtorkowy normalnie commitowany — to zadanie nie ma własnej bramki liczbowej jak piątkowe.
+↻ 2026-11-27 (drugi piątkowy przebieg „Smyk: drugi odczyt"): trzeci tydzień bez zmiany — 610/704 błędów, 71 kart z ceną (bramka 400), `--stare` 633/633 ponownych prób, 0 sukcesów. Bramka nie przeszła, przebieg NIE commitowany. Tryb `--firecrawl` z decyzji Kontrolera 23.11 wciąż niewdrożony, więc źródło na piątki nadal nie istnieje — to już czwarty pomiar (12.11, 20.11, 24.11, 27.11) potwierdzający stałą blokadę, nie przejściową usterkę.
+↻ 2026-11-30 (Kontroler): nadal aktualne, **drugi tydzień bez decyzji** — czwarty pomiar (27.11: 71 kart z ceną na 704) potwierdza stałą blokadę; ceny Smyka w hubach: 348 z 12.11, 152 z 13.11, 67 z 24.11; Smyk miał w tym tygodniu 18 polskich kliknięć (29 w 30 dni) przy zerze transakcji Adtraction. Decyzja 2 w raporcie 30.11.
+↻ 2026-12-01 (Dane wt, zwykły wtorkowy przebieg): nadal aktualne, bez poprawy — 619/704 błędów, 57 kart z ceną, `--stare` 647/647 bez sukcesu (piąty pomiar: 12.11, 20.11, 24.11, 27.11, 01.12). Dodatkowa komplikacja dla ewentualnego trybu `--firecrawl`: **konektor Firecrawl_Scrape jest dziś sam zablokowany** (wymaga ponownego logowania — patrz wpis Łowcy 28.11), więc nawet po decyzji Marka ten obejście nie zadziała, dopóki ktoś nie zaloguje konektora. Dane bezpieczne, przebieg normalnie commitowany.
+→ zamknięte 01.12.2026 (decyzja Marka 01.12, raport Kontrolera 30.11, decyzja 2): `smyk-odswiez.mjs` przełącza się przy blokadzie na Firecrawl (1 kredyt/kartę, zmierzone — nie 5); pierwszy pełny odczyt 01.12: 487 kart z ceną, 216 wyprzedanych (OutOfStock sprawdzone u źródła na próbce), 1 błąd, 704 kredyty, 14,5 min; piątkowy trigger wyłączony na czas blokady. RUNBOOK, sekcja „Smyk".
+
+**dane · 17.11** — Wpis DANE WT mówi, że ceny Smyka „przywrócone ręcznie do stanu z 10.11.2026". **W danych tego nie ma** i warto to wiedzieć, zanim ktoś oprze na tym decyzję.
+**Mamy?** — sprawdzone, zanim czegokolwiek „przywróciłem": w `oferty_feed.json` nie ma ani jednej oferty Smyka z datą 10.11 — jest **368 z 12.11 i 203 z 13.11**, a 579 z 583 wartości zgadza się z moim odświeżeniem z 12.11 (42240 nadal 675 zł). Dane są więc świeższe, niż zapowiada ten wpis.
+**Zrobić:** — nic w danych; gdybym poszedł za notatką, nadpisałbym świeższe dane starszymi. Przy następnym wycofywaniu przebiegu warto w opisie podać **datę odczytu, która naprawdę została w plikach**.
+**Kto:** — Code (dane, strona)
+
+## 2026-11-17 05:16 · DANE WT · Do zrobienia
+
+**`smyk-odswiez.mjs` dostał dziś od smyk.com stronę blokady bota (Gcore „Browser Validation Page" / „Please enable cookies i JavaScript") zamiast karty produktu — HTTP 200, więc skrypt nie liczy tego jako błąd sieci, tylko jako brak `schema.org/InStock` i usuwa ofertę. Skok z ~125 niedostępnych (10.11) do 558 z 704 w tym przebiegu nie jest realną zmianą stanu magazynowego: ręcznie sprawdzone 2 karty (10280, 10300) po przebiegu — obie dały tę samą stronę blokady, nie prawdziwą kartę produktu.**
+**Mamy?** — częściowo: mechanizm `InStock`/`OutOfStock` działa (sprawdzone wcześniej na 75192, RUNBOOK), ale nie rozpoznaje strony blokady jako błędu.
+**Zrobić:** — w `scripts/smyk-odswiez.mjs`, funkcja `zeStrony` (linia ok. 50–58): dodać wykrywanie strony blokady (np. `/Gcore|Browser Validation Page|Please enable cookies/.test(html)`) i w takim przypadku zwracać `błąd` (jak przy nieudanym fetchu), nie `niedostępny` — żeby wczorajsza cena zostawała, nie znikała. Do rozważenia też mniejsza równoległość (`ROWNOLEGLE`), jeśli blokada włącza się po liczbie żądań, nie od razu.
+**Kto:** — Code
+→ zamknięte 01.12.2026 (Kontroler): wykrywanie strony blokady dopisał Radar 17.11 (stan „błąd", cena zostaje); od 01.12 skrypt przy blokadzie przełącza się na Firecrawl (decyzja Marka 01.12) — RUNBOOK, sekcja „Smyk".
+
+**Przebieg 17.11 NIE wczytał wyniku `smyk-odswiez.mjs` do danych** — ceny i dostępność Smyka w `sety.json`/`oferty_feed.json` przywrócone ręcznie do stanu z 10.11.2026 (ostatni znany dobry odczyt), żeby blokada bota nie zdjęła ~430 prawdziwych ofert ze strony. Commit `cff338a` zawiera tę korektę razem z resztą przebiegu (LEGO.pl, Rebrickable, MediaMarkt, Lidl — te źródła działały normalnie).
+
+## 2026-11-17 05:15 · SCOUT · Do zrobienia
+
+**LEGO pokazało 16.11 oba gratisy na Insiders Weekend i Black Friday: 40914 Szafa grająca w stylu retro (287 elementów, 18+) i 40918 Zimowa kula śnieżna (231 elementów, 10+), oba do zdobycia od 21 do 29 listopada 2026.**
+**Mamy?** — częściowo: oba zestawy są od dziś w `sety.json` z polem `bez_rrp`, mają huby `/zestaw/40914/` i `/zestaw/40918/`, a przecieki o nich (z 31.10, pewność „niska") rozstrzygnięte jako potwierdzone. W `kalendarz-promocji-lego.md` wiersz „21–30.11" stoi jako „przewidywane" i nie wymienia żadnego z tych numerów.
+**Zrobić:** — dopisać 40914 i 40918 do kalendarza promocji (wiersz „21–30.11" w tabeli okien i sekcja listopadowa): okno 21–29.11.2026 z Bricksetu, progi niemieckie 250 euro dla 40914 (wymagane Insiders) i 170 euro dla 40918, z zastrzeżeniem, że polskich progów LEGO nie podało.
+**Kto:** — Code (dane, strona)
+↻ 21.11.2026: nadal aktualne — `grep -c "40914\|40918" src/pages/kalendarz-promocji-lego.md` daje dziś 0, a akcja ruszyła w nocy z 20 na 21 listopada. Doszedł trzeci upominek do dopisania: **5011174** (zestaw do majsterkowania z filcowymi zawieszkami, nie zestaw klockowy), według StoneWars w oknie 23–26.11, próg nieoficjalny 65 euro.
+→ zamknięte 23.11.2026: kalendarz ma oba upominki w trzech miejscach (tabela okien, sekcja listopadowa i wiersz „Co trwa teraz"), z **polskimi** progami z regulaminów LEGO.pl: 40914 od 1070 zł i 40918 od 705 zł, oba dla członków Insiders, z wyceną LEGO 124,99 zł i 104,99 zł. Te polskie liczby przeniosłem dziś do opisów obu zestawów w `sety.json` — stało tam „polskiego progu LEGO nie podało". 5011174 to gadżet (nie zestaw klockowy) i do rejestru nie wchodzi; w kalendarzu zostaje po stronie Code, jeśli akcja 23–26.11 się potwierdzi.
+
+## 2026-11-16 14:58 · SKRZYNKA · GitHub: Recenzje_022 + 50 kart P07
+Źródło: repo tylkoklocki-teksty, commit 9b75a458.
+- Recenzje_022 (77248) → https://tylkoklocki.pl/artykuly/lego-77248-bolid-f1-bwt-alpine-team-a524-recenzja/ (bez zdjęć Piotra)
+- 50 kart P07 na hubach /zestaw/<nr>/ (m.in. 10278, 10283, 76178, 76240, 76911).
+Uwagi bez blokady:
+- Liczba elementów u Piotra i w katalogu różni się dla 41931 (105 vs 91), 41932 (120 vs 110), 45345 (449 vs 453), 76178 (3789 vs 3772) i 76183 (581 vs 590) — do sprawdzenia w Bricksecie.
+- Karty 30495, 30592 i 40564 weszły jako krótkie.
+- 45345 i 45681 to LEGO Education SPIKE (seria z katalogu: „Archiwum”).
