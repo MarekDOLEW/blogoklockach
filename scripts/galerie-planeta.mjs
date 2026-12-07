@@ -14,9 +14,17 @@
 //   node scripts/galerie-planeta.mjs                 # wszystkie karty bez galerii
 //   node scripts/galerie-planeta.mjs 21064 21065     # wskazane numery
 //   node scripts/galerie-planeta.mjs --limit 50      # najwyżej 50 nowych galerii
+//   node scripts/galerie-planeta.mjs --przejrzyj     # istniejące galerie: usuń schematy instrukcji
+//                                                   # (potem r2-obrazy.mjs --klucze dla zmienionych zestawów –
+//                                                   # pozycje w taśmie się przesuwają, kopie w R2 trzeba nadpisać)
 import { readFileSync, writeFileSync } from 'node:fs';
+import sharp from 'sharp';
 
-const MIN_BAJTOW = 30_000;
+const MIN_BAJTOW = 35_000;   // wyżej nie: frontalne ujęcie modelu 21064 ma 39 KB
+// Schemat z instrukcji = szare kreski na bieli: po podłożeniu bieli prawie zero pikseli ciemnych
+// i zero kolorowych (pomiar 07.12.2026: schematy 0,0 %, najsłabsze prawdziwe zdjęcie 3,2 % ciemnych).
+const MIN_CIEMNYCH = 0.01;
+const MIN_KOLOROWYCH = 0.01;
 const MAKS_ZDJEC = 8;
 const ROWNOLEGLE = 2;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
@@ -59,6 +67,30 @@ const rozmiar = async (url) => {
   return 0;
 };
 
+/** Czy plik to zdjęcie (true), czy schemat instrukcji / pusty kadr (false). null = nie udało się pobrać. */
+const toZdjecie = async (url) => {
+  for (let proba = 0; proba < 3; proba++) {
+    try {
+      const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(25000) });
+      if (r.status === 404) return false;
+      if (!r.ok) throw new Error(String(r.status));
+      const buf = Buffer.from(await r.arrayBuffer());
+      const { data } = await sharp(buf).flatten({ background: '#ffffff' }).resize(160, 160, { fit: 'fill' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+      let ciemne = 0, kolorowe = 0;
+      const n = data.length / 3;
+      for (let i = 0; i < data.length; i += 3) {
+        const r0 = data[i], g0 = data[i + 1], b0 = data[i + 2];
+        const max = Math.max(r0, g0, b0), min = Math.min(r0, g0, b0);
+        if (max < 200) ciemne++;
+        if (max > 60 && max - min > 0.27 * max) kolorowe++;
+      }
+      return ciemne / n >= MIN_CIEMNYCH || kolorowe / n >= MIN_KOLOROWYCH;
+    } catch {}
+    await new Promise((res) => setTimeout(res, 1500 * (proba + 1)));
+  }
+  return null;
+};
+
 const glowneId = (nr) => /productGfx_([0-9a-f]+)_/.exec(obrazy[nr] ?? '')?.[1] ?? null;
 
 async function galeriaDla(nr) {
@@ -89,10 +121,36 @@ async function galeriaDla(nr) {
     let url = `${baza}.jpg`;
     let bajty = await rozmiar(url);
     if (!bajty) { url = `${baza}.webp`; bajty = await rozmiar(url); }
-    if (bajty >= MIN_BAJTOW) urls.push(url);
+    if (bajty >= MIN_BAJTOW && (await toZdjecie(url)) === true) urls.push(url);
     await new Promise((res) => setTimeout(res, 200));
   }
   return urls.length ? { nr, urls } : { nr, powod: 'zdjęcia odrzucone' };
+}
+
+if (arg.includes('--przejrzyj')) {
+  const numery = Object.keys(galerie).filter((nr) => nr !== '_meta' && (!wskazane.length || wskazane.includes(nr)));
+  const zmienione = [];
+  let usuniete = 0, nieznane = 0;
+  const kolejkaP = [...numery];
+  await Promise.all(Array.from({ length: ROWNOLEGLE }, async () => {
+    for (let nr = kolejkaP.shift(); nr; nr = kolejkaP.shift()) {
+      const przed = galerie[nr];
+      const po = [];
+      for (const url of przed) {
+        const w = await toZdjecie(url);
+        if (w === null) { nieznane++; po.push(url); continue; }
+        if (w) po.push(url); else { usuniete++; console.error(`${nr}: schemat ${url.split('/').pop()}`); }
+      }
+      if (po.length !== przed.length) { galerie[nr] = po; zmienione.push(nr); }
+    }
+  }));
+  if (zmienione.length) {
+    // przepisujemy cały plik (zmiana w środku wpisów); _meta i kolejność kluczy zostają
+    writeFileSync(sciezkaGalerii, JSON.stringify(galerie, null, 1) + '\n');
+  }
+  console.log(`przegląd galerii: zestawów ${numery.length}, zmienionych ${zmienione.length}, usuniętych zdjęć ${usuniete}, niesprawdzonych ${nieznane}`);
+  if (zmienione.length) console.log('klucze do nadpisania w R2: ' + zmienione.map((nr) => galerie[nr].map((_, i) => `${nr}-${i + 1}`).join(',')).join(','));
+  process.exit(0);
 }
 
 const wyniki = [];
