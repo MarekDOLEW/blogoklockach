@@ -1,0 +1,116 @@
+// Galerie zdjęć zestawów ze sklepu planetaklockow.pl → src/data/galerie.json (07.12.2026).
+//
+// Dla każdego zestawu z kartą redakcyjną (karty_setow.json) bez wpisu w galerie.json:
+//   1. szuka strony produktu w sklepie (wyszukiwarka sklepu, link /lego-<nr>-…),
+//   2. zbiera identyfikatory zdjęć produktowych (productGfx_<id>) w kolejności ze strony,
+//   3. odrzuca zdjęcie główne (to samo, co w obrazy.json) i pliki poniżej MIN_BAJTOW
+//      (puste schematy, kadry bez treści), zostawia do MAKS_ZDJEC pierwszych,
+//   4. dopisuje wpis do galerie.json (append-only; istniejących nie rusza).
+// Źródło i format URL identyczne z dotychczasowymi galeriami (1024 px, JPEG).
+// Po przebiegu zdjęcia trzeba wgrać do R2: node scripts/r2-obrazy.mjs --galerie
+// (albo --klucze), bo Planeta odrzuca pobrania z workera (RUNBOOK).
+//
+// Kto uruchamia: człowiek na żądanie (sesja). Przykłady:
+//   node scripts/galerie-planeta.mjs                 # wszystkie karty bez galerii
+//   node scripts/galerie-planeta.mjs 21064 21065     # wskazane numery
+//   node scripts/galerie-planeta.mjs --limit 50      # najwyżej 50 nowych galerii
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const MIN_BAJTOW = 30_000;
+const MAKS_ZDJEC = 8;
+const ROWNOLEGLE = 2;
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
+const dane = (p) => JSON.parse(readFileSync(new URL(`../src/data/${p}`, import.meta.url), 'utf8'));
+const sciezkaGalerii = new URL('../src/data/galerie.json', import.meta.url);
+
+const arg = process.argv.slice(2);
+const limit = arg.includes('--limit') ? Number(arg[arg.indexOf('--limit') + 1]) : Infinity;
+const wskazane = arg.filter((a) => /^\d{4,7}$/.test(a));
+
+const karty = dane('karty_setow.json');
+const obrazy = dane('obrazy.json');
+const galerie = dane('galerie.json');
+const kandydaci = (wskazane.length ? wskazane : Object.keys(karty))
+  .filter((nr) => /^\d{4,7}$/.test(nr) && !galerie[nr])
+  .slice(0, limit);
+
+const pobierz = async (url) => {
+  for (let i = 0; i < 2; i++) {
+    try {
+      const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000), redirect: 'follow' });
+      if (r.ok) return await r.text();
+      if (r.status === 404) return null;
+    } catch {}
+    await new Promise((res) => setTimeout(res, 800));
+  }
+  return null;
+};
+// Sklep odrzuca część zapytań przy większym tempie (pierwszy przebieg 07.12.2026: 849 zestawów
+// „bez zdjęć”, choć sprawdzane pojedynczo miały komplet) – stąd ponowne próby z odstępem.
+const rozmiar = async (url) => {
+  for (let proba = 0; proba < 4; proba++) {
+    try {
+      const r = await fetch(url, { method: 'HEAD', headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) });
+      if (r.status === 404) return 0;
+      if (r.ok && /^image\//.test(r.headers.get('content-type') ?? '')) return Number(r.headers.get('content-length') ?? 0);
+    } catch {}
+    await new Promise((res) => setTimeout(res, 1500 * (proba + 1)));
+  }
+  return 0;
+};
+
+const glowneId = (nr) => /productGfx_([0-9a-f]+)_/.exec(obrazy[nr] ?? '')?.[1] ?? null;
+
+async function galeriaDla(nr) {
+  const szukaj = await pobierz(`https://planetaklockow.pl/pl/searchquery/${nr}/1/phot/5?url=${nr}`);
+  if (!szukaj) return { nr, powod: 'brak wyszukiwarki' };
+  const m = new RegExp(`href="(/lego-${nr}-[^"]+)"`).exec(szukaj);
+  if (!m) return { nr, powod: 'brak produktu' };
+  const strona = await pobierz(`https://planetaklockow.pl${m[1]}`);
+  if (!strona) return { nr, powod: 'brak strony' };
+  // tylko grafiki TEGO produktu (nazwa pliku zaczyna się od LEGO-<nr>-); strona ma też
+  // kafelki polecanych zestawów z własnymi productGfx – 10359 łapał Williamsa i kwiaty Icons
+  // dwie konwencje nazw w sklepie: LEGO-<nr>-<slug> oraz surowe nazwy LEGO <nr>_Box1_v29 / <nr>_WEB_SEC01_NOBG
+  const wlasne = new RegExp(`productGfx_([0-9a-f]+)_\\d+_\\d+\\/((?:LEGO-${nr}-|${nr}_)[^."'?\\s/]+)\\.`, 'g');
+  const trafienia = [...strona.matchAll(wlasne)];
+  const nazwa = trafienia[0]?.[2];
+  if (!nazwa) return { nr, powod: 'brak zdjęć' };
+  const nazwy = new Map();
+  for (const t of trafienia) if (!nazwy.has(t[1])) nazwy.set(t[1], t[2]);
+  const ids = [...nazwy.keys()].filter((id) => id !== glowneId(nr));
+  const urls = [];
+  for (const id of ids) {
+    if (urls.length >= MAKS_ZDJEC) break;
+    const url = `https://planetaklockow.pl/environment/cache/images/productGfx_${id}_1024_1024/${nazwy.get(id)}.jpg`;
+    if ((await rozmiar(url)) >= MIN_BAJTOW) urls.push(url);
+    await new Promise((res) => setTimeout(res, 200));
+  }
+  return urls.length ? { nr, urls } : { nr, powod: 'zdjęcia odrzucone' };
+}
+
+const wyniki = [];
+const kolejka = [...kandydaci];
+await Promise.all(Array.from({ length: ROWNOLEGLE }, async () => {
+  for (let nr = kolejka.shift(); nr; nr = kolejka.shift()) {
+    const w = await galeriaDla(nr);
+    if (!w.urls) console.error(`${nr}: ${w.powod}`);
+    wyniki.push(w);
+    await new Promise((res) => setTimeout(res, 400));
+  }
+}));
+
+const nowe = wyniki.filter((w) => w.urls);
+if (nowe.length) {
+  // dopisujemy na końcu surowego tekstu – ta sama konwencja co zdjecia.json (bez przepisywania pliku)
+  const tekst = readFileSync(sciezkaGalerii, 'utf8');
+  const koniec = tekst.lastIndexOf('}');
+  const wpisy = nowe
+    .sort((a, b) => Number(a.nr) - Number(b.nr))
+    .map((w) => `,\n "${w.nr}": ${JSON.stringify(w.urls, null, 2).replace(/\n/g, '\n ')}`)
+    .join('');
+  writeFileSync(sciezkaGalerii, tekst.slice(0, koniec).replace(/\s*$/, '') + wpisy + '\n' + tekst.slice(koniec));
+  JSON.parse(readFileSync(sciezkaGalerii, 'utf8'));
+}
+const powody = wyniki.filter((w) => !w.urls).reduce((m, w) => ((m[w.powod] = (m[w.powod] ?? 0) + 1), m), {});
+console.log(`galerie z Planety: sprawdzono ${kandydaci.length}, dopisano ${nowe.length} (zdjęć ${nowe.reduce((s, w) => s + w.urls.length, 0)}); bez galerii: ${JSON.stringify(powody)}`);
+if (nowe.length) console.log('klucze do R2: node scripts/r2-obrazy.mjs --galerie');
