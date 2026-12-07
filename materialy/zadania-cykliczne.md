@@ -44,31 +44,31 @@ dwunastu Routines i niczego o dostępach nie dowodzi.
 
 ## Zrzut — runnery LEGO
 
-**Odczyt z konta: 30.11 08:55 (CET, UTC+1).** Objął **21 Routines** — pełna lista, bez paginacji.
+**Odczyt z konta: 07.12 07:46 (CET, UTC+1).** Objął **21 Routines** — pełna lista, bez paginacji.
 
 Tej sekcji nie pisze się ręcznie. Generuje ją `scripts/harmonogram-z-konta.mjs`
 z odpowiedzi `list_triggers`, a uruchamia sesja Code Routine „Harmonogram z konta" (pon 07:45 PL); Kontroler ją czyta.
 
 | Zadanie | Cron (UTC albo CRON_TZ) | Start PL | Stan | Ostatnie odpalenie (PL) | Status przebiegu | Trigger |
 |---|---|---|---|---|---|---|
-| LEGO 05:00 — Scout nowości (runner z pushem, Opus 5) | `CRON_TZ=Europe/Warsaw 0 5 * * *` | 05:00 | ✅ | 30.11 05:05 | ✅ SUCCEEDED | `trig_01FgB7rYKqsm7xT4FQkKAdWX` |
-| LEGO 08:00 — Radar konkurencji (runner, Opus 5) | `CRON_TZ=Europe/Warsaw 0 8 * * *` | 08:00 | ✅ | 29.11 08:01 | ✅ SUCCEEDED | `trig_012neuySD2HrJgptvXLe2fN9` |
-| LEGO pon 06:10 — Wycofania (runner z pushem) | `CRON_TZ=Europe/Warsaw 10 6 * * 1` | pon 06:10 | ✅ | 30.11 06:10 | ✅ SUCCEEDED | `trig_018T3NrpmpZTRLX7s942gD6q` |
-| LEGO pon 08:15 — Przypomnienie: zrzut Empiku i x-komu | `CRON_TZ=Europe/Warsaw 15 8 * * 1` | pon 08:15 | ✅ | 23.11 08:16 | ✅ SUCCEEDED | `trig_01XaicucSMa3S5xGKhAFBkEk` |
-| LEGO 09:17 — Weryfikacja ofert do slajderów (sesja Code, po Łowcy) | `CRON_TZ=Europe/Warsaw 17 9 * * *` | 09:17 | ✅ | 29.11 09:17 | ✅ SUCCEEDED | `trig_01ApTmYLjumFycmtRJgUzXfa` |
-| Kolejka GSC — zgłoszenia | `CRON_TZ=Europe/Warsaw 24 10 * * *` | 10:24 | ✅ | 29.11 10:24 | ✅ SUCCEEDED | `trig_01NNqijkQrcpLpD89bVW8ST6` |
-| Dane wt 05:30 — katalog LEGO.pl + ceny Ceneo i Smyk (runner z pushem) | `CRON_TZ=Europe/Warsaw 30 5 * * 2` | wt 05:30 | ✅ | 24.11 05:35 | ✅ SUCCEEDED | `trig_011BMbbJSYKiauzGNXUk576y` |
-| LEGO pt 05:30 — Smyk: drugi odczyt cen w tygodniu (runner z pushem, do 31.12) | `CRON_TZ=Europe/Warsaw 30 5 * * 5` | pt 05:30 | ✅ | 27.11 05:37 | ✅ SUCCEEDED | `trig_01SLg8WTqDmV7GW29RJKpgpG` |
-| LEGO 08:30 — Łowca promocji (runner z pushem) | `CRON_TZ=Europe/Warsaw 30 8 * * *` | 08:30 | ✅ | 29.11 08:35 | ✅ SUCCEEDED | `trig_019xWfJ67XhPdnX6GknSYrb3` |
-| LEGO pon 09:30 — Kontroler (raport tygodnia, runner z pushem, Opus 5) | `CRON_TZ=Europe/Warsaw 30 9 * * 1` | pon 09:30 | ✅ | 23.11 09:32 | ✅ SUCCEEDED | `trig_01KB8XkPcHyvc5kCRKEKYjri` |
-| LEGO 10:32 — Alerty cen (Obserwuj zestaw) | `CRON_TZ=Europe/Warsaw 32 10 * * *` | 10:32 | ✅ | 29.11 09:36 | ✅ SUCCEEDED | `trig_018D4PGvCaYkcDKDfNM3fjLZ` |
+| LEGO 05:00 — Scout nowości (runner z pushem, Opus 5) | `CRON_TZ=Europe/Warsaw 0 5 * * *` | 05:00 | ✅ | 07.12 05:05 | ✅ SUCCEEDED | `trig_01FgB7rYKqsm7xT4FQkKAdWX` |
+| LEGO 08:00 — Radar konkurencji (runner, Opus 5) | `CRON_TZ=Europe/Warsaw 0 8 * * *` | 08:00 | ✅ | 06.12 08:00 | ✅ SUCCEEDED | `trig_012neuySD2HrJgptvXLe2fN9` |
+| LEGO pon 06:10 — Wycofania (runner z pushem) | `CRON_TZ=Europe/Warsaw 10 6 * * 1` | pon 06:10 | ✅ | 07.12 06:10 | ✅ SUCCEEDED | `trig_018T3NrpmpZTRLX7s942gD6q` |
+| LEGO pon 08:15 — Przypomnienie: zrzut Empiku i x-komu | `CRON_TZ=Europe/Warsaw 15 8 * * 1` | pon 08:15 | ✅ | 30.11 08:15 | ✅ SUCCEEDED | `trig_01XaicucSMa3S5xGKhAFBkEk` |
+| LEGO 09:17 — Weryfikacja ofert do slajderów (sesja Code, po Łowcy) | `CRON_TZ=Europe/Warsaw 17 9 * * *` | 09:17 | ✅ | 06.12 09:17 | ✅ SUCCEEDED | `trig_01ApTmYLjumFycmtRJgUzXfa` |
+| Kolejka GSC — zgłoszenia | `CRON_TZ=Europe/Warsaw 24 10 * * *` | 10:24 | ✅ | 06.12 10:24 | ✅ SUCCEEDED | `trig_01NNqijkQrcpLpD89bVW8ST6` |
+| Dane wt 05:30 — katalog LEGO.pl + ceny Ceneo i Smyk (runner z pushem) | `CRON_TZ=Europe/Warsaw 30 5 * * 2` | wt 05:30 | ✅ | 01.12 05:35 | ✅ SUCCEEDED | `trig_011BMbbJSYKiauzGNXUk576y` |
+| LEGO pt 05:30 — Smyk: drugi odczyt cen w tygodniu (runner z pushem, do 31.12) | `CRON_TZ=Europe/Warsaw 30 5 * * 5` | pt 05:30 | ❌ wyłączony | 27.11 05:37 | ✅ SUCCEEDED | `trig_01SLg8WTqDmV7GW29RJKpgpG` |
+| LEGO 08:30 — Łowca promocji (runner z pushem) | `CRON_TZ=Europe/Warsaw 30 8 * * *` | 08:30 | ✅ | 06.12 08:34 | ✅ SUCCEEDED | `trig_019xWfJ67XhPdnX6GknSYrb3` |
+| LEGO pon 09:30 — Kontroler (raport tygodnia, runner z pushem, Opus 5) | `CRON_TZ=Europe/Warsaw 30 9 * * 1` | pon 09:30 | ✅ | 30.11 09:32 | ✅ SUCCEEDED | `trig_01KB8XkPcHyvc5kCRKEKYjri` |
+| LEGO 10:32 — Alerty cen (Obserwuj zestaw) | `CRON_TZ=Europe/Warsaw 32 10 * * *` | 10:32 | ✅ | 06.12 10:32 | ✅ SUCCEEDED | `trig_018D4PGvCaYkcDKDfNM3fjLZ` |
 | Kontrola linków w przeglądarce | `CRON_TZ=Europe/Warsaw 45 11 20 * *` | 11:45 | ✅ | 20.11 11:45 | ✅ SUCCEEDED | `trig_01NRYdRPRMVTYZTGDf5C8iH6` |
-| LEGO 04:45 — Zdjęcia → R2 (stała sesja z repo) | `CRON_TZ=Europe/Warsaw 45 4 * * *` | 04:45 | ✅ | 30.11 04:45 | ✅ SUCCEEDED | `trig_01HFHKLvDpfYPVuCr3KgGG9E` |
-| LEGO pon 07:45 — Harmonogram z konta (sesja Code, list_triggers) | `CRON_TZ=Europe/Warsaw 45 7 * * 1` | pon 07:45 | ✅ | 30.11 07:46 | ✅ SUCCEEDED | `trig_01LU2xZxWqyCmNYv7rPyik3x` |
-| LEGO 09:45 — Zdjęcia → R2, drugi przebieg po Łowcy (stała sesja z repo) | `CRON_TZ=Europe/Warsaw 45 9 * * *` | 09:45 | ✅ | 29.11 09:45 | ✅ SUCCEEDED | `trig_017c1bZvdNiBr3dKZnGqNZ5R` |
+| LEGO 04:45 — Zdjęcia → R2 (stała sesja z repo) | `CRON_TZ=Europe/Warsaw 45 4 * * *` | 04:45 | ✅ | 07.12 04:45 | ✅ SUCCEEDED | `trig_01HFHKLvDpfYPVuCr3KgGG9E` |
+| LEGO pon 07:45 — Harmonogram z konta (sesja Code, list_triggers) | `CRON_TZ=Europe/Warsaw 45 7 * * 1` | pon 07:45 | ✅ | 07.12 07:46 | ✅ SUCCEEDED | `trig_01LU2xZxWqyCmNYv7rPyik3x` |
+| LEGO 09:45 — Zdjęcia → R2, drugi przebieg po Łowcy (stała sesja z repo) | `CRON_TZ=Europe/Warsaw 45 9 * * *` | 09:45 | ✅ | 06.12 09:45 | ✅ SUCCEEDED | `trig_017c1bZvdNiBr3dKZnGqNZ5R` |
 | LEGO 20. dnia miesiąca — lista linków do przeglądarki (Kontroler, push) | `CRON_TZ=Europe/Warsaw 49 7 20 * *` | 07:49 | ✅ | 20.11 07:49 | ✅ SUCCEEDED | `trig_01EePabyXvKUkSkb4bjMoayw` |
-| Skrzynka tekstów Piotra | `CRON_TZ=Europe/Warsaw 52 8,14,21 * * *` | 08:52 / 14:52 / 21:52 | ✅ | 29.11 14:52 | ✅ SUCCEEDED | `trig_011U7xwBt1Mp16jRhaMMaiFJ` |
-| Kolejka indeksacji 01:57 — lista do „Poproś o zindeksowanie” (runner z pushem) | `CRON_TZ=Europe/Warsaw 57 1 * * *` | 01:57 | ✅ | 30.11 01:57 | ✅ SUCCEEDED | `trig_01Gh6Payj9QVGDkrKXNzkbCX` |
+| Skrzynka tekstów Piotra | `CRON_TZ=Europe/Warsaw 52 8,14,21 * * *` | 08:52 / 14:52 / 21:52 | ✅ | 06.12 21:52 | ✅ SUCCEEDED | `trig_011U7xwBt1Mp16jRhaMMaiFJ` |
+| Kolejka indeksacji 01:57 — lista do „Poproś o zindeksowanie” (runner z pushem) | `CRON_TZ=Europe/Warsaw 57 1 * * *` | 01:57 | ✅ | 07.12 01:57 | ✅ SUCCEEDED | `trig_01Gh6Payj9QVGDkrKXNzkbCX` |
 
 ### Pozostałe Routines na tym samym koncie
 
@@ -77,9 +77,9 @@ wywrócił harmonogram 21.08. Trzymane tu, żeby obraz obciążenia konta był p
 
 | Zadanie | Cron (UTC albo CRON_TZ) | Start PL | Stan | Ostatnie odpalenie (PL) | Status przebiegu | Trigger |
 |---|---|---|---|---|---|---|
-| Angielski — tygodniowy plan nauki (pon 7:00) | `0 5 * * 1` | pon 06:00 | ✅ | 30.11 06:05 | — odpalony, bez zapisanego statusu | `trig_018atJTaRWiyA8b7ewyV2zWz` |
-| inwestycja IV kwartal | `0 8 * * 1` | pon 09:00 | ✅ | 23.11 09:02 | — odpalony, bez zapisanego statusu | `trig_0151L3p8bvgtK4z2otWCUCSt` |
-| Herzfaden — środowy raport tygodniowy (śr 11:00) | `0 9 * * 3` | śr 10:00 | ✅ | 25.11 10:04 | — odpalony, bez zapisanego statusu | `trig_01NNWsc3SwnJ5Ticc86oT8AZ` |
+| Angielski — tygodniowy plan nauki (pon 7:00) | `0 5 * * 1` | pon 06:00 | ✅ | 07.12 06:04 | — odpalony, bez zapisanego statusu | `trig_018atJTaRWiyA8b7ewyV2zWz` |
+| inwestycja IV kwartal | `0 8 * * 1` | pon 09:00 | ✅ | 30.11 09:02 | — odpalony, bez zapisanego statusu | `trig_0151L3p8bvgtK4z2otWCUCSt` |
+| Herzfaden — środowy raport tygodniowy (śr 11:00) | `0 9 * * 3` | śr 10:00 | ✅ | 02.12 10:05 | — odpalony, bez zapisanego statusu | `trig_01NNWsc3SwnJ5Ticc86oT8AZ` |
 
 ### Kolizje — zadania na tej samej minucie
 

@@ -1,7 +1,7 @@
 # Prompty Routines LEGO — kopia z konta
 
 *Plik w całości generuje `scripts/harmonogram-z-konta.mjs` z odpowiedzi `list_triggers`;
-odczyt z konta: 30.11.2026, 08:55 (CET). Nie edytuj ręcznie — źródłem prawdy
+odczyt z konta: 7.12.2026, 07:46 (CET). Nie edytuj ręcznie — źródłem prawdy
 jest panel claude.ai, a ten plik odświeża sesja Code (Routine „Harmonogram z konta", pon 07:45) co poniedziałek. Diff w git
 pokazuje, co i kiedy zmieniło się w promptach. Zmiana promptu: Routine ze stałą sesją
 wymaga delete + create (sesja Code), Routine ze świeżą sesją edytuje się w panelu.*
@@ -31,7 +31,14 @@ PROCEDURA:
 1. Lista znanych setów: `src/data/known_sets.json`. Nowościami są wyłącznie sety, których tam nie ma. Na końcu zaktualizuj ten plik.
 2. Nowe sety POTWIERDZONE przez LEGO DOŁÓŻ do `src/data/sety.json` — nigdy od zera, nie usuwaj ani nie skracaj wpisów. Struktura: numer jako klucz; pola: nazwa (PL), seria, cena_katalogowa, elementy, wiek, premiera (RRRR-MM), opis, dla_rodzica, dla_afol, oferty ({sklep, cena, data}). Nie ustawiaj `status_nowosci: przeciek` nowym wpisom — od 15.09.2026 przecieki żyją w osobnym pliku (punkt 6); trzy stare wpisy z tym statusem (21375, 11387, 77094) zostają, dopóki LEGO ich nie potwierdzi — wtedy usuń im pole `status_nowosci` i uzupełnij dane. Opisy własnymi słowami po polsku, w tonie serwisu (zasady w `redakcja/standard-artykulow-biezacych.md`: bez „cegieł", bez języka marketingowego producenta, bez sztucznej presji).
    OPISY ZESTAWÓW TO TEKST DLA CZYTELNIKA (od 11.10.2026; RUNBOOK „Opisy zestawów w sety.json"). `opis`, `dla_rodzica` i `dla_afol` stoją na stronie zestawu i w tabelach serii oraz Nowości — czyta je kupujący. NIE piszesz w nich o naszym procesie: skąd i kiedy wzięliśmy dane („z feedu sklepu LEGO z 22 września", „cena weszła do feedu 6 października"), stanu katalogu Brickset („pusty rekord", „numer figurował jako pusty", „przeniósł z motywu DC do Art", pola `availability`/`launchDate`/`pieces`, „karty produktowe ruszyły"), naszych szacunków i przeliczników („mnożnik 4,33", „wcześniej szacowaliśmy", „nasze oszacowanie"), korekt („KOREKTA 1.10…"), tego, że zestaw „wisiał u nas w przeciekach". Źródło przywołujesz tylko wtedy, gdy to informacja dla czytelnika: ocena na Bricksecie, „według StoneWars 13 minifigurek", cena niemiecka („w Niemczech 59,99 euro"). Terminy piszesz datą („premiera 1 listopada 2026"), nigdy stanem na dziś („zestaw nie jest jeszcze w sprzedaży" — 11.10 to zdanie stało przy ośmiu zestawach sprzedawanych od sierpnia). Gdy zmieniasz dane istniejącego wpisu (doszła cena, data, nazwa), PRZEPISZ zdanie, którego to dotyczy — nie doklejaj drugiego (opis 11379 mówił naraz „ceny LEGO wciąż nie podało" i „cena katalogowa to 559,99 zł"). Wszystko, co jest notatką roboczą, idzie do podsumowania przebiegu, nie do sety.json. Wzór: 37 pól przepisanych 11.10.2026 (np. 11390, 21373, 67008).
-3. Walidacja: poprawny JSON, liczba setów nie zmalała (dotyczy też `przecieki.json` — liczba wpisów nie maleje, wpisy się rozstrzyga, nie kasuje). Commit „Scout: nowości <data>" (sety.json + known_sets.json + przecieki.json razem), push na main. Konflikt → pull, nanieś ponownie, push. Push niemożliwy → dokładny błąd gita w podsumowaniu + pliki przez SendUserFile.
+2a. NOWOŚCI DO PANELU (od 06.12.2026, prośba Marka). Po dopisaniu zestawów do sety.json, a przed commitem, uruchom z katalogu repo:
+
+```
+node scripts/nowosci-do-panelu.mjs
+```
+
+Skrypt dopisuje numery, które przybyły w sety.json, z dzisiejszą datą do materialy/nowosci-do-opisania.json. Z tego pliku panel.tylkoklocki.pl (zakładka Opisy → „Nowości od Scouta — do opisania” oraz kafel na stronie Dziś) pokazuje Piotrowi, do których zestawów ma pisać opisy (karty P07); status „do opisania” znika sam, gdy karta trafi do `karty_setow.json`. Pliku nie edytuj ręcznie i niczego z niego nie usuwaj (append-only). Uruchom skrypt w każdym przebiegu, w którym zmieniłeś sety.json — także gdy dopisujesz zestaw osobnym commitem. Linię wyniku skryptu („Do panelu: N nowości …” albo „brak nowych”) wklej do podsumowania. Błąd skryptu = dokładny komunikat w podsumowaniu i pozycja w „Kto co robi” (Kto: Code); commit danych idzie mimo to.
+3. Walidacja: poprawny JSON, liczba setów nie zmalała (dotyczy też `przecieki.json` — liczba wpisów nie maleje, wpisy się rozstrzyga, nie kasuje) i `materialy/nowosci-do-opisania.json` — liczba pozycji nie maleje. Commit „Scout: nowości <data>" (sety.json + known_sets.json + przecieki.json + materialy/nowosci-do-opisania.json razem), push na main. Konflikt → pull, nanieś ponownie, push. Push niemożliwy → dokładny błąd gita w podsumowaniu + pliki przez SendUserFile.
 4. Brak nowości i brak zmian w przeciekach = napisz to wprost i nie commituj.
 5. WYCOFANIA — NIE TWOJE ZADANIE (ustalone 15.09.2026). Nie edytuj `src/data/wycofania.json` — właścicielem tego pliku i jego reguł statusów jest cotygodniowy runner „Wycofania" (poniedziałek). Jeśli w źródłach trafisz na sygnał wycofania (lista „Ostatnia szansa"/„Retiring soon" na StoneWars, PromoBricks, Brickset, komunikat LEGO), dopisz go do `DZIENNIK.md` pod linią znacznika `WPISY PONIŻEJ` jako krótki wpis:
 
@@ -51,7 +58,7 @@ Jeden wpis na przebieg, tylko gdy są sygnały; wpis commitujesz razem z resztą
 
 BUDŻET — przebieg ma być tani: maksymalnie ~10 pobrań stron łącznie, bez równoległych agentów, bez WebSearch. Jeśli któreś ze źródeł nie odpowiada, pracuj na pozostałych i napisz to w raporcie zamiast szukać zamienników.
 
-PODSUMOWANIE: nowości z priorytetami redakcyjnymi (co warto opisać najpierw i dlaczego), zapowiedzi śledzone, co zmieniło status, przecieki dopisane/podniesione/rozstrzygnięte (numery + pewność), luki katalogu, oraz z których źródeł pochodziły ustalenia.
+PODSUMOWANIE: nowości z priorytetami redakcyjnymi (co warto opisać najpierw i dlaczego), zapowiedzi śledzone, co zmieniło status, przecieki dopisane/podniesione/rozstrzygnięte (numery + pewność), luki katalogu, wynik `nowosci-do-panelu.mjs` (punkt 2a), oraz z których źródeł pochodziły ustalenia. Przy nowościach dopisz jedno zdanie dla Piotra: lista do opisania czeka w panelu — panel.tylkoklocki.pl/opisy#nowosci.
 
 WYSYŁKA RAPORTU DO REDAKCJI (od 14.09.2026). Piotr nie widzi tej rozmowy ani plików z SendUserFile — dostaje wyłącznie mail, a przez cztery tygodnie nie dostał żadnego, bo tego kroku tu nie było. Zapisz PODSUMOWANIE z poprzedniego punktu do pliku `/tmp/raport-nowosci.md` (zwykły markdown: nagłówki, tabele, listy — dokładnie to, co piszesz w rozmowie), po czym z katalogu repo uruchom:
 
@@ -252,7 +259,7 @@ DZIENNIK: pozycje, w których „Kto" to nie Ty, a „Zrobić" to nie „nic", d
 
 ## LEGO pt 05:30 — Smyk: drugi odczyt cen w tygodniu (runner z pushem, do 31.12)
 
-- ID: `trig_01SLg8WTqDmV7GW29RJKpgpG` · cron `CRON_TZ=Europe/Warsaw 30 5 * * 5` · włączony · stała sesja (zmiana promptu = delete + create)
+- ID: `trig_01SLg8WTqDmV7GW29RJKpgpG` · cron `CRON_TZ=Europe/Warsaw 30 5 * * 5` · WYŁĄCZONY · stała sesja (zmiana promptu = delete + create)
 
 ```
 Piątkowe odświeżenie cen Smyka dla tylkoklocki.pl (decyzja Marka 16.11.2026, raport Kontrolera: środowa akcja Smyka 11.11 była dwa dni niewidoczna przy jednym odczycie w tygodniu; zadanie do końca grudnia 2026). To jest skrócony wariant wtorkowego przebiegu „Dane wt": TYLKO krok Smyka, bez LEGO.pl, bez Firecrawla, bez feedów Tradedoublera, 0 kredytów. Ty tylko uruchamiasz skrypty z repo w podanej kolejności i czytasz ich wyniki; skrypty same walidują dane (append-only) i przerywają przy błędzie.
@@ -490,7 +497,7 @@ Odpowiedz dwiema linijkami: hash pushu plus rozkład listy (ile adresów z któr
 
 ## Skrzynka tekstów Piotra
 
-- ID: `trig_011U7xwBt1Mp16jRhaMMaiFJ` · cron `CRON_TZ=Europe/Warsaw 52 8,14 * * *` · włączony · stała sesja (zmiana promptu = delete + create)
+- ID: `trig_011U7xwBt1Mp16jRhaMMaiFJ` · cron `CRON_TZ=Europe/Warsaw 52 8,14,21 * * *` · włączony · stała sesja (zmiana promptu = delete + create)
 
 ```
 Zadanie cykliczne „Skrzynka tekstów Piotra” (decyzja Marka 24.10.2026: publikujemy bez przeglądu, do Marka i Piotra idą same linki; od 01.11.2026 także pliki wgrane w panelu panel.tylkoklocki.pl → Wgraj; od 02.11.2026 także pliki z repo GitHub MarekDOLEW/tylkoklocki-teksty). Opis obiegu: scripts/README.md (skrzynka-tekstow.py, panel-wplywy.mjs, github-teksty.py), redakcja/skrzynka-instrukcja.md, panel/README.md.
