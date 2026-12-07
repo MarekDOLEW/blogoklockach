@@ -71,7 +71,9 @@ async function galeriaDla(nr) {
   // tylko grafiki TEGO produktu (nazwa pliku zaczyna się od LEGO-<nr>-); strona ma też
   // kafelki polecanych zestawów z własnymi productGfx – 10359 łapał Williamsa i kwiaty Icons
   // dwie konwencje nazw w sklepie: LEGO-<nr>-<slug> oraz surowe nazwy LEGO <nr>_Box1_v29 / <nr>_WEB_SEC01_NOBG
-  const wlasne = new RegExp(`productGfx_([0-9a-f]+)_\\d+_\\d+\\/((?:LEGO-${nr}-|${nr}_)[^."'?\\s/]+)\\.`, 'g');
+  // trzy konwencje nazw w sklepie: LEGO-<nr>-<slug>, LEGO-<Seria>-<nr>-<slug> / <nr>-<slug> (numer
+  // gdziekolwiek jako osobny człon) oraz surowe nazwy LEGO <nr>_Box1_v29 / <nr>_WEB_SEC01_NOBG
+  const wlasne = new RegExp(`productGfx_([0-9a-f]+)_\\d+_\\d+\\/((?:[A-Za-z0-9-]*-)?${nr}(?:[-_])[^."'?\\s/]+)\\.`, 'g');
   const trafienia = [...strona.matchAll(wlasne)];
   const nazwa = trafienia[0]?.[2];
   if (!nazwa) return { nr, powod: 'brak zdjęć' };
@@ -81,8 +83,13 @@ async function galeriaDla(nr) {
   const urls = [];
   for (const id of ids) {
     if (urls.length >= MAKS_ZDJEC) break;
-    const url = `https://planetaklockow.pl/environment/cache/images/productGfx_${id}_1024_1024/${nazwy.get(id)}.jpg`;
-    if ((await rozmiar(url)) >= MIN_BAJTOW) urls.push(url);
+    // 1024 px jako JPEG; część zestawów (np. 10311, 10302) ma ten rozmiar tylko w WebP –
+    // r2-obrazy.mjs i tak przepuszcza źródło przez sharp i zapisuje JPEG, więc WebP jest OK
+    const baza = `https://planetaklockow.pl/environment/cache/images/productGfx_${id}_1024_1024/${nazwy.get(id)}`;
+    let url = `${baza}.jpg`;
+    let bajty = await rozmiar(url);
+    if (!bajty) { url = `${baza}.webp`; bajty = await rozmiar(url); }
+    if (bajty >= MIN_BAJTOW) urls.push(url);
     await new Promise((res) => setTimeout(res, 200));
   }
   return urls.length ? { nr, urls } : { nr, powod: 'zdjęcia odrzucone' };
