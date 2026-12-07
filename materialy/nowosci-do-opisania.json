@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-06",
-    "liczba_pozycji": 204
+    "aktualizacja": "2026-12-07",
+    "liczba_pozycji": 221
   },
   "baza": [
     "10280",
@@ -2727,6 +2727,125 @@
       "seria": "Disney",
       "premiera": "2027-01",
       "dodano": "2026-12-06"
+    },
+    {
+      "nr": "30739",
+      "nazwa": "Rudy lisek — saszetka",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "30740",
+      "nazwa": "Urodzinowy krab — saszetka",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "30741",
+      "nazwa": "Kurczak w jajku-wyścigówce — saszetka",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "30742",
+      "nazwa": "Serce z kwiatem — saszetka",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31395",
+      "nazwa": "Małe pingwiny",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31396",
+      "nazwa": "Magiczna syrena",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31397",
+      "nazwa": "Pudełko bento",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31398",
+      "nazwa": "Super robot mecha",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31399",
+      "nazwa": "Mikro cyberstatek kosmiczny",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31400",
+      "nazwa": "Rozbrykany króliczek",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31401",
+      "nazwa": "Tropikalna ara",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31403",
+      "nazwa": "Deska skateboardowa jako obraz",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31404",
+      "nazwa": "Różowa gitara",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "31411",
+      "nazwa": "Motyle z kwiatem",
+      "seria": "Creator",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "40993",
+      "nazwa": "Stitch i Eksperyment 626 w strojach hula",
+      "seria": "BrickHeadz",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "40994",
+      "nazwa": "Figurki Batmana na dziesięciolecie",
+      "seria": "BrickHeadz",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
+    },
+    {
+      "nr": "40995",
+      "nazwa": "Władca Pierścieni: bohaterowie i złoczyńcy",
+      "seria": "BrickHeadz",
+      "premiera": "2027",
+      "dodano": "2026-12-07"
     }
   ]
 }

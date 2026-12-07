@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-06",
+  "zaktualizowano": "2026-12-07",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -2644,9 +2644,13 @@
     }
    ],
    "dodano": "2026-11-05",
-   "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". Elementow i ceny zrodlo nie podaje; nazwa w tabeli stoi w nawiasie ze znakiem zapytania. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej.",
+   "uwagi": "Wpis z tabeli zbiorczej fali styczniowej Friends u StoneWars (artykul z 28.10.2026, tabela czytana 05.11.2026). LEGO pokazalo z tej fali trzy zestawy — 42709, 42718 i 42719, ktore sa u nas w sety.json — a te pozycje sa w tabeli opisane jako jeszcze nie przedstawione. Brickset na brickset.com/sets/theme-Friends/year-2027 (05.11.2026) zna tylko te trzy ujawnione, wiec tego numeru nie ma w katalogu: stad pewnosc „niska\". Elementow i ceny zrodlo nie podaje; nazwa w tabeli stoi w nawiasie ze znakiem zapytania. Nazwa polska jest tlumaczeniem roboczym nazwy niemieckiej — lego.pl moze nazwac zestaw inaczej. | 07.12.2026: rozstrzygnięte na podstawie listy katalogowej Bricksetu dla Creatora 2027 (numer, nazwa angielska „Heart with Flower”, 63 elementy, 3,99 euro, motyw Creator Seasonal). Przypisanie do Friends w naszym wpisie było naszym domysłem, nie informacją ze źródła; pewność prognozy zostaje „niska”, bo taka była w chwili zapisu.",
    "opis": "Saszetka Friends z zakresu numerów 307xx, zapowiadana na styczeń 2027. Niemiecki serwis branżowy wymienia ją w tabeli nowości, ale nazwę podaje w nawiasie ze znakiem zapytania, jako własny domysł. Liczby elementów i ceny nie ma, a LEGO o zestawie nie informowało.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-07",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Zestaw istnieje i nazwa się potwierdziła: Serce z kwiatem, saszetka z 63 elementów za 3,99 euro. Jedna rzecz wyszła inaczej, niż zakładał nasz wpis: to nie Friends, a Creator – LEGO wydaje tę saszetkę w linii okolicznościowej Creatora. Miesiąca premiery nie podano, przy motywie walentynkowym spodziewany jest początek roku."
+   }
   },
   {
    "id": "30747",
