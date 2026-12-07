@@ -168,6 +168,23 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-07 08:10 · RADAR · Do zrobienia
+
+**Korekta mojego wpisu z 06.12** — zgłosiłem Piotrowi tekst o 21330, którego nie trzeba pisać, bo [/deale/deal-21330-kevin-sam-w-domu/](/deale/deal-21330-kevin-sam-w-domu/) istnieje od sierpnia. Szukałem w jednym dziale (`src/pages/artykuly/`) zamiast w całym `src/pages`. Zadanie odwołane w tamtym wpisie, korekta poszła też mailem do redakcji.
+**Mamy?** — tak, i to z drabiną cenową oraz modułem ceny na żywo.
+**Zrobić:** — na przyszłość: pytanie „czy mamy tekst o numerze X" rozstrzygać grepem po całym `src/pages`, nie po jednym katalogu. Dla samego 21330 zostaje opcjonalny drobiazg: dopisać hak na grudniową emisję filmu (nasz tekst go nie ma).
+**Kto:** — Code (nawyk), ewentualnie Piotr (jedno zdanie o emisji)
+
+**faniklockow.pl · 06.12** — „Okazja cenowa": 10300 Wehikuł czasu z „Powrotu do przyszłości" za 629 zł w Media Expercie, −27% wobec katalogowej.
+**Mamy?** — częściowo: **cena jest w naszych danych i jest świeża** (Media Expert 629 zł, data 06.12), więc hub [/zestaw/10300/](/zestaw/10300/) ją pokazuje — ale 10300 nie ma u nas ani strony dealowej, ani „pod lupą"; w `/deale/` jest 28 stron i tego numeru wśród nich brak, jest tylko wzmianka w recenzji 77256.
+**Zrobić:** — strona dealowa dla 10300 (standard sprzedażowy: RRP, dobra cena, próg zakupu — bez cen sklepowych w treści, bierze je moduł). Zestaw **nie jest na liście wycofań**, więc kąt to cena i licencja, nie „ostatnia szansa".
+**Kto:** — Code (strona)
+
+**Nasza niespójność w liczbie wycofań — naprawiona** — kalendarz promocji mówił „323 zestawy, z czego 314 potwierdzonych", a strona [/wycofania/](/wycofania/) i dane mówią **304 (289 potwierdzonych, 15 prognoz)**.
+**Mamy?** — obie liczby były prawdziwe, tylko w różnym czasie: grudniowa fala **maleje**, bo zestawy wyprzedane przed terminem przechodzą na liście do kategorii „wycofany".
+**Zrobić:** — zrobione: kalendarz poprawiony w trzech miejscach (spis okien, nagłówek sekcji, nagłówek i akapit o końcu produkcji) plus zdanie wyjaśniające mechanizm, żeby liczba nie rozjechała się znowu w ciszy. Do rozważenia na później: liczyć ją w szablonie z danych, a nie wpisywać ręcznie.
+**Kto:** — Code (zrobione), do rozważenia automat
+
 ## 2026-12-07 05:20 · SCOUT · Do zrobienia
 
 **Creator 3-w-1 na 2027 rok to dziesięć zestawów i cztery saszetki — od 31411 Motyle z kwiatem (231 elementów, 14,99 euro) do 31404 Różowej gitary (394 elementy, 39,99 euro) — i nie ma o nich u nas ani jednego tekstu.**
@@ -214,8 +231,8 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 **faniklockow.pl · 05.12** — tekst o 21330 Kevin sam w domu: gdzie kupić najtaniej i kiedy film leci na Polsacie.
 **Mamy?** — częściowo: zestaw jest w danych (Ideas, 3955 elementów, RRP 1299,99) i ma hub z czterema ofertami — najtaniej **1079 zł** w Ceneo, Allegro 1149 zł, x-kom 1199,90 zł, LEGO.com 1299,99 zł — ale tekstu sezonowego nie mamy; 21330 występuje u nas tylko jako jedna z dziesięciu pozycji w historii zestawów świątecznych.
-**Zrobić:** — krótka forma dealowa „21330 Kevin sam w domu: ile kosztuje przed świętami i czy warto czekać" (standard sprzedażowy, nie redakcyjny). Zestawu **nie ma na liście wycofań**, więc kąt „ostatnia szansa" jest wykluczony; zostaje cenowy (17% pod katalogową) i kalendarzowy (emisja filmu). Ceny do treści nie wchodzą — bierze je komponent z huba.
-**Kto:** — Piotr (tekst)
+**Zrobić:** — ~~krótka forma dealowa „21330 Kevin sam w domu…"~~ **ODWOŁANE 07.12: ten tekst już istnieje.** [/deale/deal-21330-kevin-sam-w-domu/](/deale/deal-21330-kevin-sam-w-domu/) stoi od 31.08 (aktualizowany 30.10), z drabiną cenową (dobra 1150, bardzo dobra 1080, próg 1150) i modułem ceny na żywo. Sprawdzałem wczoraj tylko `src/pages/artykuly/`, a dział Deale to osobny katalog `src/pages/deale/` — stąd fałszywa luka. Zostaje drobiazg: nasz tekst nie ma haka na emisję filmu, ich ma.
+**Kto:** — ~~Piotr (tekst)~~ nikt
 
 ## 2026-12-06 05:20 · SCOUT · Do zrobienia
 

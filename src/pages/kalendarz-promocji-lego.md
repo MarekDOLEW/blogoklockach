@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-06"
+zaktualizowano: "2026-12-07"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -41,7 +41,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">18–19.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem tramwaju</b> – listopadowy odpowiednik wrześniowej akcji, 15:00–17:00 w salonach, ograniczona liczba sztuk</a></li>
 <li><span class="okna__data">30.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — koniec tygodnia Black Friday</b> – dwa polybagi przy zakupach od 210 zł (30719 wymagał Insiders, 30718 nie) i 40888 do zakupu obejmującego 21375 Godzillę; cały tydzień BF/CM zamknął się 30.11 o północy</a></li>
 <li><span class="okna__data">27–29.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Dwa gratisy progowe Black Friday</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, bez wymogu Insiders; okno zamknęło się 29.11, dzień przed końcem tygodnia BF</a></li>
-<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Święta, okno punktowe 2–8.12 i 323 wycofania</b> – podwójne punkty na osiem serii, dwa gratisy progowe, ostatnie terminy dostaw przed Wigilią i ostatni miesiąc tych zestawów w LEGO.com</a></li>
+<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Święta, okno punktowe 2–8.12 i 304 wycofania</b> – podwójne punkty na osiem serii, dwa gratisy progowe, ostatnie terminy dostaw przed Wigilią i ostatni miesiąc tych zestawów w LEGO.com</a></li>
 </ul>
 
 <span class="status status--ok">potwierdzone</span> to termin oficjalnie ogłoszony, <span class="status status--maybe">przewidywane</span> – powtarzalny wzorzec z poprzednich lat, data może się przesunąć.
@@ -650,7 +650,7 @@ odwieżyliśmy 12 listopada). Jeśli i tak kupujesz w Smyku zestaw z tej półki
 poduszkę dodaj; jeśli ten sam zestaw jest taniej w innym sklepie, policz różnicę,
 zanim dopłacisz.
 
-<h2 id="grudzien">Grudzień: 323 wycofania, zero premier i okno punktowe 2–8.12 <span class="status status--trwa">trwa</span></h2>
+<h2 id="grudzien">Grudzień: 304 wycofania, zero premier i okno punktowe 2–8.12 <span class="status status--trwa">trwa</span></h2>
 
 **Tydzień Black Friday jest zamknięty i to zmienia zasadę zakupową na ten miesiąc.**
 Przez listopad sensowna rada brzmiała „poczekaj do końca miesiąca". Teraz jest odwrotnie: największe
@@ -664,9 +664,9 @@ Grudzień wygląda inaczej niż listopad i to nie jest słabsza wersja Black Fri
 
 Do mniej więcej 18–19 grudnia sklepy gwarantują dostawę przed Wigilią – po tej dacie zostaje odbiór osobisty. To jedyna data w tej sekcji, która nie jest prognozą, tylko stałym punktem każdego sezonu.
 
-<h3 id="grudzien-wycofania">Koniec produkcji: 323 zestawy, w tym 314 potwierdzonych przez LEGO</h3>
+<h3 id="grudzien-wycofania">Koniec produkcji: 304 zestawy, w tym 289 potwierdzonych przez LEGO</h3>
 
-To jest najważniejsza liczba grudnia i nie ma nic wspólnego z promocjami. Na [naszej liście wycofań](/wycofania/) **323 zestawy mają koniec produkcji wyznaczony na grudzień 2026**, z czego **314 potwierdziło samo LEGO**, a 9 to prognoza rynku. Największe z nich:
+To jest najważniejsza liczba grudnia i nie ma nic wspólnego z promocjami. Na [naszej liście wycofań](/wycofania/) **304 zestawy mają koniec produkcji wyznaczony na grudzień 2026**, z czego **289 potwierdziło samo LEGO**, a 15 to prognoza rynku (stan listy z 7 grudnia). Ta liczba **spada w trakcie miesiąca, a nie rośnie**: tydzień temu było ich 323, bo zestawy, które wyprzedały się przed terminem, przechodzą na liście do kategorii „wycofany". Największe z nich:
 
 | Zestaw | Cena katalogowa |
 |---|---|
