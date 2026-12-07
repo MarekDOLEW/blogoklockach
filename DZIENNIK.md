@@ -177,11 +177,13 @@ Raport: `materialy/kontroler-2026-12-07.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: API (`getConversions`) pokazuje statusy, nie powód; `getStats` od września stoi na 13,06 zł.
 **Zrobić:** — w panelu Performers (Raporty → Konwersje, oferta 1860) sprawdzić status walidacji i zadać opiekunowi programu jedno pytanie o cykl zatwierdzania konwersji ME i o dwie duże (zwrot?); odpowiedź do `afiliacje_rejestr.json` (`performers.uwagi`).
 **Kto:** — Marek (panel)
+↻ 2026-12-07 (Kontroler): Marek 07.12.2026 zaakceptował decyzję 1 z raportu 07.12 — sprawdzenie w panelu i pytanie do opiekuna po jego stronie; pozycję zamknie odpowiedź opiekuna albo pierwsze nowe zatwierdzenie w `getStats`.
 
 **`/zapowiedzi-lego-2027/` miała 01.12 komplet (41 pozycji), a od 02.12 Scout dopisał 94 zestawy fali 2027, których strona nie ma — ten sam rozjazd co 07.11 i 01.12, bo tabel nie generuje build; fanklockow ma 30 stron „zapowiedzi 2027" per seria.**
 **Mamy?** — częściowo: dane kompletne (`sety.json`, huby, 110 kart P07), strona zbiorcza o tydzień za danymi.
 **Zrobić:** — decyzja: (a) tabele generowane z `sety.json` przy buildzie (Code), albo (a) + (b) podstrony `/zapowiedzi-lego-2027/<seria>/` dla serii z ≥8 pozycjami (City, Friends, Disney, Creator, Ninjago, Speed Champions, Botanicals, Minecraft).
 **Kto:** — Marek (decyzja), wykonanie Code
+→ zamknięte 07.12.2026 (decyzja Marka 07.12.2026, raport Kontrolera 07.12, decyzja 3: „trzecią olej") — bez zmian architektury: zostaje jedna strona zbiorcza, aktualizowana ręcznie.
 
 **Empik: 227 polskich kliknięć w 30 dni i 4 transakcje Tradedoublera (1,8%); Media Expert: 121 kliknięć i 22 konwersje Performers (18%) — nie wiemy, czy kliknięcia Empiku dochodzą do Tradedoublera, bo `prowizje-raport.mjs` czyta tylko transakcje.**
 **Mamy?** — częściowo: dla Performers liczymy co tydzień nasze kliknięcia wobec ich licznika (82–94%); dla TD nie liczymy wcale.
@@ -251,6 +253,7 @@ Raport: `materialy/kontroler-2026-12-07.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: skrypt, plik i panel działają; prompt Scouta bez zmiany
 **Zrobić:** — wkleić treść `materialy/scout-regula-nowosci-do-panelu.md` do rozmowy Scouta („LEGO 05:00 — Scout nowości”)
 **Kto:** — Marek
+↻ 2026-12-07 (Kontroler): Marek 07.12.2026 zaakceptował decyzję 2 z raportu 07.12 (wklejenie reguły do rozmowy Scouta) — po jego stronie; pozycję zamknie pierwszy commit Scouta zmieniający `materialy/nowosci-do-opisania.json`.
 
 ## 2026-12-06 08:10 · RADAR · Do zrobienia
 
@@ -344,6 +347,7 @@ bo trafią na listę z terminem „grudzień 2027".
 **Mamy?** — częściowo: jedna strona `/zapowiedzi-lego-2027/` z 41 pozycjami w tabelach — lepsza do porównania cen i elementów, słabsza na frazy typu „zapowiedzi LEGO 2027 Ninjago".
 **Zrobić:** — decyzja o architekturze: zostajemy przy jednej stronie zbiorczej, czy dokładamy podstrony per seria (i wtedy które serie mają na tyle pozycji, żeby podstrona nie była pusta).
 **Kto:** — Marek (decyzja)
+→ zamknięte 07.12.2026 (decyzja Marka 07.12.2026, raport Kontrolera 07.12, decyzja 3: „trzecią olej") — podstron per seria nie robimy.
 
 ## 2026-12-02 14:55 · SKRZYNKA · Zrobione
 
@@ -498,6 +502,7 @@ Marek 01.12 do raportu z 30.11: „zgoda na decyzję 1 i 2, trzecią olej". **De
 **Zrobić:** — domknąć te braki, bo to material, który zbiera linki przez cały rok, a nie jednorazowy news. Punkt wisi czwarty tydzień — przy grudniowym spadku tempą promocyjnego to dobry moment.
 **Kto:** — Code (dane, strona)
 ↻ 2026-12-07 (Kontroler): braki z 07.11 domknięte 01.12 (41 pozycji), ale od 02.12 Scout dopisał 94 zestawy fali 2027 i strona znów ich nie ma — decyzja 3 w raporcie 07.12 (tabele z danych przy buildzie, ewentualnie podstrony per seria).
+↻ 2026-12-07 (Kontroler): decyzja Marka 07.12.2026 — architektury nie zmieniamy; uzupełnienie tabel o zestawy z 02–07.12 zostaje zwykłą robotą Code przy okazji, bez pilności.
 
 **promoklocki.pl · 01.12** — Bez zmian strukturalnych (te same kategorie, paginacja 229 → 227), ale ich nowe karty dają numery, których u nas nie ma: **11518, 60533, 11098 i 5010808** (76481, 76482 i 67023 mamy).
 **Mamy?** — nie dla tych czterech.
