@@ -229,6 +229,11 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 Dane planistyczne, nie „ostatnia szansa” — tabele StoneWars o styczniowej fali Friends podają przy każdym zestawie pole „End of Life”, czyli zapowiedziany koniec sprzedaży. Warto to sprawdzić u źródła, bo osiem z dziesięciu nowych zestawów ma zaplanowany **rok życia**, a nie dwa lata, jak bywa w tej serii:
 - 42706, 42708, 42712, 42713, 42714, 42726, 42728 i saszetka 30747 — [StoneWars, 06.12 zaciąg](https://www.stonewars.de/news/lego-friends-neuheiten-januar-2027/): premiera 1.01.2027, End of Life **31.12.2027**
 - 42711 i 42715 — ten sam materiał: premiera 1.01.2027, End of Life **31.12.2028**
+→ Wycofania 2026-12-07: odrzucone (na razie) — to dane planistyczne o zestawach, które jeszcze
+nie weszły do sprzedaży, z jednego źródła (StoneWars), a reguła wymaga dwóch niezależnych źródeł
+dla „przewidywane". Wrócę do nich, gdy fala styczniowa będzie w katalogu i drugi serwis
+(Brickset/PromoBricks) potwierdzi te terminy — wtedy ośmiu rocznych zestawów nie przegapimy,
+bo trafią na listę z terminem „grudzień 2027".
 
 ## 2026-12-05 14:55 · SKRZYNKA · Zrobione
 
