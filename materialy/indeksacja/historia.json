@@ -1,7 +1,7 @@
 {
  "_meta": {
   "opis": "Adresy, które scripts/kolejka-indeksacji.mjs dał do „Poproś o zindeksowanie\" w GSC, według dnia (zgloszenia), oraz ostatni odczyt stanu z URL Inspection API per adres (stany: v = werdykt, s = coverageState, c = ostatni crawl, d = dzień odczytu; od 06.11.2026). Skrypt nie wybiera ponownie adresu przez 14 dni, chyba że Google go od tego dnia nie odwiedził (wtedy wraca następnego dnia); adresu z PASS nie sprawdza przez 30 dni. Plik generowany — nie edytować ręcznie.",
-  "zaktualizowano": "2026-12-06"
+  "zaktualizowano": "2026-12-07"
  },
  "zgloszenia": {
   "2026-10-14": [
@@ -852,188 +852,205 @@
    "https://tylkoklocki.pl/zestaw/72150/",
    "https://tylkoklocki.pl/zestaw/72151/",
    "https://tylkoklocki.pl/zestaw/72152/"
+  ],
+  "2026-12-07": [
+   "https://tylkoklocki.pl/serie/the-lego-movie/",
+   "https://tylkoklocki.pl/zestaw/72152/",
+   "https://tylkoklocki.pl/zestaw/71872/",
+   "https://tylkoklocki.pl/zestaw/72150/",
+   "https://tylkoklocki.pl/zestaw/72151/",
+   "https://tylkoklocki.pl/artykuly/lego-77259-bolid-audi-revolut-f1-team-r26-recenzja/",
+   "https://tylkoklocki.pl/zestaw/43012/",
+   "https://tylkoklocki.pl/zestaw/72423/",
+   "https://tylkoklocki.pl/zestaw/75432/",
+   "https://tylkoklocki.pl/zestaw/75451/",
+   "https://tylkoklocki.pl/zestaw/75455/",
+   "https://tylkoklocki.pl/zestaw/75643/",
+   "https://tylkoklocki.pl/zestaw/75644/",
+   "https://tylkoklocki.pl/zestaw/75646/",
+   "https://tylkoklocki.pl/zestaw/76462/"
   ]
  },
  "stany": {
   "https://tylkoklocki.pl/aktualnosci/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-26",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-06",
-   "d": "2026-11-07"
+   "c": "2026-12-01",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-30727-tie-advanced-gratis-lego-pl-listopad-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-42646-pokoj-autumn-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-05",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-42676-frajda-w-parku-wodnym-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-27",
-   "d": "2026-11-07"
+   "c": "2026-11-25",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-60478-betoniarka-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-28",
-   "d": "2026-11-07"
+   "c": "2026-11-14",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-6391-cargo-center-historia/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-27",
-   "d": "2026-11-07"
+   "c": "2026-11-16",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-75421-mysliwiec-tie-dartha-vadera-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-75439-popiersie-dartha-vadera-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-25",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-daft-punk-ideas-zapowiedz/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-27",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-dc-2027-batmobile-joker-daily-planet/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-28",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-friends-2027-pierwsze-zestawy-galeria-heartlake/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-ideas-21375-godzilla-oficjalnie-5363-elementy-za-1699-99-zl-od-27/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-05",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-ideas-40889-upominek-od-28-pazdziernika-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-27",
-   "d": "2026-11-07"
+   "c": "2026-11-25",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-marvel-67005-doctor-strange-supreme-premiera-2027/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-minecraft-21276-creeper-duza-zielona-figurka-dla-fanow-ktorzy/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-04",
-   "d": "2026-11-07"
+   "c": "2026-11-24",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-ninjago-styczen-2027-przecieki/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-25",
-   "d": "2026-11-07"
+   "c": "2026-11-12",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-paradisa-historia-serii/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-27",
-   "d": "2026-11-07"
+   "c": "2026-11-20",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/listopadowe-premiery-lego-sagrada-familia-upominek-do-weneckiej/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/ulice-miasta-lego-jak-plyty-drogowe-zmienialy-sie-od-1978-roku-do-dzis/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-03",
-   "d": "2026-11-07"
+   "c": "2026-11-29",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/x-kom-black-weeks-2026-lego-tydzien-2/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-28",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/x-kom-black-weeks-2026-lego-tydzien-3/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/city/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-01",
-   "d": "2026-11-07"
+   "c": "2026-11-16",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/education/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-25",
-   "d": "2026-11-07"
+   "c": "2026-11-11",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/friends/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-11-01",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/horizon-adventures/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-01",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/marvel/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
    "c": "2026-11-01",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/one-piece/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-01",
-   "d": "2026-11-07"
+   "c": "2026-11-19",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/star-wars/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-04",
-   "d": "2026-11-07"
+   "c": "2026-11-17",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/the-lego-movie/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/deale/deal-42689-domek-klubu-heartlake-minimum/": {
    "v": "PASS",
@@ -1050,14 +1067,14 @@
   "https://tylkoklocki.pl/promocje-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-26",
-   "d": "2026-11-07"
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/wrzesien-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-06",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/75443/": {
    "v": "PASS",
@@ -1338,74 +1355,74 @@
   "https://tylkoklocki.pl/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-04",
-   "d": "2026-11-07"
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/ekskluzywne/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-26",
-   "d": "2026-11-07"
+   "c": "2026-12-03",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/kalendarz-promocji-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-30",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/o-nas/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-01",
-   "d": "2026-11-07"
+   "c": "2026-11-24",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/przecieki/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-25",
-   "d": "2026-11-07"
+   "c": "2026-12-03",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/wycofania/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-05",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zapowiedzi-lego-2027/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-11-29",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/allegro-black-weeks-2026-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-28",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/historia-licencji-lego-gry-sport-lifestyle/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-14",
-   "d": "2026-11-07"
+   "c": "2026-11-27",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/historia-licencji-lego-poczatki/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-06",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/historia-licencji-lego-star-wars-minecraft/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-22",
-   "d": "2026-11-07"
+   "c": "2026-11-22",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/jak-rosly-zestawy-lego/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-09-22",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/jedna-ciezarowka-trzy-pudelka-lego-2148-3442-california-truck-i-10156/": {
    "v": "PASS",
@@ -1416,122 +1433,122 @@
   "https://tylkoklocki.pl/artykuly/lego-11381-jaguar-e-type-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-23",
-   "d": "2026-11-07"
+   "c": "2026-11-10",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-11388-wenecka-okolica-premiera/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-03",
-   "d": "2026-11-07"
+   "c": "2026-12-02",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-11390-dragon-ball-shenron-goku-premiera/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "c": "2026-11-09",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-11505-grzyby-lesne-recenzja/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-10-20",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-11-07",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-21372-la-catrina-deal/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-31163-psotny-kot-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-05",
-   "d": "2026-11-07"
+   "c": "2026-12-01",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-31168-sredniowieczny-zamek-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-06",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-42215-koparka-volvo-ec500-recenzja/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-08-31",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-42650-sklep-z-akcesoriami-dla-zwierzat-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-28",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-60447-gorska-terenowka-4x4-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-06",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-60508-napad-na-policyjny-pociag-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-14",
-   "d": "2026-11-07"
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-71858-kuznia-cztery-bronie-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-06",
-   "d": "2026-11-07"
+   "c": "2026-11-10",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-75434-droid-straznik-k-2so-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-28",
-   "d": "2026-11-07"
+   "c": "2026-11-12",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-75438-popiersie-yody-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-28",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-75457-executor-przed-premiera/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-76355-batmobil-powrot-batmana/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-20",
-   "d": "2026-11-07"
+   "c": "2026-11-10",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-76467-dom-luny-lovegood-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-77242-bolid-f1-ferrari-sf-24-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-29",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-bam-halloween-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-14",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-bam-pazdziernik-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-15",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-botanicals-na-poczatek-2027-roku-piwonie-storczyk-galazki-wisni/": {
    "v": "PASS",
@@ -1543,19 +1560,19 @@
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-30",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-insiders-nowe-zasady-nagrod/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-jesien-swieta-2026-premiery/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-14",
-   "d": "2026-11-07"
+   "c": "2026-11-30",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-na-swieto-wiosny-2027-80123-spring-festival-voyage-i-80122/": {
    "v": "PASS",
@@ -1572,710 +1589,710 @@
   "https://tylkoklocki.pl/artykuly/lego-pl-upominki-30717-40916-40765-pazdziernik-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-pokemon-premiera/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-10",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-star-wars-styczen-2027-przecieki/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-super-mario-2027-minifigurki/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-20",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/media-expert-kod-lego-pazdziernik-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-30",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/najdrozsze-zestawy-lego-rynek-wtorny/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-14",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/najdrozsze-zestawy-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/najlepsze-oferty-lego-wrzesien-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-03",
-   "d": "2026-11-07"
+   "c": "2026-12-01",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/najwieksze-zestawy-lego-star-wars/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-28",
-   "d": "2026-11-07"
+   "c": "2026-11-16",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/najwieksze-zestawy-lego-technic/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-20",
-   "d": "2026-11-07"
+   "c": "2026-11-09",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/porownanie-cztery-zamki-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-06",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/ranking-kalendarze-adwentowe-lego-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-13",
-   "d": "2026-11-07"
+   "c": "2026-11-29",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/ranking-najlepsze-samochody-lego-icons/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/slowniczek-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-03",
-   "d": "2026-11-07"
+   "c": "2026-11-30",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/wycofania-lego-grudzien-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-20",
-   "d": "2026-11-07"
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/x-kom-aplikacja-weekend-lego-pazdziernik-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-28",
-   "d": "2026-11-07"
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/x-kom-black-weeks-2026-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "c": "2026-11-09",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/x-kom-wyzsza-szkola-rabatu-2026-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-27",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-na-rozpoczecie-roku-szkolnego-chlopiec/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-na-rozpoczecie-roku-szkolnego-dziewczynka/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-03",
-   "d": "2026-11-07"
+   "c": "2026-12-01",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-na-rozpoczecie-roku-szkolnego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-20",
-   "d": "2026-11-07"
+   "c": "2026-11-10",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-27",
-   "d": "2026-11-07"
+   "c": "2026-11-30",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-batman/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-20",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-botanicals/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-31",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-city/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-dla-7-latka/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-12",
-   "d": "2026-11-07"
+   "c": "2026-11-27",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-duplo/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-12",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-friends/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-12",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-harry-potter/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-09-10",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-icons/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-marvel/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-10",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-minecraft/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-ninjago/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-31",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-speed-champions/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-star-wars/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-20",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-technic/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-15",
-   "d": "2026-11-07"
+   "c": "2026-11-22",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-za-200-zl-dla-10-latka/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-08-31",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/na-mikolaja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-26",
-   "d": "2026-11-07"
+   "c": "2026-12-02",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/prezenty-pod-choinke/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-24",
-   "d": "2026-11-07"
+   "c": "2026-11-10",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/swieta-dla-doroslych/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-27",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/swieta-dla-dzieci/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-26",
-   "d": "2026-11-07"
+   "c": "2026-11-14",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/swieta-licencje/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-26",
-   "d": "2026-11-07"
+   "c": "2026-11-12",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/prezentowniki/wedlug-budzetu/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-15",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-28",
-   "d": "2026-11-07"
+   "c": "2026-11-30",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/animal-crossing/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-10",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/architecture/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-09-10",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/archiwalne/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-20",
-   "d": "2026-11-07"
+   "c": "2026-11-09",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/archiwum/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/art/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "c": "2026-11-09",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/batman/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-01",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/bionicle/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-21",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/bluey/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/botanicals/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-21",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/brickheadz/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-26",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/bricklink-designer-program/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "c": "2026-11-09",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/castle/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-02",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/classic/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-09-12",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/creator/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-16",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/dc/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-16",
-   "d": "2026-11-07"
+   "c": "2026-11-21",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/dimensions/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-31",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/disney/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-16",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/dots/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-01",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/dreamzzz/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/duplo/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
    "c": "2026-10-16",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/editions/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-31",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/ekskluzywne-i-promocyjne/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-01",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/elves/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-16",
-   "d": "2026-11-07"
+   "c": "2026-11-20",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/f1/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-11",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/fortnite/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-30",
-   "d": "2026-11-07"
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/gadzety/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/harry-potter/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/hero-factory/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-05",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/hidden-side/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-01",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/icons/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-26",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/ideas/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-26",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/juniors/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-18",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/jurassic-world/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-05",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/koci-domek-gabi/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/kpop-demon-hunters/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-10",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/legends-of-chima/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/looney-tunes/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/minecraft/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-26",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/minifigurki/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-11-03",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/mixels/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/monkie-kid/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-02",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/nexo-knights/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-18",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/nike-x-lego/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-26",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/ninjago/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/pirates/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-21",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/playstation/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/pokemon/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-10",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/power-functions/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-19",
-   "d": "2026-11-07"
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/racers/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-19",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/seasonal/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-10-25",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/shrek/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-11-30",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/smart-play/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-19",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/sonic/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-12-03",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/space/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-19",
-   "d": "2026-11-07"
+   "c": "2026-12-02",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/speed-champions/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-26",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/super-mario/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-01",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/technic/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-26",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/the-hobbit-and-lord-of-the-rings/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/the-legend-of-zelda/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-12-03",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/vidiyo/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-19",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/wednesday/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-19",
-   "d": "2026-11-07"
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/serie/wicked/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-10",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-27",
-   "d": "2026-11-07"
+   "c": "2026-11-29",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/czerwiec-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-03",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/kwiecien-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-12",
-   "d": "2026-11-07"
+   "c": "2026-11-22",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/lipiec-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-10",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/listopad-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-23",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/luty-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-23",
-   "d": "2026-11-07"
+   "c": "2026-12-05",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/maj-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-11-29",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/marzec-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-16",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/pazdziernik-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-10-23",
-   "d": "2026-11-07"
+   "c": "2026-11-21",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/sierpien-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-09-11",
-   "d": "2026-11-07"
+   "c": "2026-11-22",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/styczen-2026/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-11-01",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/nowosci/styczen-2027/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-10-23",
-   "d": "2026-11-07"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/10313/": {
    "v": "PASS",
@@ -3619,7 +3636,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-11-20",
-   "d": "2026-12-05"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/42204/": {
    "v": "PASS",
@@ -4384,10 +4401,10 @@
    "d": "2026-12-05"
   },
   "https://tylkoklocki.pl/serie/cutelings/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/": {
    "v": "PASS",
@@ -4408,16 +4425,16 @@
    "d": "2026-12-05"
   },
   "https://tylkoklocki.pl/artykuly/nowosci-lego-na-poczatek-2027-spider-man-hogwart-formula-1-ninjago-bmw/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/deale/deal-42240-aston-martin-f1-minimum/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/42650/": {
    "v": "PASS",
@@ -4426,10 +4443,10 @@
    "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/zestaw/43298/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/60496/": {
    "v": "PASS",
@@ -4450,10 +4467,10 @@
    "d": "2026-12-04"
   },
   "https://tylkoklocki.pl/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/42661/": {
    "v": "PASS",
@@ -4468,10 +4485,10 @@
    "d": "2026-12-05"
   },
   "https://tylkoklocki.pl/zestaw/60506/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/60508/": {
    "v": "PASS",
@@ -4480,16 +4497,16 @@
    "d": "2026-12-05"
   },
   "https://tylkoklocki.pl/zestaw/60511/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/71851/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/71853/": {
    "v": "PASS",
@@ -4498,10 +4515,10 @@
    "d": "2026-12-05"
   },
   "https://tylkoklocki.pl/zestaw/71854/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/71858/": {
    "v": "PASS",
@@ -4522,16 +4539,16 @@
    "d": "2026-12-05"
   },
   "https://tylkoklocki.pl/zestaw/71867/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-06"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-06",
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/71872/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/72050/": {
    "v": "PASS",
@@ -4541,27 +4558,207 @@
   },
   "https://tylkoklocki.pl/zestaw/72150/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/72151/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/72152/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zestaw/72160/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
    "d": "2026-12-05"
+  },
+  "https://tylkoklocki.pl/artykuly/lego-77259-bolid-audi-revolut-f1-team-r26-recenzja/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/43012/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/72423/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75403/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-22",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75407/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75416/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-09-04",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75431/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75432/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75436/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-19",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75441/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-18",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75445/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-30",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75446/": {
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-05",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75447/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75448/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-03",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75451/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75453/": {
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75455/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75642/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-14",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75643/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75644/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/75646/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76335/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76339/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76354/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-05",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76419/": {
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76452/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-18",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76459/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76460/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-09-10",
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76462/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-07"
+  },
+  "https://tylkoklocki.pl/zestaw/76463/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-28",
+   "d": "2026-12-07"
   }
  }
 }
