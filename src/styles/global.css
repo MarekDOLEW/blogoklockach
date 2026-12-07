@@ -2151,3 +2151,16 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .persony--pasek .persona h3 { font-size: 1rem; margin: 0 0 6px; }
 .persony--pasek .persona p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
 @media (max-width: 1099px) { .hub-pasek .persony--pasek { margin-top: 24px; } }
+
+/* --- Hero huba z galerią (Marek 07.12.2026): miniatury NA DOLE pola zdjęcia, na białej
+   ramce; taśma przewija się palcem, miniatury przeskakują. Pasek zostaje też na
+   telefonie (wcześniej miniatury były tylko na desktopie). */
+.hub-foto .foto-okno.slajder { position: relative; padding-bottom: 92px; }
+.hub-foto .slajder-tasma > img { object-fit: contain; }
+.hub-foto .miniatury { display: flex; gap: 8px; position: absolute; left: 16px; right: 16px; bottom: 14px; margin: 0; overflow-x: auto; scrollbar-width: none; justify-content: center; }
+.hub-foto .miniatury::-webkit-scrollbar { display: none; }
+.hub-foto .miniatura-btn { flex: 0 0 64px; width: 64px; height: 64px; border: 2px solid var(--linia); border-radius: 8px; background: #fff; overflow: hidden; padding: 2px; display: block; }
+.hub-foto .miniatura-btn img { width: 100%; height: 100%; object-fit: contain; }
+.hub-foto .miniatura-btn.aktywna { border-color: var(--granat); box-shadow: 0 0 0 2px var(--zolty); }
+.hub-foto .foto-okno.slajder .fp-obraz { display: none; }
+@media (max-width: 600px) { .hub-foto .foto-okno.slajder { padding-bottom: 76px; aspect-ratio: 4 / 3; } .hub-foto .miniatura-btn { flex-basis: 52px; width: 52px; height: 52px; } .hub-foto .miniatury { justify-content: flex-start; } }

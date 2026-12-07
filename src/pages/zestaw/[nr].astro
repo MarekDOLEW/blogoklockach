@@ -72,6 +72,12 @@ const karta = karty[nr] ?? null;
 const naszeArtykuly = artykulyZestawu(nr);
 // Zdjęcia slajdera: /img/<nr>-N.jpg serwuje worker z galerie.json
 const galeriaSlajder = galerie[nr] ?? [];
+// Taśma zdjęć hero (06.12.2026): pudełko, złożony model (zdjecia_modeli.json), galeria ze sklepu.
+const tasma = [
+  ...(foto?.url ? [{ url: foto.url, alt: 'pudełko' }] : []),
+  ...(zdjecieModelu(nr) ? [{ url: zdjecieModelu(nr), alt: 'złożony model' }] : []),
+  ...galeriaSlajder.map((_, i) => ({ url: `/img/${nr}-${i + 1}.jpg`, alt: `zdjęcie ${i + 1} z galerii` })),
+];
 // Gdy jest karta, generowany opis ustępuje – inaczej te same fakty pojawiłyby
 // się dwa razy, a generator bywa nieaktualny.
 const opis = s?.opis ?? wycofanie?.uwagi ?? (karta ? null : opisSetu(nr, { sety })?.tekst) ?? null;
@@ -328,9 +334,17 @@ const opisMeta = najlepsza
         {galeriaSlajder.length > 0 ? (
           <figure class="foto-okno slajder" aria-label={`Zdjęcia zestawu LEGO ${nr}`}>
             <div class="slajder-tasma" id={`tasma-${nr}`}>
-              <img id={`kl-${nr}-0`} {...obrazPlynny(foto?.url ?? `/img/${nr}.jpg`, [440, 880], '(max-width: 760px) calc(100vw - 40px), 360px')} alt={`LEGO ${nr} ${nazwa} – zdjęcie główne`} width="800" height="800" fetchpriority="high" />
-              {galeriaSlajder.map((_, i) => (
-                <img id={`kl-${nr}-${i + 1}`} {...obrazPlynny(`/img/${nr}-${i + 1}.jpg`, [440, 880], '(max-width: 760px) calc(100vw - 40px), 360px')} alt={`LEGO ${nr} ${nazwa} – zdjęcie ${i + 2}`} loading="lazy" width="800" height="800" />
+              {/* kolejność taśmy (06.12.2026): pudełko → złożony model (Rebrickable, gdy jest) → galeria ze sklepu */}
+              {tasma.map((z, i) => (
+                <img id={`kl-${nr}-${i}`} {...obrazPlynny(z.url, [440, 880], '(max-width: 760px) calc(100vw - 40px), 880px')} alt={`LEGO ${nr} ${nazwa} – ${z.alt}`} width="800" height="800" fetchpriority={i === 0 ? 'high' : undefined} loading={i === 0 ? undefined : 'lazy'} />
+              ))}
+            </div>
+            {/* miniatury wewnątrz ramki, na dole pola (Marek 07.12.2026) */}
+            <div class="miniatury" data-tasma={`tasma-${nr}`} role="group" aria-label="Wybierz zdjęcie">
+              {tasma.map((z, i) => (
+                <a href={`#kl-${nr}-${i}`} class="miniatura-btn" aria-label={`Zdjęcie ${i + 1}: ${z.alt}`}>
+                  <img {...obrazStaly(z.url, 130, 260)} alt="" loading="lazy" width="80" height="80" />
+                </a>
               ))}
             </div>
           </figure>
@@ -353,21 +367,6 @@ const opisMeta = najlepsza
             <span>LEGO {nr}</span>
             <span>brak zdjęcia</span>
           </div>
-        )}
-        {galeriaSlajder.length > 0 && (
-          <>
-            <div class="miniatury" data-tasma={`tasma-${nr}`}>
-              <a href={`#kl-${nr}-0`} class="miniatura-btn" aria-label="Zdjęcie 1">
-                <img {...obrazStaly(foto?.url ?? `/img/${nr}.jpg`, 130, 260)} alt="" loading="lazy" width="80" height="80" />
-              </a>
-              {galeriaSlajder.map((_, i) => (
-                <a href={`#kl-${nr}-${i + 1}`} class="miniatura-btn" aria-label={`Zdjęcie ${i + 2}`}>
-                  <img {...obrazStaly(`/img/${nr}-${i + 1}.jpg`, 130, 260)} alt="" loading="lazy" width="80" height="80" />
-                </a>
-              ))}
-            </div>
-            <p class="slajder-info">{galeriaSlajder.length + 1} {odmien(galeriaSlajder.length + 1, 'zdjęcie', 'zdjęcia', 'zdjęć')} – przesuń palcem lub kliknij miniaturę</p>
-          </>
         )}
     </div>
         <div class="deal-meta hub-meta">
