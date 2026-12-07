@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-07 14:55 · SKRZYNKA · Recenzja 031 — LEGO 11509 Kwitnący kaktus (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit d9ddedf, powiadomienie wysłane, źródło z 4 zdjęciami przeniesione do opublikowane/.** https://tylkoklocki.pl/artykuly/lego-11509-kwitnacy-kaktus-recenzja/ — bez problemów i uwag importera.
+
 
 ## 2026-12-07 10:05 · KONTROLER · Do zrobienia
 
