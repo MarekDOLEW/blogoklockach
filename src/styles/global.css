@@ -2175,3 +2175,6 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 /* pasek: jedna kolumna na szerokość paska – bez tego siatka rosła do najdłuższej pozycji spisu (482 px) */
 .artykul-pasek__sticky { grid-template-columns: minmax(0, 1fr); }
 .artykul-pasek__sticky > * { min-width: 0; }
+/* zdjęcie w karcie „Zestaw z tekstu”: atrybut width=400 nie może rozpychać karty 300 px */
+.pasek-zestaw > * { min-width: 0; }
+.pasek-zestaw__foto { max-width: 100%; }
