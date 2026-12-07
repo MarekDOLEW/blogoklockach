@@ -521,6 +521,22 @@ function stronaStatystyki() {
   const max = Math.max(1, ...(k28.per_sklep ?? []).map((s) => s.kliki));
   const sklepy = (k28.per_sklep ?? []).map((s) => `<tr><td>${esc(sklep(s.sklep))}</td><td class="liczba">${licz(s.kliki)}</td><td><div class="pasek"><span style="width:${Math.round((100 * s.kliki) / max)}%"></span></div></td></tr>`).join('');
   const topSety = (k28.top_sety ?? []).slice(0, 20).map((s) => `<tr><td>${link(`${SITE}/zestaw/${s.numer}/`, s.numer)} <span class="szary">${esc(KATALOG.get(String(s.numer))?.nazwa ?? sety[s.numer]?.nazwa ?? '')}</span></td><td>${esc(sklep(s.sklep))}</td><td class="liczba">${s.kliki}</td></tr>`).join('');
+  // Strony /zestaw/ w Google — pełna lista z scripts/gsc-zestawy.mjs (od 07.12.2026, prośba Piotra)
+  let gscZestawy = '';
+  if (istnieje('materialy/statystyki/zestawy-gsc.json')) {
+    const gz = json('materialy/statystyki/zestawy-gsc.json');
+    const ob = gz.wiersze.map((w) => Object.fromEntries(gz.kolumny.map((c, i) => [c, w[i]])));
+    const grupa = (l) => { const w = l.reduce((x, z) => x + z.wyswietlenia, 0); const k = l.reduce((x, z) => x + z.klikniecia, 0); const p = w ? l.reduce((x, z) => x + z.pozycja * z.wyswietlenia, 0) / w : null; return { n: l.length, w, k, p }; };
+    const zK = grupa(ob.filter((z) => z.karta)), bezK = grupa(ob.filter((z) => !z.karta));
+    const opisGr = (g) => `${licz(g.w)} wyśw. · ${licz(g.k)} klik. · śr. poz. ${g.p ? g.p.toFixed(1).replace('.', ',') : '—'}`;
+    const csvPola = (v) => (v === null ? '' : typeof v === 'number' ? String(v).replace('.', ',') : /[;"]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
+    writeFileSync(join(DIST, 'pliki/gsc-zestawy.csv'), '\uFEFF' + ['numer;nazwa;seria;karta_P07;wyswietlenia;klikniecia;ctr_proc;srednia_pozycja', ...ob.map((z) => [z.nr, z.nazwa, z.seria, z.karta ? 'tak' : 'nie', z.wyswietlenia, z.klikniecia, z.ctr, z.pozycja].map(csvPola).join(';'))].join('\r\n') + '\r\n');
+    const wier = ob.slice(0, 100).map((z) => `<tr><td>${link(`${SITE}/zestaw/${z.nr}/`, z.nr)} <span class="szary">${esc(z.nazwa)}</span></td><td>${z.karta ? '✓' : ''}</td><td class="liczba">${z.klikniecia}</td><td class="liczba">${z.wyswietlenia}</td><td class="liczba">${String(z.ctr).replace('.', ',')}%</td><td class="liczba">${z.pozycja === null ? '—' : String(z.pozycja).replace('.', ',')}</td></tr>`).join('');
+    gscZestawy = `<section class="karta" id="zestawy-google"><h2>Strony zestawów w Google — ${dataPL(gz._meta.od)}–${dataPL(gz._meta.do)}</h2>
+<div class="kafle">${kafel('Strony /zestaw/ z wyświetleniami', licz(gz._meta.stron), `${licz(gz._meta.wyswietlenia)} wyświetleń · ${licz(gz._meta.klikniecia)} kliknięć`)}${kafel('Z kartą P07', licz(zK.n), opisGr(zK))}${kafel('Bez karty', licz(bezK.n), opisGr(bezK))}</div>
+<p class="szary">Każda strona <code>/zestaw/</code>, która miała w tym okresie choć jedno wyświetlenie w Google (strony bez wyświetleń Search Console nie zwraca). Odczyt z ${dataPL(gz._meta.odczyt)}, codziennie o 9:17; kopia co poniedziałek w <code>materialy/statystyki/zestawy-gsc/</code> i w repo tekstów (<code>listy/gsc-zestawy/</code>) — do porównań w czasie. <a href="/pliki/gsc-zestawy.csv">Pobierz całość (.csv)</a>. Poniżej pierwsze 100 według wyświetleń.</p>
+<div class="tabela"><table><thead><tr><th>Zestaw</th><th>Karta</th><th class="liczba">Klik.</th><th class="liczba">Wyśw.</th><th class="liczba">CTR</th><th class="liczba">Poz.</th></tr></thead><tbody>${wier}</tbody></table></div></section>`;
+  }
   const zgl = Object.entries(ostatnieZgloszenie.dni).slice(-14).reverse().map(([d, a]) => `<tr><td>${dataPL(d)}</td><td class="liczba">${a.length}</td></tr>`).join('');
   return strona('statystyki.html', 'Statystyki', `
 <p class="szary">Zrzut z ${dataPL(STAT.data)} (codziennie o 9:17). Search Console ma ok. 2 dni opóźnienia. Kliknięcia w sklepy to wejścia na nasze linki <code>/idz/</code>, nie sprzedaż — przychody z sieci dojdą później.</p>
@@ -533,6 +549,7 @@ function stronaStatystyki() {
 <section class="karta"><h2>Frazy w Google (28 dni)</h2><div class="tabela"><table><thead><tr><th>Fraza</th><th class="liczba">Klik.</th><th class="liczba">Wyśw.</th><th class="liczba">Poz.</th></tr></thead><tbody>${frazy}</tbody></table></div></section>
 <section class="karta"><h2>Strony w Google (28 dni)</h2><div class="tabela"><table><thead><tr><th>Strona</th><th class="liczba">Klik.</th><th class="liczba">Wyśw.</th><th class="liczba">Poz.</th></tr></thead><tbody>${strony}</tbody></table></div></section>
 </div>
+${gscZestawy}
 <div class="dwie">
 <section class="karta"><h2>Dzień po dniu</h2><div class="tabela"><table><thead><tr><th>Zrzut</th><th class="liczba">Google klik. 7 dni</th><th class="liczba">Wyśw. 7 dni</th><th class="liczba">Google klik. 28 dni</th><th class="liczba">Sklepy 7 dni</th><th class="liczba">Sklepy 28 dni</th></tr></thead><tbody>${trend}</tbody></table></div><p class="szary">Historia rośnie o jeden wiersz dziennie od 01.11.2026.</p></section>
 <section class="karta"><h2>Zgłoszenia do indeksacji</h2><div class="tabela"><table><thead><tr><th>Dzień</th><th class="liczba">Adresów</th></tr></thead><tbody>${zgl}</tbody></table></div><p class="szary">Kolejka: <code>materialy/indeksacja/kolejka.md</code>; klika Cowork w Search Console.</p></section>

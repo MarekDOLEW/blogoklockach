@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-07 · CODE · Statystyki Google per strona /zestaw/ dla Piotra
+
+**Prośba Piotra (list do Marka 07.12, punkt b): wyświetlenia, kliknięcia i pozycja dla każdej strony `/zestaw/`, żeby w lutym porównać strony z nowymi opisami P07 ze starymi kartami.** Nowy `scripts/gsc-zestawy.mjs` (28 dni) — codziennie w zadaniu 09:17 (krok 3b). Panel: Statystyki → „Strony zestawów w Google” z CSV do pobrania; repo tekstów: `listy/gsc-zestawy-28dni.csv` + kopia co poniedziałek w `listy/gsc-zestawy/`. Pierwszy odczyt (08.11–05.12): 92 strony z wyświetleniami, 538 wyświetleń, 1 kliknięcie; 89 z nich ma kartę P07. Przy okazji z listu, punkt a: importer z repo tekstów wgrywa karty z `--nadpisz`, więc przepisana karta z tym samym numerem zastępuje starą — bez zmian w obiegu.
+
 ## 2026-12-07 08:10 · RADAR · Do zrobienia
 
 **Korekta mojego wpisu z 06.12** — zgłosiłem Piotrowi tekst o 21330, którego nie trzeba pisać, bo [/deale/deal-21330-kevin-sam-w-domu/](/deale/deal-21330-kevin-sam-w-domu/) istnieje od sierpnia. Szukałem w jednym dziale (`src/pages/artykuly/`) zamiast w całym `src/pages`. Zadanie odwołane w tamtym wpisie, korekta poszła też mailem do redakcji.
