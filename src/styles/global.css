@@ -2164,3 +2164,14 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .hub-foto .miniatura-btn.aktywna { border-color: var(--granat); box-shadow: 0 0 0 2px var(--zolty); }
 .hub-foto .foto-okno.slajder .fp-obraz { display: none; }
 @media (max-width: 600px) { .hub-foto .foto-okno.slajder { padding-bottom: 76px; aspect-ratio: 4 / 3; } .hub-foto .miniatura-btn { flex-basis: 52px; width: 52px; height: 52px; } .hub-foto .miniatury { justify-content: flex-start; } }
+
+/* --- Artykuł w tej samej siatce co hub zestawu (Marek 07.12.2026): kolumna treści na
+   całą szerokość kontenera minus pasek 300 px (przy 1320 px daje 908 px, jak .hub-glowna),
+   bez centrowania 720 px. Elementy wychodzące poza kolumnę trzymają się jej szerokości. */
+@media (min-width: 1100px) {
+  .artykul-uklad { grid-template-columns: minmax(0, 1fr) 300px; justify-content: stretch; }
+  .artykul-uklad > .prose { max-width: none; }
+}
+/* pasek: jedna kolumna na szerokość paska – bez tego siatka rosła do najdłuższej pozycji spisu (482 px) */
+.artykul-pasek__sticky { grid-template-columns: minmax(0, 1fr); }
+.artykul-pasek__sticky > * { min-width: 0; }
