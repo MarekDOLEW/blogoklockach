@@ -2178,3 +2178,5 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 /* zdjęcie w karcie „Zestaw z tekstu”: atrybut width=400 nie może rozpychać karty 300 px */
 .pasek-zestaw > * { min-width: 0; }
 .pasek-zestaw__foto { max-width: 100%; }
+.pasek-zestaw__inne { grid-template-columns: minmax(0, 1fr); }
+.pasek-zestaw__inne li { min-width: 0; }
