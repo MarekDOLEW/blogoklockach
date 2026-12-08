@@ -168,6 +168,12 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-08 08:55 · SKRZYNKA · Teksty 0078 i 0079 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit a164618, powiadomienie wysłane, źródła (0079 z 5 zdjęciami) przeniesione do opublikowane/.**
+- 0078 Poradniki: https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/
+- 0079 Premiery: https://tylkoklocki.pl/artykuly/lego-icons-11391-wieza-zegarowa-oficjalnie-modular-na-20-lecie-serii/ (uwaga importera: tytuł SEO 61 znaków przy limicie 60)
+
 ## 2026-12-08 08:10 · RADAR · Do zrobienia
 
 **faniklockow.pl · 07.12** — oficjalna zapowiedź 11391 Wieża Zegarowa, kolejnego budynku modularnego.
