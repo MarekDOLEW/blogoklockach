@@ -2,7 +2,7 @@
 layout: ../../layouts/Artykul.astro
 title: "LEGO Icons 11391 Wieża zegarowa oficjalnie – modular na 20-lecie serii z 3264 elementów za 1119,99 zł"
 opis: "LEGO Icons 11391 Wieża zegarowa to modular na 20-lecie serii: 3264 elementy, 7 minifigurek i ruchomy zegar. 1119,99 zł, od 4 stycznia 2027 (Insiders od 1.01)."
-seo_tytul: "LEGO 11391 Wieża zegarowa – modular na 20-lecie za 1119,99 zł"
+seo_tytul: "LEGO 11391 Wieża zegarowa – modular na 20-lecie, 1119,99 zł"
 data: "2026-12-08"
 kategoria: "Premiery"
 okladka: "11391"
