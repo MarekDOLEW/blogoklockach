@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-07",
-  "przebieg": "scheduled 2026-12-07 08:00",
+  "ostatnia_aktualizacja": "2026-12-08",
+  "przebieg": "scheduled 2026-12-08 08:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 481,
+  "liczba_wpisow": 482,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-07 (Radar): KOREKTA WCZORAJSZEGO RAPORTU, najpierw ona. Napisalem 06.12, ze 21330 Kevin sam w domu nie ma u nas tekstu sezonowego, i zglosilem to Piotrowi jako zadanie. NIEPRAWDA: strona /deale/deal-21330-kevin-sam-w-domu/ istnieje od 31.08 (aktualizowana 30.10), ma drabine cenowa (dobra 1150, bardzo dobra 1080, prog zakupu 1150) i modul ceny na zywo. Pomylka wziela sie z tego, ze szukalem tylko w src/pages/artykuly/, a dzial Deale to osobny katalog src/pages/deale/ (28 stron). Wniosek proceduralny: 'czy mamy tekst o numerze X' sprawdzac grepem po CALYM src/pages, nie po jednym dziale. Zadanie dla Piotra odwolane; zostaje drobiazg - nasz tekst nie ma haka na emisje filmu, oni go maja. (2) PRAWDZIWA LUKA DEALOWA: 10300 Wehikul czasu stoi w Media Expercie za 629 zl (-28% wobec 869,99) i te cene MAMY w danych z 06.12, ale 10300 nie ma ani strony dealowej, ani pod lupa - tylko wzmianke w recenzji 77256. Konkurencja wydala na tym 'Okazje cenowa'. (3) NASZA NIESPOJNOSC, znaleziona przy porownywaniu list wycofan: kalendarz promocji mowil '323 zestawy, z czego 314 potwierdzonych', a strona /wycofania/ i dane mowia 304 (289 potwierdzonych, 15 prognoz). Obie liczby byly prawdziwe, tylko w roznym czasie - grudniowa fala MALEJE, bo zestawy wyprzedane przed terminem przechodza na liscie do 'wycofany'. Kalendarz poprawiony w trzech miejscach plus zdanie wyjasniajace mechanizm, zeby liczba nie rozjechala sie znowu w ciszy. zklockow: brak nowego bloku trzeci dzien z rzedu. promoklocki: piaty dzien bez zmian strukturalnych."
+  "obserwacje_biezace": "2026-12-08 (Radar): spokojny dzien u konkurencji - jedna nowa publikacja (11391 Wieza zegarowa na faniklockow), reszta to nocne republikacje ich cyklu 2027 i codzienna aktualizacja strony ofert. Z tej jednej publikacji wyszla jednak nasza wlasna zaleglosc: /zapowiedzi-lego-2027/ trzymalo 11391 w tabeli PRZECIEKOW z orientacyjnymi '~3260 elementow, ~1100 zl', podczas gdy Scout wpisal dzis do sety.json dane oficjalne (3264 elementy, siedem minifigurek, zegar z druku 3D, przedsprzedaz Insiders od 1.01.2027, wylacznosc sklepu LEGO przez min. trzy miesiace, 249,99 euro). Przepisane: wiersz przeniesiony do tabeli potwierdzonych, sekcja opisowa na danych oficjalnych, z porownaniem do 11371 Ulica handlowa (3456 elementow w tej samej cenie euro i 1079,99 zl w Polsce, czyli nowy modular daje 192 elementy mniej za te same pieniadze). Cene 1119,99 zl oznaczylem gwiazdka z wyjasnieniem, ze to kwota z listingu LEGO.pl, nie z naszego rejestru RRP - rejestr jest write-once i Scout swiadomie go nie zasilil. WNIOSEK PROCEDURALNY, drugi dzien z rzedu o tym samym: gdy Scout dopisuje numer z przeciekow do danych, strona /zapowiedzi-lego-2027/ nie aktualizuje sie sama - warto sprawdzac przy kazdym jego przebiegu, ktore numery wyszly ze statusu 'przeciek'. Kolejne okno gratisowe: strona promocji LEGO.com (zaciag 08.12) nadal nie zna 40904 ani terminow po 8.12 - jedyne trafienie na 'ampion' to 'Champions' w liscie serii, wiec weryfikacja progu zostaje na 9.12 z rana. zklockow: czwarty dzien bez nowego bloku. promoklocki: szosty dzien bez zmian strukturalnych. Fala styczniowa: z 93 brakujacych numerow zostaje 17."
  },
  "publikacje": [
   {
@@ -5689,6 +5689,19 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Figurka dodawana do ksiazki wydawnictwa DK - produkt ksiegarski, nie zestaw w naszych sklepach. Plus ich cykl 'Popkulturowy skrot'. Oba poza naszym zakresem."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "LEGO 11391 Wieża Zegarowa – nowy modular na 2027 rok!",
+   "url": "https://faniklockow.pl/2026/12/07/lego-11391-wieza-zegarowa-nowy-modular-na-2027-rok/",
+   "data_publikacji": "2026-12-07",
+   "data_wykrycia": "2026-12-08",
+   "typ": "premiera",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "lego.com"
+   ],
+   "notatki": "Oficjalna zapowiedz kolejnego budynku modularnego. Dane mamy od Scouta z 08.12 (3264 elementy, siedem minifigurek, zegar z druku 3D, 18+, przedsprzedaz Insiders od 1.01.2027, wylacznosc sklepu LEGO przez co najmniej trzy miesiace, 249,99 euro; listing LEGO.pl pokazuje 1119,99 zl, do rejestru RRP numer jeszcze nie wszedl). Nasza strona /zapowiedzi-lego-2027/ trzymala go DO DZIS w tabeli przeciekow z orientacyjnymi '~3260 elementow, ~1100 zl' - przepisane na dane potwierdzone i przeniesione do tabeli potwierdzonych. Czego nie mamy: tekstu premierowego. Dla AFOL-a to temat sam w sobie - dwudziestolecie kolekcji modularnej i pierwszy element z druku 3D."
   }
  ],
  "obserwacje_strategiczne": {

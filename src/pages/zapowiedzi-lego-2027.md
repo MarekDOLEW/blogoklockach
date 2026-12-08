@@ -4,7 +4,7 @@ title: "Zapowiedzi LEGO 2027: co wiadomo i co kupić już teraz"
 opis: "Wszystkie znane zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, restart Harry'ego Pottera, Marvel, DC, Star Wars na 50-lecie, przebudowana seria Super Mario, cała fala Botanicals i największy Ninjago w historii. Blisko trzydzieści pozycji ma już polskie ceny katalogowe na LEGO.pl – rozdzielamy je od przecieków. Przy każdej podpowiadamy, które zestawy z obecnej oferty warto mieć, zanim znikną."
 seo_opis: "Zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, Harry Potter, Marvel, DC, Star Wars, Super Mario, Botanicals i Ninjago. Które mają już ceny katalogowe i przedsprzedaż, a które są tylko przeciekiem."
 data: "2026-08-20"
-zaktualizowano: "2026-12-01"
+zaktualizowano: "2026-12-08"
 kategoria: "Premiery"
 faq:
   - q: "Czy zapowiedzi LEGO na 2027 rok są oficjalne?"
@@ -117,6 +117,7 @@ najważniejszą częścią tej strony.
 | [77084 P-1000](/zestaw/77084/) | 1103 | 389,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
 | [77088 Guaco's Tacos](/zestaw/77088/) | 193 | 84,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
 | [11227 Koci domek Gabi i buda Doozie](/zestaw/11227/) | 133 | 84,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [11391 Wieża zegarowa](/zestaw/11391/) | 3264 | 1119,99 zł\* | <span class="status status--ok">przedsprzedaż od 1.01</span> |
 
 **71888 to drugi największy Ninjago w naszej bazie.** 3495 elementów za 1249,99 zł daje **0,36 zł
 za element** — drogo na tle Icons, normalnie na tle dużych zestawów licencyjnych. W porównaniu
@@ -158,7 +159,6 @@ w parkach. Osiem zestawów Super Mario rozpisaliśmy w
 |---|---|---|---|---|
 | 11392 Diuna: Czerw Pustyni | ~1840 | ~560 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
 | 11395 Władca Pierścieni: Oliphant | ~2020 | ~950 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
-| 11391 Wieża zegarowa | ~3260 | ~1100 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
 | 11399 Władca Pierścieni: Helmowy Jar | ~8060 | – | VI 2027 | <span class="status status--maybe">przeciek</span> |
 | Harry Potter: 76483 Pierwszy rok w Hogwarcie | – | ~480 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
 | Harry Potter: 76479 Harry poznaje Zgredka | – | ~65 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
@@ -202,9 +202,20 @@ Drugi zestaw z tej fali przez październik nabrał konkretów. **Helmowy Jar** m
 
 <div class="galeria-setow" data-sety="10316,11377"></div>
 
-## Wieża zegarowa (11391) <span class="status status--maybe">przeciek</span>
+## Wieża zegarowa (11391) <span class="status status--ok">potwierdzone</span>
 
-Duży budynek Icons: ok. 3260 elementów, orientacyjnie ok. 1100 zł, styczeń 2027. To ok. **0,34 zł za element** – typowo dla dużych architektonicznych modeli Icons.
+**Przestało być przeciekiem 7 grudnia.** LEGO podało dane: **3264 elementy**, siedem minifigurek,
+zegar wykonany w druku 3D — pierwszy taki element w kolekcji modularnej. Przedsprzedaż dla członków
+Insiders startuje **1 stycznia 2027**, a przez co najmniej pierwsze trzy miesiące zestaw jest
+dostępny **wyłącznie w sklepie LEGO i salonach firmowych**, więc na rabaty w sieciach trzeba czekać
+do wiosny. Kolekcja budynków modularnych ma w 2027 roku dwudziestolecie.
+
+Przelicznik najlepiej czytać przez poprzednika: w strefie euro wieża kosztuje **249,99 euro**,
+dokładnie tyle co zeszłoroczna [11371 Ulica handlowa](/zestaw/11371/) — a ta miała **3456
+elementów** i polską cenę katalogową **1079,99 zł**. Nowy modular daje więc **192 elementy mniej
+za te same pieniądze**. Gwiazdka przy cenie w tabeli znaczy, że 1119,99 zł to kwota z listingu
+LEGO.pl, a nie z naszego rejestru cen katalogowych — numer wejdzie do rejestru po kontroli RRP,
+a bieżącą cenę zawsze pokazuje tabela na [podstronie zestawu](/zestaw/11391/).
 
 > **Skompletuj półkę z architekturą**
 >

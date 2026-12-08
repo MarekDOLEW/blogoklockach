@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-08 08:10 · RADAR · Do zrobienia
+
+**faniklockow.pl · 07.12** — oficjalna zapowiedź 11391 Wieża Zegarowa, kolejnego budynku modularnego.
+**Mamy?** — dane tak (Scout dopisał dziś 3264 elementy, siedem minifigurek, zegar z druku 3D, 18+, przedsprzedaż Insiders od 1.01.2027, wyłączność sklepu LEGO przez co najmniej trzy miesiące, 249,99 euro), ale **nasza strona trzymała ten numer do dziś w tabeli przecieków** z orientacyjnymi „~3260 elementów, ~1100 zł".
+**Zrobić:** — zrobione na [/zapowiedzi-lego-2027/](/zapowiedzi-lego-2027/): wiersz przeniesiony do tabeli potwierdzonych, sekcja przepisana na dane oficjalne, z porównaniem do [11371 Ulica handlowa](/zestaw/11371/) (3456 elementów w tej samej cenie euro i 1079,99 zł w Polsce — nowy modular daje 192 elementy mniej za te same pieniądze). Kwotę 1119,99 zł oznaczyłem gwiazdką: to listing LEGO.pl, nie nasz rejestr RRP, którego Scout świadomie nie zasilił. Zostaje tekst premierowy — dwudziestolecie kolekcji modularnej i pierwszy element z druku 3D to temat sam w sobie.
+**Kto:** — Piotr (tekst)
+
+**Wniosek proceduralny, drugi dzień z rzędu o tym samym** — gdy Scout przenosi numer z przecieków do danych, strona `/zapowiedzi-lego-2027/` nie aktualizuje się sama; wczoraj była to niespójna liczba wycofań, dziś przeciek, który przestał być przeciekiem.
+**Mamy?** — nie mamy żadnego mechanizmu, który by to wyłapywał.
+**Zrobić:** — przy każdym przebiegu Scouta sprawdzać, które numery ze strony zapowiedzi wyszły ze statusu „przeciek" (dopóki nie robi tego skrypt: `przecieki.json` kontra tabela przecieków na stronie).
+**Kto:** — Code (nawyk), do rozważenia automat
+
 ## 2026-12-08 05:20 · SCOUT · Do zrobienia
 
 **LEGO przedstawiło 7 grudnia modularny budynek na 2027 rok: 11391 Wieża zegarowa, 3264 elementy, siedem minifigurek, 249,99 euro, premiera 1 stycznia 2027 — kolekcja budynków modularnych ma w 2027 roku dwudziestolecie.**
