@@ -71,7 +71,7 @@ Kolumna „kto zapisuje" odzwierciedla realną konfigurację Routines
 | `wycofania.json` | Wycofania, poniedziałek 06:10 (jedyny autor) | `/wycofania/`, etykiety statusu na hubach i listingach |
 | `przecieki.json` | Scout 05:00 (jedyny autor) | `/przecieki/` |
 | `known_sets.json` | Scout 05:00 | nic — stan runnera |
-| `konkurencja_baza.json` | Radar 08:00 | nic — stan runnera |
+| `konkurencja_baza.json` | Radar 06:53 (do 08.12.2026: 08:00) | nic — stan runnera |
 | `karty_setow.json` | `import-karty.py` z paczek Piotra (sesja) | opis, metryka i FAQ na hubie; wyjątek indeksowalności „karta" |
 | `rrp_potwierdzone.json` | `wczytaj-rrp.mjs` (Dane wt z listingu lego.pl; sesje) — write-once | cena katalogowa o najwyższym pierwszeństwie, rabaty, odsiew |
 | `deale_potwierdzone.json` | ręcznie po sprawdzeniu w sklepie (od 16.09.2026) | odblokowanie oferty poniżej 50% potwierdzonego RRP |

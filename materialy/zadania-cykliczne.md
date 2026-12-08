@@ -149,7 +149,7 @@ z 14.09.2026 (czas PL):
 Poza poniedziałkiem chodzą tylko trzy zadania codzienne (05:00, 08:00, 08:30)
 plus **Herzfaden w środę o 11:00**. *(Rozkład z 14.09 — od tego czasu doszły
 codzienne Zdjęcia → R2 04:30 i Alerty cen 09:30 (od 30.11.2026 10:32), wtorkowe Dane wt 05:30 oraz
-poniedziałkowe Harmonogram z konta 07:45 i Przypomnienie: Empik 08:15; aktualny
+poniedziałkowe Harmonogram z konta 07:45 i Przypomnienie: Empik 08:15; Radar od 09.12.2026 o 06:53 — prośba Piotra, żeby raport był w skrzynce przed jego porannym monitoringiem; aktualny
 obraz daje blok generowany wyżej.)*
 
 **Rozsunięcie 14.09.2026.** Były dwie kolizje, obie po cichu dzielące limit
@@ -175,7 +175,7 @@ Tamta kolizja przez to wisiała niezauważona.
 |---|---|
 | Scout nowości (codziennie 05:00) | `sety.json`, `known_sets.json`, `przecieki.json`; sygnały wycofań do `DZIENNIK.md` |
 | Wycofania (pon 06:10) | `wycofania.json` (jedyny autor); adnotacje pod sygnałami Scouta w `DZIENNIK.md` |
-| Radar konkurencji (codziennie 08:00) | `konkurencja_baza.json`; wpis „RADAR · Do zrobienia" w `DZIENNIK.md` |
+| Radar konkurencji (codziennie 06:53; do 08.12.2026 o 08:00) | `konkurencja_baza.json`; wpis „RADAR · Do zrobienia" w `DZIENNIK.md` |
 | Łowca promocji (codziennie 08:30) | `oferty_feed.json` (klucze `mediaexpert`, `planetaklockow`, `allegro`, `empik` przy zrzucie; `lidl` codziennie przez `ceneo-feed.mjs`; `smyk` w piątki), `ceny_baza.json`, `redirects.json` (gałęzie `planetaklockow`, `allegro`, `empik` przez `empik-redirects.mjs`), `sety.json` (oferty), `obrazy.json`, `src/pages/deale/*.md`, `src/data/historia-cen/RRRR-MM.jsonl`; w poniedziałek `materialy/kontrola-linkow-RRRR-MM-DD.md` (od 21.09) |
 | Dane wt 05:30 (LEGO.pl + Ceneo + Smyk) | `oferty_feed.json` (`lego`, `ceneo`, `smyk`), `sety.json` (oferty `lego`, `smyk`, `ekskluzyw`), `katalog.json` (`status`, `ekskluzyw`, `lego_pl_widziano`, nowe numery z Rebrickable), `rrp_potwierdzone.json`, `redirects.json` (`lego`, `ceneo`), `obrazy.json` |
 | Harmonogram z konta (pon 07:45, sesja Code, od 22.09) | `materialy/zadania-cykliczne.md` (sekcja HARMONOGRAM), `materialy/routine-prompty.md` |

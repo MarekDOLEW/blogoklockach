@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-08 · CODE · Radar konkurencji przeniesiony na 06:53
+
+**Prośba Piotra (przez Marka): raport Radaru ma być w skrzynce przed jego porannym monitoringiem, żeby szkice aktualności zdążyły na pierwszą rundę publikacji.** Cron `CRON_TZ=Europe/Warsaw 53 6 * * *` (było `0 8 * * *`), nazwa „LEGO 06:53 — Radar konkurencji”. Okno 06:45–07:30 jest wolne od innych runnerów LEGO (Wycofania pon 06:10 i Dane wt 05:30 kończą się przed 06:00; Harmonogram pon 07:45 to osobna sesja); Radar trwa 5–15 min, więc mail przyjdzie ok. 07:00–07:10. Pierwszy przebieg w nowej godzinie: 09.12. Blok HARMONOGRAM w `materialy/zadania-cykliczne.md` przepisze poniedziałkowy odczyt z konta. Również dziś: tytuł SEO tekstu 0079 skrócony do 59 znaków (83be19b).
+
 ## 2026-12-08 08:55 · SKRZYNKA · Teksty 0078 i 0079 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit a164618, powiadomienie wysłane, źródła (0079 z 5 zdjęciami) przeniesione do opublikowane/.**
