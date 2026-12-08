@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-08 14:55 · SKRZYNKA · Tekst 0078 — aktualizacja ze zdjęciami (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit 122c568, powiadomienie wysłane.** Piotr dosłał 0078 z trzema zdjęciami (grafika programu, karta w aplikacji, 40914 Szafa grająca) i podpisem „Zdjęcia: © The LEGO Group”; treść bez innych zmian, artykuł nie miał poprawek sesji od publikacji. Data 08.12 zostaje, `zaktualizowano` 08.12, okładka z pierwszego zdjęcia. https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/
+
 ## 2026-12-08 · CODE · Radar konkurencji przeniesiony na 06:53
 
 **Prośba Piotra (przez Marka): raport Radaru ma być w skrzynce przed jego porannym monitoringiem, żeby szkice aktualności zdążyły na pierwszą rundę publikacji.** Cron `CRON_TZ=Europe/Warsaw 53 6 * * *` (było `0 8 * * *`), nazwa „LEGO 06:53 — Radar konkurencji”. Okno 06:45–07:30 jest wolne od innych runnerów LEGO (Wycofania pon 06:10 i Dane wt 05:30 kończą się przed 06:00; Harmonogram pon 07:45 to osobna sesja); Radar trwa 5–15 min, więc mail przyjdzie ok. 07:00–07:10. Pierwszy przebieg w nowej godzinie: 09.12. Blok HARMONOGRAM w `materialy/zadania-cykliczne.md` przepisze poniedziałkowy odczyt z konta. Również dziś: tytuł SEO tekstu 0079 skrócony do 59 znaków (83be19b).
