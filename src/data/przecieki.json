@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-07",
+  "zaktualizowano": "2026-12-08",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -177,8 +177,12 @@
     }
    ],
    "dodano": "2026-09-15",
-   "uwagi": null,
-   "rozstrzygniecie": null
+   "uwagi": " | 08.12.2026: rozstrzygnięte — LEGO przedstawiło zestaw 7 grudnia, dane twarde z listy katalogowej Bricksetu dla Icons 2027 (3264 elementy, 249,99 euro), wiek, liczba minifigurek i terminy z materiału StoneWars z 07.12.2026. Pewność prognozy zostaje „srednia” — taka była w chwili zapisu.",
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-08",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, nazwa i termin się potwierdziły: Wieża zegarowa to modularny budynek na 2027 rok, z premierą 1 stycznia. Liczba elementów wyszła niemal co do sztuki — 3264 wobec 3260 zapowiadanych — a cena 249,99 euro to po przeliczeniu około 1060 zł, czyli mniej więcej tyle, ile podawało źródło. Doszły szczegóły, których przeciek nie znał: siedem minifigurek, zegar wykonany w druku 3D i wyłączność sklepu LEGO przez pierwsze trzy miesiące."
+   }
   },
   {
    "id": "helmowy-jar",

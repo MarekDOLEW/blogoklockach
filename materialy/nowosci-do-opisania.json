@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-07",
-    "liczba_pozycji": 221
+    "aktualizacja": "2026-12-08",
+    "liczba_pozycji": 236
   },
   "baza": [
     "10280",
@@ -2846,6 +2846,111 @@
       "seria": "BrickHeadz",
       "premiera": "2027",
       "dodano": "2026-12-07"
+    },
+    {
+      "nr": "11046",
+      "nazwa": "Kreatywny ogród kwiatowy ze zwierzętami",
+      "seria": "Classic",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11088",
+      "nazwa": "Księżniczka Bella w zaczarowanym zamku",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11091",
+      "nazwa": "Stajnia z małymi zwierzątkami",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11092",
+      "nazwa": "Remiza i wóz strażacki z drabiną",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11093",
+      "nazwa": "Wyścigówki F1 i LEGO Racing F1 ACADEMY",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11094",
+      "nazwa": "Zwierzęta na farmie z traktorem",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11096",
+      "nazwa": "Zestaw 3 w 1: dzikie zwierzęta z małymi",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11098",
+      "nazwa": "Wieża do układania i liczenia Hopsy",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11100",
+      "nazwa": "Kąpielowa zabawa: zwierzątka w kółkach",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11102",
+      "nazwa": "Lotnisko: pierwszy lot samolotem",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11229",
+      "nazwa": "Kreatywne kwiaty",
+      "seria": "Classic",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11391",
+      "nazwa": "Wieża zegarowa",
+      "seria": "Icons",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11392",
+      "nazwa": "Diuna: Szej-Hulud — czerw pustyni z Arrakis",
+      "seria": "Icons",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "30737",
+      "nazwa": "Żółta kaczuszka — saszetka",
+      "seria": "DUPLO",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
+    },
+    {
+      "nr": "40977",
+      "nazwa": "Serca miłości",
+      "seria": "Seasonal",
+      "premiera": "2027-01",
+      "dodano": "2026-12-08"
     }
   ]
 }
