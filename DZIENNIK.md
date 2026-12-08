@@ -500,6 +500,7 @@ Marek 01.12 do raportu z 30.11: „zgoda na decyzję 1 i 2, trzecią olej". **De
 **Zrobić:** — w `scripts/smyk-odswiez.mjs` zapisywać dzień odczytu także dla zestawu wyprzedanego (np. `daty.smyk` zostaje przy braku `oferty.smyk`, albo osobne `smyk_sprawdzono`), a `--stare` brać tylko karty bez dzisiejszego sprawdzenia; do tego w trybie Firecrawl pomijać `--stare`, gdy błędów jest mniej niż 30 (tak mówi prompt „Dane wt").
 **Kto:** — Code (skrypt)
 ↻ 2026-12-07 (Kontroler): nadal aktualne, ale bez pilności — blokada puściła; poprawka ma znaczenie tylko przy nawrocie.
+↻ 2026-12-08 (Dane wt): nawrót, dziś znów pilne — próbka curl-em (12 kart) wyszła czysta, więc pierwszy przebieg poszedł curl-em i oberwał 611/704 błędów (próbka za krótka, by złapać blokadę narastającą w trakcie, nie od startu — to osobna usterka od tej z `--stare`). `--stare` przełączył się na Firecrawl i doczytał 642 karty (385 z ceną, 257 niedostępnych, 0 błędów, 642 kredyty) — w tym 31 kart już znanych jako niedostępne z pierwszego przebiegu, czyli dokładnie ten koszt, o którym mówi ten wpis. Dodatkowo do zrobienia: próbka startowa powinna być większa albo przebieg powinien kontrolować odsetek blokad w trakcie, nie tylko na starcie.
 
 **Prompt „Dane wt" (krok 6a) i nagłówek kosztu („ok. 75 kredytów") mówią „Smyk bez kredytów Firecrawla" — od 01.12 krok 6a kosztuje ~704 kredyty tygodniowo, a runner czytając prompt może uznać spadek kredytów za anomalię.**
 **Mamy?** — częściowo: skrypt robi swoje niezależnie od promptu; nieaktualne jest tylko zdanie w prompcie.
