@@ -4,7 +4,10 @@ title: "LEGO Insiders – jak działa program i kiedy punkty naprawdę się opł
 opis: "Jak działa LEGO Insiders, ile są warte punkty i kiedy zakup na LEGO.pl z punktami naprawdę się opłaca. Przelicznik, nagrody i pułapki programu."
 seo_tytul: "LEGO Insiders – jak działa i czy się opłaca"
 data: "2026-12-08"
+zaktualizowano: "2026-12-08"
 kategoria: "Poradniki"
+okladka: "/zdjecia/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/1.webp"
+okladka_alt: "Program LEGO Insiders – grafika z oficjalnej strony programu"
 faq:
   - q: "Czy LEGO Insiders jest darmowe?"
     a: "Tak. Udział w programie nic nie kosztuje. Potrzebne jest tylko konto LEGO i ukończone 18 lat."
@@ -18,6 +21,7 @@ faq:
 
 LEGO Insiders to bezpłatny program lojalnościowy LEGO, następca dawnego LEGO VIP. Za zakupy na LEGO.com i w salonach LEGO Store dostajesz punkty, które potem wymieniasz na zniżkę albo nagrody. Zapisać się warto, bo nic to nie kosztuje, a punkty dostaje się nawet za zestawy kupione w innych sklepach. Trzeba jednak wiedzieć, ile są warte. Przy zwykłych zakupach wraca około 5% wydanej kwoty, więc dla samych punktów nie warto przepłacać. Program naprawdę się opłaca dopiero wtedy, gdy LEGO mnoży punkty, obniża ceny dla członków albo dokłada upominek.
 
+![Program LEGO Insiders – grafika z oficjalnej strony programu](/zdjecia/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/1.webp)
 ## Jak dołączyć
 
 Wystarczy konto LEGO i ukończone 18 lat. Rejestracja na LEGO.pl trwa kilka minut, a do programu można się też zapisać w salonie LEGO Store. W tym drugim przypadku trzeba potem połączyć członkostwo z kontem na stronie, inaczej nie zadziała ono przy zakupach w internecie. Jedna osoba może mieć tylko jedno konto. Program jest przeznaczony dla klientów prywatnych, a firmy nie mogą zbierać punktów.
@@ -26,6 +30,7 @@ Dziecko może mieć własne konto LEGO (do 16 lat za zgodą rodzica) i korzysta�
 
 Po rejestracji dostajesz elektroniczną kartę LEGO Insiders, którą można dodać do Apple Wallet lub Google Pay i pokazywać przy kasie w salonie LEGO Store. Od maja 2026 roku w Polsce działa też aplikacja LEGO Insiders na iOS i Androida. Można w niej sprawdzać saldo punktów, robić zakupy i odbierać nagrody.
 
+![Karta LEGO Insiders w aplikacji LEGO na telefonie](/zdjecia/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/2.webp)
 ## Ile punktów dostajesz za zakupy
 
 W Polsce za każdą wydaną złotówkę dostaje się 1,5 punktu. Liczy się kwota zapłacona po wszystkich rabatach, bez kosztów dostawy. Zakup za 400 zł daje więc 600 punktów, a zakup za 1000 zł 1500 punktów. Przy zamówieniu na LEGO.pl trzeba być zalogowanym jeszcze przed płatnością. W salonie punkty trafiają na konto od razu. Przy zakupach przez internet pojawiają się dopiero po wysłaniu paczki i pobraniu płatności, a potem może to potrwać jeszcze do doby. W przedsprzedaży oznacza to czekanie do dnia wysyłki.
@@ -64,6 +69,7 @@ Sytuacja zmienia się w kilku przypadkach:
 - **Upominki przy zakupie.** Część upominków na LEGO.pl jest zarezerwowana dla uczestników programu, a część jest dostępna dla wszystkich. Zawsze widać to w warunkach akcji. Wartość upominku warto doliczyć do rachunku, jeśli zestaw-prezent naprawdę Cię interesuje.
 - **Zestawy dostępne tylko w LEGO.** Gdy zestawu nie ma w innych sklepach, punkty są po prostu dodatkiem do zakupu, który i tak zrobisz na LEGO.pl. Członkowie mają też czasem wcześniejszy dostęp do wybranych nowości, jeszcze przed ich premierą dla wszystkich.
 
+![40914 Szafa grająca retro – upominek z Weekendu LEGO Insiders 2026](/zdjecia/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/3.webp)
 Trzeba pamiętać, że promocje w programie nie zawsze się łączą. Na przykład warunki grudniowych podwójnych punktów wykluczały łączenie z inną ofertą Insiders, zniżką lub kuponem. Przed większym zakupem warto więc przeczytać warunki konkretnej akcji.
 
 ## Na co uważać
@@ -94,3 +100,5 @@ Tak, po 18 miesiącach bez zdobywania lub wydawania punktów. Każda aktywność
 ### Czy dostanę punkty za zestaw kupiony w innym sklepie?
 
 Tak, jeśli zarejestrujesz go kodem QR z instrukcji. Za każdy zarejestrowany zestaw LEGO przyznaje 20 punktów, ale niektóre starsze i małe zestawy nie mają kodu.
+
+Zdjęcia: © The LEGO Group.
