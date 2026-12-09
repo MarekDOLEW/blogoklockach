@@ -168,6 +168,14 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-09 14:55 · SKRZYNKA · Teksty 0081–0083 i recenzja 032 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit bc0cefc, powiadomienie wysłane, źródła przeniesione do opublikowane/ (bez zdjęć).** Bez problemów i uwag importera.
+- 0081 Aktualności: https://tylkoklocki.pl/artykuly/swiateczny-piernikowy-lampion-40904-gratis-na-lego-pl-od-330-zl/
+- 0082 Premiery: https://tylkoklocki.pl/artykuly/lego-icons-11394-mlody-buldog-francuski-oficjalnie-1417-elementow/
+- 0083 Premiery: https://tylkoklocki.pl/artykuly/lego-art-31222-vincent-van-gogh-kwitnacy-migdalowiec-oficjalnie/
+- Recenzja 032: https://tylkoklocki.pl/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/
+
 ## 2026-12-09 · CODE · Raporty runnerów także na Gmail Piotra (+piotr)
 
 **Piotr „nie dostał żadnych maili”. Log Resend: wszystkie raporty (Radar, Scout, Łowca, Kontroler, Opublikowane) mają status delivered, w tym dzisiejszy Radar o 06:58 — ale raporty runnerów szły tylko na `piotrmaculewicz@interia.pl`.** Monitoring Piotra (jego Claude) czyta Gmail `tylkoklockiblog+piotr@gmail.com`, a tam trafiały wyłącznie maile skrzynki tekstów (klucz `teksty`). Od dziś `+piotr` jest też w kluczach promocje, nowosci, wycofania, konkurencja i kontroler w `src/data/raporty_mail.json` — działa od następnego przebiegu każdego runnera. Jeśli Piotr nie widzi też maili na Interii, mimo statusu delivered leżą najpewniej w jego spamie (nadawca `raporty@tylkoklocki.pl`).
