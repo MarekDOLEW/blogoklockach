@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-08",
-  "przebieg": "scheduled 2026-12-08 08:00",
+  "ostatnia_aktualizacja": "2026-12-09",
+  "przebieg": "scheduled 2026-12-09 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 482,
+  "liczba_wpisow": 485,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-08 (Radar): spokojny dzien u konkurencji - jedna nowa publikacja (11391 Wieza zegarowa na faniklockow), reszta to nocne republikacje ich cyklu 2027 i codzienna aktualizacja strony ofert. Z tej jednej publikacji wyszla jednak nasza wlasna zaleglosc: /zapowiedzi-lego-2027/ trzymalo 11391 w tabeli PRZECIEKOW z orientacyjnymi '~3260 elementow, ~1100 zl', podczas gdy Scout wpisal dzis do sety.json dane oficjalne (3264 elementy, siedem minifigurek, zegar z druku 3D, przedsprzedaz Insiders od 1.01.2027, wylacznosc sklepu LEGO przez min. trzy miesiace, 249,99 euro). Przepisane: wiersz przeniesiony do tabeli potwierdzonych, sekcja opisowa na danych oficjalnych, z porownaniem do 11371 Ulica handlowa (3456 elementow w tej samej cenie euro i 1079,99 zl w Polsce, czyli nowy modular daje 192 elementy mniej za te same pieniadze). Cene 1119,99 zl oznaczylem gwiazdka z wyjasnieniem, ze to kwota z listingu LEGO.pl, nie z naszego rejestru RRP - rejestr jest write-once i Scout swiadomie go nie zasilil. WNIOSEK PROCEDURALNY, drugi dzien z rzedu o tym samym: gdy Scout dopisuje numer z przeciekow do danych, strona /zapowiedzi-lego-2027/ nie aktualizuje sie sama - warto sprawdzac przy kazdym jego przebiegu, ktore numery wyszly ze statusu 'przeciek'. Kolejne okno gratisowe: strona promocji LEGO.com (zaciag 08.12) nadal nie zna 40904 ani terminow po 8.12 - jedyne trafienie na 'ampion' to 'Champions' w liscie serii, wiec weryfikacja progu zostaje na 9.12 z rana. zklockow: czwarty dzien bez nowego bloku. promoklocki: szosty dzien bez zmian strukturalnych. Fala styczniowa: z 93 brakujacych numerow zostaje 17."
+  "obserwacje_biezace": "2026-12-09 (Radar): PROG POTWIERDZONY, I TO JEST DZISIEJSZA RZECZ. Regulamin na stronie promocji LEGO.com (zaciag z dzisiejszego rana): gratis 40904 Swiateczny piernikowy lampion do zamowien za CO NAJMNIEJ 330 zl, 9-16 grudnia, online plus LEGO Store plus telefon, jeden na gospodarstwo, wycena 74,99 zl, 126 elementow, 8+. Trzy wnioski. (1) Prog spadl z 625 na 330 zl, czyli pierwsza grudniowa akcja, ktora ma sens przy jednym srednim zestawie - upominek to 23% progu wobec 15% przy 40903. (2) PODWOJNYCH PUNKTOW W TYM OKNIE NIE MA - polskie serwisy zapowiadaly je na 9-15.12, na stronie promocji nie ma dzis ani slowa o punktach. (3) Kwote trafil niemiecki StoneWars ('prawdopodobnie 80 euro' = ok. 330 zl), a nie polskie serwisy, ktore od 02.12 pisaly o 310 zl - warto to zapamietac przy wazeniu zrodel. Kalendarz promocji przepisany: nowa tabela regulaminowa dla okna 9-16.12, okno 2-8.12 przeniesione pod podnaglowek ze statusem 'zakonczone', akapit prognozy usuniety, naglowki i spis okien zaktualizowane. W sety.json poprawione 40904: nazwa na oficjalna ('Swiateczny piernikowy lampion'), bez_rrp i trzy opisy na dane z regulaminu (bylo: '17,99 euro, niemiecki prog prawdopodobnie 80 euro, polskiego nikt nie potwierdzil'). zklockow: blok z 8 grudnia ma trzy pozycje i wszystkie mamy. promoklocki: siodmy dzien bez zmian strukturalnych. U konkurencji nowy format: fanklockow wprowadzil 'mikroPoradnik' - krotka forma pod jedna akcje."
  },
  "publikacje": [
   {
@@ -5702,6 +5702,43 @@
     "lego.com"
    ],
    "notatki": "Oficjalna zapowiedz kolejnego budynku modularnego. Dane mamy od Scouta z 08.12 (3264 elementy, siedem minifigurek, zegar z druku 3D, 18+, przedsprzedaz Insiders od 1.01.2027, wylacznosc sklepu LEGO przez co najmniej trzy miesiace, 249,99 euro; listing LEGO.pl pokazuje 1119,99 zl, do rejestru RRP numer jeszcze nie wszedl). Nasza strona /zapowiedzi-lego-2027/ trzymala go DO DZIS w tabeli przeciekow z orientacyjnymi '~3260 elementow, ~1100 zl' - przepisane na dane potwierdzone i przeniesione do tabeli potwierdzonych. Czego nie mamy: tekstu premierowego. Dla AFOL-a to temat sam w sobie - dwudziestolecie kolekcji modularnej i pierwszy element z druku 3D."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Świąteczny piernikowy lampion – nowy gratis do zakupów na LEGO.com!",
+   "url": "https://faniklockow.pl/2026/12/08/swiateczny-piernikowy-lampion-nowy-gratis-do-zakupow-na-lego-com/",
+   "data_publikacji": "2026-12-08",
+   "data_wykrycia": "2026-12-09",
+   "typ": "promocja",
+   "ocena": "PRZEBIJAMY",
+   "sklepy_linkowane": [
+    "lego.com"
+   ],
+   "notatki": "Wydali to DZIEN PRZED startem akcji, czyli przed pojawieniem sie regulaminu. Kwota, ktora krazyla u nich od 02.12 (ich lista gratisow: 'min. 310 zl, kwota do potwierdzenia'), nie zgadza sie z regulaminem: LEGO podaje CO NAJMNIEJ 330 zl, 9-16 grudnia, online plus LEGO Store plus telefon, wycena upominku 74,99 zl, 126 elementow, 8+. Tresci ich wpisu nie czytalem (ich RSS oddaje pusty excerpt, a nie chcialem wydawac kredytu na strone, ktorej teza i tak jest rozstrzygnieta regulaminem). Nasz kalendarz ma teraz regulaminowa tabele i zapis, ze podwojnych punktow w tym oknie NIE MA - oni zapowiadali je na 9-15.12."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "mikroPoradnik LEGO.pl: Piernikowy lampion od 9.12.2026",
+   "url": "https://fanklockow.pl/mikroporadnik-lego-pl-piernikowy-lampion-od-9-12-2026/",
+   "data_publikacji": "2026-12-08",
+   "data_wykrycia": "2026-12-09",
+   "typ": "promocja",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [
+    "lego.com"
+   ],
+   "notatki": "Nowy u nich format: 'mikroPoradnik' - krotka forma pod jedna akcje promocyjna, osobno od duzego 'Poradnika LEGO.pl'. Nazywaja lampion 'ostatnim tegorocznym gratisem do zakupow'; regulamin tego nie przesadza, konczy akcje na 16 grudnia i nie mowi nic o tym, czy po niej cos jeszcze bedzie."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Zapowiedzi serii LEGO Lord Of The Rings na 2027 rok",
+   "url": "https://faniklockow.pl/2026/12/08/zapowiedzi-serii-lego-lord-of-the-rings-na-2027-rok/",
+   "data_publikacji": "2026-12-08",
+   "data_wykrycia": "2026-12-09",
+   "typ": "premiera",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Kolejny odcinek cyklu seria-po-serii, tym razem Wladca Pierscieni. U nas 11395 Oliphant i 11399 Helmowy Jar siedza w tabeli przeciekow na /zapowiedzi-lego-2027/ - do sprawdzenia przy kolejnym przebiegu Scouta, czy wyszly ze statusu przecieku."
   }
  ],
  "obserwacje_strategiczne": {

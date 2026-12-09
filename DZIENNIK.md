@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-09 07:10 · RADAR · Do zrobienia
+
+**Próg kolejnego gratisu potwierdzony regulaminem — i jest niższy, niż ktokolwiek pisał.** [40904 Świąteczny piernikowy lampion](/zestaw/40904/): zakupy za **co najmniej 330 zł**, **9–16 grudnia**, online, w LEGO Store i telefonicznie, jeden na gospodarstwo domowe, wycena LEGO 74,99 zł, 126 elementów, 8+.
+**Mamy?** — tak, od dziś z regulaminu: [kalendarz promocji](/kalendarz-promocji-lego/#grudzien-punkty) ma nową tabelę dla okna 9–16.12, okno 2–8.12 zjechało pod podnagłówek ze statusem „zakończone", a akapit z prognozą zniknął. W `sety.json` poprawiłem 40904: oficjalna nazwa i opisy na danych z regulaminu zamiast „17,99 euro, niemiecki próg prawdopodobnie 80 euro".
+**Zrobić:** — zrobione. Trzy rzeczy warte zapamiętania: próg spadł z 625 na 330 zł (upominek to 23% progu wobec 15% przy 40903, czyli pierwsza grudniowa akcja sensowna przy jednym średnim zestawie); **podwójnych punktów w tym oknie nie ma**, choć polskie serwisy zapowiadały je na 9–15.12; kwotę trafił niemiecki StoneWars („prawdopodobnie 80 euro"), a nie polskie serwisy pisząc o 310 zł.
+**Kto:** — Code (zrobione)
+
+**Do sprawdzenia przy kolejnym przebiegu Scouta** — faniklockow wydał wczoraj zapowiedzi serii Władca Pierścieni na 2027, a u nas 11395 Oliphant i 11399 Helmowy Jar nadal stoją w tabeli przecieków na [/zapowiedzi-lego-2027/](/zapowiedzi-lego-2027/).
+**Mamy?** — tylko jako przecieki z orientacyjnymi liczbami.
+**Zrobić:** — po przebiegu Scouta sprawdzić, czy te numery weszły do `sety.json` z danymi oficjalnymi, i wtedy przenieść je do tabeli potwierdzonych (to ten sam nawyk, który wczoraj wyłapał 11391).
+**Kto:** — Code (nawyk)
+
 ## 2026-12-09 05:20 · SCOUT · Do zrobienia
 
 **LEGO pokazało 8 grudnia dwie duże nowości dla dorosłych: 11394 Młody buldog francuski (Icons, 1417 elementów, 129,99 euro, 18+) i 31222 Vincent van Gogh — Kwitnący migdałowiec (Art, 2903 elementy, 219,99 euro, 18+), oba z premierą 1 stycznia 2027 i oba bez naklejek.**

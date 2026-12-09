@@ -41,7 +41,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">18–19.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem tramwaju</b> – listopadowy odpowiednik wrześniowej akcji, 15:00–17:00 w salonach, ograniczona liczba sztuk</a></li>
 <li><span class="okna__data">30.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — koniec tygodnia Black Friday</b> – dwa polybagi przy zakupach od 210 zł (30719 wymagał Insiders, 30718 nie) i 40888 do zakupu obejmującego 21375 Godzillę; cały tydzień BF/CM zamknął się 30.11 o północy</a></li>
 <li><span class="okna__data">27–29.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Dwa gratisy progowe Black Friday</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, bez wymogu Insiders; okno zamknęło się 29.11, dzień przed końcem tygodnia BF</a></li>
-<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Święta, okno punktowe 2–8.12 i 304 wycofania</b> – podwójne punkty na osiem serii, dwa gratisy progowe, ostatnie terminy dostaw przed Wigilią i ostatni miesiąc tych zestawów w LEGO.com</a></li>
+<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Święta, gratis od 330 zł do 16.12 i 304 wycofania</b> – próg upominku spadł z 625 na 330 zł, punkty się skończyły, zostają terminy dostaw przed Wigilią i ostatni miesiąc tych zestawów w LEGO.com</a></li>
 </ul>
 
 <span class="status status--ok">potwierdzone</span> to termin oficjalnie ogłoszony, <span class="status status--maybe">przewidywane</span> – powtarzalny wzorzec z poprzednich lat, data może się przesunąć.
@@ -650,7 +650,7 @@ odwieżyliśmy 12 listopada). Jeśli i tak kupujesz w Smyku zestaw z tej półki
 poduszkę dodaj; jeśli ten sam zestaw jest taniej w innym sklepie, policz różnicę,
 zanim dopłacisz.
 
-<h2 id="grudzien">Grudzień: 304 wycofania, zero premier i okno punktowe 2–8.12 <span class="status status--trwa">trwa</span></h2>
+<h2 id="grudzien">Grudzień: 304 wycofania, zero premier i gratis od 330 zł do 16.12 <span class="status status--trwa">trwa</span></h2>
 
 **Tydzień Black Friday jest zamknięty i to zmienia zasadę zakupową na ten miesiąc.**
 Przez listopad sensowna rada brzmiała „poczekaj do końca miesiąca". Teraz jest odwrotnie: największe
@@ -680,9 +680,21 @@ To jest najważniejsza liczba grudnia i nie ma nic wspólnego z promocjami. Na [
 
 Wyjątkiem są zestawy w dystrybucji wyłącznie LEGO.com, oznaczone u nas jako [ekskluzywne](/ekskluzywne/). Tam po końcu produkcji nie ma dokąd pójść i zostaje rynek wtórny, zwykle drożej.
 
-<h3 id="grudzien-punkty">Okno punktowe 2–8.12: podwójne punkty na osiem serii i dwa gratisy <span class="status status--trwa">trwa</span></h3>
+<h3 id="grudzien-punkty">Gratis od 330 zł do 16 grudnia — i okno punktowe, które się zamknęło <span class="status status--trwa">trwa</span></h3>
 
-Przewidywane okno się otworzyło. Wszystkie trzy akcje poniżej mają potwierdzenie w **regulaminach na stronie promocji LEGO.com** (sprawdzone 2 grudnia), nie w zapowiedziach serwisów:
+**9 grudnia LEGO wymieniło akcję i to jest najważniejsza zmiana tego miesiąca dla mniejszych zamówień.** Zamiast gratisu od 625 zł jest gratis **od 330 zł**, a podwójnych punktów nie ma już w ogóle. Potwierdzenie z regulaminu na stronie promocji LEGO.com, sprawdzone dziś:
+
+| Akcja | Warunek | Termin |
+|---|---|---|
+| gratis [40904 Świąteczny piernikowy lampion](/zestaw/40904/) (126 elementów, 8+, wycena LEGO 74,99 zł) | zakupy LEGO za **co najmniej 330 zł**, bez ograniczenia do serii | **9–16.12**, online, w LEGO Store i telefonicznie |
+
+Przy progu 330 zł i gratisie wycenianym na 74,99 zł proporcja wygląda inaczej niż przez cały listopad: **upominek to 23% progu**, a nie 15% jak przy 40903 i 7% jak przy wrześniowych akcjach od 745 zł. To pierwsza grudniowa akcja, która ma sens także przy jednym średnim zestawie w koszyku, a nie tylko przy dużym zakupie. Warunki są te same co zwykle: jeden zestaw na gospodarstwo domowe, bez parków i sklepów certyfikowanych, i bez zakupów zrobionych wcześniej.
+
+**Czego w tym oknie nie ma: podwójnych punktów.** Polskie serwisy fanowskie zapowiadały je na 9–15 grudnia razem z lampionem. Na stronie promocji nie ma dziś ani słowa o punktach — a próg gratisu wyszedł na **330 zł**, nie 310 zł, o których pisały. Kwotę trafił niemiecki StoneWars („prawdopodobnie 80 euro").
+
+<h4 id="grudzien-okno-1">Okno 2–8.12: co dawało <span class="status status--ok">zakończone</span></h4>
+
+Zamknęło się 8 grudnia. Zapis zostaje, bo to punkt odniesienia dla progów: wszystkie trzy akcje były potwierdzone **regulaminami na stronie promocji LEGO.com** (sprawdzone 2 grudnia), nie zapowiedziami serwisów:
 
 | Akcja | Warunek | Termin |
 |---|---|---|
@@ -692,7 +704,7 @@ Przewidywane okno się otworzyło. Wszystkie trzy akcje poniżej mają potwierdz
 
 Dwie rzeczy, które regulamin mówi wprost, a które łatwo przeoczyć: punkty liczą się **bez podatków, dostawy i kart podarunkowych**, a oferty punktowej **nie można łączyć z inną ofertą Insiders, zniżką ani kuponem**. Gratisy są po jednym na gospodarstwo domowe i nie obowiązują w parkach ani w sklepach certyfikowanych.
 
-**Czy to zmienia zasadę zakupową grudnia? Nie.** Podwójne punkty to około 5% zamówienia zwrócone w punktach, a gratis przy 625 zł ma sens tylko wtedy, gdy te 625 zł wydasz i tak – próg dobity drobnicą kosztuje więcej, niż daje. **Samo okno nie daje ani złotówki rabatu** – punkty i gratisy to nie obniżka ceny. Niezależnie od niego działa na LEGO.com stała sekcja „Czyszczenie magazynu" z przecenami do 40%, ale to nie część tej akcji i nie ruszyła dla niej: ceny w niej sprawdzone 5 grudnia są te same co 1 grudnia. Zestaw z listy wycofań nadal kupujesz dlatego, że się kończy, a nie dlatego, że potaniał.
+**Zasada zakupowa, która obowiązuje w obu oknach.** Ani punkty, ani gratisy **nie są obniżką ceny** – zestaw kosztuje tyle samo. Gratis ma sens tylko wtedy, gdy próg wydasz i tak; próg dobity drobnicą kosztuje więcej, niż daje upominek. Niezależnie od tych akcji działa na LEGO.com stała sekcja „Czyszczenie magazynu" z przecenami do 40%, ale to nie część żadnej z nich i nie ruszyła dla nich: ceny w niej sprawdzone 5 grudnia były te same co 1 grudnia. Zestaw z listy wycofań nadal kupujesz dlatego, że się kończy, a nie dlatego, że potaniał.
 
 Dla porządku: tak wyglądały poprzednie okna tego roku i to z nich wynikał rytm mniej więcej comiesięczny:
 
@@ -703,9 +715,7 @@ Dla porządku: tak wyglądały poprzednie okna tego roku i to z nich wynikał ry
 | [13–19.10 – drugie okno października](#pazdziernik-punkty) | punkty na całe zamówienie plus gratis 40909 od 745 zł |
 | [20–27.10 – trzecie okno października](#pazdziernik-kumulacja) | trzy gratisy naraz: od 165 zł, od 625 zł i od 670 zł w Star Wars, bez punktów |
 
-Grudniowe okno potwierdza wzorzec, który widać w tej tabeli: LEGO ogłasza takie akcje **z dnia na dzień**, a próg gratisu (625 zł) to dokładnie ta sama kwota, która pojawiła się w trzecim oknie października. Przy zamówieniu za 700 zł podwójne punkty to jakieś 35 zł ekstra – mniej, niż potrafi dać zwykła przecena w sklepie zewnętrznym.
-
-**Co przychodzi po 8 grudnia – i czego wciąż nie wiemy.** Następny gratis jest już znany z nazwy i z danych: [40904 Piernikowy lampion świąteczny](/zestaw/40904/), 126 elementów, 8+, wyceniony przez LEGO na 17,99 euro, **do koszyka od 9 grudnia**. Tyle jest pewne. Progu zamówienia **nie podało jeszcze żadne źródło dla Polski**: niemiecki serwis StoneWars pisze o „prawdopodobnie 80 euro", polskie serwisy fanowskie o około 310 zł – i same stawiają przy tej kwocie znak zapytania. **Na stronie promocji LEGO.com nie ma ani tego zestawu, ani terminów po 8 grudnia** (sprawdzone 5 grudnia), więc do tabeli powyżej go nie wstawiamy. Kwota jest tu całą stawką: przy progu 310 zł gratis zmienia arytmetykę mniejszego zamówienia, przy 625 zł nie zmienia nic. Wpiszemy, gdy stanie w regulaminie – 9 grudnia z rana.
+Grudzień potwierdza wzorzec z tej tabeli: LEGO ogłasza takie akcje **z dnia na dzień** i zmienia progi w locie – 625 zł przez pierwszy tydzień, 330 zł przez drugi. Dlatego nie warto planować zakupu pod próg zapowiadany przez serwisy fanowskie; warto mieć gotową listę i sprawdzić regulamin w dniu zakupu.
 
 <h3 id="grudzien-premiery">Premier w grudniu nie przewidujemy</h3>
 
