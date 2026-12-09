@@ -1,0 +1,2628 @@
+{
+ "data": "2026-12-09",
+ "czas": "2026-12-09T08:19:26.324Z",
+ "gsc": {
+  "d7": {
+   "zakres": {
+    "od": "2026-11-30",
+    "do": "2026-12-07"
+   },
+   "suma": {
+    "clicks": 4,
+    "impressions": 517,
+    "ctr": 0.007736943907156673,
+    "position": 13.502901353965184
+   },
+   "frazy": [
+    {
+     "fraza": "21582",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "fraza": "31389 lego",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "40812",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 6.2
+    },
+    {
+     "fraza": "40812 lego",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 3.6
+    },
+    {
+     "fraza": "72118 lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "fraza": "72119 lego",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 3.8
+    },
+    {
+     "fraza": "77088 lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "8880 lego",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 47
+    },
+    {
+     "fraza": "a 100",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "a najstarszy",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "fraza": "bukiet kwiatów olivii rodrigo",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 4.3
+    },
+    {
+     "fraza": "cena",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 11.3
+    },
+    {
+     "fraza": "cyber monday klocki lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 91
+    },
+    {
+     "fraza": "czy to dobra cena",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "fraza": "doniczka lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 45
+    },
+    {
+     "fraza": "e. t. lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "fraza": "eklocki net",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 62
+    },
+    {
+     "fraza": "ile jest zestawów lego star wars?",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 6.5
+    },
+    {
+     "fraza": "ile kosztuje",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 24
+    },
+    {
+     "fraza": "ile to jest warte",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "fraza": "jest coś tańszego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 19
+    },
+    {
+     "fraza": "klocków",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 84.8
+    },
+    {
+     "fraza": "kolekcjonerskie zestawy lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 52
+    },
+    {
+     "fraza": "lama lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 60
+    },
+    {
+     "fraza": "lego 10662",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 48
+    },
+    {
+     "fraza": "lego 11390 shenron",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "lego 11392",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "fraza": "lego 11505",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 33
+    },
+    {
+     "fraza": "lego 11506",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 3.8
+    },
+    {
+     "fraza": "lego 11506 botanicals bujające się roślinki",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "fraza": "lego 21070",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "fraza": "lego 21368",
+     "kliki": 0,
+     "wyswietlenia": 17,
+     "ctr": 0,
+     "pozycja": 6.4
+    },
+    {
+     "fraza": "lego 21368 snoopy",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "fraza": "lego 21582",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 5.6
+    },
+    {
+     "fraza": "lego 21597",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "fraza": "lego 31168 media expert",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 7.5
+    },
+    {
+     "fraza": "lego 31218",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 18
+    },
+    {
+     "fraza": "lego 31368",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 8
+    },
+    {
+     "fraza": "lego 40812",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 7.8
+    },
+    {
+     "fraza": "lego 40888",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 16
+    },
+    {
+     "fraza": "lego 42219",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 50
+    },
+    {
+     "fraza": "lego 42234",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 8.7
+    },
+    {
+     "fraza": "lego 42235",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 22
+    },
+    {
+     "fraza": "lego 42236",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 8.5
+    },
+    {
+     "fraza": "lego 42236 ford mustang",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 3.7
+    },
+    {
+     "fraza": "lego 42649",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 56
+    },
+    {
+     "fraza": "lego 43019 cena",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 33
+    },
+    {
+     "fraza": "lego 60205",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 54
+    },
+    {
+     "fraza": "lego 60489",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 61
+    },
+    {
+     "fraza": "lego 71054",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 28
+    }
+   ],
+   "strony": [
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/historia-kalendarzy-adwentowych-lego-od-jednego-pudelka-w-1998-roku/",
+     "kliki": 1,
+     "wyswietlenia": 22,
+     "ctr": 4.55,
+     "pozycja": 6.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-ninjago-styczen-2027-przecieki/",
+     "kliki": 1,
+     "wyswietlenia": 6,
+     "ctr": 16.67,
+     "pozycja": 18
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/upominek-40888-godzilla-logo-i-slad-na-lego-pl-dluzej-do-8-grudnia/",
+     "kliki": 1,
+     "wyswietlenia": 4,
+     "ctr": 25,
+     "pozycja": 12.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/10476/",
+     "kliki": 1,
+     "wyswietlenia": 1,
+     "ctr": 100,
+     "pozycja": 69
+    },
+    {
+     "strona": "https://tylkoklocki.pl/",
+     "kliki": 0,
+     "wyswietlenia": 19,
+     "ctr": 0,
+     "pozycja": 44.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/aktualizacja-bricklink-wciaz-niedostepny-serwis-nie-potwierdza-juz/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/cyber-monday-na-lego-pl-tylko-30-listopada-hold-dla-leonarda-da-vinci/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 56.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/historia-licencji-lego-poczatki/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-11390-dragon-ball-shenron-goku-premiera/",
+     "kliki": 0,
+     "wyswietlenia": 9,
+     "ctr": 0,
+     "pozycja": 7.1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-42215-koparka-volvo-ec500-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-60447-gorska-terenowka-4x4-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-60508-napad-na-policyjny-pociag-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-71858-kuznia-cztery-bronie-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 4.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-71866-ozdoba-z-postaciami-ninja-15-lecie-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-75441-krazownik-szturmowy-typu-venator-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-76463-zamek-hogwart-skrzydlo-szpitalne-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-77248-bolid-f1-bwt-alpine-team-a524-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-77256-wehikul-czasu-z-powrotu-do-przyszlosci-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-botanicals-na-poczatek-2027-roku-piwonie-storczyk-galazki-wisni/",
+     "kliki": 0,
+     "wyswietlenia": 14,
+     "ctr": 0,
+     "pozycja": 3.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-cutelings-szesc-zwierzakow-po-84-99-zl-od-1-stycznia-2027/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-fortnite-77084-p-1000-i-77088-guacos-tacos-oficjalnie-dwa-zestawy/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 6.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-na-swieto-wiosny-2027-80123-spring-festival-voyage-i-80122/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-ninjago-71887-oni-demon-mech-oficjalnie-1326-elementow-od-1-marca/",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-ninjago-71888-ivos-ninja-dojo-oficjalnie-3495-elementow/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/",
+     "kliki": 0,
+     "wyswietlenia": 11,
+     "ctr": 0,
+     "pozycja": 4.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-speed-champions-f1-2027-jedenascie-bolidow-z-dwoma-kierowcami/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-technic-8880-super-car-samochod-ktory-mial-wszystko-i-granica/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 38.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/male-gwiazdy-betlejemskie-40903-gratis-na-lego-pl-od-625-zl-i-podwojne/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/najwieksze-zestawy-lego-star-wars/",
+     "kliki": 0,
+     "wyswietlenia": 11,
+     "ctr": 0,
+     "pozycja": 24.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 15.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-architecture-21070-angkor-wat-swiatynia-z-kambodzy/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 12.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-city-na-styczen-2027-modulowy-posterunek-policji/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 13
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/poczworne-punkty-lego-insiders-na-trzy-zestawy-przedluzone/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 6.4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/ranking-najlepsze-samochody-lego-icons/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/slowniczek-lego/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/smart-play-czy-super-mario-jak-zmienilo-sie-interaktywne-lego/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 7.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/ulice-miasta-lego-jak-plyty-drogowe-zmienialy-sie-od-1978-roku-do-dzis/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 22
+    },
+    {
+     "strona": "https://tylkoklocki.pl/ekskluzywne/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 30.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/kalendarz-promocji-lego/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 7.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/nowosci/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 53.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 59.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/lego-batman/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 30
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/lego-za-200-zl-dla-10-latka/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "strona": "https://tylkoklocki.pl/promocje-lego/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/przecieki/",
+     "kliki": 0,
+     "wyswietlenia": 12,
+     "ctr": 0,
+     "pozycja": 6.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/education/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 52
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/elves/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 15
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/hero-factory/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 61
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/mixels/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 53
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/one-piece/",
+     "kliki": 0,
+     "wyswietlenia": 13,
+     "ctr": 0,
+     "pozycja": 8.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/wycofania/",
+     "kliki": 0,
+     "wyswietlenia": 33,
+     "ctr": 0,
+     "pozycja": 13
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/10295/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/10356/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 56
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/10367/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/11200/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/11387/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/11505/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 22.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/11506/",
+     "kliki": 0,
+     "wyswietlenia": 7,
+     "ctr": 0,
+     "pozycja": 5.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/11507/",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 4.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/21065/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/21368/",
+     "kliki": 0,
+     "wyswietlenia": 73,
+     "ctr": 0,
+     "pozycja": 5.4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/21370/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/21582/",
+     "kliki": 0,
+     "wyswietlenia": 8,
+     "ctr": 0,
+     "pozycja": 4.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/21595/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/21597/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/31098/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/31168/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/31218/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 22.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/31386/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/31389/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 18
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/40812/",
+     "kliki": 0,
+     "wyswietlenia": 16,
+     "ctr": 0,
+     "pozycja": 5.4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42201/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 46.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42219/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 50
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42220/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42222/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 11.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42223/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42234/",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 6.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42235/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 16.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42236/",
+     "kliki": 0,
+     "wyswietlenia": 7,
+     "ctr": 0,
+     "pozycja": 6.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42238/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 40.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42239/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 26
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42240/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 2.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42649/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 56
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42652/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 63
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/42693/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43018/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 24
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43019/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 33
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43029/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43279/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 22.4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43288/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 45
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43289/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 41.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43296/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 14.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43297/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 1.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/43299/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 56
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/60205/",
+     "kliki": 0,
+     "wyswietlenia": 7,
+     "ctr": 0,
+     "pozycja": 48.3
+    }
+   ]
+  },
+  "d28": {
+   "zakres": {
+    "od": "2026-11-09",
+    "do": "2026-12-07"
+   },
+   "suma": {
+    "clicks": 16,
+    "impressions": 1453,
+    "ctr": 0.011011699931176875,
+    "position": 14.57604955264969
+   },
+   "frazy": [
+    {
+     "fraza": "lego kosmos lata 90",
+     "kliki": 1,
+     "wyswietlenia": 1,
+     "ctr": 100,
+     "pozycja": 28
+    },
+    {
+     "fraza": "tylko klocki",
+     "kliki": 1,
+     "wyswietlenia": 2,
+     "ctr": 50,
+     "pozycja": 1
+    },
+    {
+     "fraza": "\"botanicals\"",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 3.5
+    },
+    {
+     "fraza": "\"iron man\"",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "10480",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 35
+    },
+    {
+     "fraza": "10529 duplo",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 56
+    },
+    {
+     "fraza": "21582",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "fraza": "31389 lego",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "40812",
+     "kliki": 0,
+     "wyswietlenia": 9,
+     "ctr": 0,
+     "pozycja": 5.8
+    },
+    {
+     "fraza": "40812 lego",
+     "kliki": 0,
+     "wyswietlenia": 7,
+     "ctr": 0,
+     "pozycja": 3.7
+    },
+    {
+     "fraza": "42699",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 43
+    },
+    {
+     "fraza": "71056 lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "fraza": "71883 lego ninjago",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 84
+    },
+    {
+     "fraza": "72118 lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "fraza": "72119 lego",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 3.8
+    },
+    {
+     "fraza": "75059",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 59.5
+    },
+    {
+     "fraza": "75192 lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 50
+    },
+    {
+     "fraza": "75443",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "fraza": "76344",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 76
+    },
+    {
+     "fraza": "77088 lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "8880 lego",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 47
+    },
+    {
+     "fraza": "a 100",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "a gdzieś taniej",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 15
+    },
+    {
+     "fraza": "a najstarszy",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "fraza": "a to",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "fraza": "allegro",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 10
+    },
+    {
+     "fraza": "bukiet kwiatów olivii rodrigo",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 4.3
+    },
+    {
+     "fraza": "cena",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 13.3
+    },
+    {
+     "fraza": "chomik lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 57
+    },
+    {
+     "fraza": "cyber monday klocki lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 91
+    },
+    {
+     "fraza": "czy to dobra cena",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "fraza": "daily bugle",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 69
+    },
+    {
+     "fraza": "domek na drzewie przyjaźni lego friends",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "fraza": "doniczka lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 45
+    },
+    {
+     "fraza": "e. t. lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "fraza": "eklocki net",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 62
+    },
+    {
+     "fraza": "ekskluzywne zestawy lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 55
+    },
+    {
+     "fraza": "ford gt lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 60
+    },
+    {
+     "fraza": "ford mustang lego 42236",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "fraza": "hero factory lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 80
+    },
+    {
+     "fraza": "ile będzie kosztować",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "fraza": "ile jest zestawów lego star wars?",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 6.5
+    },
+    {
+     "fraza": "ile kosztuja",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 13
+    },
+    {
+     "fraza": "ile kosztuje",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 20.7
+    },
+    {
+     "fraza": "ile to jest warte",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "fraza": "ivo ninja dojo",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "fraza": "jest coś tańszego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 19
+    },
+    {
+     "fraza": "klocków",
+     "kliki": 0,
+     "wyswietlenia": 16,
+     "ctr": 0,
+     "pozycja": 84.4
+    },
+    {
+     "fraza": "kolekcjonerskie zestawy lego",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 52
+    },
+    {
+     "fraza": "kup klocki",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 65
+    }
+   ],
+   "strony": [
+    {
+     "strona": "https://tylkoklocki.pl/",
+     "kliki": 3,
+     "wyswietlenia": 65,
+     "ctr": 4.62,
+     "pozycja": 35.6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/wycofania/",
+     "kliki": 3,
+     "wyswietlenia": 162,
+     "ctr": 1.85,
+     "pozycja": 8.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/historia-kalendarzy-adwentowych-lego-od-jednego-pudelka-w-1998-roku/",
+     "kliki": 2,
+     "wyswietlenia": 40,
+     "ctr": 5,
+     "pozycja": 6.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-11390-dragon-ball-shenron-goku-premiera/",
+     "kliki": 2,
+     "wyswietlenia": 25,
+     "ctr": 8,
+     "pozycja": 6.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/klasyczny-lego-space-1978-1987-czesc-1-rakiety-bazy-i-flagowce/",
+     "kliki": 1,
+     "wyswietlenia": 2,
+     "ctr": 50,
+     "pozycja": 14.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-minecraft-21276-creeper-duza-zielona-figurka-dla-fanow-ktorzy/",
+     "kliki": 1,
+     "wyswietlenia": 3,
+     "ctr": 33.33,
+     "pozycja": 21.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-ninjago-styczen-2027-przecieki/",
+     "kliki": 1,
+     "wyswietlenia": 32,
+     "ctr": 3.13,
+     "pozycja": 34.9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/upominek-40888-godzilla-logo-i-slad-na-lego-pl-dluzej-do-8-grudnia/",
+     "kliki": 1,
+     "wyswietlenia": 4,
+     "ctr": 25,
+     "pozycja": 12.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/promocje-lego/",
+     "kliki": 1,
+     "wyswietlenia": 6,
+     "ctr": 16.67,
+     "pozycja": 7.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/10476/",
+     "kliki": 1,
+     "wyswietlenia": 2,
+     "ctr": 50,
+     "pozycja": 35.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/",
+     "kliki": 0,
+     "wyswietlenia": 16,
+     "ctr": 0,
+     "pozycja": 45.6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/aktualizacja-bricklink-wciaz-niedostepny-serwis-nie-potwierdza-juz/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/cyber-monday-na-lego-pl-tylko-30-listopada-hold-dla-leonarda-da-vinci/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 56.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/historia-licencji-lego-poczatki/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/historia-swiatecznych-zestawow-lego-od-mikolaja-z-1977-roku-do-zimowej/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-11388-wenecka-okolica-premiera/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 4.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-31163-psotny-kot-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-31169-maszyna-do-pisania-z-kwiatami-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 45
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-42215-koparka-volvo-ec500-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 5.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-60447-gorska-terenowka-4x4-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 2.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-60478-betoniarka-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-60508-napad-na-policyjny-pociag-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 7.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-6391-cargo-center-historia/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-71858-kuznia-cztery-bronie-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 5.6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-71866-ozdoba-z-postaciami-ninja-15-lecie-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-75421-mysliwiec-tie-dartha-vadera-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-75434-droid-straznik-k-2so-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-75441-krazownik-szturmowy-typu-venator-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-75461-powiekszona-minifigurka-dartha-vadera-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-76463-zamek-hogwart-skrzydlo-szpitalne-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 34
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-77248-bolid-f1-bwt-alpine-team-a524-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-77256-wehikul-czasu-z-powrotu-do-przyszlosci-recenzja/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 46
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-botanicals-na-poczatek-2027-roku-piwonie-storczyk-galazki-wisni/",
+     "kliki": 0,
+     "wyswietlenia": 129,
+     "ctr": 0,
+     "pozycja": 2.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-cutelings-szesc-zwierzakow-po-84-99-zl-od-1-stycznia-2027/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-dc-2027-batmobile-joker-daily-planet/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-fortnite-77084-p-1000-i-77088-guacos-tacos-oficjalnie-dwa-zestawy/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-harry-potter-wedlug-serialu-hbo-cztery-zestawy-od-1-stycznia-2027/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 12
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 6.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-jesien-swieta-2026-premiery/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-na-swieto-wiosny-2027-80123-spring-festival-voyage-i-80122/",
+     "kliki": 0,
+     "wyswietlenia": 10,
+     "ctr": 0,
+     "pozycja": 16.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-ninjago-71887-oni-demon-mech-oficjalnie-1326-elementow-od-1-marca/",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-ninjago-71888-ivos-ninja-dojo-oficjalnie-3495-elementow/",
+     "kliki": 0,
+     "wyswietlenia": 9,
+     "ctr": 0,
+     "pozycja": 5.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-paradisa-historia-serii/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 3.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-pokemon-premiera/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-smart-play-72118-aktywator-wszystko-w-jednym-smart-klocek/",
+     "kliki": 0,
+     "wyswietlenia": 11,
+     "ctr": 0,
+     "pozycja": 4.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-speed-champions-f1-2027-jedenascie-bolidow-z-dwoma-kierowcami/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 12.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-star-wars-styczen-2027-przecieki/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-technic-42248-ferrari-f80-oficjalnie-2689-elementow-w-skali-1-10/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/lego-technic-8880-super-car-samochod-ktory-mial-wszystko-i-granica/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 38.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/male-gwiazdy-betlejemskie-40903-gratis-na-lego-pl-od-625-zl-i-podwojne/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/najdrozsze-zestawy-lego-rynek-wtorny/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/najdrozsze-zestawy-lego/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/najwieksze-zestawy-lego-star-wars/",
+     "kliki": 0,
+     "wyswietlenia": 16,
+     "ctr": 0,
+     "pozycja": 25.1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/najwieksze-zestawy-lego-technic/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 11.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 12.6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-architecture-21070-angkor-wat-swiatynia-z-kambodzy/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 12.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-city-na-styczen-2027-modulowy-posterunek-policji/",
+     "kliki": 0,
+     "wyswietlenia": 10,
+     "ctr": 0,
+     "pozycja": 28.1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/nieoficjalnie-seria-lego-monkie-kid-zniknie-z-oferty-pod-koniec-2026/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/poczworne-punkty-lego-insiders-na-trzy-zestawy-przedluzone/",
+     "kliki": 0,
+     "wyswietlenia": 12,
+     "ctr": 0,
+     "pozycja": 5.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/ranking-kalendarze-adwentowe-lego-2026/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/ranking-najlepsze-samochody-lego-icons/",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 6.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/slowniczek-lego/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/smart-play-czy-super-mario-jak-zmienilo-sie-interaktywne-lego/",
+     "kliki": 0,
+     "wyswietlenia": 12,
+     "ctr": 0,
+     "pozycja": 11.1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/swiateczny-zestaw-artystyczny-5011174-gratis-na-lego-pl-od-310-zl/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/ulice-miasta-lego-jak-plyty-drogowe-zmienialy-sie-od-1978-roku-do-dzis/",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 7.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/weekend-lego-insiders-i-black-friday-2026-na-lego-pl-terminy-godzilla/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/x-kom-black-weeks-2026-lego-tydzien-2/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 4.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/artykuly/x-kom-black-weeks-2026-lego-tydzien-5/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 4
+    },
+    {
+     "strona": "https://tylkoklocki.pl/deale/deal-kalendarze-adwentowe-lego-2026/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 10
+    },
+    {
+     "strona": "https://tylkoklocki.pl/ekskluzywne/",
+     "kliki": 0,
+     "wyswietlenia": 12,
+     "ctr": 0,
+     "pozycja": 27.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/kalendarz-promocji-lego/",
+     "kliki": 0,
+     "wyswietlenia": 16,
+     "ctr": 0,
+     "pozycja": 7.9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/nowosci/",
+     "kliki": 0,
+     "wyswietlenia": 37,
+     "ctr": 0,
+     "pozycja": 33.2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/nowosci/wrzesien-2026/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/o-nas/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 1.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/polityka-prywatnosci/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 59.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/lego-batman/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 30
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/lego-technic/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 36
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/lego-za-200-zl-dla-10-latka/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 10.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/prezentowniki/prezenty-pod-choinke/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 19.5
+    },
+    {
+     "strona": "https://tylkoklocki.pl/przecieki/",
+     "kliki": 0,
+     "wyswietlenia": 31,
+     "ctr": 0,
+     "pozycja": 8.9
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 78.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/city/",
+     "kliki": 0,
+     "wyswietlenia": 4,
+     "ctr": 0,
+     "pozycja": 22.8
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/education/",
+     "kliki": 0,
+     "wyswietlenia": 5,
+     "ctr": 0,
+     "pozycja": 19.6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/ekskluzywne-i-promocyjne/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 12
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/elves/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 15
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/friends/",
+     "kliki": 0,
+     "wyswietlenia": 7,
+     "ctr": 0,
+     "pozycja": 49.7
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/gadzety/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 11
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/hero-factory/",
+     "kliki": 0,
+     "wyswietlenia": 6,
+     "ctr": 0,
+     "pozycja": 51.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/ideas/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 52
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/marvel/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 1
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/mixels/",
+     "kliki": 0,
+     "wyswietlenia": 3,
+     "ctr": 0,
+     "pozycja": 54
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/one-piece/",
+     "kliki": 0,
+     "wyswietlenia": 32,
+     "ctr": 0,
+     "pozycja": 8.3
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/power-functions/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 68
+    },
+    {
+     "strona": "https://tylkoklocki.pl/serie/star-wars/",
+     "kliki": 0,
+     "wyswietlenia": 13,
+     "ctr": 0,
+     "pozycja": 10.6
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zapowiedzi-lego-2027/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/10295/",
+     "kliki": 0,
+     "wyswietlenia": 1,
+     "ctr": 0,
+     "pozycja": 2
+    },
+    {
+     "strona": "https://tylkoklocki.pl/zestaw/10356/",
+     "kliki": 0,
+     "wyswietlenia": 2,
+     "ctr": 0,
+     "pozycja": 56
+    }
+   ]
+  }
+ },
+ "kliki": {
+  "d7": {
+   "okno_dni": 7,
+   "filtr": "tylko ruch ludzki (blob6 = human)",
+   "kliki_lacznie": 208,
+   "podzial_ruchu": {
+    "bot": 24084,
+    "test": 1,
+    "human": 208
+   },
+   "per_sklep": [
+    {
+     "sklep": "empik",
+     "kliki": 100
+    },
+    {
+     "sklep": "allegro",
+     "kliki": 30
+    },
+    {
+     "sklep": "mediaexpert",
+     "kliki": 27
+    },
+    {
+     "sklep": "smyk",
+     "kliki": 21
+    },
+    {
+     "sklep": "lego",
+     "kliki": 14
+    },
+    {
+     "sklep": "xkom",
+     "kliki": 9
+    },
+    {
+     "sklep": "lidl",
+     "kliki": 6
+    },
+    {
+     "sklep": "mediamarkt",
+     "kliki": 1
+    }
+   ],
+   "stan_linku": [
+    {
+     "stan": "ok",
+     "kliki": 208
+    }
+   ],
+   "top_sety": [
+    {
+     "sklep": "empik",
+     "numer": "10374",
+     "kliki": 7
+    },
+    {
+     "sklep": "empik",
+     "numer": "21595",
+     "kliki": 5
+    },
+    {
+     "sklep": "smyk",
+     "numer": "60337",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "31386",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "42236",
+     "kliki": 4
+    },
+    {
+     "sklep": "lego",
+     "numer": "76313",
+     "kliki": 4
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "43028",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "42704",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "42179",
+     "kliki": 4
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "21596",
+     "kliki": 3
+    },
+    {
+     "sklep": "lidl",
+     "numer": "42154",
+     "kliki": 3
+    },
+    {
+     "sklep": "empik",
+     "numer": "60337",
+     "kliki": 3
+    },
+    {
+     "sklep": "empik",
+     "numer": "75639",
+     "kliki": 3
+    },
+    {
+     "sklep": "empik",
+     "numer": "10478",
+     "kliki": 3
+    },
+    {
+     "sklep": "empik",
+     "numer": "42182",
+     "kliki": 3
+    },
+    {
+     "sklep": "lego",
+     "numer": "42676",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "42693",
+     "kliki": 2
+    },
+    {
+     "sklep": "smyk",
+     "numer": "75404",
+     "kliki": 2
+    },
+    {
+     "sklep": "allegro",
+     "numer": "60469",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "42663",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "31212",
+     "kliki": 2
+    },
+    {
+     "sklep": "allegro",
+     "numer": "41751",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "40952",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "43011",
+     "kliki": 2
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "60508",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "31381",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "77242",
+     "kliki": 2
+    },
+    {
+     "sklep": "allegro",
+     "numer": "42686",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "11384",
+     "kliki": 2
+    },
+    {
+     "sklep": "empik",
+     "numer": "77256",
+     "kliki": 2
+    }
+   ],
+   "kraje": [
+    {
+     "kraj": "PL",
+     "kliki": 188
+    },
+    {
+     "kraj": "LT",
+     "kliki": 5
+    },
+    {
+     "kraj": "GB",
+     "kliki": 4
+    },
+    {
+     "kraj": "UA",
+     "kliki": 2
+    },
+    {
+     "kraj": "NO",
+     "kliki": 2
+    },
+    {
+     "kraj": "NL",
+     "kliki": 2
+    },
+    {
+     "kraj": "DK",
+     "kliki": 2
+    },
+    {
+     "kraj": "IE",
+     "kliki": 2
+    },
+    {
+     "kraj": "CZ",
+     "kliki": 1
+    }
+   ]
+  },
+  "d28": {
+   "okno_dni": 28,
+   "filtr": "tylko ruch ludzki (blob6 = human)",
+   "kliki_lacznie": 622,
+   "podzial_ruchu": {
+    "bot": 47640,
+    "test": 4,
+    "human": 622
+   },
+   "per_sklep": [
+    {
+     "sklep": "empik",
+     "kliki": 258
+    },
+    {
+     "sklep": "mediaexpert",
+     "kliki": 125
+    },
+    {
+     "sklep": "allegro",
+     "kliki": 110
+    },
+    {
+     "sklep": "smyk",
+     "kliki": 47
+    },
+    {
+     "sklep": "lego",
+     "kliki": 30
+    },
+    {
+     "sklep": "xkom",
+     "kliki": 19
+    },
+    {
+     "sklep": "lidl",
+     "kliki": 16
+    },
+    {
+     "sklep": "mediamarkt",
+     "kliki": 12
+    },
+    {
+     "sklep": "planetaklockow",
+     "kliki": 5
+    }
+   ],
+   "stan_linku": [
+    {
+     "stan": "ok",
+     "kliki": 622
+    }
+   ],
+   "top_sety": [
+    {
+     "sklep": "empik",
+     "numer": "10374",
+     "kliki": 21
+    },
+    {
+     "sklep": "empik",
+     "numer": "11384",
+     "kliki": 16
+    },
+    {
+     "sklep": "smyk",
+     "numer": "10698",
+     "kliki": 11
+    },
+    {
+     "sklep": "lego",
+     "numer": "76313",
+     "kliki": 9
+    },
+    {
+     "sklep": "empik",
+     "numer": "42179",
+     "kliki": 8
+    },
+    {
+     "sklep": "empik",
+     "numer": "77006",
+     "kliki": 6
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "11384",
+     "kliki": 6
+    },
+    {
+     "sklep": "empik",
+     "numer": "42663",
+     "kliki": 6
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "60316",
+     "kliki": 6
+    },
+    {
+     "sklep": "empik",
+     "numer": "42704",
+     "kliki": 6
+    },
+    {
+     "sklep": "empik",
+     "numer": "31165",
+     "kliki": 6
+    },
+    {
+     "sklep": "smyk",
+     "numer": "11206",
+     "kliki": 6
+    },
+    {
+     "sklep": "empik",
+     "numer": "42234",
+     "kliki": 5
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "42179",
+     "kliki": 5
+    },
+    {
+     "sklep": "empik",
+     "numer": "42236",
+     "kliki": 5
+    },
+    {
+     "sklep": "empik",
+     "numer": "21595",
+     "kliki": 5
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "43028",
+     "kliki": 5
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "21596",
+     "kliki": 5
+    },
+    {
+     "sklep": "empik",
+     "numer": "75639",
+     "kliki": 5
+    },
+    {
+     "sklep": "mediaexpert",
+     "numer": "11508",
+     "kliki": 5
+    },
+    {
+     "sklep": "empik",
+     "numer": "31386",
+     "kliki": 5
+    },
+    {
+     "sklep": "empik",
+     "numer": "10478",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "31136",
+     "kliki": 4
+    },
+    {
+     "sklep": "lidl",
+     "numer": "40812",
+     "kliki": 4
+    },
+    {
+     "sklep": "smyk",
+     "numer": "60337",
+     "kliki": 4
+    },
+    {
+     "sklep": "mediamarkt",
+     "numer": "31382",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "42705",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "43011",
+     "kliki": 4
+    },
+    {
+     "sklep": "empik",
+     "numer": "76335",
+     "kliki": 3
+    },
+    {
+     "sklep": "empik",
+     "numer": "76320",
+     "kliki": 3
+    }
+   ],
+   "kraje": [
+    {
+     "kraj": "PL",
+     "kliki": 575
+    },
+    {
+     "kraj": "NL",
+     "kliki": 9
+    },
+    {
+     "kraj": "LT",
+     "kliki": 7
+    },
+    {
+     "kraj": "GB",
+     "kliki": 7
+    },
+    {
+     "kraj": "NO",
+     "kliki": 6
+    },
+    {
+     "kraj": "CZ",
+     "kliki": 4
+    },
+    {
+     "kraj": "LV",
+     "kliki": 3
+    },
+    {
+     "kraj": "UA",
+     "kliki": 2
+    },
+    {
+     "kraj": "IE",
+     "kliki": 2
+    },
+    {
+     "kraj": "DK",
+     "kliki": 2
+    }
+   ]
+  }
+ }
+}
