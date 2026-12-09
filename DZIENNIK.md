@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-09 · CODE · Raporty runnerów także na Gmail Piotra (+piotr)
+
+**Piotr „nie dostał żadnych maili”. Log Resend: wszystkie raporty (Radar, Scout, Łowca, Kontroler, Opublikowane) mają status delivered, w tym dzisiejszy Radar o 06:58 — ale raporty runnerów szły tylko na `piotrmaculewicz@interia.pl`.** Monitoring Piotra (jego Claude) czyta Gmail `tylkoklockiblog+piotr@gmail.com`, a tam trafiały wyłącznie maile skrzynki tekstów (klucz `teksty`). Od dziś `+piotr` jest też w kluczach promocje, nowosci, wycofania, konkurencja i kontroler w `src/data/raporty_mail.json` — działa od następnego przebiegu każdego runnera. Jeśli Piotr nie widzi też maili na Interii, mimo statusu delivered leżą najpewniej w jego spamie (nadawca `raporty@tylkoklocki.pl`).
+
 ## 2026-12-09 07:10 · RADAR · Do zrobienia
 
 **Próg kolejnego gratisu potwierdzony regulaminem — i jest niższy, niż ktokolwiek pisał.** [40904 Świąteczny piernikowy lampion](/zestaw/40904/): zakupy za **co najmniej 330 zł**, **9–16 grudnia**, online, w LEGO Store i telefonicznie, jeden na gospodarstwo domowe, wycena LEGO 74,99 zł, 126 elementów, 8+.
