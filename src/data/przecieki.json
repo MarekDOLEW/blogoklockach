@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-08",
+  "zaktualizowano": "2026-12-09",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -4053,6 +4053,27 @@
    "dodano": "2026-12-06",
    "uwagi": "06.12.2026: w tabeli zbiorczej StoneWars o styczniowej fali Friends numer 42720 stoi z liczbą elementów 1122, ale bez ceny i bez miesiąca premiery (serwis wpisał znaki zapytania), a nazwa „Olivia’s Modern House (15th Anniversary)” jest u nich w nawiasie kwadratowym ze znakiem zapytania. Bricksetu dla tego numeru nie ma w liście Friends 2027. Jedno źródło branżowe plus sama liczba elementów, więc pewność niska.",
    "opis": "Serię Friends czeka w 2027 roku piętnasta rocznica, a w zestawieniu styczniowych nowości pojawił się numer 42720 z 1122 elementami i roboczą nazwą wskazującą na nowoczesny dom Olivii w wersji rocznicowej. Ceny ani miesiąca premiery nie podało żadne źródło, a nazwa jest na razie przypuszczeniem serwisu, nie oficjalną. Przy tej liczbie elementów byłby to największy zestaw Friends od lat – na razie jednak tylko numer w tabeli.",
+   "rozstrzygniecie": null
+  },
+  {
+   "id": "gwp-modular-2027",
+   "numer": null,
+   "nazwa": "Pawilon z kasą biletową — gratis do Wieży zegarowej",
+   "seria": "Ekskluzywne i promocyjne",
+   "elementy": null,
+   "cena_wg_zrodla": null,
+   "premiera_wg_zrodla": "2027-01",
+   "pewnosc": "srednia",
+   "zrodla": [
+    {
+     "nazwa": "StoneWars",
+     "url": "https://www.stonewars.de/news/modular-building-gwp-lego-uhrturm-erster-blick/",
+     "data": "2026-12-08"
+    }
+   ],
+   "dodano": "2026-12-09",
+   "uwagi": "09.12.2026: podstawą jest zdjęcie opublikowane przez samo LEGO na stronie dwudziestolecia kolekcji modularnej (według StoneWars prawdopodobnie przez pomyłkę) — widać na nim Wieżę zegarową 11391 razem z małym pawilonem z tablicą „TICKETS HERE”, rowerzystką z fioletowym rowerem i sprzedawcą biletów. Numeru, nazwy ani liczby elementów LEGO nie podało. Pewność „srednia”: jedno źródło branżowe, ale dowodem jest oficjalne zdjęcie producenta, nie przeciek ze sklepu. Dwa poprzednie lata: do 11371 Ulicy handlowej gratisem była 40913 Parada zabytkowych samochodów, do 10350 Eckhausu — 40757 Kiosk na rogu.",
+   "opis": "Do modularnych budynków LEGO dokłada w sklepie firmowym pasujący tematycznie gratis i tak ma być również przy Wieży zegarowej (11391). Na zdjęciu, które LEGO opublikowało na swojej stronie dwudziestolecia kolekcji, obok wieży stoi mały okrągły pawilon z tablicą „TICKETS HERE”, a przed nim dwie minifigurki: rowerzystka i sprzedawca biletów. Numeru, nazwy i liczby elementów producent nie podał, a sam zestaw najpewniej wejdzie do koszyka 1 stycznia 2027 roku, przy przedsprzedaży modularu dla członków Insiders. Do potwierdzenia brakuje oficjalnej zapowiedzi z numerem i progiem zakupu.",
    "rozstrzygniecie": null
   }
  ]

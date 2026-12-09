@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-08",
-    "liczba_pozycji": 236
+    "aktualizacja": "2026-12-09",
+    "liczba_pozycji": 244
   },
   "baza": [
     "10280",
@@ -2951,6 +2951,62 @@
       "seria": "Seasonal",
       "premiera": "2027-01",
       "dodano": "2026-12-08"
+    },
+    {
+      "nr": "11394",
+      "nazwa": "Młody buldog francuski",
+      "seria": "Icons",
+      "premiera": "2027-01",
+      "dodano": "2026-12-09"
+    },
+    {
+      "nr": "30761",
+      "nazwa": "Słońce, Ziemia i Księżyc na orbicie — saszetka",
+      "seria": "Technic",
+      "premiera": "2027",
+      "dodano": "2026-12-09"
+    },
+    {
+      "nr": "31222",
+      "nazwa": "Vincent van Gogh — Kwitnący migdałowiec",
+      "seria": "Art",
+      "premiera": "2027-01",
+      "dodano": "2026-12-09"
+    },
+    {
+      "nr": "42244",
+      "nazwa": "Buggy terenowy",
+      "seria": "Technic",
+      "premiera": "2027",
+      "dodano": "2026-12-09"
+    },
+    {
+      "nr": "42245",
+      "nazwa": "Niebieski helikopter",
+      "seria": "Technic",
+      "premiera": "2027-01",
+      "dodano": "2026-12-09"
+    },
+    {
+      "nr": "42246",
+      "nazwa": "Monster Jam Classroom Crusher",
+      "seria": "Technic",
+      "premiera": "2027",
+      "dodano": "2026-12-09"
+    },
+    {
+      "nr": "42247",
+      "nazwa": "Monster Jam DinoSPIKE",
+      "seria": "Technic",
+      "premiera": "2027",
+      "dodano": "2026-12-09"
+    },
+    {
+      "nr": "42248",
+      "nazwa": "Ferrari F80",
+      "seria": "Technic",
+      "premiera": "2027-01",
+      "dodano": "2026-12-09"
     }
   ]
 }

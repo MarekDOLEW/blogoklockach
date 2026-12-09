@@ -168,6 +168,23 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-09 05:20 · SCOUT · Do zrobienia
+
+**LEGO pokazało 8 grudnia dwie duże nowości dla dorosłych: 11394 Młody buldog francuski (Icons, 1417 elementów, 129,99 euro, 18+) i 31222 Vincent van Gogh — Kwitnący migdałowiec (Art, 2903 elementy, 219,99 euro, 18+), oba z premierą 1 stycznia 2027 i oba bez naklejek.**
+**Mamy?** — tak po stronie danych: oba w `sety.json` z hubami `/zestaw/11394/` i `/zestaw/31222/`, bez polskich cen (LEGO.pl ich nie podał); tekstów nie ma. Lista do opisania czeka w panelu (panel.tylkoklocki.pl/opisy#nowosci).
+**Zrobić:** — dwa teksty premierowe. Przy buldogu wątek jest gotowy: to druga pozycja linii zwierząt domowych Icons i model bez ani jednej naklejki przy 0,09 euro za element. Przy van Goghu mocniejsza jest arytmetyka: 0,08 euro za element to na tle serii Art stawka korzystna, bo duże mozaiki zwykle wychodzą drożej.
+**Kto:** — Piotr (teksty)
+
+**Styczniowa fala Technica poza Ferrari F80 to pięć zestawów: 42244 Buggy (113 elementów, 9,99 euro), 42245 Niebieski helikopter (133, 9,99), 42246 Monster Jam Classroom Crusher (320, 29,99), 42247 Monster Jam DinoSPIKE (249, 29,99) i saszetka 30761 (62, 3,99).**
+**Mamy?** — tak po stronie danych: wszystkie pięć w `sety.json` z hubami; 42248 Ferrari F80 ma już tekst z 3 grudnia, reszta nie ma nic. Żadnemu z tych pięciu LEGO nie podało wieku.
+**Zrobić:** — krótki tekst zbiorczy o taniej części fali Technica; twardy punkt do środka: 42247 i 42246 kosztują tyle samo (29,99 euro), ale DinoSPIKE ma 249 elementów wobec 320 w Classroom Crusherze, czyli o trzecią część drożej na element.
+**Kto:** — Piotr (tekst)
+
+**Aplikacja LEGO Insiders dostała 8 grudnia aktualizację z listą EOL, czyli oficjalnymi terminami wycofań.**
+**Mamy?** — nie: `wycofania.json` opiera się na listach serwisów i naszych obserwacjach sklepu, oficjalnej listy LEGO tam nie ma. Aplikacji nie zobaczę z kontenera.
+**Zrobić:** — sprawdzić w aplikacji Insiders na telefonie, co dokładnie pokazuje nowa lista EOL (czy są numery i daty, czy można ją wyeksportować) i zrzucić to tutaj albo do panelu; jeśli lista jest pełna, staje się najlepszym źródłem dla poniedziałkowego runnera Wycofań.
+**Kto:** — Marek (telefon), potem runner Wycofania
+
 ## 2026-12-08 14:55 · SKRZYNKA · Tekst 0078 — aktualizacja ze zdjęciami (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit 122c568, powiadomienie wysłane.** Piotr dosłał 0078 z trzema zdjęciami (grafika programu, karta w aplikacji, 40914 Szafa grająca) i podpisem „Zdjęcia: © The LEGO Group”; treść bez innych zmian, artykuł nie miał poprawek sesji od publikacji. Data 08.12 zostaje, `zaktualizowano` 08.12, okładka z pierwszego zdjęcia. https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/
@@ -460,6 +477,7 @@ półka co 71888, więc jest z czym porównać w akapicie analitycznym).
 ↻ 2026-12-06 (Scout): postęp — Friends i Disney zrobione w jednym przebiegu: **21 zestawów** w `sety.json` (Friends 42706, 42708, 42711–42715, 42726, 42728 i saszetka 30747; Disney 43308–43315, 43324, 43332, 43340 i saszetka 30745) oraz **16 przecieków** rozstrzygniętych jako potwierdzone — po raz pierwszy w tej serii przebiegów dane twarde wziąłem z listy katalogowej Bricksetu (`brickset.com/sets/theme-Friends/year-2027` i `theme-Disney/year-2027`), a nie z artykułu zapowiedziowego, i Brickset zgadza się co do sztuki z liczbami, które mieliśmy w przeciekach od 18 listopada. Zostaje: Creator 3-w-1, BrickHeadz, Harry Potter (dodatkowe), DUPLO (10), Classic 11046, 40977, pozostałe saszetki, Technic styczniowy i Ferrari F80, 71054, 71055, 11392, 11518 i 11229. Następny przebieg: Creator 3-w-1 i BrickHeadz.
 ↻ 2026-12-07 (Scout): postęp — Creator 3-w-1 i BrickHeadz zrobione: **17 zestawów** w `sety.json` (Creator 31395–31411 dziesięć pozycji i cztery saszetki 30739–30742, BrickHeadz 40993, 40994, 40995) oraz jedno rozstrzygnięcie (30742). Dane z list katalogowych Bricksetu `theme-Creator/year-2027` i `theme-BrickHeadz/year-2027`; artykułu zapowiedziowego StoneWars dla Creatora nie ma (`stonewars.de/news/lego-creator-3-in-1-neuheiten-januar-2027/` zwraca 404), więc te siedemnaście wpisów nie ma pola `wiek`, a `premiera` to sam rok 2027 — miesiąca nie podaje żadne ze trzech źródeł. Zostaje: Harry Potter (dodatkowe), DUPLO (10), Classic 11046, 40977, pozostałe saszetki, Technic styczniowy i Ferrari F80, 71054, 71055, 11392, 11518 i 11229. Następny przebieg: DUPLO i Classic.
 ↻ 2026-12-08 (Scout): postęp — DUPLO i Classic zrobione, a przy okazji weszła rzecz z wczoraj: **15 zestawów** w `sety.json` (DUPLO 11088–11102 dziewięć pozycji i saszetka 30737, Classic 11046 i 11229, Seasonal 40977, Icons 11391 i 11392) oraz rozstrzygnięcie 11391. Zostaje: Harry Potter (dodatkowe), pozostałe saszetki, Technic styczniowy i Ferrari F80, 71054, 71055, 11518 Botanicals. Następny przebieg: Technic (styczeń i 42248 Ferrari F80).
+↻ 2026-12-09 (Scout): postęp — Technic zrobiony (42244, 42245, 42246, 42247, 42248 Ferrari F80 i saszetka 30761) plus dwie wczorajsze premiery z innych serii: 11394 Młody buldog francuski (Icons) i 31222 van Gogh (Art) — razem **8 zestawów**. Z backlogu styczniowego zostaje: Harry Potter (dodatkowe), 71054 Minifigurki seria 30, 71055 bolidy F1 seria 2, 11518 Botanicals, pozostałe saszetki oraz **42243 Mighty Machines seria 2** — tego ostatniego nie dopisałem, bo lista katalogowa pokazuje same opakowania (losowa saszetka, komplet, karton) bez liczby elementów i ceny. Następny przebieg: Harry Potter i to, co zostało z saszetek.
 
 **Priorytet redakcyjny na najbliższe dni: Cutelings to pierwsza nowa linia LEGO dla dzieci od lat, a 11392 Shai-Hulud z Diuny to pierwszy zestaw Icons pod tę licencję.**
 **Mamy?** — częściowo: sześć zestawów Cutelings jest od dziś w `sety.json` z hubami i opisami, 11392 jeszcze nie (dane mam w kolejce na następny przebieg).
