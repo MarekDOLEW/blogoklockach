@@ -1,4 +1,4 @@
-# Kolejka „Poproś o zindeksowanie" — 2026-12-08
+# Kolejka „Poproś o zindeksowanie" — 2026-12-09
 
 Plik generowany przez `scripts/kolejka-indeksacji.mjs` — nie edytować ręcznie.
 
@@ -15,27 +15,27 @@ Na koniec napisz w rozmowie: ile adresów zgłoszonych, na którym przerwał lim
 
 ## Adresy na dziś
 
-1. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-07, Google nie odwiedził)
-2. https://tylkoklocki.pl/zestaw/75643/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-07, Google nie odwiedził)
-3. https://tylkoklocki.pl/zestaw/75644/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-07, Google nie odwiedził)
-4. https://tylkoklocki.pl/zestaw/75646/ — URL is unknown to Google (ponownie: w kolejce 2026-12-07, Google nie odwiedził)
-5. https://tylkoklocki.pl/zestaw/76462/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-07, Google nie odwiedził)
-6. https://tylkoklocki.pl/artykuly/lego-11509-kwitnacy-kaktus-recenzja/ — URL is unknown to Google
-7. https://tylkoklocki.pl/zestaw/75417/ — Discovered - currently not indexed
-8. https://tylkoklocki.pl/zestaw/21063/ — Discovered - currently not indexed
-9. https://tylkoklocki.pl/zestaw/21064/ — Discovered - currently not indexed
-10. https://tylkoklocki.pl/zestaw/43015/ — Discovered - currently not indexed
-11. https://tylkoklocki.pl/zestaw/43017/ — Discovered - currently not indexed
-12. https://tylkoklocki.pl/zestaw/43023/ — Discovered - currently not indexed
-13. https://tylkoklocki.pl/zestaw/72046/ — Excluded by ‘noindex’ tag, crawl 2026-09-13 (to stary odczyt Google — w serwisie strona już nie ma noindex)
-14. https://tylkoklocki.pl/zestaw/75398/ — Excluded by ‘noindex’ tag, crawl 2026-09-12 (to stary odczyt Google — w serwisie strona już nie ma noindex)
-15. https://tylkoklocki.pl/zestaw/75452/ — Discovered - currently not indexed
+1. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-08, Google nie odwiedził)
+2. https://tylkoklocki.pl/zestaw/72046/ — Excluded by ‘noindex’ tag, crawl 2026-09-13 (ponownie: w kolejce 2026-12-08, Google nie odwiedził) (to stary odczyt Google — w serwisie strona już nie ma noindex)
+3. https://tylkoklocki.pl/zestaw/75398/ — Excluded by ‘noindex’ tag, crawl 2026-09-12 (ponownie: w kolejce 2026-12-08, Google nie odwiedził) (to stary odczyt Google — w serwisie strona już nie ma noindex)
+4. https://tylkoklocki.pl/zestaw/43023/ — URL is unknown to Google (ponownie: w kolejce 2026-12-08, Google nie odwiedził)
+5. https://tylkoklocki.pl/zestaw/75452/ — URL is unknown to Google (ponownie: w kolejce 2026-12-08, Google nie odwiedził)
+6. https://tylkoklocki.pl/artykuly/lego-icons-11391-wieza-zegarowa-oficjalnie-modular-na-20-lecie-serii/ — URL is unknown to Google
+7. https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/ — URL is unknown to Google
+8. https://tylkoklocki.pl/zestaw/75645/ — Discovered - currently not indexed
+9. https://tylkoklocki.pl/zestaw/21062/ — Discovered - currently not indexed
+10. https://tylkoklocki.pl/zestaw/72537/ — Discovered - currently not indexed
+11. https://tylkoklocki.pl/zestaw/76471/ — URL is unknown to Google
+12. https://tylkoklocki.pl/zestaw/76473/ — URL is unknown to Google
+13. https://tylkoklocki.pl/zestaw/76474/ — URL is unknown to Google
+14. https://tylkoklocki.pl/zestaw/76475/ — Discovered - currently not indexed
+15. https://tylkoklocki.pl/zestaw/77054/ — URL is unknown to Google
 
 ## Stan sprawdzonych adresów
 
-Sprawdzone dziś w API: 55. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 5. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
-- Submitted and indexed: 24
-- Discovered - currently not indexed: 11
-- URL is unknown to Google: 3
-- Crawled - currently not indexed: 15
+Sprawdzone dziś w API: 45. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 5. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
+- Submitted and indexed: 12
+- Discovered - currently not indexed: 6
 - Excluded by ‘noindex’ tag: 2
+- URL is unknown to Google: 9
+- Crawled - currently not indexed: 16
