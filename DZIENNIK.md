@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-10 07:05 · RADAR · Do zrobienia
+
+**Nawyk z 08.12 zadziałał po raz drugi: Harry Potter wyszedł z przecieków.** Scout wziął dziś tę falę — [76483 Pierwszy rok w zamku Hogwart](/zestaw/76483/) (773 elementy) i [76479 Harry poznaje Zgredka](/zestaw/76479/) (102) są w `sety.json` z oficjalnymi nazwami.
+**Mamy?** — [/zapowiedzi-lego-2027/](/zapowiedzi-lego-2027/) było nieaktualne w dwóch miejscach: oba numery siedziały w tabeli przecieków z orientacyjnym „~480 zł" i „~65 zł", a cała sekcja narracyjna była napisana jako teza („restart serii?", „Grupa LEGO niczego nie potwierdziła").
+**Zrobić:** — zrobione: wiersze przeniesione do tabeli potwierdzonych, sekcja przepisana na dane (sześć pozycji stycznia, cztery z polską ceną z rejestru: 76481 — 259,99, 76482 — 389,99, 76487 — 429,99, 40992 — 104,99; dwie bez ceny). Rozliczyłem przy okazji samo twierdzenie z przecieku: wyjście z konwencji nazw „Zamek Hogwart: …" i powrót do wątków z pierwszej części **się potwierdziły**, ale „76483 za około 480 zł jako model ekspozycyjny w cenie book nooków" **upadło** — przy 773 elementach i cenach fali 260–430 zł to zwykła szeroka fala zamkowa. To domyka punkt z 01.12 o sekcji Harry Pottera starszej niż dane.
+**Kto:** — Code (zrobione)
+
+**11395 Oliphant i 11399 Helmowy Jar zostają przeciekami** — Scout ich dziś nie ruszył, w `sety.json` ich nie ma, więc na stronie zostają w tabeli przecieków z orientacyjnymi liczbami.
+**Mamy?** — tylko jako przecieki, zgodnie ze stanem danych.
+**Zrobić:** — sprawdzać dalej przy każdym przebiegu Scouta; faniklockow wydał zapowiedzi tej serii 08.12, więc dane mogą się pojawić w najbliższych dniach.
+**Kto:** — Code (nawyk)
+
 ## 2026-12-10 05:20 · SCOUT · Do zrobienia
 
 **Styczniowa fala Harry'ego Pottera to sześć zestawów, nie cztery: poza serialową czwórką HBO (76481, 76482, 76487 i BrickHeadz 40992) doszły 76483 Pierwszy rok w zamku Hogwart (773 elementy, 99,99 euro), 76479 Harry poznaje Zgredka (102, 14,99) i saszetka 30751 Lekcja zielarstwa Neville'a (69, 3,99) — te trzy są z linii „Kamień Filozoficzny” i „Komnata Tajemnic”, nie z serialu.**

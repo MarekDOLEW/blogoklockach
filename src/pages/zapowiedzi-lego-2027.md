@@ -4,7 +4,7 @@ title: "Zapowiedzi LEGO 2027: co wiadomo i co kupić już teraz"
 opis: "Wszystkie znane zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, restart Harry'ego Pottera, Marvel, DC, Star Wars na 50-lecie, przebudowana seria Super Mario, cała fala Botanicals i największy Ninjago w historii. Blisko trzydzieści pozycji ma już polskie ceny katalogowe na LEGO.pl – rozdzielamy je od przecieków. Przy każdej podpowiadamy, które zestawy z obecnej oferty warto mieć, zanim znikną."
 seo_opis: "Zapowiedzi LEGO na 2027: Diuna, Władca Pierścieni, Harry Potter, Marvel, DC, Star Wars, Super Mario, Botanicals i Ninjago. Które mają już ceny katalogowe i przedsprzedaż, a które są tylko przeciekiem."
 data: "2026-08-20"
-zaktualizowano: "2026-12-08"
+zaktualizowano: "2026-12-10"
 kategoria: "Premiery"
 faq:
   - q: "Czy zapowiedzi LEGO na 2027 rok są oficjalne?"
@@ -86,6 +86,8 @@ najważniejszą częścią tej strony.
 | [76482 Pokój wspólny Gryffindoru](/zestaw/76482/) | 738 | 389,99 zł | <span class="status status--ok">przedsprzedaż</span> |
 | [76481 Privet Drive](/zestaw/76481/) | 545 | 259,99 zł | <span class="status status--ok">przedsprzedaż</span> |
 | [40992 Harry, Draco i Hagrid](/zestaw/40992/) | 380 | 104,99 zł | <span class="status status--ok">wkrótce dostępne</span> |
+| [76483 Pierwszy rok w zamku Hogwart](/zestaw/76483/) | 773 | polskiej ceny jeszcze nie ma | <span class="status status--ok">zapowiedziane</span> |
+| [76479 Harry poznaje Zgredka](/zestaw/76479/) | 102 | polskiej ceny jeszcze nie ma | <span class="status status--ok">zapowiedziane</span> |
 
 **Speed Champions: cała siatka F1 2027**
 
@@ -160,8 +162,6 @@ w parkach. Osiem zestawów Super Mario rozpisaliśmy w
 | 11392 Diuna: Czerw Pustyni | ~1840 | ~560 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
 | 11395 Władca Pierścieni: Oliphant | ~2020 | ~950 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
 | 11399 Władca Pierścieni: Helmowy Jar | ~8060 | – | VI 2027 | <span class="status status--maybe">przeciek</span> |
-| Harry Potter: 76483 Pierwszy rok w Hogwarcie | – | ~480 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
-| Harry Potter: 76479 Harry poznaje Zgredka | – | ~65 zł | I 2027 | <span class="status status--maybe">przeciek</span> |
 | 77094 Zelda: Ocarina of Time – Link i Epona | ~1750 | – | 2027 | <span class="status status--maybe">przeciek</span> |
 | Star Wars: 75484 UCS Myśliwiec Jedi Anakina | – | – | VIII 2027 | <span class="status status--maybe">przeciek</span> |
 | Star Wars: fala na 50-lecie | – | – | IV 2027 | <span class="status status--maybe">przeciek</span> |
@@ -239,15 +239,29 @@ Od października w przeciekach jest też konkretny numer: **75484 UCS Myśliwiec
 
 <div class="galeria-setow" data-sety="75192"></div>
 
-## Harry Potter: restart serii? (76483, 76479) <span class="status status--maybe">przeciek</span>
+## Harry Potter: restart serii, już nie przeciek <span class="status status--ok">potwierdzone</span>
 
-To najciekawsza – i najbardziej niepokojąca – zapowiedź w całym zestawieniu, bo nie chodzi o pojedynczy zestaw, tylko o możliwy zwrot całej serii.
+**Grudzień rozstrzygnął to, co w listopadzie było tezą.** Styczniowa fala Harry Pottera ma dziś
+sześć pozycji z oficjalnymi nazwami i liczbami elementów, a cztery z nich mają polską cenę
+katalogową z listingu LEGO.pl: [76481 Privet Drive](/zestaw/76481/) (545 elementów, 259,99 zł),
+[76482 Pokój wspólny Gryffindoru](/zestaw/76482/) (738, 389,99 zł),
+[76487 Ekspres Hogwart i peron 9¾](/zestaw/76487/) (771, 429,99 zł) i figurkowy
+[40992 Harry, Draco i Hagrid](/zestaw/40992/) (380, 104,99 zł). Do tego doszły
+[76483 Pierwszy rok w zamku Hogwart](/zestaw/76483/) (**773 elementy**) i
+[76479 Harry poznaje Zgredka](/zestaw/76479/) (**102 elementy**) — tu LEGO nie podało jeszcze
+polskiej ceny.
 
-W przeciekach na styczeń 2027 przewijają się dwa zestawy Harry Potter: **76483 Pierwszy rok w Hogwarcie** (orientacyjnie 109,99 USD, czyli około 480 zł) oraz **76479 Harry poznaje Zgredka** (14,99 USD, około 65 zł). Nazwy i ceny podajemy za źródłami branżowymi; Grupa LEGO niczego nie potwierdziła.
+**Co z tego wynika dla tezy o restarcie.** Dwie rzeczy, które zwracały uwagę w przecieku, zostały
+potwierdzone: nazewnictwo **wypadło z konwencji „Zamek Hogwart: …"**, którą seria trzymała od 2024
+roku, a treść wraca do wydarzeń z pierwszej i drugiej części, czyli tam, gdzie linia już raz
+startowała. Premiera wypada kilka tygodni po debiucie serialu HBO. Trzecia rzecz z przecieku
+**się nie potwierdziła**: 76483 miało kosztować „około 480 zł" i być modelem ekspozycyjnym w cenie
+book nooków — przy 773 elementach i braku polskiej ceny ta interpretacja nie ma już podstaw,
+a sąsiedztwo cenowe 76481–76487 (260–430 zł) wygląda na zwykłą, szeroką falę zamkową, nie na
+półkę kolekcjonerską.
 
-Uwagę zwracają dwie rzeczy. Po pierwsze, **nazewnictwo nie pasuje do obecnej serii** – od 2024 roku zestawy zamkowe nazywają się „Zamek Hogwart: …", a tu wraca ogólne „Pierwszy rok w Hogwarcie". Po drugie, **to powrót do wydarzeń z pierwszej części** – a więc do miejsca, w którym seria już raz startowała. Premiera wypada kilka tygodni po planowanym na koniec 2026 debiucie serialu Harry Potter od HBO. Stąd w środowisku fanów teza, że LEGO szykuje restart linii pod nową ekranizację.
-
-Podkreślamy: **to interpretacja, nie fakt.** 76483 mieści się cenowo dokładnie tam, gdzie [76450 Book nook: Ekspres do Hogwartu](/zestaw/76450/) i [76478 Book nook: Gabinet Dumbledore'a](/zestaw/76478/), więc równie dobrze może być kolejnym modelem ekspozycyjnym w istniejącej konwencji.
+Czego nadal nie wiemy: czy LEGO wycofa przy okazji modularny zamek. To pytanie o terminy, nie
+o nazwy — i na nie odpowiada sekcja poniżej.
 
 ### Dlaczego to ma znaczenie dla kupującego już dziś
 

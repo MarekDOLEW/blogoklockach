@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-09",
-  "przebieg": "scheduled 2026-12-09 07:00",
+  "ostatnia_aktualizacja": "2026-12-10",
+  "przebieg": "scheduled 2026-12-10 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 485,
+  "liczba_wpisow": 488,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-09 (Radar): PROG POTWIERDZONY, I TO JEST DZISIEJSZA RZECZ. Regulamin na stronie promocji LEGO.com (zaciag z dzisiejszego rana): gratis 40904 Swiateczny piernikowy lampion do zamowien za CO NAJMNIEJ 330 zl, 9-16 grudnia, online plus LEGO Store plus telefon, jeden na gospodarstwo, wycena 74,99 zl, 126 elementow, 8+. Trzy wnioski. (1) Prog spadl z 625 na 330 zl, czyli pierwsza grudniowa akcja, ktora ma sens przy jednym srednim zestawie - upominek to 23% progu wobec 15% przy 40903. (2) PODWOJNYCH PUNKTOW W TYM OKNIE NIE MA - polskie serwisy zapowiadaly je na 9-15.12, na stronie promocji nie ma dzis ani slowa o punktach. (3) Kwote trafil niemiecki StoneWars ('prawdopodobnie 80 euro' = ok. 330 zl), a nie polskie serwisy, ktore od 02.12 pisaly o 310 zl - warto to zapamietac przy wazeniu zrodel. Kalendarz promocji przepisany: nowa tabela regulaminowa dla okna 9-16.12, okno 2-8.12 przeniesione pod podnaglowek ze statusem 'zakonczone', akapit prognozy usuniety, naglowki i spis okien zaktualizowane. W sety.json poprawione 40904: nazwa na oficjalna ('Swiateczny piernikowy lampion'), bez_rrp i trzy opisy na dane z regulaminu (bylo: '17,99 euro, niemiecki prog prawdopodobnie 80 euro, polskiego nikt nie potwierdzil'). zklockow: blok z 8 grudnia ma trzy pozycje i wszystkie mamy. promoklocki: siodmy dzien bez zmian strukturalnych. U konkurencji nowy format: fanklockow wprowadzil 'mikroPoradnik' - krotka forma pod jedna akcje."
+  "obserwacje_biezace": "2026-12-10 (Radar): u konkurencji nic wartego piatki - trzy nowe adresy, wszystkie NOTUJEMY (sklep patrona fanklockow, prezenty z LEGO House w Billund, republikacja cyklu Editions). Wartosc tego przebiegu jest w nawyku z 08-09.12, ktory zadzialal po raz drugi: po przebiegu Scouta sprawdzam, co wyszlo ze statusu przecieku. Dzis Scout wziął fale Harry Pottera - 76483 Pierwszy rok w zamku Hogwart (773 elementy) i 76479 Harry poznaje Zgredka (102) sa w sety.json z oficjalnymi nazwami, wiec /zapowiedzi-lego-2027/ przestalo byc aktualne w dwoch miejscach: oba numery siedzialy w tabeli przeciekow z orientacyjnym '~480 zl' i '~65 zl', a cala sekcja narracyjna byla napisana jako teza ('restart serii?', 'Grupa LEGO niczego nie potwierdzila'). Przepisane: wiersze przeniesione do tabeli potwierdzonych, sekcja na dane (szesc pozycji stycznia, cztery z polska cena katalogowa z rejestru: 76481 259,99, 76482 389,99, 76487 429,99, 40992 104,99; dwie bez ceny). Rozliczylem tez samo przeciekowe twierdzenie: dwie rzeczy sie potwierdzily (wyjscie z konwencji nazw 'Zamek Hogwart: ...' i powrot do watkow z pierwszej czesci), a jedna NIE - '76483 za okolo 480 zl jako model ekspozycyjny w cenie book nookow' upadlo, bo przy 773 elementach i cenach fali 260-430 zl to zwykla szeroka fala zamkowa. 11395 Oliphant i 11399 Helmowy Jar nadal sa przeciekami i tak zostaja. zklockow: brak nowego bloku piaty dzien. promoklocki: osmy dzien bez zmian strukturalnych."
  },
  "publikacje": [
   {
@@ -5739,6 +5739,39 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Kolejny odcinek cyklu seria-po-serii, tym razem Wladca Pierscieni. U nas 11395 Oliphant i 11399 Helmowy Jar siedza w tabeli przeciekow na /zapowiedzi-lego-2027/ - do sprawdzenia przy kolejnym przebiegu Scouta, czy wyszly ze statusu przecieku."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Klockowy Stefan zaprasza do swojego sklepu!",
+   "url": "https://fanklockow.pl/klockowy-stefan-zaprasza-do-swojego-sklepu/",
+   "data_publikacji": "2026-12-09",
+   "data_wykrycia": "2026-12-10",
+   "typ": "inne",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Polecenie sklepu hobbystycznego z retro-zestawami, prowadzonego przez ICH PATRONA. Dla nas to nie sklep do rejestru afiliacji (brak programu partnerskiego, asortyment wtorny), ale ciekawy element ich modelu: patronite daje im nie tylko pieniadze, lecz tez tresci i wymiane uslug ze spolecznoscia. My takiej warstwy nie mamy i nie planujemy."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Specjalne zestawy w LEGO House zostaną na dłużej?",
+   "url": "https://fanklockow.pl/specjalne-zestawy-w-lego-house-zostana-na-dluzej/",
+   "data_publikacji": "2026-12-09",
+   "data_wykrycia": "2026-12-10",
+   "typ": "news",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zdjecie kolejnego prezentu dla uczestnikow wydarzenia w LEGO House w Billund. Zestawy niedostepne w Polsce i nie do kupienia - poza naszym zakresem."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Zapowiedzi serii LEGO Editions na 2027 rok (edycja 09.12)",
+   "url": "https://faniklockow.pl/2026/12/09/zapowiedzi-serii-lego-editions-na-2027-rok/",
+   "data_publikacji": "2026-12-09",
+   "data_wykrycia": "2026-12-10",
+   "typ": "premiera",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Ten sam slug co 01.12, republikowany pod nowa data - u nich to norma dla cyklu seria-po-serii."
   }
  ],
  "obserwacje_strategiczne": {
