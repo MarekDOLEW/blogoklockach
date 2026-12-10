@@ -58,8 +58,8 @@
  "10300": {
   "nazwa": "Wehikuł czasu z Powrotu do przyszłości",
   "cena_katalogowa": 869.99,
-  "najnizsza_cena": 619.99,
-  "najnizsza_data": "2026-08-14",
+  "najnizsza_cena": 619,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "mediaexpert"
  },
  "10316": {
@@ -324,9 +324,9 @@
  "42239": {
   "nazwa": "Batmobile Tumbler",
   "cena_katalogowa": 819.99,
-  "najnizsza_cena": 528.99,
-  "najnizsza_data": "2026-11-29",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 519,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "75454": {
   "nazwa": "AT-AT Resztek Imperium i INT-4",
@@ -485,8 +485,8 @@
  "75646": {
   "nazwa": "Okręt Garpa",
   "cena_katalogowa": 729.99,
-  "najnizsza_cena": 515.6,
-  "najnizsza_data": "2026-12-06",
+  "najnizsza_cena": 479,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "mediaexpert"
  },
  "75642": {
@@ -940,16 +940,16 @@
  "21598": {
   "nazwa": "Podwodna przygoda",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 118.98,
-  "najnizsza_data": "2026-12-09",
+  "najnizsza_cena": 117.7,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "allegro"
  },
  "71870": {
   "nazwa": "Bliźniacze tytanowe mechy",
   "cena_katalogowa": 599.99,
-  "najnizsza_cena": 377,
-  "najnizsza_data": "2026-11-27",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 369,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "77082": {
   "nazwa": "Jaskinia Ubawu",
@@ -996,9 +996,9 @@
  "11216": {
   "nazwa": "Babunie z Bingo i Blue",
   "cena_katalogowa": 61.99,
-  "najnizsza_cena": 40.97,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 40.96,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "71868": {
   "nazwa": "Transformujący smoczy mech Wyldfyre",
@@ -1787,9 +1787,9 @@
  "11378": {
   "nazwa": "Samolot pasażerski Douglas DC-3 PAN AM",
   "cena_katalogowa": 949.99,
-  "najnizsza_cena": 747,
-  "najnizsza_data": "2026-11-24",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 699,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "11371": {
   "nazwa": "Ulica handlowa",
@@ -1808,8 +1808,8 @@
  "21367": {
   "nazwa": "Tintin i rakieta na Księżyc",
   "cena_katalogowa": 689.99,
-  "najnizsza_cena": 396.99,
-  "najnizsza_data": "2026-12-09",
+  "najnizsza_cena": 395,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "allegro"
  },
  "21366": {
@@ -1864,15 +1864,15 @@
  "77984": {
   "nazwa": "Jurassic Park Jeep Wrangler",
   "cena_katalogowa": 869.99,
-  "najnizsza_cena": 699,
-  "najnizsza_data": "2026-12-08",
+  "najnizsza_cena": 669,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "mediaexpert"
  },
  "75442": {
   "nazwa": "Myśliwiec N-1 Mandalorianina",
   "cena_katalogowa": 1079.99,
-  "najnizsza_cena": 819,
-  "najnizsza_data": "2026-11-28",
+  "najnizsza_cena": 799,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "mediaexpert"
  },
  "71861": {
@@ -1934,9 +1934,9 @@
  "43301": {
   "nazwa": "Podpórki do książek ze Sprężynkiem (Toy Story)",
   "cena_katalogowa": 649.99,
-  "najnizsza_cena": 379,
-  "najnizsza_data": "2026-11-26",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 369,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "42115": {
   "nazwa": "Lamborghini Sián FKP 37",
@@ -2067,8 +2067,8 @@
  "75409": {
   "nazwa": "Patrolowiec typu Firespray Jango Fetta",
   "cena_katalogowa": 1299.99,
-  "najnizsza_cena": 949,
-  "najnizsza_data": "2026-11-28",
+  "najnizsza_cena": 939,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "mediaexpert"
  },
  "10323": {
@@ -2102,8 +2102,8 @@
  "71837": {
   "nazwa": "Warsztaty w mieście Ninjago",
   "cena_katalogowa": 1079.99,
-  "najnizsza_cena": 963.99,
-  "najnizsza_data": "2026-11-24",
+  "najnizsza_cena": 959,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "mediaexpert"
  },
  "76454": {
@@ -2139,9 +2139,9 @@
  "42207": {
   "nazwa": "Bolid F1 Ferrari SF-24",
   "cena_katalogowa": 999.99,
-  "najnizsza_cena": 649,
-  "najnizsza_data": "2026-09-13",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 629,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "42171": {
   "nazwa": "Bolid F1 Mercedes-AMG W14 E Performance",
@@ -3548,8 +3548,8 @@
  "40879": {
   "nazwa": "Figurki Jedenastki, Max, Demogorgona i Holly",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 156.99,
-  "najnizsza_data": "2026-12-09",
+  "najnizsza_cena": 155,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "allegro"
  },
  "40524": {
@@ -3569,8 +3569,8 @@
  "41716": {
   "nazwa": "Stephanie i przygoda pod żaglami",
   "cena_katalogowa": 199.99,
-  "najnizsza_cena": 149,
-  "najnizsza_data": "2026-10-18",
+  "najnizsza_cena": 148,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "allegro"
  },
  "76307": {
@@ -6652,8 +6652,8 @@
  "40892": {
   "nazwa": "Kolekcja odznak z regionu Kanto",
   "cena_katalogowa": 129.99,
-  "najnizsza_cena": 573.99,
-  "najnizsza_data": "2026-12-09",
+  "najnizsza_cena": 572.69,
+  "najnizsza_data": "2026-12-10",
   "najnizsza_sklep": "allegro"
  },
  "76900": {
@@ -7958,16 +7958,16 @@
  "72050": {
   "nazwa": "Mario Kart - Luigi i Mach 8",
   "cena_katalogowa": 779.99,
-  "najnizsza_cena": 478.99,
-  "najnizsza_data": "2026-12-02",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 469,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "11379": {
   "nazwa": "Księgarnia — zakątek z książkami",
   "cena_katalogowa": 559.99,
-  "najnizsza_cena": 385,
-  "najnizsza_data": "2026-12-01",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 369,
+  "najnizsza_data": "2026-12-10",
+  "najnizsza_sklep": "mediaexpert"
  },
  "21333": {
   "nazwa": "Gwiaździsta noc Vincenta van Gogha",
