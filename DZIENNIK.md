@@ -168,6 +168,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-10 08:55 · SKRZYNKA · 0080 i 0084–0085 nowe; 0081–0083 i 032 zaktualizowane (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commity e37c2de i 9f08000, dwa powiadomienia wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
+- Nowe: 0080 Porównania https://tylkoklocki.pl/artykuly/zwierzeta-lego-zabawka-3-w-1-czy-model-na-polke-lew-koale-wydry/ · 0084 https://tylkoklocki.pl/artykuly/lego-editions-43057-kalendarz-tygodnia-wyscigowego-f1-2027-oficjalnie/ · 0085 https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/
+- Zaktualizowane (adresy bez zmian, `zaktualizowano` 10.12; strony nie miały poprawek sesji): 0081 — termin akcji 40904 z 17 na 16 grudnia; 0082 — polska nazwa „Szczeniak buldoga francuskiego” i cena 579,99 zł, 3 zdjęcia; 0083 — cena 979,99 zł, 3 zdjęcia; recenzja 032 — 3 zdjęcia.
+- Push przenosin w repo tekstów odrzucony raz (Piotr w tym czasie wrzucił 0084/0085) — rebase i ponowny push bez konfliktu, potem 0084/0085 opublikowane w tym samym przebiegu.
+
 ## 2026-12-10 07:05 · RADAR · Do zrobienia
 
 **Nawyk z 08.12 zadziałał po raz drugi: Harry Potter wyszedł z przecieków.** Scout wziął dziś tę falę — [76483 Pierwszy rok w zamku Hogwart](/zestaw/76483/) (773 elementy) i [76479 Harry poznaje Zgredka](/zestaw/76479/) (102) są w `sety.json` z oficjalnymi nazwami.
