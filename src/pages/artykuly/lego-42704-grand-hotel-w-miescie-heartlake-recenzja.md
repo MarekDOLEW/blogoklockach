@@ -4,6 +4,7 @@ title: "LEGO Friends 42704 Grand Hotel w mieście Heartlake — recenzja: wesele
 opis: "LEGO Friends 42704 Grand Hotel ma świetne windy i weselną historię, ale też sporo skrótów i wysoką cenę. Sprawdzamy, dla kogo i za ile warto go kupić."
 seo_tytul: "LEGO 42704 Grand Hotel w Heartlake — recenzja"
 data: "2026-12-09"
+zaktualizowano: "2026-12-10"
 kategoria: "Recenzje"
 okladka: "42704"
 zestawy: ["42704"]
@@ -11,10 +12,12 @@ zestawy: ["42704"]
 
 LEGO Friends 42704 Grand Hotel w mieście Heartlake to trzecie podejście serii do wielkiego hotelu i jednocześnie największy zestaw Friends wydany w 2026 roku. Tym razem hotel ma konkretny pretekst fabularny: w Heartlake odbywa się pierwszy ślub, a cały budynek — od recepcji po salę z parkietem — staje się miejscem wesela. Recenzenci są zgodni, że najciekawszym elementem są dwie działające windy, a najsłabszym cena w przeliczeniu na zawartość. Między tymi dwoma biegunami mieści się odpowiedź na pytanie, czy warto kupić ten zestaw dziecku, i za ile.
 
+![Hotel LEGO Friends 42704 z windami po bokach, ogrodem weselnym i salą na najwyższym piętrze](/zdjecia/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/1.webp)
 ## Co jest w pudełku
 
 Zestaw liczy 1406 elementów, jest przeznaczony dla dzieci od 9 lat, a w Europie trafił do sprzedaży w czerwcu 2026 roku. Gotowy hotel ma około 29 cm wysokości, 35 cm szerokości i 16 cm głębokości, więc jest wysoki i szeroki, ale dość płytki. Polska cena katalogowa LEGO wynosi 649,99 zł, czyli około 46 groszy za element. W środku jest sześć figurek w postaci minilaleczek — para młoda Astrid i Petch, Liann, Paisley, Olly oraz Valentine z obsługi hotelu — a także dwa koty, Pom i Peri, które pełnią rolę drużbów niosących obrączki. Budowa jest podzielona na 13 ponumerowanych torebek i trzy instrukcje; do zestawu dołączono arkusz z 28 naklejkami.
 
+![Sześć figurek z zestawu – para młoda, goście i obsługa hotelu – oraz dwa koty](/zdjecia/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/2.webp)
 Hotel ma trzy kondygnacje. Na parterze są obrotowe drzwi, lobby, recepcja z dzwonkiem i kluczami oraz bufet. Na pierwszym piętrze znajdują się dwa pokoje gościnne i wspólna łazienka, a na najwyższym — sala z fortepianem, tort weselny i mały klub z obracającym się parkietem. Z boku budynku dostawia się ogród z łukiem z róż i różowym dywanem, przy którym odbywa się sama ceremonia.
 
 ## Windy, czyli najlepszy pomysł zestawu
@@ -43,6 +46,7 @@ Budowa jest prosta i przewidywalna; jedna z recenzji szacuje ją na około trzy 
 
 Najwięcej sensu ma dla dziecka, które już lubi Friends i ma w domu kilka budynków z Heartlake, a teraz szuka dużego zestawu z rozbudowaną historią i ruchomymi elementami. Windy i wesele zapewniają mu zabawę na długo, a hotel naturalnie łączy się z innymi zestawami miasta. Jako pierwszy zestaw Friends sprawdzi się gorzej: jest drogi, a jego największe atuty — postaci znane z serialu i świata Heartlake — najmocniej działają na osoby, które już ten świat znają. Dorosły kolekcjoner poprzednich hoteli może natomiast uznać, że nowa wersja jest efektowniejsza z zewnątrz, ale uboższa w typowo hotelowe wnętrza.
 
+![Dziewczynka bawiąca się gotowym hotelem przy stole](/zdjecia/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/3.webp)
 <div class="ceny-setu" data-set="42704"></div>
 
 ## Cena i próg zakupu
@@ -54,3 +58,5 @@ Na szczęście cena katalogowa 649,99 zł ma niewiele wspólnego z rynkiem. Jesi
 ## Werdykt
 
 LEGO Friends 42704 Grand Hotel w mieście Heartlake to zestaw z jednym naprawdę świetnym pomysłem — dwiema połączonymi windami — i dobrze opowiedzianą historią weselną, ale też z kilkoma skrótami: skromną liczbą pokoi, wspólną łazienką, prostym parkietem, widocznymi linkami i dużą liczbą naklejek. Dla dziecka, które kocha Friends i rozbudowuje Heartlake, to bardzo udany, długo wykorzystywany prezent. Nie jest jednak wart ceny katalogowej: sens zaczyna mieć w okolicach 470 zł, a poniżej 430 zł staje się po prostu dobrym zakupem.
+
+Zdjęcia: © The LEGO Group.
