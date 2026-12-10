@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-10 05:20 · SCOUT · Do zrobienia
+
+**Styczniowa fala Harry'ego Pottera to sześć zestawów, nie cztery: poza serialową czwórką HBO (76481, 76482, 76487 i BrickHeadz 40992) doszły 76483 Pierwszy rok w zamku Hogwart (773 elementy, 99,99 euro), 76479 Harry poznaje Zgredka (102, 14,99) i saszetka 30751 Lekcja zielarstwa Neville'a (69, 3,99) — te trzy są z linii „Kamień Filozoficzny” i „Komnata Tajemnic”, nie z serialu.**
+**Mamy?** — częściowo: wszystkie trzy od dziś w `sety.json` z hubami, a opublikowany 4 grudnia tekst 0060 opisuje tylko czwórkę serialową; polskich cen LEGO dla nowej trójki nie podał.
+**Zrobić:** — dopisać te trzy zestawy do tekstu 0060 albo zrobić osobną krótką formę; wątek, który je spina: LEGO prowadzi w styczniu **dwie równoległe linie Harry'ego Pottera** — serialową HBO i klasyczną filmową — a najdroższy na element jest najmniejszy zestaw (76479 to 0,15 euro za element, bo płaci się za figurkę Zgredka).
+**Kto:** — Piotr (tekst)
+
+**LEGO pokazało 9 grudnia 43057 Kalendarz tygodnia wyścigowego F1 2027: 1006 elementów, 89,99 euro, 10+, premiera 1 stycznia, a sprzedaż zaplanowana tylko do końca 2027 roku.**
+**Mamy?** — tak po stronie danych: `sety.json` i hub `/zestaw/43057/`, bez polskiej ceny; tekstu nie ma.
+**Zrobić:** — krótka forma o kalendarzu; konkret do środka: to czwarty format F1 w naszych danych (kalendarz, bolidy Editions 43058 i 43059, kolekcjonerskie bolidy 71055, Speed Champions) i jedyny zestaw ze styczniowej fali z zapowiedzianym końcem sprzedaży już po roku.
+**Kto:** — Piotr (tekst)
+
 ## 2026-12-09 14:55 · SKRZYNKA · Teksty 0081–0083 i recenzja 032 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit bc0cefc, powiadomienie wysłane, źródła przeniesione do opublikowane/ (bez zdjęć).** Bez problemów i uwag importera.
@@ -502,6 +514,7 @@ półka co 71888, więc jest z czym porównać w akapicie analitycznym).
 ↻ 2026-12-07 (Scout): postęp — Creator 3-w-1 i BrickHeadz zrobione: **17 zestawów** w `sety.json` (Creator 31395–31411 dziesięć pozycji i cztery saszetki 30739–30742, BrickHeadz 40993, 40994, 40995) oraz jedno rozstrzygnięcie (30742). Dane z list katalogowych Bricksetu `theme-Creator/year-2027` i `theme-BrickHeadz/year-2027`; artykułu zapowiedziowego StoneWars dla Creatora nie ma (`stonewars.de/news/lego-creator-3-in-1-neuheiten-januar-2027/` zwraca 404), więc te siedemnaście wpisów nie ma pola `wiek`, a `premiera` to sam rok 2027 — miesiąca nie podaje żadne ze trzech źródeł. Zostaje: Harry Potter (dodatkowe), DUPLO (10), Classic 11046, 40977, pozostałe saszetki, Technic styczniowy i Ferrari F80, 71054, 71055, 11392, 11518 i 11229. Następny przebieg: DUPLO i Classic.
 ↻ 2026-12-08 (Scout): postęp — DUPLO i Classic zrobione, a przy okazji weszła rzecz z wczoraj: **15 zestawów** w `sety.json` (DUPLO 11088–11102 dziewięć pozycji i saszetka 30737, Classic 11046 i 11229, Seasonal 40977, Icons 11391 i 11392) oraz rozstrzygnięcie 11391. Zostaje: Harry Potter (dodatkowe), pozostałe saszetki, Technic styczniowy i Ferrari F80, 71054, 71055, 11518 Botanicals. Następny przebieg: Technic (styczeń i 42248 Ferrari F80).
 ↻ 2026-12-09 (Scout): postęp — Technic zrobiony (42244, 42245, 42246, 42247, 42248 Ferrari F80 i saszetka 30761) plus dwie wczorajsze premiery z innych serii: 11394 Młody buldog francuski (Icons) i 31222 van Gogh (Art) — razem **8 zestawów**. Z backlogu styczniowego zostaje: Harry Potter (dodatkowe), 71054 Minifigurki seria 30, 71055 bolidy F1 seria 2, 11518 Botanicals, pozostałe saszetki oraz **42243 Mighty Machines seria 2** — tego ostatniego nie dopisałem, bo lista katalogowa pokazuje same opakowania (losowa saszetka, komplet, karton) bez liczby elementów i ceny. Następny przebieg: Harry Potter i to, co zostało z saszetek.
+↻ 2026-12-10 (Scout): postęp — Harry Potter domknięty (76479, 76483 i saszetka 30751 w `sety.json`, trzy przecieki rozstrzygnięte jako potwierdzone) plus nowy kalendarz F1 43057. Z backlogu styczniowego zostaje tylko: **71054** Minifigurki seria 30, **71055** bolidy F1 seria 2, **11518** Botanicals i **42243** Mighty Machines seria 2 — wszystkie cztery to serie kolekcjonerskie albo numery, dla których lista katalogowa nie podaje jeszcze liczby elementów i ceny. Styczniowa fala 2027 jest więc w danych kompletna poza tymi czterema pozycjami; następne przebiegi wracają do normalnego trybu nasłuchu.
 
 **Priorytet redakcyjny na najbliższe dni: Cutelings to pierwsza nowa linia LEGO dla dzieci od lat, a 11392 Shai-Hulud z Diuny to pierwszy zestaw Icons pod tę licencję.**
 **Mamy?** — częściowo: sześć zestawów Cutelings jest od dziś w `sety.json` z hubami i opisami, 11392 jeszcze nie (dane mam w kolejce na następny przebieg).

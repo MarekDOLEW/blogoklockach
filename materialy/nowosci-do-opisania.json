@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-09",
-    "liczba_pozycji": 244
+    "aktualizacja": "2026-12-10",
+    "liczba_pozycji": 248
   },
   "baza": [
     "10280",
@@ -3007,6 +3007,34 @@
       "seria": "Technic",
       "premiera": "2027-01",
       "dodano": "2026-12-09"
+    },
+    {
+      "nr": "30751",
+      "nazwa": "Lekcja zielarstwa Neville'a — saszetka",
+      "seria": "Harry Potter",
+      "premiera": "2027-01",
+      "dodano": "2026-12-10"
+    },
+    {
+      "nr": "43057",
+      "nazwa": "Kalendarz tygodnia wyścigowego F1 2027",
+      "seria": "Editions",
+      "premiera": "2027-01",
+      "dodano": "2026-12-10"
+    },
+    {
+      "nr": "76479",
+      "nazwa": "Harry poznaje Zgredka",
+      "seria": "Harry Potter",
+      "premiera": "2027-01",
+      "dodano": "2026-12-10"
+    },
+    {
+      "nr": "76483",
+      "nazwa": "Pierwszy rok w zamku Hogwart",
+      "seria": "Harry Potter",
+      "premiera": "2027-01",
+      "dodano": "2026-12-10"
     }
   ]
 }

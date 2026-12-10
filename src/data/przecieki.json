@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-09",
+  "zaktualizowano": "2026-12-10",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -286,7 +286,11 @@
    "dodano": "2026-09-15",
    "uwagi": "26.11.2026: UZUPEŁNIENIE DANYCH, pewność bez zmian („srednia”). LEGO przedstawiło 25.11.2026 cztery zestawy styczniowej fali Harry Potter (76481, 76482, 76487, 40992) — tego zestawu NIE było wśród nich, więc wpis zostaje przeciekiem. StoneWars prowadzi go dalej w tabeli oczekiwanych nowości 2027 z nazwą „Das Erste Jahr auf Schloss Hogwarts”, 773 elementami i UVP 99,99 euro. Uzupełniono puste pole elementy (773) oraz skorygowano cena_wg_zrodla: 480 → 420 zł (poprzednia wartość szła z 109,99 USD podanych w sierpniu, nowa z 99,99 euro przez 4,25, zaokrąglone do 10 zł). Do „wysokiej” brakuje drugiego serwisu — PromoBricks na stronie głównej sprawdzonej 26.11.2026 nie ma tego numeru.",
    "opis": "Zestaw zamkowy zapowiadany na styczeń 2027: według branżowych tabel około 773 elementów i 99,99 euro, czyli orientacyjnie 420 zł. Nazwa wraca do ogólnego „pierwszego roku w Hogwarcie” zamiast przyjętej od 2024 roku konwencji „Zamek Hogwart: …”. LEGO pokazało 25 listopada 2026 cztery inne zestawy tej fali, a tego zestawu wśród nich nie było, więc numer, nazwa i cena pozostają po stronie źródeł branżowych. Polskiej ceny katalogowej nie ma.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-10",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, nazwa i liczba elementów potwierdzone (773), cena 99,99 euro to około 425 zł wobec 420 zł ze źródła. Premiera w styczniu 2027 zgodna. W Stanach zestaw kosztuje 109,99 dolara, czyli więcej niż w strefie euro."
+   }
   },
   {
    "id": "76479",
@@ -312,7 +316,11 @@
    "dodano": "2026-09-15",
    "uwagi": "26.11.2026: UZUPEŁNIENIE DANYCH, pewność bez zmian („srednia”). LEGO przedstawiło 25.11.2026 cztery zestawy styczniowej fali Harry Potter (76481, 76482, 76487, 40992) — tego zestawu NIE było wśród nich, więc wpis zostaje przeciekiem. StoneWars prowadzi go dalej w tabeli oczekiwanych nowości 2027 z nazwą „Harry Trifft Dobby”, 102 elementami i UVP 14,99 euro. Uzupełniono puste pole elementy (102) oraz skorygowano cena_wg_zrodla: 65 → 60 zł (poprzednia wartość szła z 14,99 USD podanych w sierpniu, nowa z 14,99 euro przez 4,25, zaokrąglone do 10 zł). Do „wysokiej” brakuje drugiego serwisu — PromoBricks na stronie głównej sprawdzonej 26.11.2026 nie ma tego numeru.",
    "opis": "Mały zestaw ze scenką poznania Zgredka, zapowiadany na styczeń 2027: według branżowych tabel około 102 elementów i 14,99 euro, czyli orientacyjnie 60 zł. Numer i nazwa krążą w tych samych źródłach, które poprawnie wskazały pozostałe zestawy styczniowej fali, ale LEGO tego zestawu jeszcze nie pokazało — w prezentacji z 25 listopada 2026 znalazły się cztery inne pozycje. Polskiej ceny katalogowej nie ma.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-10",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Numer, nazwa i liczba elementów się zgadzają (102), a cena 14,99 euro to po przeliczeniu około 64 zł wobec 60 zł podawanych przez źródło. Premiera w styczniu 2027 zgodna z zapowiedzią."
+   }
   },
   {
    "id": "67006",
@@ -3969,7 +3977,11 @@
    "dodano": "2026-11-26",
    "uwagi": "Wpis z tabeli oczekiwanych nowości 2027 prowadzonej przez StoneWars, dołączonej do artykułu o oficjalnej prezentacji czterech zestawów Harry Potter (25.11.2026). Tabela miesza pozycje przedstawione przez LEGO z takimi, o których krążą same plotki — ten numer należy do drugiej grupy: bez zdjęcia (w tabeli zastępcza grafika), bez oferty w sklepie, bez potwierdzenia LEGO. Jedno źródło branżowe, więc pewność „niska”. Poza numerem i miesiącem nie ma żadnych danych: nazwa w tabeli stoi w nawiasie ze znakiem zapytania, liczba elementów i cena to „???”. Przy saszetkach promocyjnych numer bywa przypisywany na długo przed decyzją o zawartości, więc wpis trzymamy głównie dla tablicy trafności.",
    "opis": "Saszetka promocyjna z serii Harry Potter zapowiadana na styczeń 2027. Źródła branżowe podają na razie tylko numer; nazwa krąży w wersji roboczej („lekcja zielarstwa Neville'a”) i może się zmienić, liczby elementów ani ceny nie ma. Saszetki tej wielkości w Polsce zwykle trafiają do sklepu LEGO jako dodatek do zamówienia, a nie do regularnej sprzedaży.",
-   "rozstrzygniecie": null
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-10",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "Saszetka istnieje i ma już nazwę: Lekcja zielarstwa Neville’a, 69 elementów za 3,99 euro, z motywem z „Komnaty Tajemnic”. Liczby elementów ani ceny przeciek nie podawał, a nazwa była w nim oznaczona jako niepotwierdzona."
+   }
   },
   {
    "id": "76480",
