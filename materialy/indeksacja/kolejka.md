@@ -1,4 +1,4 @@
-# Kolejka „Poproś o zindeksowanie" — 2026-12-10
+# Kolejka „Poproś o zindeksowanie" — 2026-12-11
 
 Plik generowany przez `scripts/kolejka-indeksacji.mjs` — nie edytować ręcznie.
 
@@ -15,26 +15,26 @@ Na koniec napisz w rozmowie: ile adresów zgłoszonych, na którym przerwał lim
 
 ## Adresy na dziś
 
-1. https://tylkoklocki.pl/artykuly/lego-icons-11391-wieza-zegarowa-oficjalnie-modular-na-20-lecie-serii/ — URL is unknown to Google (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-2. https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-3. https://tylkoklocki.pl/serie/the-lego-movie/ — URL is unknown to Google (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-4. https://tylkoklocki.pl/zestaw/75452/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-5. https://tylkoklocki.pl/zestaw/76471/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-6. https://tylkoklocki.pl/zestaw/76473/ — URL is unknown to Google (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-7. https://tylkoklocki.pl/zestaw/76474/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-8. https://tylkoklocki.pl/zestaw/77054/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-9. https://tylkoklocki.pl/zestaw/72537/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-10. https://tylkoklocki.pl/zestaw/75645/ — URL is unknown to Google (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-11. https://tylkoklocki.pl/zestaw/76475/ — URL is unknown to Google (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-12. https://tylkoklocki.pl/zestaw/21062/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-09, Google nie odwiedził)
-13. https://tylkoklocki.pl/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/ — Discovered - currently not indexed
-14. https://tylkoklocki.pl/artykuly/lego-art-31222-vincent-van-gogh-kwitnacy-migdalowiec-oficjalnie/ — Discovered - currently not indexed
-15. https://tylkoklocki.pl/artykuly/lego-icons-11394-mlody-buldog-francuski-oficjalnie-1417-elementow/ — URL is unknown to Google
+1. https://tylkoklocki.pl/artykuly/lego-icons-11394-mlody-buldog-francuski-oficjalnie-1417-elementow/ — URL is unknown to Google (ponownie: w kolejce 2026-12-10, Google nie odwiedził)
+2. https://tylkoklocki.pl/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-10, Google nie odwiedził)
+3. https://tylkoklocki.pl/artykuly/lego-art-31222-vincent-van-gogh-kwitnacy-migdalowiec-oficjalnie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-10, Google nie odwiedził)
+4. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-10, Google nie odwiedził)
+5. https://tylkoklocki.pl/zestaw/21062/ — URL is unknown to Google (ponownie: w kolejce 2026-12-10, Google nie odwiedził)
+6. https://tylkoklocki.pl/artykuly/lego-editions-43057-kalendarz-tygodnia-wyscigowego-f1-2027-oficjalnie/ — URL is unknown to Google
+7. https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/ — URL is unknown to Google
+8. https://tylkoklocki.pl/artykuly/zwierzeta-lego-zabawka-3-w-1-czy-model-na-polke-lew-koale-wydry/ — URL is unknown to Google
+9. https://tylkoklocki.pl/artykuly/swiateczny-piernikowy-lampion-40904-gratis-na-lego-pl-od-330-zl/ — Discovered - currently not indexed
+10. https://tylkoklocki.pl/deale/deal-42207-ferrari-sf24-minimum/ — URL is unknown to Google
+11. https://tylkoklocki.pl/deale/deal-media-expert-przeceny-na-swieta-minima/ — URL is unknown to Google
+12. https://tylkoklocki.pl/zestaw/77080/ — Discovered - currently not indexed
+13. https://tylkoklocki.pl/zestaw/77081/ — URL is unknown to Google
+14. https://tylkoklocki.pl/zestaw/77082/ — Discovered - currently not indexed
+15. https://tylkoklocki.pl/zestaw/77119/ — URL is unknown to Google
 
 ## Stan sprawdzonych adresów
 
-Sprawdzone dziś w API: 20. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 12. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
-- URL is unknown to Google: 6
-- Discovered - currently not indexed: 10
-- Submitted and indexed: 3
-- Crawled - currently not indexed: 1
+Sprawdzone dziś w API: 45. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 5. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
+- Submitted and indexed: 14
+- URL is unknown to Google: 10
+- Discovered - currently not indexed: 6
+- Crawled - currently not indexed: 15
