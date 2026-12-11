@@ -373,8 +373,8 @@
  "42235": {
   "nazwa": "Samochód Ferrari 488 Pista",
   "cena_katalogowa": 274.99,
-  "najnizsza_cena": 175,
-  "najnizsza_data": "2026-09-17",
+  "najnizsza_cena": 174.99,
+  "najnizsza_data": "2026-12-11",
   "najnizsza_sklep": "allegro"
  },
  "40860": {
@@ -1031,8 +1031,8 @@
  "60496": {
   "nazwa": "Dostawa pizzy z pojazdami",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 139,
-  "najnizsza_data": "2026-12-02",
+  "najnizsza_cena": 137.9,
+  "najnizsza_data": "2026-12-11",
   "najnizsza_sklep": "allegro"
  },
  "31391": {
@@ -2708,8 +2708,8 @@
  "72306": {
   "nazwa": "PlayStation",
   "cena_katalogowa": 689.99,
-  "najnizsza_cena": 539,
-  "najnizsza_data": "2026-12-08",
+  "najnizsza_cena": 519,
+  "najnizsza_data": "2026-12-11",
   "najnizsza_sklep": "mediaexpert"
  },
  "10315": {
@@ -3394,8 +3394,8 @@
  "40957": {
   "nazwa": "Wiosenny wieniec",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 173.75,
-  "najnizsza_data": "2026-12-08",
+  "najnizsza_cena": 169,
+  "najnizsza_data": "2026-12-11",
   "najnizsza_sklep": "allegro"
  },
  "42663": {
@@ -3457,9 +3457,9 @@
  "31384": {
   "nazwa": "Dzikie zwierzęta: kolorowy koliber",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 74.98,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 73,
+  "najnizsza_data": "2026-12-11",
+  "najnizsza_sklep": "allegro"
  },
  "76326": {
   "nazwa": "Popiersie Iron Spider-Mana",
@@ -3548,8 +3548,8 @@
  "40879": {
   "nazwa": "Figurki Jedenastki, Max, Demogorgona i Holly",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 155,
-  "najnizsza_data": "2026-12-10",
+  "najnizsza_cena": 153.97,
+  "najnizsza_data": "2026-12-11",
   "najnizsza_sklep": "allegro"
  },
  "40524": {
@@ -6400,8 +6400,8 @@
  "40463": {
   "nazwa": "Zajączek wielkanocny",
   "cena_katalogowa": 69.99,
-  "najnizsza_cena": 85.14,
-  "najnizsza_data": "2026-10-28",
+  "najnizsza_cena": 85,
+  "najnizsza_data": "2026-12-11",
   "najnizsza_sklep": "allegro"
  },
  "76327": {
