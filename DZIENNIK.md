@@ -168,6 +168,12 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-11 08:55 · SKRZYNKA · 0086 nowy, 0085 zaktualizowany (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit 3896c18, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
+- Nowy: 0086 Historyczne https://tylkoklocki.pl/artykuly/lego-6285-black-seas-barracuda-piracki-statek-z-1989-roku-do-ktorego/ (5 zdjęć)
+- Zaktualizowany: 0085 https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/ — polska nazwa „edycja kolekcjonerska”, cena 669,99 zł, 3 zdjęcia, nowy opis i tytuł SEO; adres bez zmian, strona nie miała poprawek sesji.
+
 ## 2026-12-11 07:05 · RADAR · Do zrobienia
 
 **faniklockow.pl · 10.12** — Allegro miało do dziś akcję z 30 zł rabatu na klocki.
