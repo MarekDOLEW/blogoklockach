@@ -168,6 +168,17 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-11 14:55 · SKRZYNKA · 0087 nowy, 0052 zaktualizowany (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit 4c1507e, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
+- Nowy: 0087 https://tylkoklocki.pl/artykuly/nieoficjalnie-bricklink-ma-sie-przeniesc-z-kalifornii-do-danii/
+- Zaktualizowany: 0052 https://tylkoklocki.pl/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/ — z przecieku na oficjalną zapowiedź (LEGO.pl: 16,79 zł, od 1 stycznia 2027). Adres zostaje stary (ze słowem „nieoficjalnie”), żeby nie gubić zaindeksowanej strony; strona nie miała poprawek sesji.
+
+**71054 w danych nie nadąża za tekstem**
+**Mamy?** — częściowo: tekst mówi „oficjalnie, 16,79 zł”, a `przecieki.json` ma wpis 71054 z pewnością „niska” bez rozstrzygnięcia, w `sety.json` brak ceny katalogowej
+**Zrobić:** — rozstrzygnąć przeciek 71054 (potwierdzony) i dopisać cenę katalogową 16,79 zł w `sety.json` po sprawdzeniu karty LEGO.pl
+**Kto:** — Scout (następny przebieg)
+
 ## 2026-12-11 08:55 · SKRZYNKA · 0086 nowy, 0085 zaktualizowany (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit 3896c18, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
