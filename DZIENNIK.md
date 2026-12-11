@@ -168,6 +168,23 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-11 07:05 · RADAR · Do zrobienia
+
+**faniklockow.pl · 10.12** — Allegro miało do dziś akcję z 30 zł rabatu na klocki.
+**Mamy?** — nie i **z przyczyny mechanicznej, nie redakcyjnej**: nasze tabele pokazują kod rabatowy tylko wtedy, gdy sklep wlicza go w cenę z feedu (tak robi Media Expert — `kody_rabatowe.json` i `kodRabatowy` w `src/lib/oferty.js`). Kod naliczany w koszyku Allegro do feedu nie wchodzi, więc pokazujemy cenę sprzed rabatu i czytelnik nie wie, że u nich jest taniej.
+**Zrobić:** — decyzja: czy przy ofertach Allegro w czasie takich akcji chcemy osobny komunikat informacyjny („sklep nalicza X zł w koszyku, nasza cena jest sprzed rabatu"). Samo dopisanie Allegro do `kody_rabatowe.json` nie wystarczy — funkcja jest sklep-agnostyczna, ale jej założenie (cena z feedu = cena po kodzie) dla Allegro nie zachodzi.
+**Kto:** — Marek (decyzja), potem Code
+
+**fanklockow.pl · 10.12** — spis całych serii LEGO zamykanych w 2027 („Jakie serie pożegnamy w roku 2027?").
+**Mamy?** — nie na tym poziomie: nasze [/wycofania/](/wycofania/) to 438 numerów z filtrami po serii, ale wycofanie jest u nas własnością numeru, nie linii — czytelnik nie dowie się, że cała seria znika.
+**Zrobić:** — policzyć to z własnych danych: które serie mają koniec produkcji wyznaczony dla wszystkich albo prawie wszystkich numerów w `wycofania.json`. To mocniejsze niż przepisanie ich listy, bo wynik jest sprawdzalny u nas.
+**Kto:** — Code (dane), potem Piotr lub Marek o formie
+
+**fanklockow.pl · 10.12 — sprawdzone, nic do roboty** — ostrzeżenie przed sklepem TurboBrix.pl.
+**Mamy?** — nie linkujemy go: `turbobrix` nie występuje nigdzie w repo, nie ma go w `sklepy.json` (21 sklepów) ani w przekierowaniach.
+**Zrobić:** — nic; zapis na wypadek, gdyby kiedyś trafił na listę kandydatów do afiliacji.
+**Kto:** — nikt
+
 ## 2026-12-11 05:20 · SCOUT · Do zrobienia
 
 **LEGO pokazało 10 grudnia 67021 Doctor Doom — statuę z klocków o wysokości 38 centymetrów, 1421 elementów, 149,99 euro, 18+, z minifigurką „Lord Doom”; premiera 1 marca 2027, zestaw wchodzi też do zwykłych sklepów, nie tylko do sklepu LEGO.**
