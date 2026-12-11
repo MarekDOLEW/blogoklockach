@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-11 05:20 · SCOUT · Do zrobienia
+
+**LEGO pokazało 10 grudnia 67021 Doctor Doom — statuę z klocków o wysokości 38 centymetrów, 1421 elementów, 149,99 euro, 18+, z minifigurką „Lord Doom”; premiera 1 marca 2027, zestaw wchodzi też do zwykłych sklepów, nie tylko do sklepu LEGO.**
+**Mamy?** — tak po stronie danych: `sety.json` i hub `/zestaw/67021/`, bez polskiej ceny; tekstu nie ma.
+**Zrobić:** — tekst premierowy; moment jest dobry, bo film „Avengers: Doomsday”, z którego pochodzi postać, wchodzi do kin w grudniu, a zestaw dopiero w marcu — to gotowy wątek „co kupić po filmie”. Zestaw jest bez naklejek, a sprzedaż zaplanowana do końca 2028 roku.
+**Kto:** — Piotr (tekst)
+
+**Ruszyła przedsprzedaż dwóch styczniowych serii kolekcjonerskich: 71054 Minifigurki seria 30 i 71055 kolekcjonerskie bolidy F1 seria 2 — po 3,99 euro za saszetkę (4,99 dolara w Stanach).**
+**Mamy?** — częściowo: oba numery od dziś w `sety.json` z hubami, ale bez liczby elementów, bez wieku i bez polskiej ceny — LEGO nie publikuje tych danych dla serii kolekcjonerskich przed premierą, a składu serii też jeszcze nie pokazało.
+**Zrobić:** — krótka forma o obu seriach pod frazy „minifigurki seria 30” i „bolidy F1 LEGO saszetki”, z wyraźnym ostrzeżeniem o losowości saszetek; pełny skład obu serii dopisze Scout, gdy LEGO go poda.
+**Kto:** — Piotr (tekst)
+
 ## 2026-12-10 08:55 · SKRZYNKA · 0080 i 0084–0085 nowe; 0081–0083 i 032 zaktualizowane (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commity e37c2de i 9f08000, dwa powiadomienia wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
@@ -534,6 +546,7 @@ półka co 71888, więc jest z czym porównać w akapicie analitycznym).
 ↻ 2026-12-08 (Scout): postęp — DUPLO i Classic zrobione, a przy okazji weszła rzecz z wczoraj: **15 zestawów** w `sety.json` (DUPLO 11088–11102 dziewięć pozycji i saszetka 30737, Classic 11046 i 11229, Seasonal 40977, Icons 11391 i 11392) oraz rozstrzygnięcie 11391. Zostaje: Harry Potter (dodatkowe), pozostałe saszetki, Technic styczniowy i Ferrari F80, 71054, 71055, 11518 Botanicals. Następny przebieg: Technic (styczeń i 42248 Ferrari F80).
 ↻ 2026-12-09 (Scout): postęp — Technic zrobiony (42244, 42245, 42246, 42247, 42248 Ferrari F80 i saszetka 30761) plus dwie wczorajsze premiery z innych serii: 11394 Młody buldog francuski (Icons) i 31222 van Gogh (Art) — razem **8 zestawów**. Z backlogu styczniowego zostaje: Harry Potter (dodatkowe), 71054 Minifigurki seria 30, 71055 bolidy F1 seria 2, 11518 Botanicals, pozostałe saszetki oraz **42243 Mighty Machines seria 2** — tego ostatniego nie dopisałem, bo lista katalogowa pokazuje same opakowania (losowa saszetka, komplet, karton) bez liczby elementów i ceny. Następny przebieg: Harry Potter i to, co zostało z saszetek.
 ↻ 2026-12-10 (Scout): postęp — Harry Potter domknięty (76479, 76483 i saszetka 30751 w `sety.json`, trzy przecieki rozstrzygnięte jako potwierdzone) plus nowy kalendarz F1 43057. Z backlogu styczniowego zostaje tylko: **71054** Minifigurki seria 30, **71055** bolidy F1 seria 2, **11518** Botanicals i **42243** Mighty Machines seria 2 — wszystkie cztery to serie kolekcjonerskie albo numery, dla których lista katalogowa nie podaje jeszcze liczby elementów i ceny. Styczniowa fala 2027 jest więc w danych kompletna poza tymi czterema pozycjami; następne przebiegi wracają do normalnego trybu nasłuchu.
+↻ 2026-12-11 (Scout): postęp — weszły dwie serie kolekcjonerskie (**71054** Minifigurki seria 30 i **71055** kolekcjonerskie bolidy F1 seria 2, obie w przedsprzedaży, saszetka po 3,99 euro) oraz marcowy **67021 Doctor Doom**. To pierwsze dwa wpisy w `sety.json` **bez liczby elementów** — LEGO jej dla serii kolekcjonerskich nie publikuje, a hub, build (10472 strony) i `kolejka-redakcyjna.py` zniosły to bez błędu; w treści stron nie pojawia się żadne „null”. Z backlogu styczniowego zostaje: **11518** Botanicals i **42243** Mighty Machines seria 2.
 
 **Priorytet redakcyjny na najbliższe dni: Cutelings to pierwsza nowa linia LEGO dla dzieci od lat, a 11392 Shai-Hulud z Diuny to pierwszy zestaw Icons pod tę licencję.**
 **Mamy?** — częściowo: sześć zestawów Cutelings jest od dziś w `sety.json` z hubami i opisami, 11392 jeszcze nie (dane mam w kolejce na następny przebieg).

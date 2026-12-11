@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-10",
-    "liczba_pozycji": 248
+    "aktualizacja": "2026-12-11",
+    "liczba_pozycji": 251
   },
   "baza": [
     "10280",
@@ -3035,6 +3035,27 @@
       "seria": "Harry Potter",
       "premiera": "2027-01",
       "dodano": "2026-12-10"
+    },
+    {
+      "nr": "67021",
+      "nazwa": "Doctor Doom — edycja kolekcjonerska",
+      "seria": "Marvel",
+      "premiera": "2027-03",
+      "dodano": "2026-12-11"
+    },
+    {
+      "nr": "71054",
+      "nazwa": "Seria 30",
+      "seria": "Minifigurki",
+      "premiera": "2027-01",
+      "dodano": "2026-12-11"
+    },
+    {
+      "nr": "71055",
+      "nazwa": "Kolekcjonerskie bolidy F1 — seria 2",
+      "seria": "F1",
+      "premiera": "2027-01",
+      "dodano": "2026-12-11"
     }
   ]
 }
