@@ -1,22 +1,22 @@
 ---
 layout: ../../layouts/Artykul.astro
-title: "Nieoficjalnie: 30. seria minifigurek LEGO 71054 w styczniu 2027 – rycerz z krukiem w herbie, gondolier i pani z corgim"
-opis: "Nieoficjalnie: 30. seria minifigurek LEGO 71054 ma się ukazać w styczniu 2027. Sprawdź, jakie dwanaście postaci ma się w niej znaleźć."
-seo_tytul: "Nieoficjalnie: 30. seria minifigurek LEGO 71054 w 2027"
+title: "30. seria minifigurek LEGO 71054 oficjalnie – od 1 stycznia 2027 za 16,79 zł, z rycerzem z krukiem w herbie, gondolierem i panią z corgim"
+opis: "30. seria minifigurek LEGO 71054 oficjalnie: 12 postaci, 16,79 zł za opakowanie na LEGO.pl, premiera 1 stycznia 2027."
+seo_tytul: "30. seria minifigurek LEGO 71054 – 16,79 zł od 1.01.2027"
 data: "2026-11-18"
-zaktualizowano: "2026-11-19"
+zaktualizowano: "2026-12-11"
 kategoria: "Aktualności"
-okladka: "/zdjecia/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/1.webp"
 okladka_alt: "Dwanaście minifigurek 30. serii LEGO 71054 na zdjęciu, które pojawiło się w sieci przed oficjalną zapowiedzią"
+okladka: "71054"
 zestawy: ["71054"]
 ---
 
-Według nieoficjalnych informacji jubileuszowa, 30. seria kolekcjonerskich minifigurek LEGO (71054) ma trafić do sprzedaży w styczniu 2027 roku. W społeczności fanów LEGO pojawiły się już zdjęcia figurek przedstawiane jako materiały producenta, ale LEGO nie zapowiedziało jeszcze serii oficjalnie.
+Jubileuszowa, 30. seria kolekcjonerskich minifigurek LEGO (71054) jest już oficjalna. Na LEGO.pl pojawiła się karta zestawu „Seria 30”: opakowanie z jedną losową minifigurką kosztuje 16,79 zł, liczy 9 elementów, jest przeznaczone dla dzieci od 6 lat i trafi do sprzedaży 1 stycznia 2027 roku.
 
-![Dwanaście minifigurek 30. serii LEGO 71054 na zdjęciu, które pojawiło się w sieci przed oficjalną zapowiedzią](/zdjecia/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/1.webp)
-## Kogo ma przedstawiać 30. seria
+![Dwanaście minifigurek 30. serii LEGO 71054 – oficjalne zdjęcie LEGO](/zdjecia/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/1.webp)
+## Kogo przedstawia 30. seria
 
-Zgodne informacje z kilku źródeł mówią o dwunastu postaciach. Podobnie jak w poprzednich seriach bez licencji, zestaw ma łączyć motywy historyczne, fantastyczne i codzienne. Nazwy postaci nie są oficjalne i po zapowiedzi LEGO mogą brzmieć inaczej:
+W serii jest dwanaście postaci. Podobnie jak w poprzednich seriach bez licencji, zestaw łączy motywy historyczne, fantastyczne i codzienne. Poniższe opisy pochodzą sprzed oficjalnej zapowiedzi – oficjalne nazwy postaci mogą brzmieć nieco inaczej:
 
 - rycerz w czarno-żółtych barwach z krukiem w herbie, nawiązujący do rycerza turniejowego z jednej z wcześniejszych serii,
 - młody giermek z wiewiórką w herbie,
@@ -33,12 +33,14 @@ Zgodne informacje z kilku źródeł mówią o dwunastu postaciach. Podobnie jak 
 
 Największym zainteresowaniem kolekcjonerów zwykle cieszą się postacie, które rozwijają istniejące „frakcje” – w tej serii takim kandydatem jest rycerz z krukiem w herbie. Gondolier tematycznie pasuje z kolei do weneckich nowości LEGO z tej jesieni.
 
-## Czego jeszcze nie wiemy
+## Cena i sprzedaż
 
-Brakuje oficjalnej zapowiedzi LEGO, a więc także potwierdzonych nazw postaci, polskiej ceny katalogowej i dokładnej daty premiery. Jeden z polskich serwisów fanów podaje nieoficjalnie cenę 16,99 zł za opakowanie z jedną figurką – potwierdzimy ją lub poprawimy, gdy pojawi się karta produktu na LEGO.pl. Nie wiadomo też, czy figurki trafią najpierw do sklepu LEGO, czy równocześnie do innych sklepów. Jak w poprzednich seriach, minifigurki mają być sprzedawane w pojedynczych opakowaniach z losową postacią.
+Jak w poprzednich seriach, minifigurki są sprzedawane w pojedynczych opakowaniach z losową postacią. Cena 16,79 zł jest nieco wyższa niż w obecnej serii 29 (16,49 zł). Na LEGO.pl zestaw ma status „Wkrótce dostępne” – zamówienia ruszą 1 stycznia 2027 roku. LEGO nie informuje, czy figurki trafią w tym samym dniu także do innych sklepów.
 
 Obecnie w sprzedaży na LEGO.pl jest seria Shrek (71053), wydana w tym samym formacie.
 
-Zdjęcia: © The LEGO Group.
-
 [zobacz kategorię LEGO Minifigurki](/serie/minifigurki/)
+
+Aktualizacja (11 grudnia 2026): LEGO oficjalnie zapowiedziało serię – dopisaliśmy cenę z LEGO.pl, liczbę elementów, wiek i datę premiery oraz zamieniliśmy zdjęcie z przecieku na oficjalne zdjęcie LEGO.
+
+Zdjęcia: © The LEGO Group.
