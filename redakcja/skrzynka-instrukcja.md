@@ -96,7 +96,7 @@ Zamiast maila Claude Piotra może commitować gotowe pliki (`.md`, zdjęcia, ZIP
 - prosto do głównej gałęzi, bez pull requestów; jeden commit = jedna paczka;
 - te same formaty i ten sam układ plików co w mailu (`.md` z metryką, zdjęcia
   `NNNN_zdjecie_K.jpg` obok, albo ZIP z całością — foldery są spłaszczane);
-- automat sprawdza repo o 8:52 i 14:52 razem ze skrzynką; wynik („Opublikowane” /
+- automat sprawdza repo o 8:52, 14:52 i 21:52 razem ze skrzynką; wynik („Opublikowane” /
   „do poprawy”) przychodzi tym samym mailem co dotąd;
 - po publikacji automat przenosi źródła do `opublikowane/` (z adresem strony na górze
   pliku), a artykuły dostają obok **kopię wersji ze strony** (`…__wersja-ze-strony.md`) —
@@ -106,7 +106,7 @@ Zamiast maila Claude Piotra może commitować gotowe pliki (`.md`, zdjęcia, ZIP
 
 ## Co się dzieje po wysłaniu
 
-- Claude Code sprawdza skrzynkę **codziennie o 8:52 i 14:52**. Tekst jest na stronie kilka
+- Claude Code sprawdza skrzynkę **codziennie o 8:52, 14:52 i 21:52**. Tekst jest na stronie kilka
   minut po tym sprawdzeniu.
 - Gdy wszystko przejdzie, na adres Piotra, Marka i **tylkoklockiblog+piotr@gmail.com** przychodzi
   mail „Opublikowane: …” z linkami. Drobiazgi, które nie blokują publikacji (opis dłuższy niż
