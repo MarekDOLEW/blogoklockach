@@ -168,6 +168,14 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-12-12 08:00 · ŁOWCA · Do zrobienia
+
+**40892 Kolekcja odznak z regionu Kanto (Pokémon) ma w ceny_baza.json cenę katalogową 129,99 zł, a cały rynek stoi na ~571 zł (dzisiejsze „minimum" Allegro 570,99) — RRP wygląda na błędne i zestaw nigdy nie pokaże się jako deal.**
+**Mamy?** — częściowo: zestaw w danych i hubie /zestaw/40892/, ale z błędnym RRP
+**Zrobić:** — zweryfikować cenę katalogową 40892 (LEGO.com/katalog) i poprawić `cena_katalogowa` w `src/data/ceny_baza.json` (prawdopodobnie ~599,99)
+**Kto:** — Code
+
 ## 2026-12-12 07:05 · RADAR · Do zrobienia
 
 **Mój błąd z 09.12: kalendarz promocji pokazywał datę starszą o pięć dni od swojej treści.** Commit `86820e1`, który przepisał całe okno gratisowe, zostawił w nagłówku `zaktualizowano: "2026-12-07"` — podmiana daty szukała `"2026-12-08"`, a w pliku stało `"2026-12-07"`, i bez asercji po prostu nie trafiła.
