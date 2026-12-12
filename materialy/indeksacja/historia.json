@@ -1,7 +1,7 @@
 {
  "_meta": {
   "opis": "Adresy, które scripts/kolejka-indeksacji.mjs dał do „Poproś o zindeksowanie\" w GSC, według dnia (zgloszenia), oraz ostatni odczyt stanu z URL Inspection API per adres (stany: v = werdykt, s = coverageState, c = ostatni crawl, d = dzień odczytu; od 06.11.2026). Skrypt nie wybiera ponownie adresu przez 14 dni, chyba że Google go od tego dnia nie odwiedził (wtedy wraca następnego dnia); adresu z PASS nie sprawdza przez 30 dni. Plik generowany — nie edytować ręcznie.",
-  "zaktualizowano": "2026-12-11"
+  "zaktualizowano": "2026-12-12"
  },
  "zgloszenia": {
   "2026-10-14": [
@@ -937,6 +937,23 @@
    "https://tylkoklocki.pl/zestaw/77081/",
    "https://tylkoklocki.pl/zestaw/77082/",
    "https://tylkoklocki.pl/zestaw/77119/"
+  ],
+  "2026-12-12": [
+   "https://tylkoklocki.pl/serie/the-lego-movie/",
+   "https://tylkoklocki.pl/zestaw/77081/",
+   "https://tylkoklocki.pl/zestaw/77119/",
+   "https://tylkoklocki.pl/zestaw/77080/",
+   "https://tylkoklocki.pl/zestaw/77082/",
+   "https://tylkoklocki.pl/artykuly/lego-6285-black-seas-barracuda-piracki-statek-z-1989-roku-do-ktorego/",
+   "https://tylkoklocki.pl/artykuly/nieoficjalnie-bricklink-ma-sie-przeniesc-z-kalifornii-do-danii/",
+   "https://tylkoklocki.pl/zestaw/77255/",
+   "https://tylkoklocki.pl/zestaw/75641/",
+   "https://tylkoklocki.pl/zestaw/77263/",
+   "https://tylkoklocki.pl/zestaw/77977/",
+   "https://tylkoklocki.pl/zestaw/77982/",
+   "https://tylkoklocki.pl/zestaw/77985/",
+   "https://tylkoklocki.pl/zestaw/11024/",
+   "https://tylkoklocki.pl/zestaw/11203/"
   ]
  },
  "stany": {
@@ -1088,7 +1105,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-04",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/horizon-adventures/": {
    "v": "PASS",
@@ -1100,7 +1117,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-11-01",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/one-piece/": {
    "v": "PASS",
@@ -1118,7 +1135,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/deale/deal-42689-domek-klubu-heartlake-minimum/": {
    "v": "PASS",
@@ -1490,7 +1507,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-05",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/jedna-ciezarowka-trzy-pudelka-lego-2148-3442-california-truck-i-10156/": {
    "v": "PASS",
@@ -1520,7 +1537,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-11-07",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/lego-21372-la-catrina-deal/": {
    "v": "PASS",
@@ -1544,7 +1561,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-05",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/lego-42650-sklep-z-akcesoriami-dla-zwierzat-recenzja/": {
    "v": "PASS",
@@ -1826,7 +1843,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-05",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/prezentowniki/lego-icons/": {
    "v": "PASS",
@@ -1874,7 +1891,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-06",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/prezentowniki/na-mikolaja/": {
    "v": "PASS",
@@ -1928,7 +1945,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-04",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/archiwalne/": {
    "v": "PASS",
@@ -1994,7 +2011,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-04",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/creator/": {
    "v": "PASS",
@@ -2036,7 +2053,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-10-16",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/editions/": {
    "v": "PASS",
@@ -2078,7 +2095,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-06",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/hero-factory/": {
    "v": "PASS",
@@ -2150,7 +2167,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-04",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/mixels/": {
    "v": "PASS",
@@ -2180,7 +2197,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-06",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/pirates/": {
    "v": "PASS",
@@ -2216,7 +2233,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-12-05",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/serie/shrek/": {
    "v": "PASS",
@@ -3241,8 +3258,8 @@
   "https://tylkoklocki.pl/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/": {
    "v": "PASS",
    "s": "Submitted and indexed",
-   "c": "2026-11-11",
-   "d": "2026-11-12"
+   "c": "2026-12-02",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/trzy-upominki-na-lego-pl-od-9-do-15-listopada-batman-z-retro-gry-wideo/": {
    "v": "PASS",
@@ -3704,7 +3721,7 @@
    "v": "NEUTRAL",
    "s": "Crawled - currently not indexed",
    "c": "2026-11-20",
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/zestaw/42204/": {
    "v": "PASS",
@@ -4967,10 +4984,10 @@
    "d": "2026-12-11"
   },
   "https://tylkoklocki.pl/zestaw/21062/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/zestaw/72537/": {
    "v": "PASS",
@@ -5034,81 +5051,81 @@
   },
   "https://tylkoklocki.pl/zestaw/77080/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/lego-art-31222-vincent-van-gogh-kwitnacy-migdalowiec-oficjalnie/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/lego-icons-11394-mlody-buldog-francuski-oficjalnie-1417-elementow/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/swiateczny-piernikowy-lampion-40904-gratis-na-lego-pl-od-330-zl/": {
-   "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/lego-editions-43057-kalendarz-tygodnia-wyscigowego-f1-2027-oficjalnie/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/artykuly/zwierzeta-lego-zabawka-3-w-1-czy-model-na-polke-lew-koale-wydry/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/deale/deal-42207-ferrari-sf24-minimum/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/deale/deal-media-expert-przeceny-na-swieta-minima/": {
-   "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
-   "c": null,
-   "d": "2026-12-11"
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-11",
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/zestaw/77081/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/zestaw/77082/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/zestaw/77119/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/zestaw/77246/": {
    "v": "PASS",
@@ -5126,13 +5143,91 @@
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-11"
+   "d": "2026-12-12"
   },
   "https://tylkoklocki.pl/zestaw/77258/": {
    "v": "PASS",
    "s": "Submitted and indexed",
    "c": "2026-09-10",
    "d": "2026-12-11"
+  },
+  "https://tylkoklocki.pl/artykuly/lego-6285-black-seas-barracuda-piracki-statek-z-1989-roku-do-ktorego/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/artykuly/nieoficjalnie-bricklink-ma-sie-przeniesc-z-kalifornii-do-danii/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/75641/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/77263/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/77977/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/77982/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/77985/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/10295/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-12-03",
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/11024/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/11203/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/11375/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/11379/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-12"
+  },
+  "https://tylkoklocki.pl/zestaw/11510/": {
+   "v": "PASS",
+   "s": "Submitted and indexed",
+   "c": "2026-11-19",
+   "d": "2026-12-12"
   }
  }
 }
