@@ -168,6 +168,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-12 14:55 · SKRZYNKA · 0088, 0089 i recenzja 033 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit c452da8, powiadomienie wysłane, źródła (z 7 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
+- 0088 Aktualności: https://tylkoklocki.pl/artykuly/wlasciciele-lego-przejma-calosc-merlin-entertainments-parki-legoland/
+- 0089 Premiery: https://tylkoklocki.pl/artykuly/lego-spidey-11222-i-11223-monster-truck-kontra-zielony-goblin/
+- Recenzja 033: https://tylkoklocki.pl/artykuly/lego-21272-ring-w-lesnym-dworze-recenzja/
+
 
 ## 2026-12-12 08:00 · ŁOWCA · Do zrobienia
 
