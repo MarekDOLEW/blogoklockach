@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-11",
-    "liczba_pozycji": 251
+    "aktualizacja": "2026-12-12",
+    "liczba_pozycji": 258
   },
   "baza": [
     "10280",
@@ -3056,6 +3056,55 @@
       "seria": "F1",
       "premiera": "2027-01",
       "dodano": "2026-12-11"
+    },
+    {
+      "nr": "11222",
+      "nazwa": "Spidey: monster truck kontra Zielony Goblin",
+      "seria": "Marvel",
+      "premiera": "2027-01",
+      "dodano": "2026-12-12"
+    },
+    {
+      "nr": "11223",
+      "nazwa": "Spidey: helikopter, Hulk i samochód Electro",
+      "seria": "Marvel",
+      "premiera": "2027-01",
+      "dodano": "2026-12-12"
+    },
+    {
+      "nr": "11518",
+      "nazwa": "Śliczne roślinki",
+      "seria": "Botanicals",
+      "premiera": "2027-01",
+      "dodano": "2026-12-12"
+    },
+    {
+      "nr": "30752",
+      "nazwa": "Batmobil z 1989 roku — saszetka",
+      "seria": "Batman",
+      "premiera": "2027",
+      "dodano": "2026-12-12"
+    },
+    {
+      "nr": "30753",
+      "nazwa": "Łódź kozłów Thora — saszetka",
+      "seria": "Marvel",
+      "premiera": "2027",
+      "dodano": "2026-12-12"
+    },
+    {
+      "nr": "30758",
+      "nazwa": "Pizzeria Toada — saszetka",
+      "seria": "Super Mario",
+      "premiera": "2027",
+      "dodano": "2026-12-12"
+    },
+    {
+      "nr": "42243",
+      "nazwa": "Mighty Machines — seria 2",
+      "seria": "Technic",
+      "premiera": "2027",
+      "dodano": "2026-12-12"
     }
   ]
 }
