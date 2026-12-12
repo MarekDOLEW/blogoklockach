@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-11",
-  "przebieg": "scheduled 2026-12-11 07:00",
+  "ostatnia_aktualizacja": "2026-12-12",
+  "przebieg": "scheduled 2026-12-12 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 492,
+  "liczba_wpisow": 495,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-11 (Radar): najgestszy dzien od tygodnia, cztery rzeczy warte zapisu. (1) TURBOBRIX: fanklockow ostrzega przed sklepem, ktory wystartowal przed swietami. Sprawdzilem repo - turbobrix nie wystepuje u nas nigdzie, nie ma go w sklepy.json ani w redirects, wiec nic nie linkujemy i nie ma czego wycofywac. (2) KODY ALLEGRO - MECHANIZM, KTORY U NAS NIE DZIALA: Allegro mialo do dzis akcje z 30 zl rabatu. Nasze tabele pokazuja kody tylko wtedy, gdy sklep wlicza je w cene z feedu (Media Expert tak robi), a kod naliczany w koszyku Allegro do feedu nie wchodzi - wiec pokazujemy cene sprzed rabatu i czytelnik nie wie, ze u nich taniej. Funkcja kodRabatowy jest sklep-agnostyczna, ale jej zalozenie dla Allegro nie zachodzi; potrzebny byloby osobny komunikat informacyjny, nie wpis cenowy. Do decyzji Marka. (3) SERIE, NIE NUMERY: ich nowy spis 'jakie serie pozegnamy w 2027' pokazuje poziom, ktorego nasze /wycofania/ nie maja - u nas wycofanie jest wlasnoscia numeru, nie linii. Nasza przewaga jest w tym, ze taki wniosek moglibysmy WYLICZYC z wlasnych danych (seria, w ktorej prawie wszystkie numery maja koniec produkcji), zamiast przepisywac ich liste. (4) BRICKLINK DO DANII w 2027 - kontekst do sekcji BLDP, bez wplywu na ceny; obserwowac, czy nie przesunie fali BLDP 2027. zklockow: blok z 10 grudnia ma trzy pozycje, wszystkie mamy. promoklocki: dziewiaty dzien bez zmian strukturalnych."
+  "obserwacje_biezace": "2026-12-12 (Radar): dwie rzeczy, w tym jeden MOJ BLAD. (1) BLAD: commit z 09.12 (86820e1), ktory przepisal cale okno gratisowe w kalendarzu promocji, zostawil w naglowku pliku 'zaktualizowano: 2026-12-07'. Podmiana daty byla w skrypcie bez asercji i po prostu nie trafila (szukala '2026-12-08', a w pliku stalo '2026-12-07'), wiec przez trzy dni strona pokazywala czytelnikowi date starsza o piec dni niz jej tresc - i to na stronie, gdzie swiezosc jest cala wartoscia. Poprawione na 12.12. Wniosek: KAZDA podmiana w pliku, takze jednolinijkowa data, idzie z asercja count==1; bez tego cicha porazka wyglada jak sukces. (2) ME: zestawienie okazji u faniklockow dalo sie zderzyc z naszymi danymi i wynik jest dobry - osiem numerow (10300, 10357, 11370, 11379, 11386, 21066, 21594, 31215) ma u nas te same ceny ME z data 11.12, co do zlotowki. Z ich tekstu wziąlem jedno: gratis 43018 Lionel Messi przy zakupach od 2000 zl, ktorego nie mielismy - i potwierdzilem go NIE z ich wpisu, a na stronie akcji ME (lp,33438): prog 2000 zl na zestawy LEGO, do 31.12 godz. 23:59 albo do wyczerpania, z wylaczeniem OUTLETU i ofert innych sprzedawcow niz ME. Dopisane do kalendarza jako osobna sekcja z porownaniem do progu 330 zl na LEGO.com. zklockow: brak nowego bloku. promoklocki: dziesiaty dzien bez zmian strukturalnych."
  },
  "publikacje": [
   {
@@ -5818,6 +5818,41 @@
    "ocena": "LUKA",
    "sklepy_linkowane": [],
    "notatki": "Spis CALYCH serii zamykanych w 2027. U nas /wycofania/ dziala na poziomie numerow (438 pozycji, filtry po serii), a nie na poziomie 'seria sie konczy' - czytelnik nie dowie sie u nas, ze dana linia znika w ogole. Tresci nie czytalem, wiec nie wiem, ktore serie wymieniaja ani na czym to opieraja. Potencjalny temat: wniosek z naszych wlasnych danych (seria, w ktorej wszystkie albo prawie wszystkie numery maja koniec produkcji) zamiast przepisywania ich listy."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Świąteczne zakupy bez przepłacania – dobre oferty na klocki w Media Expert!",
+   "url": "https://faniklockow.pl/2026/12/11/swiateczne-zakupy-bez-przeplacania-dobre-oferty-na-klocki-w-media-expert/",
+   "data_publikacji": "2026-12-11",
+   "data_wykrycia": "2026-12-12",
+   "typ": "deal",
+   "ocena": "PRZEBIJAMY",
+   "sklepy_linkowane": [
+    "mediaexpert"
+   ],
+   "notatki": "Zestawienie okazji w ME z cenami. ZDERZENIE Z NASZYMI DANYMI: osiem numerow, ktore wymienili (10300, 10357, 11370, 11379, 11386, 21066, 21594 i 31215), ma u nas DOKLADNIE te same ceny ME z data 11.12 - 619, 469, 829, 369, 639, 348, 115 i 579 zl. Nasze dane sa wiec swieze i tabele na hubach pokazuja to samo co ich tekst, bez zadnego opoznienia. Z ich zestawienia wziąlem jedna rzecz, ktorej u nas nie bylo: gratis 43018 przy zakupach od 2000 zl - i potwierdzilem go na stronie akcji ME (nie z ich tekstu)."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Wielkie zmiany czekają BrickLinka! Przeprowadzka do Danii i gruntowna modernizacja platformy",
+   "url": "https://faniklockow.pl/2026/12/11/wielkie-zmiany-czekaja-bricklinka-przeprowadzka-do-danii-i-gruntowna-modernizacja-platformy/",
+   "data_publikacji": "2026-12-11",
+   "data_wykrycia": "2026-12-12",
+   "typ": "news",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Szersza wersja tematu, ktory fanklockow mial 10.12: przenosiny z Irvine w Kalifornii do Kopenhagi w 2027 (nie do Billund, bo w Kopenhadze jest centrum technologiczne Grupy LEGO), plus zapowiedz modernizacji infrastruktury - istotna po dwoch listopadowych awariach. Szef BrickLinka Steven Lee zapowiada zachowanie odrebnej tozsamosci platformy. Dla nas nadal kontekst, nie temat: ceny i dostepnosc po polskiej stronie bez zmian."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Wielka wystawa LEGO w londyńskim Design Museum (plus gazetki BlueOcean na styczeń)",
+   "url": "https://fanklockow.pl/wielka-wystawa-lego-w-londynskim-design-museum/",
+   "data_publikacji": "2026-12-11",
+   "data_wykrycia": "2026-12-12",
+   "typ": "news",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Wystawa w Londynie i styczniowe gazetki BlueOcean - oba poza naszym zakresem (wydarzenie zagraniczne, prasa kolekcjonerska)."
   }
  ],
  "obserwacje_strategiczne": {

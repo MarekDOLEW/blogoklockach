@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-07"
+zaktualizowano: "2026-12-12"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -716,6 +716,23 @@ Dla porządku: tak wyglądały poprzednie okna tego roku i to z nich wynikał ry
 | [20–27.10 – trzecie okno października](#pazdziernik-kumulacja) | trzy gratisy naraz: od 165 zł, od 625 zł i od 670 zł w Star Wars, bez punktów |
 
 Grudzień potwierdza wzorzec z tej tabeli: LEGO ogłasza takie akcje **z dnia na dzień** i zmienia progi w locie – 625 zł przez pierwszy tydzień, 330 zł przez drugi. Dlatego nie warto planować zakupu pod próg zapowiadany przez serwisy fanowskie; warto mieć gotową listę i sprawdzić regulamin w dniu zakupu.
+
+<h3 id="grudzien-me-gratis">Media Expert: gratis 43018 do 31.12 przy zakupach od 2000 zł <span class="status status--ok">potwierdzone</span></h3>
+
+Gratisy progowe to nie tylko LEGO.com. Media Expert dokłada **[43018 Lionel Messi – cieszynka](/zestaw/43018/)**
+(1427 elementów, w cenniku 779,99 zł) do koszyka z zestawami LEGO za **minimum 2000 zł**. Warunki
+wzięliśmy ze strony akcji w Media Expert (sprawdzone 12 grudnia), nie z doniesień: akcja obowiązuje
+**do 31 grudnia, godz. 23:59** albo do wyczerpania zapasów, a z progu **wyłączone są produkty
+z kategorii OUTLET oraz oferty innych sprzedawców** niż sam Media Expert — czyli marketplace się
+nie liczy.
+
+Jak to czytać obok akcji LEGO.com: próg jest tu **sześć razy wyższy** niż przy
+[gratisie 40904](#grudzien-punkty) (330 zł), ale gratis ma w cenniku dziesięć razy więcej. Dwie
+rzeczy, które trzeba odliczyć, zanim uznasz to za korzyść: **wartość gratisu podaje się w cenie
+katalogowej, a rynkowo cieszynka chodzi znacznie taniej** (aktualną kwotę widzisz w tabeli na
+[podstronie zestawu](/zestaw/43018/)), a 2000 zł to w grudniu zwykle kilka zestawów, więc próg
+dobija się tylko wtedy, gdy i tak kupujesz dużo. Ta sama akcja szła u nich w październiku przy
+progu 2500 zł — teraz jest niżej.
 
 <h3 id="grudzien-premiery">Premier w grudniu nie przewidujemy</h3>
 

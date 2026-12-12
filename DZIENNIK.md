@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-12 07:05 · RADAR · Do zrobienia
+
+**Mój błąd z 09.12: kalendarz promocji pokazywał datę starszą o pięć dni od swojej treści.** Commit `86820e1`, który przepisał całe okno gratisowe, zostawił w nagłówku `zaktualizowano: "2026-12-07"` — podmiana daty szukała `"2026-12-08"`, a w pliku stało `"2026-12-07"`, i bez asercji po prostu nie trafiła.
+**Mamy?** — poprawione dziś na 12.12; treść była przez te trzy dni aktualna, mylna była tylko data nad tytułem — na stronie, której cała wartość to świeżość.
+**Zrobić:** — nawyk: **każda** podmiana w pliku, także jednolinijkowa data, idzie z asercją `count == 1`. Cicha porażka wygląda inaczej niż błąd i dlatego jest gorsza.
+**Kto:** — Code (zrobione, nawyk)
+
+**faniklockow.pl · 11.12** — zestawienie świątecznych okazji w Media Expert, z cenami i rabatami.
+**Mamy?** — tak, i to sprawdziłem liczbowo: osiem numerów, które wymienili (10300, 10357, 11370, 11379, 11386, 21066, 21594, 31215), ma u nas **dokładnie te same ceny ME z datą 11.12** — 619, 469, 829, 369, 639, 348, 115 i 579 zł. Tabele na hubach pokazują to samo co ich tekst, bez opóźnienia.
+**Zrobić:** — zrobione: z ich zestawienia wziąłem jedną rzecz, której nie mieliśmy — gratis [43018 Lionel Messi](/zestaw/43018/) przy zakupach od 2000 zł — i **potwierdziłem go na stronie akcji Media Expert**, nie z ich wpisu: próg 2000 zł na zestawy LEGO, do 31.12 godz. 23:59 albo do wyczerpania zapasów, z wyłączeniem OUTLETU i ofert innych sprzedawców niż ME. Dopisane do [kalendarza](/kalendarz-promocji-lego/#grudzien-me-gratis) z porównaniem do progu 330 zł na LEGO.com.
+**Kto:** — Code (zrobione)
+
 ## 2026-12-11 14:55 · SKRZYNKA · 0087 nowy, 0052 zaktualizowany (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit 4c1507e, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
