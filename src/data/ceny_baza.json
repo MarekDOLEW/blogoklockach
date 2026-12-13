@@ -23,9 +23,9 @@
  "21369": {
   "nazwa": "The X-Files",
   "cena_katalogowa": 869.99,
-  "najnizsza_cena": 869.99,
-  "najnizsza_data": "2026-08-11",
-  "najnizsza_sklep": "lego"
+  "najnizsza_cena": 863.55,
+  "najnizsza_data": "2026-12-13",
+  "najnizsza_sklep": "allegro"
  },
  "72160": {
   "nazwa": "Arcanine",
@@ -1808,8 +1808,8 @@
  "21367": {
   "nazwa": "Tintin i rakieta na Księżyc",
   "cena_katalogowa": 689.99,
-  "najnizsza_cena": 395,
-  "najnizsza_data": "2026-12-10",
+  "najnizsza_cena": 394.99,
+  "najnizsza_data": "2026-12-13",
   "najnizsza_sklep": "allegro"
  },
  "21366": {
@@ -1843,9 +1843,9 @@
  "11373": {
   "nazwa": "Władca pierścieni: Hełm Saurona",
   "cena_katalogowa": 319.99,
-  "najnizsza_cena": 215,
-  "najnizsza_data": "2026-09-22",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 199,
+  "najnizsza_data": "2026-12-13",
+  "najnizsza_sklep": "mediaexpert"
  },
  "11375": {
   "nazwa": "Ferrari F2004 i Michael Schumacher",
@@ -3548,8 +3548,8 @@
  "40879": {
   "nazwa": "Figurki Jedenastki, Max, Demogorgona i Holly",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 153.97,
-  "najnizsza_data": "2026-12-11",
+  "najnizsza_cena": 147.98,
+  "najnizsza_data": "2026-12-13",
   "najnizsza_sklep": "allegro"
  },
  "40524": {
@@ -6561,8 +6561,8 @@
  "40891": {
   "nazwa": "Stranger Things: Stacja radiowa WSQK",
   "cena_katalogowa": 109.99,
-  "najnizsza_cena": 457.78,
-  "najnizsza_data": "2026-12-06",
+  "najnizsza_cena": 449,
+  "najnizsza_data": "2026-12-13",
   "najnizsza_sklep": "allegro"
  },
  "40920": {
@@ -7072,8 +7072,8 @@
  "30727": {
   "nazwa": "Minimodel TIE Advanced",
   "cena_katalogowa": 16.49,
-  "najnizsza_cena": 8.2,
-  "najnizsza_data": "2026-11-27",
+  "najnizsza_cena": 7.99,
+  "najnizsza_data": "2026-12-13",
   "najnizsza_sklep": "allegro"
  },
  "42197": {
@@ -7247,9 +7247,9 @@
  "11503": {
   "nazwa": "Kwiatowa ścianka",
   "cena_katalogowa": 379.99,
-  "najnizsza_cena": 264.96,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 264.89,
+  "najnizsza_data": "2026-12-13",
+  "najnizsza_sklep": "allegro"
  },
  "43273": {
   "nazwa": "Kalendarz adwentowy 2025",
@@ -7746,8 +7746,8 @@
  "40917": {
   "nazwa": "Mroczny Miecz",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 172.99,
-  "najnizsza_data": "2026-12-12",
+  "najnizsza_cena": 172,
+  "najnizsza_data": "2026-12-13",
   "najnizsza_sklep": "allegro"
  },
  "71404": {
@@ -8574,8 +8574,8 @@
  "40795": {
   "nazwa": "Luke Skywalker (pilot Rebelii)",
   "cena_katalogowa": 54.99,
-  "najnizsza_cena": 53.99,
-  "najnizsza_data": "2026-12-07",
+  "najnizsza_cena": 53.79,
+  "najnizsza_data": "2026-12-13",
   "najnizsza_sklep": "allegro"
  },
  "40797": {

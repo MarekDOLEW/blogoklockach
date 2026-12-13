@@ -199,6 +199,7 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — częściowo: zestaw w danych i hubie /zestaw/40892/, ale z błędnym RRP
 **Zrobić:** — zweryfikować cenę katalogową 40892 (LEGO.com/katalog) i poprawić `cena_katalogowa` w `src/data/ceny_baza.json` (prawdopodobnie ~599,99)
 **Kto:** — Code
+↻ 13.12: nadal aktualne — ta sama klasa błędu w dwóch kolejnych zestawach: 40891 Stranger Things Stacja radiowa (RRP 109,99 vs rynek ~450) i 40917 Mroczny miecz (RRP 124,99 vs rynek ~172); poprawić wszystkie trzy za jednym razem.
 
 ## 2026-12-12 07:05 · RADAR · Do zrobienia
 
