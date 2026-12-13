@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-13 21:55 · SKRZYNKA · Tekst 0090 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit e7520c2, powiadomienie wysłane, źródło z 3 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/lego-botanicals-11518-zakochane-roslinki-dwie-doniczki-z-buzkami/ — bez problemów i uwag importera.
+
 ## 2026-12-13 07:05 · RADAR · Do zrobienia
 
 **faniklockow.pl · 12.12** — trzy „Okazje cenowe" w jeden dzień, wszystkie o Media Expercie: 11370 za 829 zł (−30%), 77073 za 279 zł (−33%), 77093 za 368 zł (−29%); przy dwóch piszą „historycznie najtańsza oferta" i podają to jako „promocja pojawiła się właśnie".
