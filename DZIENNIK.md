@@ -168,6 +168,23 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-13 07:05 · RADAR · Do zrobienia
+
+**faniklockow.pl · 12.12** — trzy „Okazje cenowe" w jeden dzień, wszystkie o Media Expercie: 11370 za 829 zł (−30%), 77073 za 279 zł (−33%), 77093 za 368 zł (−29%); przy dwóch piszą „historycznie najtańsza oferta" i podają to jako „promocja pojawiła się właśnie".
+**Mamy?** — tak, ceny co do złotówki (dane ME z 12.12) — **i mamy więcej, czego oni nie mają**: `ceny_baza.json` pokazuje, że te poziomy nie są nowe. 829 zł dla 11370 i 368 zł dla 77093 stoją **od 5 grudnia**, a 279 zł dla 77073 było notowane już **2 października**.
+**Zrobić:** — pokazać czytelnikowi „od kiedy ta cena stoi". Pole `najnizsza_data` istnieje w danych i nie trafia nigdzie do treści ani do komponentu ceny, a to jedyna rzecz, której serwis bez historii cen nie podrobi: różnica między „właśnie potaniało" a „stoi od tygodnia" jest dokładnie tym, co czytelnik chce wiedzieć przed zakupem.
+**Kto:** — Marek (decyzja o formie), potem Code (komponent)
+
+**Oba serwisy · 12.12** — LEGO przejmuje Merlin Entertainments, LEGOLAND-y wracają do Grupy LEGO.
+**Mamy?** — nie, i nie ma dla tego miejsca: siedem działów Artykułów to Premiery, Recenzje, Rankingi, Porównania, Poradniki, Kalendarze i Historyczne, a Aktualności są z definicji o akcjach sklepów z datą końca (decyzja z 27.09).
+**Zrobić:** — decyzja, czy w ogóle wchodzimy w tematy korporacyjne; nie wymyślam kategorii pod jedną wiadomość.
+**Kto:** — Marek (decyzja)
+
+**Uwaga proceduralna: `/tmp` nie przeżywa restartu kontenera** — wczorajszego zrzutu promoklocki nie było dziś do porównania, bo kontener wstał na nowo.
+**Mamy?** — od dziś tak: odcisk struktury promoklocki (czternaście kategorii menu plus tag kalendarzy adwentowych, bez sekcji Black Friday) siedzi **w bazie konkurencji**, nie w plikach tymczasowych.
+**Zrobić:** — zrobione; kolejne przebiegi porównują z tą listą w `obserwacje_strategiczne`, a nie z plikiem w `/tmp`.
+**Kto:** — Code (zrobione)
+
 ## 2026-12-12 14:55 · SKRZYNKA · 0088, 0089 i recenzja 033 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit c452da8, powiadomienie wysłane, źródła (z 7 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
