@@ -478,6 +478,21 @@ Logowanie tego nie zmienia z naszego poziomu dostępu — sprawdzone niezależni
 dwiema drogami: WebFetch i `curl` widzą to samo (strony 21+ to 44 kB pustego
 szablonu, strona 20 nadal 196 kB z listą).
 
+**Granica nie jest stała na stronie 20 — dla rocznika 2027 wypadła po stronie 5
+*(sprawdzone 13.12.2026, Scout)*.** `brickset.com/sets/year-2027` zgłasza
+„216 matches" i nawigację do strony 9, ale strony 6, 7, 8 i 9 zwracają ten sam
+pusty szablon o rozmiarze **52 985 bajtów i zero kart `<article>`**, podczas gdy
+strony 1–5 dają po 25 kart (razem 125 z 216). Czytelne jest więc nieco ponad
+pół rocznika, a nie 500 pozycji. Próba innego zapisu adresu
+(`/sets/year-2027/page-6/sort-Number`) kończy się **HTTP 400**, więc to nie
+kwestia formy URL-a.
+
+Praktyczny wniosek dla przeglądów rocznika: strony `year-<rok>` służą do szybkiego
+zderzenia numerów (tanie, jedna strona = 25 pozycji), ale **kompletność daje tylko
+ścieżka per seria** — `theme-<seria>/year-<rok>`. Przegląd 12.12.2026 po stronach
+1–5 wyłapał siedem numerów, których nie mieliśmy; kontrola per seria dzień później
+(Star Wars 11 kart, City 21 kart) nie wykazała już ani jednej luki.
+
 **Obejście — pełny crawl per seria.** Sidebar strony rocznej
 (`brickset.com/sets/year-2026`) zawiera komplet serii rocznika z licznikami;
 sumy per seria zgadzają się z sumą roczną (913 dla 2026), więc pokrycie jest
