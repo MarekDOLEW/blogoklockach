@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-14 14:55 · SKRZYNKA · Recenzja 034 — LEGO 75448 Mech klona Shock Troopera (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit c80db16, powiadomienie wysłane, źródło z 5 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/lego-75448-mech-klona-shock-troopera-recenzja/ — bez problemów i uwag importera.
+
 
 ## 2026-12-14 10:05 · KONTROLER · Do zrobienia
 
