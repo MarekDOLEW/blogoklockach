@@ -168,6 +168,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-14 05:20 · SCOUT · Do zrobienia
+
+**Karty styczniowej fali 2027 stoją już na LEGO.pl z polskimi cenami — widać to po tekście Piotra o 11518 z 13 grudnia (status „Wkrótce dostępne”, cena katalogowa 84,99 zł) — a u nas **158 zestawów z premierą w 2027 roku nie ma pola `cena_katalogowa`** (City 21, Creator 14, Speed Champions 12, Ninjago 11, Friends 11, Disney 11, Technic 10, Star Wars 10, DUPLO 10, Minecraft 9 i reszta).**
+**Mamy?** — częściowo: komplet numerów, nazw, liczby elementów i cen w euro jest w `sety.json`, polskich cen ma tylko 31 wpisów z 2027 roku. Scout tych cen nie pobierze — LEGO.pl nie jest jednym z trzech źródeł runnera i blokuje nasz ruch serwerowy, a Brickset podaje wyłącznie GBP/USD/EUR.
+**Zrobić:** — zaciągnąć polskie ceny katalogowe dla styczniowej fali przez Firecrawl (RUNBOOK, sekcja „lego.pl: dostępne przez Firecrawl”) albo przez zrzut z przeglądarki i wpisać je do `sety.json`; po stronie danych to jedna rzecz, która dzieli te huby od kompletu — bez ceny katalogowej nie liczy się ani drabina cenowa, ani próg zakupu.
+**Kto:** — Code (dane), ewentualnie Cowork (przeglądarka), jeśli Firecrawl nie wejdzie na karty „Wkrótce dostępne”
+
 ## 2026-12-13 21:55 · SKRZYNKA · Tekst 0090 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit e7520c2, powiadomienie wysłane, źródło z 3 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/lego-botanicals-11518-zakochane-roslinki-dwie-doniczki-z-buzkami/ — bez problemów i uwag importera.
