@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "aktualizacja": "2026-11-30",
+  "aktualizacja": "2026-12-14",
   "zrodla": [
    "lego.com (dzial Ostatnie sztuki)",
    "brickset.com",
@@ -287,20 +287,21 @@
    "nazwa": "Radio w stylu retro",
    "seria": "Icons",
    "elementy": 906,
-   "kiedy": "2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Kompaktowa propozycja dla fanów klimatu vintage, którą lepiej kupić teraz, bo sklep LEGO sprzedaje już tylko końcówki zapasów.",
-   "zdjecie": "https://www.mediaexpert.pl/media/cache/resolve/gallery_800_800/images/72/7244468/LEGO-10334-ICONS-Radio-w-stylu-retro-1.jpg"
+   "uwagi": "Radio w stylu retro zniknął z oferty sklepu LEGO przed zapowiadanym grudniem – zapasy dosprzedają już tylko sklepy zewnętrzne.",
+   "zdjecie": "https://www.mediaexpert.pl/media/cache/resolve/gallery_800_800/images/72/7244468/LEGO-10334-ICONS-Radio-w-stylu-retro-1.jpg",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "10335",
    "nazwa": "Endurance",
    "seria": "Icons",
    "elementy": 3011,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Pasjonaci wypraw polarnych mają czas tylko do końca roku, by statek Shackletona trafił na ich półkę w oficjalnej cenie.",
-   "zrodlo": "listing lego.pl 15.09.2026: w sprzedaży (ostatnie sztuki), potwierdzone przez Marka 16.09.2026; wcześniej błędnie „wycofany” po weryfikacji z 14.09"
+   "uwagi": "Endurance wyprzedał się u LEGO przed oficjalnym terminem – grudniowa fala schodzi z półek tygodnie przed czasem.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "10337",
@@ -328,9 +329,10 @@
    "nazwa": "Wieniec",
    "seria": "Icons",
    "elementy": 1194,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Świąteczny wieniec kupimy już tylko przez jeden sezon, dlatego miłośnicy dekoracji powinni zaplanować ten zakup przed grudniem."
+   "uwagi": "Wieniec zszedł ze sklepu LEGO wcześniej, niż mówił kalendarz – po wyprzedaniu końcówek wznowień nie będzie.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "10341",
@@ -857,11 +859,11 @@
    "nazwa": "Zamek Hogwart: lekcja latania na miotle",
    "seria": "Harry Potter",
    "elementy": 651,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Dziedziniec z lekcją latania rozszerza modułowy Hogwart o scenę z pierwszego tomu i rozsądniej kupić go teraz, niż dopłacać po zniknięciu serii z oferty.",
+   "uwagi": "Zamek Hogwart: lekcja latania na miotle opuścił ofertę LEGO przed końcem roku – to część masowej grudniowej wyprzedaży fali EOL.",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "76448",
@@ -902,12 +904,12 @@
    "nazwa": "Privet Drive: Wizyta ciotki Marge",
    "seria": "Harry Potter",
    "elementy": 639,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Dom Dursleyów z komórką pod schodami i nadmuchaną ciotką Marge to scenka, po którą warto sięgnąć przed końcem roku, jeśli buduje się filmową uliczkę Privet Drive.",
+   "uwagi": "Privet Drive: Wizyta ciotki Marge zniknął z oferty sklepu LEGO przed zapowiadanym grudniem – zapasy dosprzedają już tylko sklepy zewnętrzne.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_42319_1024_1024/LEGO-76451-Harry-Potter-Privet-Drive-Wizyta-ciotki-Marge.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "76452",
@@ -1063,12 +1065,12 @@
    "nazwa": "Motocykl Kawasaki Ninja H2R",
    "seria": "Technic",
    "elementy": 643,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Motocykliści doceniający agresywną sylwetkę Kawasaki powinni mieć ten model na radarze, bo społeczność typuje jego koniec na grudzień.",
+   "uwagi": "Motocykl Kawasaki Ninja H2R wyprzedał się u LEGO przed oficjalnym terminem – grudniowa fala schodzi z półek tygodnie przed czasem.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_37052_1024_1024/LEGO-42170-Technic-Motocykl-Kawasaki-Ninja-H2R.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "42171",
@@ -1159,12 +1161,12 @@
    "nazwa": "Samolot transportowy",
    "seria": "Technic",
    "elementy": 333,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Młody lotnik ucieszy się z maszyny z obracającym się śmigłem, więc to dobry moment, by odłożyć ją na prezent przed grudniem.",
+   "uwagi": "Samolot transportowy zszedł ze sklepu LEGO wcześniej, niż mówił kalendarz – po wyprzedaniu końcówek wznowień nie będzie.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_40255_1024_1024/42198_Box1_v29.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "42199",
@@ -1445,10 +1447,11 @@
    "nazwa": "Laboratorium Iron Mana: Zbrojownia",
    "seria": "Marvel",
    "elementy": 384,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Kto kompletuje zbroje Tony'ego Starka, powinien dopisać zbrojownię do listy zakupów na ten rok – to jej ostatnie miesiące w produkcji.",
-   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41509_1024_1024/LEGO-76315-Super-Heroes-Laboratorium-Iron-Mana-Zbrojownia.jpg?overlay=1"
+   "uwagi": "Laboratorium Iron Mana: Zbrojownia opuścił ofertę LEGO przed końcem roku – to część masowej grudniowej wyprzedaży fali EOL.",
+   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41509_1024_1024/LEGO-76315-Super-Heroes-Laboratorium-Iron-Mana-Zbrojownia.jpg?overlay=1",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "76316",
@@ -1855,12 +1858,12 @@
    "nazwa": "Ciężarówka z burgerami",
    "seria": "City",
    "elementy": 194,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Foodtruck z burgerami bawi dzieci zabawą w gotowanie i ładnie uzupełnia miejskie ulice, a jego produkcja kończy się wraz z rokiem.",
+   "uwagi": "Ciężarówka z burgerami zniknął z oferty sklepu LEGO przed zapowiadanym grudniem – zapasy dosprzedają już tylko sklepy zewnętrzne.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_36135_1024_1024/LEGO-60404-City-Ciezarowka-z-burgerami.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "60407",
@@ -1903,10 +1906,12 @@
    "nazwa": "Statek międzygwiezdny",
    "seria": "City",
    "elementy": 240,
-   "kiedy": "grudzień 2026",
-   "status": "przewidywane",
-   "uwagi": "Kosmiczna linia City powoli znika z oferty, a ten statek to jeden z jej ostatnich przystępnych cenowo zestawów dla młodych astronautów.",
-   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_36276_1024_1024/LEGO-60430-City-Statek-miedzygwiezdny.jpg?overlay=1"
+   "kiedy": "wycofany",
+   "status": "potwierdzone",
+   "uwagi": "Statek międzygwiezdny wyprzedał się u LEGO przed oficjalnym terminem – grudniowa fala schodzi z półek tygodnie przed czasem.",
+   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_36276_1024_1024/LEGO-60430-City-Statek-miedzygwiezdny.jpg?overlay=1",
+   "potwierdzono": "2026-12-14",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "60440",
@@ -1979,12 +1984,12 @@
    "nazwa": "Wóz strażacki z drabiną",
    "seria": "City",
    "elementy": 82,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Klasyczny wóz z drabiną to fundament każdej dziecięcej remizy i ostatni dzwonek, by kupić go bez dopłat.",
+   "uwagi": "Wóz strażacki z drabiną zszedł ze sklepu LEGO wcześniej, niż mówił kalendarz – po wyprzedaniu końcówek wznowień nie będzie.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_39820_1024_1024/60463_Box1_v29.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "60464",
@@ -2129,12 +2134,12 @@
    "nazwa": "Laweta dla motocykli",
    "seria": "City",
    "elementy": 88,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Laweta z motocyklem to szybki prezent na urodziny kolegi z podstawówki, a po wycofaniu takie drobne zestawy trudno znaleźć w dobrej cenie.",
+   "uwagi": "Laweta dla motocykli opuścił ofertę LEGO przed końcem roku – to część masowej grudniowej wyprzedaży fali EOL.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_44494_1024_1024/LEGO-60491-City-Laweta-dla-motocykli.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "60493",
@@ -2205,10 +2210,11 @@
    "nazwa": "Opieka nad pandami w rezerwacie",
    "seria": "Friends",
    "elementy": 243,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Pandy zawsze szybko znikają z oferty LEGO, więc rodzice małych miłośników zwierząt nie powinni odkładać zakupu na ostatnią chwilę.",
-   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41853_1024_1024/LEGO-42648-Friends-Opieka-nad-pandami-w-rezerwacie.jpg?overlay=1"
+   "uwagi": "Opieka nad pandami w rezerwacie zniknął z oferty sklepu LEGO przed zapowiadanym grudniem – zapasy dosprzedają już tylko sklepy zewnętrzne.",
+   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41853_1024_1024/LEGO-42648-Friends-Opieka-nad-pandami-w-rezerwacie.jpg?overlay=1",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "42649",
@@ -2266,10 +2272,11 @@
    "nazwa": "Samochodowa wycieczka przyjaciółek",
    "seria": "Friends",
    "elementy": 220,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Mały samochód idealny na wakacyjne zabawy w podróż – końcówka roku to ostatnia okazja, by kupić go w normalnej cenie.",
-   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41877_1024_1024/LEGO-42659-Friends-Samochodowa-wycieczka-przyjaciolek.jpg?overlay=1"
+   "uwagi": "Samochodowa wycieczka przyjaciółek wyprzedał się u LEGO przed oficjalnym terminem – grudniowa fala schodzi z półek tygodnie przed czasem.",
+   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41877_1024_1024/LEGO-42659-Friends-Samochodowa-wycieczka-przyjaciolek.jpg?overlay=1",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "42661",
@@ -2336,20 +2343,22 @@
    "nazwa": "Zielona kawiarnia i kwiaciarnia",
    "seria": "Friends",
    "elementy": 1138,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Ponad tysiąc elementów i mnóstwo roślinnych detali sprawia, że po wycofaniu ten budynek ma spory potencjał wzrostu wartości.",
-   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41925_1024_1024/LEGO-42671-Friends-Zielona-kawiarnia-i-kwiaciarnia.jpg?overlay=1"
+   "uwagi": "Zielona kawiarnia i kwiaciarnia zszedł ze sklepu LEGO wcześniej, niż mówił kalendarz – po wyprzedaniu końcówek wznowień nie będzie.",
+   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41925_1024_1024/LEGO-42671-Friends-Zielona-kawiarnia-i-kwiaciarnia.jpg?overlay=1",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "42673",
    "nazwa": "Rodzinne wakacje na plaży",
    "seria": "Friends",
    "elementy": 1140,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Jeden z dwóch największych zestawów tej fali – kto planuje go pod choinkę, powinien łapać promocje jesienią, bo później zostaną tylko aukcje.",
-   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41937_1024_1024/LEGO-42673-Friends-Rodzinne-wakacje-na-plazy.jpg?overlay=1"
+   "uwagi": "Rodzinne wakacje na plaży opuścił ofertę LEGO przed końcem roku – to część masowej grudniowej wyprzedaży fali EOL.",
+   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_41937_1024_1024/LEGO-42673-Friends-Rodzinne-wakacje-na-plazy.jpg?overlay=1",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "42674",
@@ -2405,10 +2414,11 @@
    "nazwa": "Pokaz mody w mieście Heartlake",
    "seria": "Friends",
    "elementy": 410,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Wybieg, kulisy i sporo modowych akcesoriów – propozycja dla dzieci lubiących zabawy w projektantów, dostępna tylko do grudnia.",
-   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_44244_1024_1024/LEGO-42685-Friends-Pokaz-mody-w-miescie-Heartlake.jpg?overlay=1"
+   "uwagi": "Pokaz mody w mieście Heartlake zniknął z oferty sklepu LEGO przed zapowiadanym grudniem – zapasy dosprzedają już tylko sklepy zewnętrzne.",
+   "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_44244_1024_1024/LEGO-42685-Friends-Pokaz-mody-w-miescie-Heartlake.jpg?overlay=1",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "42686",
@@ -2501,12 +2511,12 @@
    "nazwa": "Smocze Spinjitzu – zestaw bitewny",
    "seria": "Ninjago",
    "elementy": 186,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Dobry pomysł na prezent dla sześciolatka zaczynającego przygodę ze Spinjitzu – warto go zgarnąć, zanim w grudniu zniknie z półek.",
+   "uwagi": "Smocze Spinjitzu – zestaw bitewny wyprzedał się u LEGO przed oficjalnym terminem – grudniowa fala schodzi z półek tygodnie przed czasem.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_39730_1024_1024/71826_Box1_v29.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "71827",
@@ -2716,12 +2726,12 @@
    "nazwa": "Spinner: Lloyd kontra potwór ziemi",
    "seria": "Ninjago",
    "elementy": 52,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Pojedynek Lloyda z potworem ziemi to szybki, tani prezent, który warto dorzucić do zamówienia, zanim zniknie z oferty.",
+   "uwagi": "Spinner: Lloyd kontra potwór ziemi zszedł ze sklepu LEGO wcześniej, niż mówił kalendarz – po wyprzedaniu końcówek wznowień nie będzie.",
    "zdjecie": "https://planetaklockow.pl/environment/cache/images/productGfx_44956_1024_1024/LEGO-71850-Ninjago-Lloyd-kontra-potwor-zywiolu.jpg?overlay=1",
    "potwierdzono": "2026-10-12",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "71854",
@@ -3766,10 +3776,10 @@
    "nazwa": "Peppa Pig Wesołe miasteczko",
    "seria": "DUPLO",
    "elementy": 53,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Prosty zestaw dla najmłodszych, który po grudniu zniknie z regularnej oferty – rodzice maluchów mają ostatni kwartał na spokojny zakup.",
-   "zrodlo": "stonewars.de 2026-09-21 — LEGO oznaczyło zestaw w firmowym sklepie jako „Ostatnia szansa\" (wrześniowa aktualizacja listy do 300+ pozycji); listing lego.pl widział zestaw 2026-09-15"
+   "uwagi": "Peppa Pig Wesołe miasteczko opuścił ofertę LEGO przed końcem roku – to część masowej grudniowej wyprzedaży fali EOL.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "10455",
@@ -3786,10 +3796,10 @@
    "nazwa": "Disney Wizyta McQueena w warsztacie Wójta",
    "seria": "DUPLO",
    "elementy": 35,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "DUPLO schodzi falami, a ten zestaw żegna się wraz z końcem roku – warto go złapać przy okazji świątecznych zakupów.",
-   "zrodlo": "stonewars.de 2026-09-21 — LEGO oznaczyło zestaw w firmowym sklepie jako „Ostatnia szansa\" (wrześniowa aktualizacja listy do 300+ pozycji); listing lego.pl widział zestaw 2026-09-15"
+   "uwagi": "Disney Wizyta McQueena w warsztacie Wójta zniknął z oferty sklepu LEGO przed zapowiadanym grudniem – zapasy dosprzedają już tylko sklepy zewnętrzne.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "10458",
@@ -3806,10 +3816,10 @@
    "nazwa": "Oficjalne logo FIFA World Cup 2026",
    "seria": "Editions",
    "elementy": 298,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Zestaw z serii Editions dostał od LEGO oznaczenie ostatniej szansy i zejdzie z oferty z końcem 2026 roku – rozsądnie kupić przed świątecznym szczytem.",
-   "zrodlo": "stonewars.de 2026-09-21 — LEGO oznaczyło zestaw w firmowym sklepie jako „Ostatnia szansa\" (wrześniowa aktualizacja listy do 300+ pozycji); listing lego.pl widział zestaw 2026-09-15"
+   "uwagi": "Oficjalne logo FIFA World Cup 2026 wyprzedał się u LEGO przed oficjalnym terminem – grudniowa fala schodzi z półek tygodnie przed czasem.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "77075",
@@ -3916,20 +3926,20 @@
    "nazwa": "Wyprawa do pancernikowej kopalni",
    "seria": "Minecraft",
    "elementy": 247,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Zestaw z kultowej gry schodzi z półek z końcem roku – dobra okazja, by domknąć kolekcję przed wymianą fali.",
-   "zrodlo": "stonewars.de 2026-09-21 — LEGO oznaczyło zestaw w firmowym sklepie jako „Ostatnia szansa\" (wrześniowa aktualizacja listy do 300+ pozycji); listing lego.pl widział zestaw 2026-09-15"
+   "uwagi": "Wyprawa do pancernikowej kopalni zszedł ze sklepu LEGO wcześniej, niż mówił kalendarz – po wyprzedaniu końcówek wznowień nie będzie.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "21270",
    "nazwa": "Dom grzybowej krowy",
    "seria": "Minecraft",
    "elementy": 500,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Minecraftowa scenka kończy sprzedaż w grudniu – fani gry kompletujący świat z klocków nie powinni zwlekać do świąt.",
-   "zrodlo": "stonewars.de 2026-09-21 — LEGO oznaczyło zestaw w firmowym sklepie jako „Ostatnia szansa\" (wrześniowa aktualizacja listy do 300+ pozycji); listing lego.pl widział zestaw 2026-09-15"
+   "uwagi": "Dom grzybowej krowy opuścił ofertę LEGO przed końcem roku – to część masowej grudniowej wyprzedaży fali EOL.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "21272",
@@ -4196,10 +4206,10 @@
    "nazwa": "Sonic: Speedster Lightning",
    "seria": "Sonic",
    "elementy": 126,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Licencyjny zestaw z serii Sonic kończy sprzedaż w grudniu – po zejściu fali dostępność takich licencji bywa loterią, więc fani nie powinni czekać.",
-   "zrodlo": "stonewars.de 2026-09-21 — LEGO oznaczyło zestaw w firmowym sklepie jako „Ostatnia szansa\" (wrześniowa aktualizacja listy do 300+ pozycji); listing lego.pl widział zestaw 2026-09-15"
+   "uwagi": "Sonic: Speedster Lightning zniknął z oferty sklepu LEGO przed zapowiadanym grudniem – zapasy dosprzedają już tylko sklepy zewnętrzne.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "77118",
@@ -4286,10 +4296,10 @@
    "nazwa": "Przygody z interaktywną figurką Peach",
    "seria": "Super Mario",
    "elementy": 208,
-   "kiedy": "wycofany",
+   "kiedy": "grudzień 2026",
    "status": "potwierdzone",
-   "uwagi": "Przygody z interaktywną figurką Peach zeszły ze sklepu LEGO przed terminem – po zamknięciu linii Super Mario końcówki nie wracają.",
-   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-10-20 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 16.11"
+   "uwagi": "Przygody z interaktywną figurką Peach wróciły do sprzedaży w sklepie LEGO po listopadowej przerwie – termin końca produkcji pozostaje grudniowy.",
+   "zrodlo": "listing lego.pl widział zestaw 2026-12-08 — wpis „wycofany\" z 16.11 był przedwczesny, przywrócony termin grudzień 2026 (przebieg 14.12)"
   },
   {
    "numer": "71494",
@@ -4346,10 +4356,10 @@
    "nazwa": "Elphaba & Glinda Figures",
    "seria": "Wicked",
    "elementy": 558,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "LEGO oznaczyło ten zestaw jako ostatnie sztuki – to zwykle ostatnie tygodnie zakupów w regularnej dystrybucji.",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "uwagi": "Elphaba & Glinda Figures wyprzedał się u LEGO przed oficjalnym terminem – grudniowa fala schodzi z półek tygodnie przed czasem.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "75684",
@@ -4396,10 +4406,10 @@
    "nazwa": "Supersamochód Ferrari F40",
    "seria": "Speed Champions",
    "elementy": 318,
-   "kiedy": "grudzień 2026",
+   "kiedy": "wycofany",
    "status": "potwierdzone",
-   "uwagi": "Zestaw wisi w dziale ostatnich sztuk na lego.com – oficjalny sygnał, że z oferty zejdzie najpóźniej z końcem roku.",
-   "zrodlo": "lego.com/pl-pl dział Ostatnie zestawy (zaciąg lego-ostatnie.mjs), 2026-10-12"
+   "uwagi": "Supersamochód Ferrari F40 zszedł ze sklepu LEGO wcześniej, niż mówił kalendarz – po wyprzedaniu końcówek wznowień nie będzie.",
+   "zrodlo": "listing lego.pl (arbiter dostępności): niewidziany od 2026-11-17 (>14 dni), katalog.json status eol; nieobecny w dziale Ostatnie zestawy 14.12"
   },
   {
    "numer": "77037",
