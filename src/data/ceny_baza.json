@@ -3548,8 +3548,8 @@
  "40879": {
   "nazwa": "Figurki Jedenastki, Max, Demogorgona i Holly",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 147.98,
-  "najnizsza_data": "2026-12-13",
+  "najnizsza_cena": 147.9,
+  "najnizsza_data": "2026-12-14",
   "najnizsza_sklep": "allegro"
  },
  "40524": {
@@ -4010,8 +4010,8 @@
  "60495": {
   "nazwa": "Ciężarówka recyklingowa",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 159,
-  "najnizsza_data": "2026-09-23",
+  "najnizsza_cena": 158.99,
+  "najnizsza_data": "2026-12-14",
   "najnizsza_sklep": "allegro"
  },
  "10368": {
@@ -6512,8 +6512,8 @@
  "43185": {
   "nazwa": "Łódź Bouna",
   "cena_katalogowa": 229.99,
-  "najnizsza_cena": 174,
-  "najnizsza_data": "2026-09-23",
+  "najnizsza_cena": 173.99,
+  "najnizsza_data": "2026-12-14",
   "najnizsza_sklep": "allegro"
  },
  "71839": {
@@ -6652,8 +6652,8 @@
  "40892": {
   "nazwa": "Kolekcja odznak z regionu Kanto",
   "cena_katalogowa": 129.99,
-  "najnizsza_cena": 570.99,
-  "najnizsza_data": "2026-12-12",
+  "najnizsza_cena": 568.99,
+  "najnizsza_data": "2026-12-14",
   "najnizsza_sklep": "allegro"
  },
  "76900": {
@@ -6876,8 +6876,8 @@
  "40647": {
   "nazwa": "Botanicals Kwiaty Lotosu",
   "cena_katalogowa": 61.99,
-  "najnizsza_cena": 34.99,
-  "najnizsza_data": "2026-12-09",
+  "najnizsza_cena": 32.99,
+  "najnizsza_data": "2026-12-14",
   "najnizsza_sklep": "allegro"
  },
  "30716": {
@@ -7746,8 +7746,8 @@
  "40917": {
   "nazwa": "Mroczny Miecz",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 172,
-  "najnizsza_data": "2026-12-13",
+  "najnizsza_cena": 171.99,
+  "najnizsza_data": "2026-12-14",
   "najnizsza_sklep": "allegro"
  },
  "71404": {
@@ -8602,9 +8602,9 @@
  "40803": {
   "nazwa": "Robot i pojazd Optimus Prime",
   "cena_katalogowa": 104.99,
-  "najnizsza_cena": 104.99,
-  "najnizsza_data": "2026-09-18",
-  "najnizsza_sklep": "lego"
+  "najnizsza_cena": 102.9,
+  "najnizsza_data": "2026-12-14",
+  "najnizsza_sklep": "allegro"
  },
  "40804": {
   "nazwa": "Robot i pojazd Bumblebee",

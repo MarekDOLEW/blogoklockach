@@ -168,6 +168,14 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-12-14 08:00 · ŁOWCA · Do zrobienia
+
+**Poniedziałkowa kontrola linków: dwie martwe karty MediaMarkt (410) — 21034 Londyn i 60373 Łódź strażacka; MediaMarkt NIE jest w wyjątkach kasowania (tylko empik/xkom/lidl), więc wpisy zostają i linki prowadzą na 410.**
+**Mamy?** — tak: wpisy w redirects.mediamarkt, raport materialy/kontrola-linkow-2026-12-14.md
+**Zrobić:** — zdecydować, czy dopisać `redirects.mediamarkt` do wyjątków w CLAUDE.md (analogicznie do Lidla 03.11); po zgodzie Łowca skasuje 21034 i 60373 przy najbliższej kontroli
+**Kto:** — Marek
+
 ## 2026-12-14 07:05 · RADAR · Do zrobienia
 
 **faniklockow.pl · 13.12** — tekst o rynku LEGO Marvel przed kinową premierą Avengers: Doomsday (według nich w środę).
