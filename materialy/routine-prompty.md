@@ -1,7 +1,7 @@
 # Prompty Routines LEGO — kopia z konta
 
 *Plik w całości generuje `scripts/harmonogram-z-konta.mjs` z odpowiedzi `list_triggers`;
-odczyt z konta: 7.12.2026, 07:46 (CET). Nie edytuj ręcznie — źródłem prawdy
+odczyt z konta: 14.12.2026, 07:46 (CET). Nie edytuj ręcznie — źródłem prawdy
 jest panel claude.ai, a ten plik odświeża sesja Code (Routine „Harmonogram z konta", pon 07:45) co poniedziałek. Diff w git
 pokazuje, co i kiedy zmieniło się w promptach. Zmiana promptu: Routine ze stałą sesją
 wymaga delete + create (sesja Code), Routine ze świeżą sesją edytuje się w panelu.*
@@ -75,37 +75,6 @@ KTO CO ROBI (od 13.10.2026, prośba Marka — ten sam format we wszystkich runne
 
 Kolejność: najpierw pozycje dla Piotra, potem dla Marka, potem Code i Cowork. Wypisz WSZYSTKO, co wymaga ruchu człowieka albo innej sesji — także to, co dotąd stało tylko w treści raportu (rozbieżności cen i ekskluzywów, podejrzane oferty, luki katalogu, błąd skryptu, brak zmiennej, nieudany push). Bez ogólników („warto rozważyć”, „do obserwacji”) — każda pozycja ma jedno „Zrobić” i jednego „Kto”. Gdy nie ma nic dla ludzi, sekcja ma jedno zdanie: „Kto co robi: nic dla Piotra i Marka.” Szczegóły przebiegu idą pod tą sekcją, jak dotąd.
 DZIENNIK: pozycje, w których „Kto” to nie Ty, a „Zrobić” to nie „nic”, dopisz też do `DZIENNIK.md` pod linią znacznika `WPISY PONIŻEJ` jako jeden wpis „## <RRRR-MM-DD> <GG:MM> · SCOUT · Do zrobienia” z tymi samymi czterema linijkami na pozycję. Kontroler zbiera te wpisy co poniedziałek do maila „Zadania bez właściciela” dla Marka i Piotra, a skrypt archiwum trzyma wpis w dzienniku, dopóki pod każdą pozycją nie stanie linia „→ zamknięte …”. Nie zakładaj drugiego wpisu o sprawie, która już stoi otwarta w dzienniku — pod istniejącym dopisz najwyżej jedną linię „↻ <data>: nadal aktualne — <co się zmieniło>”. (Znacznik to linia `<!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->` — ta sama fraza stoi w instrukcji na górze pliku, więc szukaj całej linii z komentarzem HTML.) Wpis dziennika idzie do tego samego commita co dane; gdy przebieg nie ma innych zmian, a są pozycje do dziennika — osobny commit „Scout: do zrobienia <data>” i push jak zwykle.
-```
-
-## LEGO 08:00 — Radar konkurencji (runner, Opus 5)
-
-- ID: `trig_012neuySD2HrJgptvXLe2fN9` · cron `CRON_TZ=Europe/Warsaw 0 8 * * *` · włączony · stała sesja (zmiana promptu = delete + create)
-
-```
-Kolejny przebieg Radaru Konkurencji. Repo dopięte do tej sesji — zacznij od `git pull origin main`, na końcu commit i push bezpośrednio.
-
-Sprawdź nowe publikacje na fanklockow.pl, faniklockow.pl i zklockow.pl — wskaż, co przebijamy i jakie są luki. Dodatkowo monitoruj promoklocki.pl (konkurencja narzędziowa): NIE raportuj ich bieżących promocji ani zmian cen, wyłącznie zmiany strukturalne — nowe artykuły/poradniki lub sekcje treściowe, nowe funkcje serwisu (alerty, listy wycofań, prezentowniki), zmiany listy porównywanych sklepów (sygnał, kto ma program afiliacyjny). Zapisuj je jako wpisy z serwis="promoklocki.pl" i typ="produkt".
-
-Baza znanych publikacji: `src/data/konkurencja_baza.json`. Raportuj wyłącznie wpisy, których tam nie ma. Na końcu DOŁÓŻ nowe wpisy (nie usuwaj istniejących, zaktualizuj _meta), zwaliduj JSON, commit „Radar: baza konkurencji <data>", push na main. Konflikt → pull, nanieś ponownie, push. Push niemożliwy → dokładny błąd gita w podsumowaniu + plik przez SendUserFile. Brak nowości = napisz wprost, nie commituj.
-
-ANALIZA I FORMAT RAPORTU (przepisane 15.09.2026 na prośbę Marka: dotychczasowe raporty „zasypywały tematami i były nieczytelne"). Raport ma najwyżej PIĘĆ pozycji, wybranych wg wpływu na ruch zakupowy w sezonie XI–XII. Każda pozycja ma dokładnie cztery linijki, bez rozwinięć:
-
-    **<serwis> · <data>** — <jedno zdanie: co opublikowali / co zmienili>
-    **Mamy?** — tak: <adres u nas> / częściowo: <czego brakuje> / nie
-    **Zrobić:** — <jedna konkretna czynność: nowy tekst „<roboczy tytuł>" / uzupełnić <adres> o <co> / zmiana w danych <plik> / nic>
-    **Kto:** — Piotr (tekst) / Code (dane, strona) / Marek (decyzja)
-
-Poza piątką: jedna linijka „Pominięte: N publikacji bez znaczenia dla nas (linki w bazie)". Bez wstępów, bez podsumowań, bez ocen ogólnych typu „konkurencja jest aktywna". Jeśli nic nie zasługuje na miejsce w piątce — raport ma jedno zdanie: „Nic do zrobienia" i nie wysyłasz maila. Standardy redakcyjne serwisu: `redakcja/standard-artykulow-biezacych.md`.
-
-REJESTR ZADAŃ Z RADARU: pozycje ze „Zrobić" innym niż „nic" dopisz do `DZIENNIK.md` pod linią znacznika `WPISY PONIŻEJ` jako jeden wpis „## <data> <godzina> · RADAR · Do zrobienia" z tymi samymi czterema linijkami na pozycję. Kontroler zbiera je co tydzień, Marek i Piotr skreślają albo przyjmują — bez tego rekomendacje ginęły w mailach. (Znacznik to linia `<!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->` — ta sama fraza stoi też w instrukcji na górze pliku, więc szukaj całej linii z komentarzem HTML.)
-
-BUDŻET: przebieg ma być zwięzły — bez równoległych agentów, bez przeglądania archiwów konkurencji, tylko świeże publikacje od ostatniego przebiegu.
-
-WYSYŁKA RAPORTU DO REDAKCJI (od 14.09.2026). Piotr nie widzi tej rozmowy ani plików z SendUserFile — dostaje wyłącznie mail, a przez cztery tygodnie nie dostał żadnego, bo tego kroku tu nie było. Zapisz PODSUMOWANIE z poprzedniego punktu do pliku `/tmp/raport-konkurencja.md` (zwykły markdown: nagłówki, tabele, listy — dokładnie to, co piszesz w rozmowie), po czym z katalogu repo uruchom:
-
-    python3 scripts/wyslij-raport.py --zadanie konkurencja --tytul "Radar Konkurencji — <DD.MM.RRRR>" --plik /tmp/raport-konkurencja.md --wstep "<1–2 zdania: co w tym przebiegu najważniejsze>"
-
-Skrypt sam robi PDF (Chromium z kontenera — niczego nie instaluj) i wysyła na adresy z `src/data/raporty_mail.json`. Wysyłaj TYLKO wtedy, gdy przebieg coś zmienił (był commit). Brak zmian = brak maila — inaczej raporty spowszednieją i przestaną być czytane. Jeśli skrypt zwróci błąd, wklej jego dokładny komunikat do podsumowania i nie ponawiaj więcej niż raz. Nigdy nie wysyłaj pustego pliku.
 ```
 
 ## LEGO pon 06:10 — Wycofania (runner z pushem)
@@ -187,15 +156,16 @@ Kroki:
 - ID: `trig_01ApTmYLjumFycmtRJgUzXfa` · cron `CRON_TZ=Europe/Warsaw 17 9 * * *` · włączony · stała sesja (zmiana promptu = delete + create)
 
 ```
-Codzienna weryfikacja ofert do slajderów (decyzja Marka 26.10.2026; opis: scripts/README.md, wiersz weryfikacja-ofert.mjs, i src/lib/weryfikacja.js) + dzienny zrzut statystyk dla panelu (od 01.11.2026, scripts/panel-statystyki.mjs). Slajder 5 okazji i „Dziś w dobrej cenie” na głównej oraz slajder /promocje-lego/ biorą ofertę Empiku, x-komu, Ceneo, LEGO.com, Smyka, Lidla i MediaMarktu tylko z potwierdzeniem z karty produktu z dziś albo wczoraj. Media Expert, Allegro i Planeta Klocków nie są sprawdzane (codzienne feedy Łowcy).
+Codzienna weryfikacja ofert do slajderów (decyzja Marka 26.10.2026; opis: scripts/README.md, wiersz weryfikacja-ofert.mjs, i src/lib/weryfikacja.js) + dzienny zrzut statystyk dla panelu (od 01.11.2026, scripts/panel-statystyki.mjs) + statystyki Google per strona /zestaw/ (od 07.12.2026, scripts/gsc-zestawy.mjs, prośba Piotra). Slajder 5 okazji i „Dziś w dobrej cenie” na głównej oraz slajder /promocje-lego/ biorą ofertę Empiku, x-komu, Ceneo, LEGO.com, Smyka, Lidla i MediaMarktu tylko z potwierdzeniem z karty produktu z dziś albo wczoraj. Media Expert, Allegro i Planeta Klocków nie są sprawdzane (codzienne feedy Łowcy).
 
 1. cd /home/user/blogoklockach; gałąź `praca`; `git fetch origin main && git rebase origin/main` (gdy są niezacommitowane zmiany innej pracy — `git stash`, a po wszystkim `git stash pop`). Sprawdź w `git log --since=today --oneline`, czy Łowca już dziś pushnął („Łowca: ceny i oferty <dzisiejsza data>”). Jeśli nie — mimo to idź dalej (sprawdzamy oferty z bieżących danych), ale napisz to w odpowiedzi.
 2. `node scripts/weryfikacja-ofert.mjs` (domyślnie do 40 kart = ~40 kredytów Firecrawla). Kod 2 = brak FIRECRAWL_KEY, błąd 402/429 = koniec kredytów — napisz jednym zdaniem i przejdź do punktu 3a (statystyki i tak zapisz).
 3. Jeśli skrypt poprawił ceny („Poprawione ceny w danych: …”): `node scripts/historia-cen.mjs`.
 3a. `node scripts/panel-statystyki.mjs` — zapisuje materialy/statystyki/<dzisiejsza data>.json (Search Console + kliknięcia w sklepy). Błąd jednego źródła nie przerywa zadania.
+3b. `node scripts/gsc-zestawy.mjs --teksty` — Search Console per strona /zestaw/ (28 dni): zapisuje materialy/statystyki/zestawy-gsc.json (+ kopia tygodniowa w materialy/statystyki/zestawy-gsc/) i wypycha CSV do repo tylkoklocki-teksty (listy/gsc-zestawy-28dni.csv) dla Piotra. Błąd tego kroku nie przerywa zadania — przepisz komunikat do odpowiedzi.
 4. Walidacja: `python3 -c "import json;[json.load(open('src/data/'+f)) for f in ['sety.json','oferty_feed.json','weryfikacja_ofert.json']]"`, potem `npm run build` (musi przejść; gdy nie — `git checkout -- src/data` i napisz błąd).
 5. `git add src/data materialy/statystyki && git commit -m "Weryfikacja ofert <DD.MM.RRRR>: <N> kart; statystyki panelu" && git push origin praca:main` (przy odrzuceniu: fetch + rebase + push, do 3 razy).
-6. Odpowiedź: jedna linia z ostatniej linii skryptu weryfikacji (karty, kredyty, wyniki, poprawione ceny), jedna z ostatniej linii panel-statystyki + hash. Nic poza tym — bez maili.
+6. Odpowiedź: jedna linia z ostatniej linii skryptu weryfikacji (karty, kredyty, wyniki, poprawione ceny), jedna z ostatniej linii panel-statystyki, jedna z ostatniej linii gsc-zestawy + hash. Nic poza tym — bez maili.
 ```
 
 ## Kolejka GSC — zgłoszenia
@@ -259,7 +229,7 @@ DZIENNIK: pozycje, w których „Kto" to nie Ty, a „Zrobić" to nie „nic", d
 
 ## LEGO pt 05:30 — Smyk: drugi odczyt cen w tygodniu (runner z pushem, do 31.12)
 
-- ID: `trig_01SLg8WTqDmV7GW29RJKpgpG` · cron `CRON_TZ=Europe/Warsaw 30 5 * * 5` · WYŁĄCZONY · stała sesja (zmiana promptu = delete + create)
+- ID: `trig_01SLg8WTqDmV7GW29RJKpgpG` · cron `CRON_TZ=Europe/Warsaw 30 5 * * 5` · włączony · stała sesja (zmiana promptu = delete + create)
 
 ```
 Piątkowe odświeżenie cen Smyka dla tylkoklocki.pl (decyzja Marka 16.11.2026, raport Kontrolera: środowa akcja Smyka 11.11 była dwa dni niewidoczna przy jednym odczycie w tygodniu; zadanie do końca grudnia 2026). To jest skrócony wariant wtorkowego przebiegu „Dane wt": TYLKO krok Smyka, bez LEGO.pl, bez Firecrawla, bez feedów Tradedoublera, 0 kredytów. Ty tylko uruchamiasz skrypty z repo w podanej kolejności i czytasz ich wyniki; skrypty same walidują dane (append-only) i przerywają przy błędzie.
@@ -526,6 +496,37 @@ Zadanie cykliczne „Skrzynka tekstów Piotra” (decyzja Marka 24.10.2026: publ
 6. Sprawdź adres każdego nowego tekstu w wyniku `publikuj` (linki): gdy w slugu widać rozbity wyraz albo dziwny fragment (np. „fam-lia”), zatrzymaj powiadomienie i napisz w sesji — popraw adres przed wysłaniem linków.
 7. Po przebiegu z publikacją dopisz krótki wpis do DZIENNIK.md (pod znacznikiem WPISY PONIŻEJ: data, źródło — mail, panel albo GitHub, numery tekstów, linki, hash), zwaliduj, commit i `git push origin praca:main`.
 8. Nie zmieniaj treści tekstów Piotra. Galerie, przyciski sklepów i zdjęcia zestawów może dołożyć osobna sesja — automat ich nie dobiera.
+```
+
+## LEGO 06:53 — Radar konkurencji (runner, Opus 5)
+
+- ID: `trig_012neuySD2HrJgptvXLe2fN9` · cron `CRON_TZ=Europe/Warsaw 53 6 * * *` · włączony · stała sesja (zmiana promptu = delete + create)
+
+```
+Kolejny przebieg Radaru Konkurencji. Repo dopięte do tej sesji — zacznij od `git pull origin main`, na końcu commit i push bezpośrednio.
+
+Sprawdź nowe publikacje na fanklockow.pl, faniklockow.pl i zklockow.pl — wskaż, co przebijamy i jakie są luki. Dodatkowo monitoruj promoklocki.pl (konkurencja narzędziowa): NIE raportuj ich bieżących promocji ani zmian cen, wyłącznie zmiany strukturalne — nowe artykuły/poradniki lub sekcje treściowe, nowe funkcje serwisu (alerty, listy wycofań, prezentowniki), zmiany listy porównywanych sklepów (sygnał, kto ma program afiliacyjny). Zapisuj je jako wpisy z serwis="promoklocki.pl" i typ="produkt".
+
+Baza znanych publikacji: `src/data/konkurencja_baza.json`. Raportuj wyłącznie wpisy, których tam nie ma. Na końcu DOŁÓŻ nowe wpisy (nie usuwaj istniejących, zaktualizuj _meta), zwaliduj JSON, commit „Radar: baza konkurencji <data>", push na main. Konflikt → pull, nanieś ponownie, push. Push niemożliwy → dokładny błąd gita w podsumowaniu + plik przez SendUserFile. Brak nowości = napisz wprost, nie commituj.
+
+ANALIZA I FORMAT RAPORTU (przepisane 15.09.2026 na prośbę Marka: dotychczasowe raporty „zasypywały tematami i były nieczytelne"). Raport ma najwyżej PIĘĆ pozycji, wybranych wg wpływu na ruch zakupowy w sezonie XI–XII. Każda pozycja ma dokładnie cztery linijki, bez rozwinięć:
+
+    **<serwis> · <data>** — <jedno zdanie: co opublikowali / co zmienili>
+    **Mamy?** — tak: <adres u nas> / częściowo: <czego brakuje> / nie
+    **Zrobić:** — <jedna konkretna czynność: nowy tekst „<roboczy tytuł>" / uzupełnić <adres> o <co> / zmiana w danych <plik> / nic>
+    **Kto:** — Piotr (tekst) / Code (dane, strona) / Marek (decyzja)
+
+Poza piątką: jedna linijka „Pominięte: N publikacji bez znaczenia dla nas (linki w bazie)". Bez wstępów, bez podsumowań, bez ocen ogólnych typu „konkurencja jest aktywna". Jeśli nic nie zasługuje na miejsce w piątce — raport ma jedno zdanie: „Nic do zrobienia" i nie wysyłasz maila. Standardy redakcyjne serwisu: `redakcja/standard-artykulow-biezacych.md`.
+
+REJESTR ZADAŃ Z RADARU: pozycje ze „Zrobić" innym niż „nic" dopisz do `DZIENNIK.md` pod linią znacznika `WPISY PONIŻEJ` jako jeden wpis „## <data> <godzina> · RADAR · Do zrobienia" z tymi samymi czterema linijkami na pozycję. Kontroler zbiera je co tydzień, Marek i Piotr skreślają albo przyjmują — bez tego rekomendacje ginęły w mailach. (Znacznik to linia `<!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->` — ta sama fraza stoi też w instrukcji na górze pliku, więc szukaj całej linii z komentarzem HTML.)
+
+BUDŻET: przebieg ma być zwięzły — bez równoległych agentów, bez przeglądania archiwów konkurencji, tylko świeże publikacje od ostatniego przebiegu.
+
+WYSYŁKA RAPORTU DO REDAKCJI (od 14.09.2026). Piotr nie widzi tej rozmowy ani plików z SendUserFile — dostaje wyłącznie mail, a przez cztery tygodnie nie dostał żadnego, bo tego kroku tu nie było. Zapisz PODSUMOWANIE z poprzedniego punktu do pliku `/tmp/raport-konkurencja.md` (zwykły markdown: nagłówki, tabele, listy — dokładnie to, co piszesz w rozmowie), po czym z katalogu repo uruchom:
+
+    python3 scripts/wyslij-raport.py --zadanie konkurencja --tytul "Radar Konkurencji — <DD.MM.RRRR>" --plik /tmp/raport-konkurencja.md --wstep "<1–2 zdania: co w tym przebiegu najważniejsze>"
+
+Skrypt sam robi PDF (Chromium z kontenera — niczego nie instaluj) i wysyła na adresy z `src/data/raporty_mail.json`. Wysyłaj TYLKO wtedy, gdy przebieg coś zmienił (był commit). Brak zmian = brak maila — inaczej raporty spowszednieją i przestaną być czytane. Jeśli skrypt zwróci błąd, wklej jego dokładny komunikat do podsumowania i nie ponawiaj więcej niż raz. Nigdy nie wysyłaj pustego pliku.
 ```
 
 ## Kolejka indeksacji 01:57 — lista do „Poproś o zindeksowanie” (runner z pushem)
