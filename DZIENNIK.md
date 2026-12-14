@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-14 07:05 · RADAR · Do zrobienia
+
+**faniklockow.pl · 13.12** — tekst o rynku LEGO Marvel przed kinową premierą Avengers: Doomsday (według nich w środę).
+**Mamy?** — nie mamy tekstu, ale mamy dane i mówią one coś **odwrotnego do pierwszego wrażenia**: fala filmowa nie jest przeceniona. [76352 Nowa Wieża Avengersów](/zestaw/76352/), [76348 Epicka bitwa](/zestaw/76348/) i [76345 Popiersie Doktora Dooma](/zestaw/76345/) stoją w cenie katalogowej (jedyna oferta to LEGO.com, dane z 08.12), a jedyny rabat w tej fali to [76347 Quinjet](/zestaw/76347/) za 174,96 zł w Empiku (−30%, 07.12). Rabaty w Marvelu — **48 z 84 zestawów poniżej katalogowej** — siedzą na starszych pozycjach (76319 −52%, 76156 −44%, 76155 −40%) i na **12 grudniowych wycofaniach**.
+**Zrobić:** — tekst „LEGO Marvel przed premierą Doomsday: gdzie są prawdziwe rabaty" (Poradniki albo Rankingi): teza jest nasza i sprawdzalna — kto kupuje pod film, płaci cennik; kto chce rabatu, bierze starsze zestawy albo te, które znikają z końcem roku. Czego **nie** napiszemy: że po premierze ceny fali filmowej wzrosną — notowania zbieramy od sierpnia i nie widzieliśmy jeszcze ani jednej premiery filmowej, więc takiej tezy nie mamy na czym oprzeć.
+**Kto:** — Piotr (tekst)
+
+**Dwa fałszywe alarmy zatrzymane przed raportem — zapis metodyczny** — policzyłem, że dla 1017 zestawów najtańsza oferta pochodzi z Ceneo z datą sprzed grudnia (874 z 27.10) i o mało tego nie zgłosiłem jako nieświeżych danych.
+**Mamy?** — sprawdzenie w `feedy.json` i RUNBOOKU: feed Ceneo jest **zakończony od 03.11.2026** (Tradedoubler zamknął program CPS 385881), a wiersz Ceneo z decyzji Marka z 20.08 stoi w tabelach zawsze na końcu i **nie bierze udziału w sortowaniu ani w „najniższej cenie"** — żaden czytelnik tych starych kwot jako najniższej ceny nie widzi.
+**Zrobić:** — nawyk: **każde** liczenie minimum w przebiegu Radaru pomija Ceneo, bo inaczej liczę co innego, niż pokazuje strona. Drugi alarm padł z tego samego powodu: dopiero po wyłączeniu Ceneo widać, że fala Doomsday nie jest przeceniona.
+**Kto:** — Code (nawyk)
+
 
 ## 2026-12-14 06:40 · WYCOFANIA · Do zrobienia
 

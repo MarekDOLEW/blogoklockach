@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-13",
-  "przebieg": "scheduled 2026-12-13 07:00",
+  "ostatnia_aktualizacja": "2026-12-14",
+  "przebieg": "scheduled 2026-12-14 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 497,
+  "liczba_wpisow": 499,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-13 (Radar): jedna rzecz warta wiecej niz dzisiejsza piatka razem. Konkurencja wydala trzy 'Okazje cenowe' (11370 za 829, 77073 za 279, 77093 za 368 w Media Expercie), przy dwoch pisze 'historycznie najtansza oferta' i formuluje je jako 'promocja pojawila sie wlasnie'. Ceny zgadzaja sie z naszymi co do zlotowki, ale ceny_baza.json pokazuje, ze te poziomy nie sa nowe: 829 i 368 stoja od 05.12, a 279 bylo notowane 02.10. Mamy wiec pole najnizsza_data, ktore odpowiada na pytanie 'od kiedy ta cena stoi' - i nie pokazujemy go czytelnikowi NIGDZIE. To najtansza przewaga, jaka mamy nad serwisami bez historii cen. Druga sprawa: oba serwisy wzialy przejecie Merlina i powrot LEGOLANDOW do Grupy LEGO - u nas nie ma na to kategorii (siedem dzialow Artykulow plus Aktualnosci o akcjach sklepow z data), wiec to pytanie do Marka, nie zadanie. UWAGA PROCEDURALNA: /tmp zostalo wyczyszczone miedzy przebiegami (kontener wstal na nowo), wiec wczorajszego zrzutu promoklocki nie bylo do porownania. Dlatego od dzis odcisk struktury promoklocki trzymam W BAZIE, nie w plikach tymczasowych - patrz obserwacje_strategiczne. Dzisiejszy odcisk zgadza sie ze stanem zapisanym 03.12: czternascie kategorii w menu, bez sekcji Black Friday, z tagiem kalendarzy adwentowych. zklockow: brak nowego bloku."
+  "obserwacje_biezace": "2026-12-14 (Radar): spokojnie u konkurencji (jedna publikacja z trescia, reszta to cykle), za to dwa falszywe alarmy ZATRZYMANE PRZED RAPORTEM i o tym warto pamietac. (1) Policzylem, ze dla 1017 zestawow najtansza oferta pochodzi z Ceneo z data sprzed grudnia (874 z 27.10), i prawie zglosilem to jako nieswieze dane. Sprawdzenie w feedy.json i RUNBOOKU: feed Ceneo jest ZAKONCZONY od 03.11.2026 (Tradedoubler zamknal program CPS 385881), a wiersz Ceneo z decyzji Marka z 20.08 stoi w tabelach zawsze na koncu i NIE BIERZE UDZIALU w sortowaniu ani w 'najnizszej cenie'. Czyli moje min() bylo liczone inaczej niz liczy je strona - zaden czytelnik tych starych kwot jako najnizszej ceny nie widzi. Wniosek na przyszle przebiegi: KAZDE liczenie minimum w radarze pomija Ceneo. (2) Po wylaczeniu Ceneo wyszlo cos odwrotnego do pierwszego wrazenia przy temacie Avengers: Doomsday: fala filmowa NIE jest przeceniona. 76352, 76348 i 76345 stoja w cenie katalogowej (jedyna oferta to LEGO.com), jedyny rabat to 76347 Quinjet -30% w Empiku. Rabaty w Marvelu (48 z 84 zestawow ponizej katalogowej) siedza na starszych pozycjach i na 12 grudniowych wycofaniach. To jest material na tekst, ktorego nie mamy. promoklocki: odcisk z bazy porownany bez plikow tymczasowych - menu bez zmian, dziala. zklockow: brak nowego bloku."
  },
  "publikacje": [
   {
@@ -5877,6 +5877,28 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Oba serwisy wzialy ten temat tego samego dnia (fanklockow: 'LEGOLANDY wracaja do grupy LEGO!'). To najwieksza korporacyjna wiadomosc miesiaca, ale u nas nie ma dla niej miejsca: siedem kategorii Artykulow to Premiery, Recenzje, Rankingi, Porownania, Poradniki, Kalendarze i Historyczne, a Aktualnosci sa z definicji o akcjach sklepow z data konca (decyzja Marka 27.09). Nie wymyslam kategorii - pytanie, czy w ogole wchodzimy w tematy korporacyjne, jest decyzja Marka."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Avengers: Doomsday już w środę! Dlaczego rynek LEGO Marvel przeżywa w tym roku prawdziwy kosmos",
+   "url": "https://faniklockow.pl/2026/12/13/avengers-doomsday-juz-w-srode-dlaczego-rynek-lego-marvel-przezywa-w-tym-roku-prawdziwy-kosmos/",
+   "data_publikacji": "2026-12-13",
+   "data_wykrycia": "2026-12-14",
+   "typ": "news",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [],
+   "notatki": "Tekst o rynku LEGO Marvel przed kinowa premiera Avengers: Doomsday (wedlug nich w srode). U nas temat nie istnieje, a dane sa: 84 zestawy Marvela w sety.json, 48 ponizej ceny katalogowej o ponad 3% (bez Ceneo, zgodnie z decyzja Marka z 20.08, ze Ceneo nie liczy sie do najnizszej ceny), 12 z koncem produkcji w grudniu. NAJCIEKAWSZE I KONTRINTUICYJNE: sama fala filmowa NIE jest przeceniona - 76352 Nowa Wieza Avengersow, 76348 Epicka bitwa i 76345 Popiersie Doktora Dooma stoja w cenie katalogowej (jedyna oferta to LEGO.com, dane z 08.12), a jedyny rabat w tej fali to 76347 Quinjet za 174,96 zl w Empiku (-30%, 07.12). Rabaty w Marvelu siedza na starszych zestawach (76319 -52%, 76156 -44%, 76155 -40%) i na grudniowych wycofaniach, nie na premierze."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Popkulturowy skrót: Tydzień zwiastunów (13.12) i zapowiedzi 2027 Pokemon",
+   "url": "https://fanklockow.pl/popkulturowy-skrot-13-grudnia-2026/",
+   "data_publikacji": "2026-12-13",
+   "data_wykrycia": "2026-12-14",
+   "typ": "news",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Ich cotygodniowy przeglad popkultury plus kolejny odcinek cyklu zapowiedzi 2027 (Pokemon, ICONS odswiezone). Przeglady popkultury sa poza naszym zakresem."
   }
  ],
  "obserwacje_strategiczne": {
