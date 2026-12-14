@@ -26,7 +26,10 @@
 // ~85–90% żądań — cztery pomiary 12.11–27.11, 67–83 karty z ceną na 704. Firecrawl
 // z `proxy: basic` przechodzi: zmierzone 01.12 na 3 kartach — 1 kredyt za kartę
 // (nie 5, jak zakładał Radar 17.11), 4–25 s na kartę. Dlatego skrypt sam przełącza
-// się na Firecrawl, gdy próbka pierwszych kart z curl-a daje większość blokad —
+// się na Firecrawl, gdy curl dostaje większość blokad — nie tylko w próbce pierwszych
+// 12 kart (08.12 i 11.12 próbka wyszła czysta, a pełny przebieg miał 611–621 błędów na 704:
+// blokada narasta w trakcie przebiegu), ale także w trakcie: po każdych PROBKA_KROK
+// kartach liczony jest udział blokad od początku przebiegu —
 // ale tylko do DO_KIEDY_AUTO (koniec 2026, do decyzji Marka w styczniu), tylko gdy
 // jest FIRECRAWL_KEY i gdy na koncie zostaje zapas kredytów na listing LEGO.pl.
 // Pełny przebieg to ~704 kredyty (wszystkie karty, także wyprzedane — nie wiemy
@@ -52,6 +55,7 @@ const FIRECRAWL_WYMUS = arg.includes('--firecrawl');
 const FIRECRAWL_NIGDY = arg.includes('--bez-firecrawl');
 const DO_KIEDY_AUTO = '2026-12-31';   // automatyczne przełączenie tylko do tej daty
 const PROBKA = 12;                    // ile kart curl-em, zanim zdecydujemy o Firecrawlu
+const PROBKA_KROK = 48;               // co ile kart curl-em sprawdzamy udział blokad w trakcie przebiegu
 const ZAPAS_KREDYTOW = 800;           // tyle musi zostać po przebiegu (listing LEGO.pl ~75/tydz., karty ME)
 const ROWNOLEGLE_FC = 4;              // równoległość odczytów przez Firecrawl
 const FC_API = 'https://api.firecrawl.dev';
@@ -130,9 +134,9 @@ const pobierzFirecrawl = async (url) => {
 
 async function kredytyFirecrawl() {
   try {
-    const { stdout } = await wykonaj('curl', ['-sS', '--max-time', '30', `${FC_API}/v1/team/credit-usage`,
+    const { stdout } = await wykonaj('curl', ['-sS', '--max-time', '30', `${FC_API}/v2/team/credit-usage`,
       '-H', `Authorization: Bearer ${process.env.FIRECRAWL_KEY}`]);
-    return JSON.parse(stdout)?.data?.remaining_credits ?? null;
+    const d = JSON.parse(stdout)?.data; return d?.remainingCredits ?? d?.remaining_credits ?? null;
   } catch { return null; }
 }
 
@@ -178,7 +182,45 @@ if (FIRECRAWL_WYMUS) {
     else zrodlo = 'firecrawl';
   }
   if (zrodlo === 'curl') {
-    wyniki = wynikiProbki.concat(await partiami(lista.slice(probka.length), odczytaj(pobierz), ROWNOLEGLE));
+    // Reszta curl-em, ale z kontrolą w trakcie: blokada Gcore narasta po kilkudziesięciu
+    // żądaniach, więc co PROBKA_KROK kart liczymy udział blokad od początku przebiegu;
+    // gdy przekroczy połowę, przerywamy curl i resztę (plus zablokowane) czyta Firecrawl.
+    wyniki = wynikiProbki.slice();
+    const reszta = lista.slice(probka.length);
+    let i = 0;
+    while (i < reszta.length) {
+      const porcja = reszta.slice(i, i + PROBKA_KROK);
+      wyniki.push(...await partiami(porcja, odczytaj(pobierz), ROWNOLEGLE));
+      i += porcja.length;
+      const blokadTeraz = wyniki.filter((w) => /blokady bota/.test(w.stan)).length;
+      if (blokadTeraz * 2 >= wyniki.length && wyniki.length >= PROBKA_KROK * 2) {
+        const pozostale = reszta.length - i;
+        console.log(`Curl: ${blokadTeraz} blokad na ${wyniki.length} odczytanych — blokada narasta w trakcie przebiegu.`);
+        if (FIRECRAWL_NIGDY) { console.log('--bez-firecrawl — dokańczam curl-em (większość kart da błąd, ceny zostaną stare).'); continue; }
+        if (dzis > DO_KIEDY_AUTO) { console.log(`Automatyczne przełączenie na Firecrawl obowiązywało do ${DO_KIEDY_AUTO} — dokańczam curl-em.`); continue; }
+        if (!process.env.FIRECRAWL_KEY) { console.log('Brak FIRECRAWL_KEY — dokańczam curl-em.'); continue; }
+        zrodlo = 'firecrawl-reszta';
+        console.log(`Przełączam na Firecrawl: ${pozostale} nieodczytanych + ${blokadTeraz} zablokowanych kart.`);
+        break;
+      }
+    }
+    if (zrodlo === 'firecrawl-reszta') {
+      // do ponownego odczytu: karty jeszcze nieodczytane i te, które dostały blokadę
+      const zablokowane = new Set(wyniki.filter((w) => /blokady bota/.test(w.stan)).map((w) => w.nr));
+      const doFirecrawla = reszta.slice(i).concat(lista.filter(([nr]) => zablokowane.has(nr)));
+      wyniki = wyniki.filter((w) => !zablokowane.has(w.nr));
+      const kredyty = await kredytyFirecrawl();
+      if (kredyty !== null && kredyty - doFirecrawla.length < ZAPAS_KREDYTOW) {
+        console.log(`Firecrawl: na koncie ${kredyty} kredytów, ${doFirecrawla.length} kart zostawiłoby mniej niż zapas ${ZAPAS_KREDYTOW} — zostaję przy wyniku curl-a (zablokowane karty = błąd, ceny zostają stare).`);
+        wyniki.push(...doFirecrawla.map(([nr]) => ({ nr, stan: 'błąd: strona blokady bota (Gcore), Firecrawl pominięty — brak zapasu kredytów' })));
+      } else {
+        console.log(`Źródło (reszta): Firecrawl — ${doFirecrawla.length} kart ≈ ${doFirecrawla.length} kredytów, na koncie ${kredyty ?? '?'}.`);
+        const t0 = Date.now();
+        wyniki.push(...await partiami(doFirecrawla, odczytaj(pobierzFirecrawl), ROWNOLEGLE_FC));
+        const po = await kredytyFirecrawl();
+        console.log(`Firecrawl: ${((Date.now() - t0) / 60000).toFixed(1)} min, kredyty ${kredyty ?? '?'} → ${po ?? '?'}.`);
+      }
+    }
   }
 }
 if (zrodlo === 'firecrawl') {
@@ -194,7 +236,7 @@ if (zrodlo === 'firecrawl') {
   wyniki = await partiami(lista, odczytaj(pobierzFirecrawl), ROWNOLEGLE_FC);
   const po = await kredytyFirecrawl();
   console.log(`Firecrawl: ${((Date.now() - t0) / 60000).toFixed(1)} min, kredyty ${kredyty ?? '?'} → ${po ?? '?'}${kredyty !== null && po !== null ? ` (zużyte ${kredyty - po})` : ''}.`);
-} else {
+} else if (zrodlo === 'curl') {
   console.log('Źródło: curl (0 kredytów).');
 }
 

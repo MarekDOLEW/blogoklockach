@@ -353,6 +353,18 @@ linii SMART Play, 559,99 dla zapowiedzi Icons) — obsługuje je Łowca regułą
 
 ## Historia zmian harmonogramu
 
+**14.12.2026 (Smyk — piątkowy odczyt znów wyłączony; Firecrawl do 23.12 bez zapasu)**
+- Blokada bota Smyka wróciła 08.12 (Dane wt: próbka 12 kart czysta, pełny przebieg 611/704
+  błędów — blokada narasta w trakcie przebiegu, próbka jej nie łapie); 11.12 piątkowy
+  przebieg to samo (621/704). 11.12 Marek zlecił pełny odczyt przez Firecrawl poniżej zapasu
+  kredytów (`74c22c8`, 412 cen) — na koncie zostało **402 kredyty** do odnowienia 23.12.
+- `smyk-odswiez.mjs` od 14.12 sprawdza udział blokad co 48 kart w trakcie przebiegu i wtedy
+  przełącza się na Firecrawl (z tym samym zapasem 800 kredytów); endpoint kredytów
+  przepięty na `/v2` (v1 wyłączane 17.12).
+- Piątkowy `trig_01SLg8WTqDmV7GW29RJKpgpG` **wyłączony** (`enabled=false`) — przy blokadzie
+  nic nie czyta, a po odnowieniu puli podwajałby koszt. Włączyć, gdy próbka curl-em
+  w przebiegu wtorkowym przejdzie bez blokad; po 31.12 skasować albo przedłużyć.
+
 **07.12.2026 (Smyk — piątkowy odczyt włączony z powrotem)**
 - Blokada bota Smyka puściła: Łowca 04.12 (krok Smyka w `feedy-lego.py`: 470 ofert ze
   świeżą datą) i próbka Kontrolera 07.12 (`smyk-odswiez.mjs --limit 12 --sucho

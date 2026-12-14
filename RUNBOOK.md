@@ -1947,6 +1947,15 @@ Gdy blokada minie, próbka curl-em przejdzie i skrypt wróci do 0 kredytów sam.
 **Tak się stało 04–07.12**: Łowca 04.12 odczytał Smyka curl-em (470 ofert), próbka 07.12 dała
 0 blokad na 12 kart; piątkowy trigger włączony z powrotem 07.12. Jedyny przebieg przez
 Firecrawl: 01.12 (704 kredyty, 487 cen).
+
+**Nawrót 08.12 i słabość próbki.** 08.12 (Dane wt) i 11.12 (piątek) próbka 12 kart wyszła
+czysta, a pełny przebieg miał 611 i 621 błędów na 704 — Gcore włącza blokadę po
+kilkudziesięciu żądaniach, nie od pierwszego. Od 14.12 skrypt liczy udział blokad co 48 kart
+w trakcie przebiegu curl-em i wtedy przełącza resztę (plus zablokowane) na Firecrawl, z tym
+samym zapasem kredytów. 11.12 Marek zlecił ręczny pełny odczyt przez Firecrawl poniżej zapasu
+(`74c22c8`, 412 cen) — konto spadło do **402 kredytów** i do odnowienia 23.12 skrypt na
+Firecrawl się nie przełączy (zapas 800). Piątkowy trigger znów wyłączony 14.12.
+Endpoint kredytów: `/v2/team/credit-usage` (pole `remainingCredits`) — v1 wyłączane 17.12.
 **`--stare` w trybie Firecrawl kosztuje:** zestaw wyprzedany traci `daty.smyk` razem
 z ceną, więc `--stare` czyta ponownie wszystkie wyprzedane (01.12: 216) plus błędy —
 ~217 kredytów za domknięcie jednego błędu. Do czasu poprawki (pozycja Code 01.12)

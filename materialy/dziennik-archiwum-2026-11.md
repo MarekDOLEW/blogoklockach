@@ -383,3 +383,52 @@ Uwagi bez blokady:
 - Liczba elementów u Piotra i w katalogu różni się dla 41931 (105 vs 91), 41932 (120 vs 110), 45345 (449 vs 453), 76178 (3789 vs 3772) i 76183 (581 vs 590) — do sprawdzenia w Bricksecie.
 - Karty 30495, 30592 i 40564 weszły jako krótkie.
 - 45345 i 45681 to LEGO Education SPIKE (seria z katalogu: „Archiwum”).
+
+## 2026-11-28 14:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (9525d61):** 0065 (Historyczne) [LEGO Technic 8880 Super Car](/artykuly/lego-technic-8880-super-car-samochod-ktory-mial-wszystko-i-granica/) (8 zdjęć).
+**Kto:** — Code (automat skrzynki)
+
+## 2026-11-28 08:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (20064cc):** 0064 [Black Friday na LEGO.pl do 30 listopada](/artykuly/black-friday-na-lego-pl-do-30-listopada-upominki-40914-i-40918/) (4 zdjęcia) i recenzja 027 [11514](/artykuly/lego-11514-kosmosy-recenzja/) (3 zdjęcia).
+**Kto:** — Code (automat skrzynki)
+
+## 2026-11-28 08:50 · ŁOWCA · Do zrobienia
+
+**Konektor Firecrawl_Scrape na koncie claude.ai odrzuca połączenie (wymaga ponownego logowania) — sesja Łowcy nie może weryfikować kart ME przez MCP.**
+**Mamy?** — częściowo: kontrola kart `me-ceny-stron.mjs` działa (własny klucz API w env) i dziś poprawiła 4 ceny, ale ręczna weryfikacja 3 gorących dealów przed pushem stoi
+**Zrobić:** — zalogować ponownie konektor Firecrawl w claude.ai → Settings → Connectors
+**Kto:** — Marek (decyzja, panel)
+↻ 2026-12-01 (Dane wt): nadal aktualne, trzy dni później — krok 2a (sprawdzenie 3 nowych rozbieżności ekskluzywów: 40725, 40743, 31163) odrzucony tym samym komunikatem „connected again with its existing sign-in and was refused". Flagi `ekskluzyw` dla tych trzech numerów zostają niesprawdzone do następnego przebiegu.
+↻ 2026-12-01 (Kontroler): Marek 01.12 zaakceptował decyzję 1 z raportu 30.11 (logowanie konektora); sesja Kontrolera nadal widzi konektor Firecrawl jako „wymaga logowania" — pozycję zamknie Radar albo Łowca po pierwszym działającym odczycie przez MCP.
+
+→ zamknięte 05.12.2026: konektor Firecrawl znów wpuszcza sesję (przelogowanie Marka dotarło) — ręczna weryfikacja kart ME przez MCP przywrócona.
+
+## 2026-11-27 08:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (6d147d5):** 0063 [LEGO Fortnite 77084 P-1000 i 77088 Guaco's Tacos](/artykuly/lego-fortnite-77084-p-1000-i-77088-guacos-tacos-oficjalnie-dwa-zestawy/) (3 zdjęcia).
+**Kto:** — Code (automat skrzynki)
+
+## 2026-11-26 09:05 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (8afc246, 968f06b):** nowe 0061 [Poczwórne punkty LEGO Insiders przedłużone do 30.11](/artykuly/poczworne-punkty-lego-insiders-na-trzy-zestawy-przedluzone/) (3 zdjęcia) i 0062 [LEGO Marvel 67023 Jeff the Land Shark](/artykuly/lego-marvel-67023-jeff-the-land-shark-oficjalnie-pierwszy-zestaw-z-gry/) (4 zdjęcia); poprawki z dołożonymi zdjęciami: 0060 [Harry Potter według serialu HBO](/artykuly/lego-harry-potter-wedlug-serialu-hbo-cztery-zestawy-od-1-stycznia-2027/) (3) i recenzja 026 [60480](/artykuly/lego-60480-zolta-koparko-ladowarka-recenzja/) (5).
+**Wyścig:** zdjęcia do 0061/0062 Piotr wypchnął w trakcie przebiegu — teksty poszły najpierw bez nich, push repo tekstów został odrzucony. Po rebase oba .md wróciły do `do-publikacji/` i przeszły drugi raz razem ze zdjęciami (968f06b); Piotr i Marek dostali dwa maile z linkami.
+**Kto:** — Code (automat skrzynki)
+
+## 2026-11-25 14:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (619c46e):** 0060 [LEGO Harry Potter według serialu HBO — cztery zestawy od 1 stycznia 2027](/artykuly/lego-harry-potter-wedlug-serialu-hbo-cztery-zestawy-od-1-stycznia-2027/), recenzja 026 [60480 Żółta koparko-ładowarka](/artykuly/lego-60480-zolta-koparko-ladowarka-recenzja/) (bez zdjęć Piotra) oraz nowa wersja 0059 — Piotr przepisał tekst na „BrickLink znów działa” (powrót 24.11).
+**Uwaga:** 0059 zachował adres `/artykuly/aktualizacja-bricklink-wciaz-niedostepny-serwis-nie-potwierdza-juz/` (data 24.11, `zaktualizowano: 25.11`), więc slug mówi „wciąż niedostępny”, a tytuł — że działa. Zmiana adresu = przekierowanie, decyzja Marka. Ta sama lekcja co przy tekście z 21.11: datowany stan w tytule starzeje się w kilka dni.
+**Kto:** — Code (automat skrzynki)
+
+## 2026-11-24 08:55 · SKRZYNKA · Zrobione
+
+**GitHub (tylkoklocki-teksty) → opublikowane (3df70cd):** 0058 [Świąteczny zestaw artystyczny 5011174 gratis na LEGO.pl](/artykuly/swiateczny-zestaw-artystyczny-5011174-gratis-na-lego-pl-od-310-zl/) (3 zdjęcia), 0059 [BrickLink wciąż niedostępny](/artykuly/aktualizacja-bricklink-wciaz-niedostepny-serwis-nie-potwierdza-juz/) (1 zdjęcie) oraz poprawka recenzji 025 [71866](/artykuly/lego-71866-ozdoba-z-postaciami-ninja-15-lecie-recenzja/) — Piotr dołożył 5 zdjęć; data 23.11 zostaje, `zaktualizowano: 24.11`.
+**Poprawka importera (90565a0):** Piotr odesłał 025 z kopii w `opublikowane/`, z naszym znacznikiem `<!-- Opublikowane: … -->` w pierwszej linii — importer odrzucał plik („Pierwszy wiersz … # Tytuł”). Teraz znacznik jest pomijany.
+**Uwaga:** 0059 i nasz tekst z 21.11 o BrickLinku opisują tę samą przerwę — warto je podlinkować wzajemnie.
+**Kto:** — Code (automat skrzynki)
+
+## 2026-11-23 08:58 · SKRZYNKA · GitHub: Recenzje_025
+Źródło: repo tylkoklocki-teksty, commit ba2e4d6.
+- Recenzje_025 (71866) → https://tylkoklocki.pl/artykuly/lego-71866-ozdoba-z-postaciami-ninja-15-lecie-recenzja/ (bez zdjęć Piotra)
