@@ -454,7 +454,7 @@ if (szybko) {
 
   // Firecrawl — jedyna droga do stron, które blokują ruch z centrum danych.
   if (process.env.FIRECRAWL_KEY) {
-    const o = await pobierz('https://api.firecrawl.dev/v1/team/credit-usage', {
+    const o = await pobierz('https://api.firecrawl.dev/v2/team/credit-usage', {
       headers: { authorization: `Bearer ${process.env.FIRECRAWL_KEY}` },
     });
     let kredyty = null;

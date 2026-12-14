@@ -23,7 +23,7 @@ const BAZA = 'https://www.lego.com/pl-pl/categories/last-chance-to-buy';
 async function strona(n) {
   const url = BAZA + (n > 1 ? `?page=${n}` : '');
   for (let proba = 1; proba <= 2; proba++) {
-    const r = await fetch('https://api.firecrawl.dev/v1/scrape', {
+    const r = await fetch('https://api.firecrawl.dev/v2/scrape', {
       method: 'POST',
       headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
       body: JSON.stringify({ url, formats: ['markdown'], onlyMainContent: true, maxAge: 0, waitFor: 3000 }),
