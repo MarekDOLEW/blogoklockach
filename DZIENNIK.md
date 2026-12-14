@@ -168,6 +168,14 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-12-14 06:40 · WYCOFANIA · Do zrobienia
+
+**Firecrawl wyłącza API /v1 na stałe w czwartek 17.12 o 16:00 — trzy skrypty repo (lego-ostatnie, me-kody, diagnoza) naprawione w tym przebiegu (653f8c0), wrapper firecrawl.mjs był już na /v2**
+**Mamy?** — częściowo: repo jest czyste (grep po api.firecrawl.dev/v1 nic nie znajduje), ale skille Coworka i ewentualne skrypty poza repo nie były sprawdzone
+**Zrobić:** — przejrzeć skille na koncie claude.ai i skrypty poza repo pod kątem wywołań api.firecrawl.dev/v1/... i poprawić na /v2 przed czwartkiem
+**Kto:** — Marek (decyzja, panel) / Cowork (przeglądarka)
+
 ## 2026-12-14 05:20 · SCOUT · Do zrobienia
 
 **Karty styczniowej fali 2027 stoją już na LEGO.pl z polskimi cenami — widać to po tekście Piotra o 11518 z 13 grudnia (status „Wkrótce dostępne”, cena katalogowa 84,99 zł) — a u nas **158 zestawów z premierą w 2027 roku nie ma pola `cena_katalogowa`** (City 21, Creator 14, Speed Champions 12, Ninjago 11, Friends 11, Disney 11, Technic 10, Star Wars 10, DUPLO 10, Minecraft 9 i reszta).**
