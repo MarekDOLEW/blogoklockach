@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-15 08:55 · SKRZYNKA · Tekst 0091 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit dde30fd, powiadomienie wysłane, źródło z 4 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/jak-sortowac-klocki-lego-sposob-dopasowany-do-wielkosci-kolekcji/ — bez problemów i uwag importera.
+
 ## 2026-12-15 05:25 · DANE WT · Do zrobienia
 
 **ALARM PARSERA LEGO.pl — krok 1 (listing) przerwany, kod wyjścia 3, katalog i RRP NIE zapisane:**
