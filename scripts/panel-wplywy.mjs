@@ -3,7 +3,7 @@
 //
 // Worker panelu (panel/worker.js) zapisuje każde wgranie w R2 pod
 // `_panel/wplywy/<id>/` (meta.json + pliki/). Ten skrypt uruchamia automat
-// „Skrzynka tekstów Piotra” (8:52 i 14:52) obok maili: pobiera wgranie,
+// „Skrzynka tekstów Piotra” (9:52, 14:52 i 21:52) obok maili: pobiera wgranie,
 // rozpakowuje zip tak samo jak załącznik maila, a potem automat woła
 // `skrzynka-tekstow.py publikuj` i `powiadom` jak dla maila. Na koniec
 // `wynik` zapisuje stan w R2, żeby panel pokazał linki albo problemy.

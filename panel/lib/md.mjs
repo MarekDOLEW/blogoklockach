@@ -53,12 +53,17 @@ export function md(tekst) {
     if (/^\s*([-*+]|\d+\.)\s+/.test(l)) {
       const nr = /^\s*\d+\./.test(l);
       const pozycje = [];
+      // wcięcie liczone od pierwszej pozycji listy — lista wcięta o 4 spacje (np. wpis DANE WT 15.12.2026)
+      // przy sztywnym progu „≤ 1” nie dawała ani jednej pozycji i pętla stała w miejscu bez końca
+      const baza = l.search(/\S/);
       for (; i < linie.length; i++) {
         const x = linie[i];
-        if (/^\s*([-*+]|\d+\.)\s+/.test(x) && x.search(/\S/) <= 1) pozycje.push([x.replace(/^\s*([-*+]|\d+\.)\s+/, '')]);
-        else if (x.trim() && /^\s{2,}/.test(x) && pozycje.length) pozycje.at(-1).push(x.replace(/^\s{2,4}/, ''));
+        const wc = x.search(/\S/);
+        if (/^\s*([-*+]|\d+\.)\s+/.test(x) && wc <= baza + 1) pozycje.push([x.replace(/^\s*([-*+]|\d+\.)\s+/, '')]);
+        else if (x.trim() && wc >= baza + 2 && pozycje.length) pozycje.at(-1).push(x.slice(Math.min(wc, baza + 4)));
         else break;
       }
+      if (!pozycje.length) { wyj.push(`<p>${inline(l.trim())}</p>`); i++; continue; } // zawsze idź dalej
       const tag = nr ? 'ol' : 'ul';
       wyj.push(`<${tag}>${pozycje.map(([g, ...reszta]) => `<li>${inline(g)}${reszta.length ? md(reszta.join('\n')) : ''}</li>`).join('')}</${tag}>`);
       continue;

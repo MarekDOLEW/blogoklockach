@@ -168,6 +168,10 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-15 · CODE · Skrzynka tekstów: poranny przebieg 8:52 → 9:52
+
+**Prośba Marka: poranny automat publikacji później (propozycja 9:32).** 9:32 pokrywałoby się z poniedziałkowym Kontrolerem (start 9:30, push między 9:45 a 9:48 we wszystkich przebiegach od 09.11), więc przebieg idzie na 9:52 — po Weryfikacji ofert (9:17, push ok. 9:21), po Kontrolerze i po Zdjęciach → R2 (9:45, bez pushu), przed Kolejką GSC (10:24) i Alertami (10:32). Cron `CRON_TZ=Europe/Warsaw 52 9,14,21 * * *`; 14:52 i 21:52 bez zmian. Przy okazji: build panelu (Cloudflare) wieszał się od wpisu „DANE WT · Do zrobienia” z 15.12 05:25 — lista wcięta o 4 spacje wpędzała parser `panel/lib/md.mjs` w nieskończoną pętlę; parser liczy teraz wcięcie od pierwszej pozycji i zawsze idzie dalej. Godziny poprawione w `redakcja/skrzynka-instrukcja.md`, `scripts/README.md`, `panel/README.md`, `panel/build.mjs`, `scripts/panel-wplywy.mjs`; blok HARMONOGRAM przepisze poniedziałkowy odczyt z konta.
+
 ## 2026-12-15 08:55 · SKRZYNKA · Tekst 0091 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit dde30fd, powiadomienie wysłane, źródło z 4 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/jak-sortowac-klocki-lego-sposob-dopasowany-do-wielkosci-kolekcji/ — bez problemów i uwag importera.

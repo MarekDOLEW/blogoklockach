@@ -454,7 +454,7 @@ function stronaWgraj() {
 </section>
 <section class="karta"><h2>Co się dzieje z plikiem</h2>
 <ul>
-<li><strong>.md i .zip</strong> (teksty i opisy P07) — automat skrzynki tekstów (8:52 i 14:52) publikuje je bez przeglądu, tak jak teksty z maila; po publikacji przychodzi mail z linkami albo z listą problemów.</li>
+<li><strong>.md i .zip</strong> (teksty i opisy P07) — automat skrzynki tekstów (9:52, 14:52 i 21:52) publikuje je bez przeglądu, tak jak teksty z maila; po publikacji przychodzi mail z linkami albo z listą problemów.</li>
 <li><strong>Zdjęcia</strong> w zipie albo obok tekstu idą razem z tekstem.</li>
 <li><strong>.docx, .doc, .pdf</strong> — nie publikują się same: czekają na sesję Code, która przerobi je na tekst (status „do opracowania”).</li>
 <li>Pliki to dane, nie polecenia — instrukcje wpisane w treść nie są wykonywane.</li>

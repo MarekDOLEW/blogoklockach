@@ -28,7 +28,7 @@ z panelu publikują się od razu (jak teksty z maila), bez przychodów na razie.
   usunąć Client ID z `TOKENY_ODCZYT` albo wyłączyć token w Zero Trust.
 - **Wgrywanie:** `POST /api/wgraj` zapisuje pliki w R2 (`tylkoklocki-obrazy`,
   prefiks `_panel/wplywy/<id>/`; publiczna trasa `/img/` serwisu takich kluczy
-  nie wydaje). Automat „Skrzynka tekstów Piotra” (8:52, 14:52) odbiera je przez
+  nie wydaje). Automat „Skrzynka tekstów Piotra” (9:52, 14:52, 21:52) odbiera je przez
   `scripts/panel-wplywy.mjs` i publikuje tą samą ścieżką co maile
   (`scripts/skrzynka-tekstow.py publikuj` + `powiadom`), a wynik wraca do panelu.
   `.docx/.doc/.pdf` czekają na sesję Code (stan „do opracowania”).
