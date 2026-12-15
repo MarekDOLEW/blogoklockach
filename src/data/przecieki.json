@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-10",
+  "zaktualizowano": "2026-12-15",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -143,22 +143,28 @@
   {
    "id": "11395",
    "numer": "11395",
-   "nazwa": "Władca Pierścieni: Oliphant",
+   "nazwa": "Władca Pierścieni: Olifant (nazwa niepotwierdzona)",
    "seria": "Icons",
-   "elementy": 2020,
-   "cena_wg_zrodla": 950,
-   "premiera_wg_zrodla": "2027-01",
+   "elementy": 2017,
+   "cena_wg_zrodla": 980,
+   "premiera_wg_zrodla": "2027-02",
    "pewnosc": "srednia",
    "zrodla": [
     {
      "nazwa": "przecieki z sieci dystrybucji (PromoBricks, StoneWars) — artykuł Zapowiedzi 2027",
      "url": "/zapowiedzi-lego-2027/",
      "data": "2026-08-20"
+    },
+    {
+     "nazwa": "StoneWars — „Neue Infos zum LEGO Herr der Ringe Olifant (11395)”, dział Gerüchte",
+     "url": "https://www.stonewars.de/geruechte/neue-infos-lego-herr-der-ringe-olifant-11395/",
+     "data": "2026-12-14"
     }
    ],
    "dodano": "2026-09-15",
-   "uwagi": null,
-   "rozstrzygniecie": null
+   "uwagi": "15.12.2026: aktualizacja z materiału StoneWars z 14.12.2026 (dział plotek). Liczba elementów zmieniona z 2020 na 2017, cena z ~950 na ~980 zł (źródło podaje 229,99 euro jako „voraussichtlich”, czyli spodziewaną), termin z stycznia na 1 lutego 2027. Liczbę minifigurek (5, z Haradu i Rohanu) StoneWars przypisuje społecznościowemu źródłu BrickTap, nazwę nadal podaje ze znakiem zapytania — dlatego dopisałem „nazwa niepotwierdzona” i zostawiłem pewność „srednia”: to wciąż jedno źródło branżowe, a nie zgodność dwóch serwisów co do numeru i ceny.",
+   "rozstrzygniecie": null,
+   "opis": "Bojowy słoń z „Władcy Pierścieni” ma być pierwszą dużą pozycją tej serii w 2027 roku. Według StoneWars zestaw liczy 2017 elementów, ma oznaczenie 18+ i pięć minifigurek z Haradu i Rohanu, a do sprzedaży miałby trafić 1 lutego 2027 w spodziewanej cenie 229,99 euro, czyli około 980 zł. Późniejszy start tłumaczy, dlaczego zestawu nie było wśród styczniowych nowości pokazanych w grudniu. Nazwa pozostaje niepotwierdzona, a liczba minifigurek pochodzi od źródła społecznościowego, więc do pewności brakuje oficjalnej zapowiedzi albo drugiego niezależnego serwisu."
   },
   {
    "id": "11391",

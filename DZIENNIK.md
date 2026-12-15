@@ -168,6 +168,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-15 05:20 · SCOUT · Do zrobienia
+
+**Rok 2027 we „Władcy Pierścieni” układa się w trzy punkty i mamy na nie komplet danych: potwierdzony **40995** (BrickHeadz, 530 elementów, 39,99 euro, styczeń), plotkowany **11395 Olifant** (2017 elementów, pięć minifigurek, spodziewane 229,99 euro, 1 lutego) i plotkowany **11399 Helmowy Jar** (8060 elementów, czerwiec 2027).**
+**Mamy?** — tak po stronie danych: 40995 w `sety.json` z hubem, oba przecieki na `/przecieki/` (11395 zaktualizowany dziś nowymi liczbami, 11399 od października); tekstu spinającego te trzy pozycje nie ma.
+**Zrobić:** — tekst „co LEGO szykuje z Władcy Pierścieni na 2027 rok” z wyraźnym rozdzieleniem faktu od plotki: jeden zestaw potwierdzony, dwa z przecieków. Argument dla czytelnika, który planuje budżet: po Minas Tirith (8278 elementów) czerwcowy Helmowy Jar ma mieć 8060 elementów, czyli druga taka pozycja w dwa lata, a między nimi luty z Olifantem za spodziewane 980 zł.
+**Kto:** — Piotr (tekst)
+
 ## 2026-12-14 14:55 · SKRZYNKA · Recenzja 034 — LEGO 75448 Mech klona Shock Troopera (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit c80db16, powiadomienie wysłane, źródło z 5 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/lego-75448-mech-klona-shock-troopera-recenzja/ — bez problemów i uwag importera.
