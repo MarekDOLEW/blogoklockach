@@ -168,6 +168,28 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-15 05:25 · DANE WT · Do zrobienia
+
+**ALARM PARSERA LEGO.pl — krok 1 (listing) przerwany, kod wyjścia 3, katalog i RRP NIE zapisane:**
+
+    - katalog strona 7: parser odczytał 21 z 24 kafelków
+    - katalog strona 11: parser odczytał 20 z 24 kafelków
+    - katalog strona 25: parser odczytał 20 z 24 kafelków
+    - katalog strona 27: parser odczytał 21 z 24 kafelków
+    - katalog strona 41: parser odczytał 19 z 24 kafelków
+    - katalog strona 46: parser odczytał 12 z 24 kafelków
+    - katalog strona 47: parser odczytał 21 z 24 kafelków
+    - katalog strona 50: parser odczytał 21 z 24 kafelków
+    - katalog strona 51: parser odczytał 9 z 24 kafelków
+    - wyprzedaż strona 1: parser odczytał 0 z 20 kafelków
+    - wyprzedaż strona 2: parser odczytał 0 z 24 kafelków
+    - dział wyprzedaży nie dał ani jednego produktu (14.10 było 74)
+    - zero pozycji w promocji — LEGO.pl zawsze ma jakieś przeceny
+
+**Mamy?** — częściowo: RUNBOOK „lego.pl: dostępne przez Firecrawl", „Czwarta pułapka" (14.10.2026) opisuje bardzo podobny objaw — kafelek przeceniony z ceną i rabatem sklejonymi w jednej linii wypadał z parsera. Dzisiejszy wzorzec pasuje: strony z brakami to prawdopodobnie te z większą liczbą przecen, a dział wyprzedaży (same przeceny) stracił 100%, nie część.
+**Zrobić:** — poprawić `scripts/parser-legopl.mjs` według RUNBOOK „Czwarta pułapka" (prawdopodobnie LEGO.pl znów zmieniło format sklejonej ceny/etykiety na kafelku przecenionym) i puścić zaciąg ręcznie; test regresji bez kredytów opisany w tej samej sekcji RUNBOOK (zapisany markdown działu wyprzedaży + `node scripts/parser-legopl.mjs`).
+**Kto:** — Code
+
 ## 2026-12-15 05:20 · SCOUT · Do zrobienia
 
 **Rok 2027 we „Władcy Pierścieni” układa się w trzy punkty i mamy na nie komplet danych: potwierdzony **40995** (BrickHeadz, 530 elementów, 39,99 euro, styczeń), plotkowany **11395 Olifant** (2017 elementów, pięć minifigurek, spodziewane 229,99 euro, 1 lutego) i plotkowany **11399 Helmowy Jar** (8060 elementów, czerwiec 2027).**
@@ -188,6 +210,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: 402 kredyty wystarczą na listing LEGO.pl 15.12 (~75) i odczyty Radaru/Łowcy (~15/dzień) do 23.12, jeśli nikt nie zleci Smyka ręcznie.
 **Zrobić:** — wybrać: (a) Smyk stoi do 23.12, albo (b) dokupić kredyty w panelu Firecrawl (Pay-as-you-go do 20 USD/mies. — budżet z 06.11) i Code zleci jeden odczyt; do tego reguła: pełny odczyt Smyka przez Firecrawl poniżej zapasu tylko decyzją zapisaną w dzienniku, z kwotą.
 **Kto:** — Marek (decyzja, kredyty)
+↻ 2026-12-15 (Dane wt): prognoza „402 wystarczy na listing 15.12 (~75)" nie wyszła — listing dziś dał **ALARM PARSERA** (LEGO.pl znów zmieniło układ kafelka, osobna pozycja niżej), a każda próba i tak kosztuje pełny zaciąg stron niezależnie od wyniku; odpaliłem go dwa razy (raz żeby zobaczyć pełny log), więc dokładnej ceny jednej próby nie da się wydzielić. Stan: 402 → 295 kredytów. `smyk-odswiez.mjs` zadziałał poprawnie: próbka w trakcie przebiegu złapała narastającą blokadę (87/156 u curl-a), ale sam odmówił przejścia na Firecrawl, bo 295 < zapas 800 — zero kredytów wydanych na Smyka, ceny zostają stare (38 z ceną curl-em, reszta błędów). Przy tym tempie 295 nie przetrwa do 23.12, jeśli coś jeszcze odpali pełny listing albo ręczny Smyk.
 
 **Lista tekstów dla Piotra urosła w tydzień z 9 do 18 pozycji — Scout zostawia 1–2 propozycje dziennie o fali 2027, Piotr publikuje 16 tekstów tygodniowo według własnego wyboru; pięć z 18 pozycji ma już tekst (11391, 11394/31222, 43057, 67021, 71054/71055), którego Scout nie zamknął, a z pozostałych w tym tygodniu nie powstał żaden.**
 **Mamy?** — częściowo: dane i huby są, lista „do opisania" w panelu działa od 08.12; brakuje umowy, czym jest lista Scouta dla Piotra.
