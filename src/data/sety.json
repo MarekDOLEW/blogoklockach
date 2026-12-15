@@ -344,7 +344,7 @@
    {
     "sklep": "smyk",
     "cena": 915,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ],
   "zdjecia": {
@@ -5347,6 +5347,11 @@
     "data": "2026-12-08"
    },
    {
+    "sklep": "lidl",
+    "cena": 89.99,
+    "data": "2026-12-15"
+   },
+   {
     "sklep": "mediaexpert",
     "cena": 82.18,
     "data": "2026-12-14"
@@ -6762,7 +6767,7 @@
    {
     "sklep": "smyk",
     "cena": 159,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -6984,6 +6989,11 @@
     "sklep": "lego",
     "cena": 16.49,
     "data": "2026-12-08"
+   },
+   {
+    "sklep": "mediamarkt",
+    "cena": 19.99,
+    "data": "2026-12-15"
    }
   ],
   "zdjecia": {
@@ -7319,7 +7329,7 @@
    {
     "sklep": "smyk",
     "cena": 239,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ],
   "zdjecia": {
@@ -7390,7 +7400,7 @@
    {
     "sklep": "smyk",
     "cena": 147.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -7506,7 +7516,7 @@
    {
     "sklep": "smyk",
     "cena": 145.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -8192,7 +8202,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 117.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -8294,6 +8304,11 @@
     "sklep": "mediaexpert",
     "cena": 16.49,
     "data": "2026-12-14"
+   },
+   {
+    "sklep": "mediamarkt",
+    "cena": 19.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -8408,11 +8423,6 @@
     "sklep": "mediaexpert",
     "cena": 159.99,
     "data": "2026-12-14"
-   },
-   {
-    "sklep": "smyk",
-    "cena": 159,
-    "data": "2026-12-11"
    }
   ],
   "zdjecia": {
@@ -9407,8 +9417,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 79.99,
-    "data": "2026-12-08"
+    "cena": 94.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -9547,7 +9557,7 @@
    {
     "sklep": "smyk",
     "cena": 229,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -12617,7 +12627,7 @@
    {
     "sklep": "smyk",
     "cena": 589,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -12739,11 +12749,6 @@
     "sklep": "planetaklockow",
     "cena": 729.99,
     "data": "2026-12-14"
-   },
-   {
-    "sklep": "smyk",
-    "cena": 549,
-    "data": "2026-12-11"
    }
   ],
   "ekskluzyw": true
@@ -13462,11 +13467,6 @@
     "data": "2026-12-14"
    },
    {
-    "sklep": "smyk",
-    "cena": 439,
-    "data": "2026-12-11"
-   },
-   {
     "sklep": "xkom",
     "cena": 459.9,
     "data": "2026-12-07"
@@ -13501,8 +13501,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 429.99,
-    "data": "2026-12-08"
+    "cena": 449.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -13871,7 +13871,7 @@
    {
     "sklep": "smyk",
     "cena": 399,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ],
   "ekskluzyw": false
@@ -14919,7 +14919,7 @@
    {
     "sklep": "lidl",
     "cena": 314.95,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -14995,7 +14995,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 291.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -15005,7 +15005,7 @@
    {
     "sklep": "smyk",
     "cena": 251,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -15352,7 +15352,7 @@
    {
     "sklep": "lidl",
     "cena": 329.99,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediamarkt",
@@ -16250,7 +16250,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 249.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -16260,7 +16260,7 @@
    {
     "sklep": "smyk",
     "cena": 259,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -16455,7 +16455,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 259.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -16465,7 +16465,7 @@
    {
     "sklep": "smyk",
     "cena": 225,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -16508,7 +16508,7 @@
    {
     "sklep": "smyk",
     "cena": 259,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ]
  },
@@ -17278,8 +17278,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 319.99,
-    "data": "2026-12-08"
+    "cena": 329.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -17496,8 +17496,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 263.97,
-    "data": "2026-12-01"
+    "cena": 279.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -17615,8 +17615,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 232.97,
-    "data": "2026-12-08"
+    "cena": 239.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -17849,7 +17849,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 219.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -18465,7 +18465,7 @@
    {
     "sklep": "smyk",
     "cena": 215.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ],
   "ekskluzyw": true
@@ -18940,7 +18940,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 219.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -19025,8 +19025,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 219.99,
-    "data": "2026-12-01"
+    "cena": 239.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -19377,7 +19377,7 @@
    {
     "sklep": "lidl",
     "cena": 189,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -19569,7 +19569,7 @@
    {
     "sklep": "lidl",
     "cena": 219,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -19922,7 +19922,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 165.99,
-    "data": "2026-12-01"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -19932,7 +19932,7 @@
    {
     "sklep": "smyk",
     "cena": 175,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ]
  },
@@ -19993,7 +19993,7 @@
    {
     "sklep": "lidl",
     "cena": 189,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -20003,7 +20003,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 179.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -20013,7 +20013,7 @@
    {
     "sklep": "smyk",
     "cena": 179.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -20051,7 +20051,7 @@
    {
     "sklep": "lidl",
     "cena": 174.99,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -20061,7 +20061,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 187.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -20071,7 +20071,7 @@
    {
     "sklep": "smyk",
     "cena": 169,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -20147,7 +20147,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 179.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -20157,7 +20157,7 @@
    {
     "sklep": "smyk",
     "cena": 174,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -20195,7 +20195,7 @@
    {
     "sklep": "lidl",
     "cena": 189,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -20204,8 +20204,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 159.99,
-    "data": "2026-12-01"
+    "cena": 179.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -20215,7 +20215,7 @@
    {
     "sklep": "smyk",
     "cena": 173,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -20263,7 +20263,7 @@
    {
     "sklep": "smyk",
     "cena": 189,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ]
  },
@@ -20300,8 +20300,8 @@
    },
    {
     "sklep": "smyk",
-    "cena": 174.99,
-    "data": "2026-12-11"
+    "cena": 190.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -20520,8 +20520,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 173.97,
-    "data": "2026-12-08"
+    "cena": 179.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -20573,8 +20573,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 176,
-    "data": "2026-12-08"
+    "cena": 209.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -20621,8 +20621,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 215.99,
-    "data": "2026-12-01"
+    "cena": 189.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -21037,7 +21037,7 @@
    {
     "sklep": "lidl",
     "cena": 199,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -21099,8 +21099,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 189.99,
-    "data": "2026-12-08"
+    "cena": 179.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -21153,7 +21153,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 173.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -21201,7 +21201,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 187.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -21325,7 +21325,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 197.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -21604,7 +21604,7 @@
    {
     "sklep": "smyk",
     "cena": 149,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -22391,7 +22391,7 @@
    {
     "sklep": "smyk",
     "cena": 149,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -22449,7 +22449,7 @@
    {
     "sklep": "smyk",
     "cena": 148.99,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -22491,8 +22491,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 149.99,
-    "data": "2026-12-08"
+    "cena": 139.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -22502,7 +22502,7 @@
    {
     "sklep": "smyk",
     "cena": 149,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -23211,8 +23211,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 157.99,
-    "data": "2026-12-08"
+    "cena": 167.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -23260,7 +23260,7 @@
    {
     "sklep": "lidl",
     "cena": 149,
-    "data": "2026-12-10"
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -23335,8 +23335,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 144.99,
-    "data": "2026-12-01"
+    "cena": 149.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -23455,7 +23455,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 149.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -24602,7 +24602,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 135.3,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -24650,7 +24650,7 @@
    {
     "sklep": "lidl",
     "cena": 132.95,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -24740,8 +24740,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 130.97,
-    "data": "2026-11-24"
+    "cena": 139.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -25124,8 +25124,8 @@
    },
    {
     "sklep": "lidl",
-    "cena": 114.99,
-    "data": "2026-11-29"
+    "cena": 119,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -25135,7 +25135,7 @@
    {
     "sklep": "smyk",
     "cena": 129.99,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ]
  },
@@ -25349,7 +25349,7 @@
    {
     "sklep": "smyk",
     "cena": 124.99,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -25458,12 +25458,12 @@
    {
     "sklep": "lidl",
     "cena": 129.99,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediamarkt",
     "cena": 127.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -27711,7 +27711,7 @@
    {
     "sklep": "lidl",
     "cena": 102.48,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -27810,7 +27810,7 @@
    {
     "sklep": "smyk",
     "cena": 82.99,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    }
   ]
  },
@@ -27927,7 +27927,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 109.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -27937,7 +27937,7 @@
    {
     "sklep": "smyk",
     "cena": 90.99,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -27990,7 +27990,7 @@
    {
     "sklep": "smyk",
     "cena": 88.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -28046,7 +28046,7 @@
    {
     "sklep": "smyk",
     "cena": 83.29,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -28375,8 +28375,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 81.99,
-    "data": "2026-12-08"
+    "cena": 91.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -28386,7 +28386,7 @@
    {
     "sklep": "smyk",
     "cena": 85.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -28428,8 +28428,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 80.99,
-    "data": "2026-12-08"
+    "cena": 94.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -28439,7 +28439,7 @@
    {
     "sklep": "smyk",
     "cena": 84.49,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -28481,13 +28481,13 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 81.97,
-    "data": "2026-12-08"
+    "cena": 99.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
     "cena": 86.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -29052,8 +29052,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 81.99,
-    "data": "2026-12-08"
+    "cena": 80.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -29250,7 +29250,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 82.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -29331,7 +29331,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 82.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -29422,7 +29422,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 84.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -29555,8 +29555,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 97.99,
-    "data": "2026-12-08"
+    "cena": 84.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -30410,7 +30410,7 @@
    {
     "sklep": "lidl",
     "cena": 55.9,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -30420,7 +30420,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 54.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -30547,6 +30547,11 @@
     "data": "2026-12-08"
    },
    {
+    "sklep": "lidl",
+    "cena": 59.99,
+    "data": "2026-12-15"
+   },
+   {
     "sklep": "mediaexpert",
     "cena": 53.9,
     "data": "2026-12-14"
@@ -30554,7 +30559,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 54.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -30933,7 +30938,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 32.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -30981,12 +30986,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 32.99,
-    "data": "2026-12-08"
-   },
-   {
-    "sklep": "smyk",
-    "cena": 29,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -31153,7 +31153,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 29.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -31206,7 +31206,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 29.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -31655,8 +31655,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 32.99,
-    "data": "2026-12-08"
+    "cena": 34.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -31699,7 +31699,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 29.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -32617,8 +32617,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 239.99,
-    "data": "2026-12-08"
+    "cena": 259.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -32783,7 +32783,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 99.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -32901,8 +32901,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 82.97,
-    "data": "2026-12-08"
+    "cena": 89.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -33235,8 +33235,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 179.99,
-    "data": "2026-12-08"
+    "cena": 169.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -33531,7 +33531,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 16.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -34074,7 +34074,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 81.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -34292,7 +34292,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 81.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -34383,7 +34383,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 99.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -34431,7 +34431,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 99.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -34522,7 +34522,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 84.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -34570,7 +34570,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 79.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -34622,8 +34622,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 111,
-    "data": "2026-11-18"
+    "cena": 80.62,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -35170,7 +35170,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 59.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -36027,7 +36027,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 39.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -36080,7 +36080,7 @@
    {
     "sklep": "smyk",
     "cena": 47.49,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -36128,7 +36128,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 39.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -36180,8 +36180,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 56.99,
-    "data": "2026-12-08"
+    "cena": 44.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -36229,7 +36229,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 44.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -36305,8 +36305,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 40.75,
-    "data": "2026-12-08"
+    "cena": 49.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -36611,8 +36611,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 40.99,
-    "data": "2026-12-08"
+    "cena": 49.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -36759,7 +36759,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 37.98,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -37303,8 +37303,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 81.99,
-    "data": "2026-12-08"
+    "cena": 97.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -37395,7 +37395,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 84.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -37443,7 +37443,7 @@
    {
     "sklep": "lidl",
     "cena": 84.99,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -37591,8 +37591,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 89.99,
-    "data": "2026-12-08"
+    "cena": 77.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -37644,8 +37644,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 75.99,
-    "data": "2026-12-08"
+    "cena": 74.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
@@ -37751,7 +37751,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 94.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -37953,7 +37953,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 81.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -38278,7 +38278,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 67.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -38336,8 +38336,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 73.99,
-    "data": "2026-12-08"
+    "cena": 67.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -38438,7 +38438,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 69.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -38481,7 +38481,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 67.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -39016,7 +39016,7 @@
    {
     "sklep": "lidl",
     "cena": 53.9,
-    "data": "2026-12-14"
+    "data": "2026-12-15"
    },
    {
     "sklep": "mediaexpert",
@@ -39025,8 +39025,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 59.99,
-    "data": "2026-12-08"
+    "cena": 67.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -39408,7 +39408,7 @@
    {
     "sklep": "smyk",
     "cena": 54.9,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -39456,7 +39456,7 @@
    {
     "sklep": "smyk",
     "cena": 60.99,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -39527,12 +39527,12 @@
    {
     "sklep": "lidl",
     "cena": 56.9,
-    "data": "2026-12-06"
+    "data": "2026-12-15"
    },
    {
     "sklep": "smyk",
     "cena": 57,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -39792,8 +39792,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 49.99,
-    "data": "2026-11-24"
+    "cena": 69.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -39945,7 +39945,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 39.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -40135,7 +40135,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 34.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -40776,8 +40776,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 32.99,
-    "data": "2026-11-18"
+    "cena": 26.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -40967,7 +40967,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 34.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -41020,7 +41020,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 26.97,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -41195,7 +41195,7 @@
    {
     "sklep": "smyk",
     "cena": 33.49,
-    "data": "2026-12-11"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -41550,6 +41550,11 @@
     "sklep": "empik",
     "cena": 15.99,
     "data": "2026-12-07"
+   },
+   {
+    "sklep": "mediamarkt",
+    "cena": 19.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -43304,8 +43309,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 52.89,
-    "data": "2026-12-08"
+    "cena": 59.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -44004,7 +44009,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 27.57,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -44360,7 +44365,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 32.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -44666,8 +44671,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 197.99,
-    "data": "2026-12-01"
+    "cena": 179.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "planetaklockow",
@@ -45451,8 +45456,8 @@
    },
    {
     "sklep": "mediamarkt",
-    "cena": 129.99,
-    "data": "2026-12-08"
+    "cena": 119.99,
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
@@ -45538,7 +45543,7 @@
    {
     "sklep": "mediamarkt",
     "cena": 60.99,
-    "data": "2026-12-08"
+    "data": "2026-12-15"
    },
    {
     "sklep": "xkom",
