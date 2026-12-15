@@ -1,7 +1,7 @@
 {
  "_meta": {
   "opis": "Adresy, które scripts/kolejka-indeksacji.mjs dał do „Poproś o zindeksowanie\" w GSC, według dnia (zgloszenia), oraz ostatni odczyt stanu z URL Inspection API per adres (stany: v = werdykt, s = coverageState, c = ostatni crawl, d = dzień odczytu; od 06.11.2026). Skrypt nie wybiera ponownie adresu przez 14 dni, chyba że Google go od tego dnia nie odwiedził (wtedy wraca następnego dnia); adresu z PASS nie sprawdza przez 30 dni. Plik generowany — nie edytować ręcznie.",
-  "zaktualizowano": "2026-12-14"
+  "zaktualizowano": "2026-12-15"
  },
  "zgloszenia": {
   "2026-10-14": [
@@ -988,6 +988,23 @@
    "https://tylkoklocki.pl/zestaw/31220/",
    "https://tylkoklocki.pl/zestaw/40814/",
    "https://tylkoklocki.pl/zestaw/42176/"
+  ],
+  "2026-12-15": [
+   "https://tylkoklocki.pl/artykuly/lego-21272-ring-w-lesnym-dworze-recenzja/",
+   "https://tylkoklocki.pl/artykuly/lego-6285-black-seas-barracuda-piracki-statek-z-1989-roku-do-ktorego/",
+   "https://tylkoklocki.pl/artykuly/lego-botanicals-11518-zakochane-roslinki-dwie-doniczki-z-buzkami/",
+   "https://tylkoklocki.pl/artykuly/lego-spidey-11222-i-11223-monster-truck-kontra-zielony-goblin/",
+   "https://tylkoklocki.pl/artykuly/nieoficjalnie-bricklink-ma-sie-przeniesc-z-kalifornii-do-danii/",
+   "https://tylkoklocki.pl/artykuly/wlasciciele-lego-przejma-calosc-merlin-entertainments-parki-legoland/",
+   "https://tylkoklocki.pl/serie/the-lego-movie/",
+   "https://tylkoklocki.pl/zestaw/77985/",
+   "https://tylkoklocki.pl/zestaw/31214/",
+   "https://tylkoklocki.pl/zestaw/31216/",
+   "https://tylkoklocki.pl/zestaw/40814/",
+   "https://tylkoklocki.pl/zestaw/42176/",
+   "https://tylkoklocki.pl/zestaw/77262/",
+   "https://tylkoklocki.pl/zestaw/11379/",
+   "https://tylkoklocki.pl/zestaw/31220/"
   ]
  },
  "stany": {
@@ -1169,7 +1186,7 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/deale/deal-42689-domek-klubu-heartlake-minimum/": {
    "v": "PASS",
@@ -5187,15 +5204,15 @@
   },
   "https://tylkoklocki.pl/artykuly/lego-6285-black-seas-barracuda-piracki-statek-z-1989-roku-do-ktorego/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/artykuly/nieoficjalnie-bricklink-ma-sie-przeniesc-z-kalifornii-do-danii/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/75641/": {
    "v": "PASS",
@@ -5223,9 +5240,9 @@
   },
   "https://tylkoklocki.pl/zestaw/77985/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/10295/": {
    "v": "PASS",
@@ -5253,9 +5270,9 @@
   },
   "https://tylkoklocki.pl/zestaw/11379/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/11510/": {
    "v": "PASS",
@@ -5265,33 +5282,33 @@
   },
   "https://tylkoklocki.pl/artykuly/lego-21272-ring-w-lesnym-dworze-recenzja/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/artykuly/lego-spidey-11222-i-11223-monster-truck-kontra-zielony-goblin/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/artykuly/wlasciciele-lego-przejma-calosc-merlin-entertainments-parki-legoland/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/artykuly/lego-botanicals-11518-zakochane-roslinki-dwie-doniczki-z-buzkami/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/77262/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/21345/": {
    "v": "PASS",
@@ -5313,27 +5330,27 @@
   },
   "https://tylkoklocki.pl/zestaw/31214/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/31216/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/31220/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/40814/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/42171/": {
    "v": "PASS",
@@ -5351,7 +5368,7 @@
    "v": "NEUTRAL",
    "s": "Excluded by ‘noindex’ tag",
    "c": "2026-09-11",
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "https://tylkoklocki.pl/zestaw/42206/": {
    "v": "PASS",
