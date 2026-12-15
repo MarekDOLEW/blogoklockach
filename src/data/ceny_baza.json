@@ -149,9 +149,9 @@
  "75455": {
   "nazwa": "Boba Fett",
   "cena_katalogowa": 729.99,
-  "najnizsza_cena": 495,
-  "najnizsza_data": "2026-10-24",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 489,
+  "najnizsza_data": "2026-12-15",
+  "najnizsza_sklep": "mediaexpert"
  },
  "40925": {
   "nazwa": "Alicja w Krainie Czarów",
@@ -163,9 +163,9 @@
  "72150": {
   "nazwa": "Munchlax",
   "cena_katalogowa": 299.99,
-  "najnizsza_cena": 179.99,
-  "najnizsza_data": "2026-12-02",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 179,
+  "najnizsza_data": "2026-12-15",
+  "najnizsza_sklep": "allegro"
  },
  "43302": {
   "nazwa": "Main Street, U.S.A.",
@@ -345,8 +345,8 @@
  "11383": {
   "nazwa": "Rezydencja burmistrzyni",
   "cena_katalogowa": 469.99,
-  "najnizsza_cena": 318,
-  "najnizsza_data": "2026-11-19",
+  "najnizsza_cena": 315,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "allegro"
  },
  "43031": {
@@ -1857,9 +1857,9 @@
  "75447": {
   "nazwa": "Brzeszczot",
   "cena_katalogowa": 649.99,
-  "najnizsza_cena": 427.99,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 427.98,
+  "najnizsza_data": "2026-12-15",
+  "najnizsza_sklep": "allegro"
  },
  "77984": {
   "nazwa": "Jurassic Park Jeep Wrangler",
@@ -3240,8 +3240,8 @@
  "43249": {
   "nazwa": "Stitch",
   "cena_katalogowa": 274.99,
-  "najnizsza_cena": 179.99,
-  "najnizsza_data": "2026-11-03",
+  "najnizsza_cena": 179,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "mediaexpert"
  },
  "30699": {
@@ -3394,8 +3394,8 @@
  "40957": {
   "nazwa": "Wiosenny wieniec",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 169,
-  "najnizsza_data": "2026-12-11",
+  "najnizsza_cena": 164.99,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "allegro"
  },
  "42663": {
@@ -3653,8 +3653,8 @@
  "40913": {
   "nazwa": "Zabytkowy samochód z parady",
   "cena_katalogowa": 109.99,
-  "najnizsza_cena": 62.97,
-  "najnizsza_data": "2026-12-05",
+  "najnizsza_cena": 61.97,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "allegro"
  },
  "75448": {
@@ -3912,8 +3912,8 @@
  "71858": {
   "nazwa": "Kuźnia Cztery Bronie – 15-lecie",
   "cena_katalogowa": 419.99,
-  "najnizsza_cena": 269.99,
-  "najnizsza_data": "2026-09-07",
+  "najnizsza_cena": 269,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "allegro"
  },
  "43306": {
@@ -4551,8 +4551,8 @@
  "75422": {
   "nazwa": "SMART Play: Chatka Yody i szkolenie Jedi",
   "cena_katalogowa": 299.99,
-  "najnizsza_cena": 169,
-  "najnizsza_data": "2026-12-07",
+  "najnizsza_cena": 149,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "mediaexpert"
  },
  "10426": {
@@ -4616,9 +4616,9 @@
  "31174": {
   "nazwa": "Telefon w stylu retro, zabawka konstrukcyjna dla dzieci",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 74.98,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 74.97,
+  "najnizsza_data": "2026-12-15",
+  "najnizsza_sklep": "allegro"
  },
  "60505": {
   "nazwa": "Zestaw z samolotem, ciężarówką serwisową i poduszkowcem",
@@ -4917,8 +4917,8 @@
  "60479": {
   "nazwa": "Furgonetka policyjnego konwoju więziennego",
   "cena_katalogowa": 81.99,
-  "najnizsza_cena": 49.97,
-  "najnizsza_data": "2026-12-02",
+  "najnizsza_cena": 49.96,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "allegro"
  },
  "21269": {
@@ -5348,9 +5348,9 @@
  "40743": {
   "nazwa": "Świąteczna dekoracja stołu",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 104.99,
-  "najnizsza_data": "2026-11-25",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 99,
+  "najnizsza_data": "2026-12-15",
+  "najnizsza_sklep": "mediaexpert"
  },
  "77257": {
   "nazwa": "McLaren W1",
@@ -6225,9 +6225,9 @@
  "77250": {
   "nazwa": "Bolid F1 MoneyGram Haas Team VF-24",
   "cena_katalogowa": 114.99,
-  "najnizsza_cena": 69.96,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 69.94,
+  "najnizsza_data": "2026-12-15",
+  "najnizsza_sklep": "allegro"
  },
  "71426": {
   "nazwa": "Kwiatek Pirania",
@@ -7016,8 +7016,8 @@
  "43220": {
   "nazwa": "Książka z przygodami Piotrusia Pana i Wendy",
   "cena_katalogowa": 84.99,
-  "najnizsza_cena": 55,
-  "najnizsza_data": "2026-11-21",
+  "najnizsza_cena": 49.99,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "allegro"
  },
  "43027": {
@@ -8602,8 +8602,8 @@
  "40803": {
   "nazwa": "Robot i pojazd Optimus Prime",
   "cena_katalogowa": 104.99,
-  "najnizsza_cena": 102.9,
-  "najnizsza_data": "2026-12-14",
+  "najnizsza_cena": 99.99,
+  "najnizsza_data": "2026-12-15",
   "najnizsza_sklep": "allegro"
  },
  "40804": {
