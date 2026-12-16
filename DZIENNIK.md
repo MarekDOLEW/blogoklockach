@@ -168,6 +168,12 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-16 14:55 · SKRZYNKA · Teksty 0094 i Recenzje 035 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit serwisu 533b81c (repo tekstów cffe16b), powiadomienie wysłane, źródła (z 6 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
+- 0094 Aktualności: https://tylkoklocki.pl/artykuly/lego-ideas-star-wars-i-marvel-fani-wybieraja-sposrod-15-projektow/
+- Recenzje 035 (76466): https://tylkoklocki.pl/artykuly/lego-76466-kamien-filozoficzny-edycja-kolekcjonerska-recenzja/
+
 ## 2026-12-15 14:55 · SKRZYNKA · Teksty 0092 i 0093 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit d8fb754, powiadomienie wysłane, źródła (z 8 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
