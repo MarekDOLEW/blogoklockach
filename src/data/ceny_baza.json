@@ -30,8 +30,8 @@
  "72160": {
   "nazwa": "Arcanine",
   "cena_katalogowa": 419.99,
-  "najnizsza_cena": 269,
-  "najnizsza_data": "2026-11-20",
+  "najnizsza_cena": 268,
+  "najnizsza_data": "2026-12-16",
   "najnizsza_sklep": "mediaexpert"
  },
  "72168": {
@@ -107,8 +107,8 @@
  "21067": {
   "nazwa": "Tower Bridge",
   "cena_katalogowa": 1299.99,
-  "najnizsza_cena": 898,
-  "najnizsza_data": "2026-12-02",
+  "najnizsza_cena": 869,
+  "najnizsza_data": "2026-12-16",
   "najnizsza_sklep": "allegro"
  },
  "11512": {
@@ -3632,9 +3632,9 @@
  "31220": {
   "nazwa": "Claude Monet – Most nad stawem z liliami wodnymi",
   "cena_katalogowa": 869.99,
-  "najnizsza_cena": 578.99,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 578,
+  "najnizsza_data": "2026-12-16",
+  "najnizsza_sklep": "allegro"
  },
  "76922": {
   "nazwa": "Samochody wyścigowe BMW M4 GT3 & BMW M Hybrid V8",
@@ -4630,9 +4630,9 @@
  "43286": {
   "nazwa": "Classic Aryskotraci - Urocza Marie",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 112.97,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 112.96,
+  "najnizsza_data": "2026-12-16",
+  "najnizsza_sklep": "allegro"
  },
  "11508": {
   "nazwa": "Stokrotki",
@@ -4721,9 +4721,9 @@
  "77245": {
   "nazwa": "Bolid F1 Aston Martin Aramco AMR24",
   "cena_katalogowa": 114.99,
-  "najnizsza_cena": 69.96,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 69.95,
+  "najnizsza_data": "2026-12-16",
+  "najnizsza_sklep": "allegro"
  },
  "75449": {
   "nazwa": "Oblężenie Mandalory – zestaw bitewny",
@@ -6062,9 +6062,9 @@
  "71828": {
   "nazwa": "Samochód wyścigowy Lloyda z napędem typu pull-back",
   "cena_katalogowa": 104.99,
-  "najnizsza_cena": 66.92,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 66.91,
+  "najnizsza_data": "2026-12-16",
+  "najnizsza_sklep": "allegro"
  },
  "10412": {
   "nazwa": "Pociąg ze zwierzątkami",
@@ -7247,8 +7247,8 @@
  "11503": {
   "nazwa": "Kwiatowa ścianka",
   "cena_katalogowa": 379.99,
-  "najnizsza_cena": 264.89,
-  "najnizsza_data": "2026-12-13",
+  "najnizsza_cena": 259.99,
+  "najnizsza_data": "2026-12-16",
   "najnizsza_sklep": "allegro"
  },
  "43273": {
@@ -7760,8 +7760,8 @@
  "10348": {
   "nazwa": "Klon palmowy bonsai",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 149,
-  "najnizsza_data": "2026-11-23",
+  "najnizsza_cena": 148,
+  "najnizsza_data": "2026-12-16",
   "najnizsza_sklep": "mediaexpert"
  },
  "41758": {
@@ -8588,8 +8588,8 @@
  "40801": {
   "nazwa": "Figurki Dustina, Mike'a, Willa i Lucasa",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 158.99,
-  "najnizsza_data": "2026-12-09",
+  "najnizsza_cena": 158.98,
+  "najnizsza_data": "2026-12-16",
   "najnizsza_sklep": "allegro"
  },
  "40802": {
