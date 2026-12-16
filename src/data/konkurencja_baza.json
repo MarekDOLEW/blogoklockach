@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-15",
-  "przebieg": "scheduled 2026-12-15 07:00",
+  "ostatnia_aktualizacja": "2026-12-16",
+  "przebieg": "scheduled 2026-12-16 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 501,
+  "liczba_wpisow": 502,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-15 (Radar): PRZEBIEG BEZ TEMATU, ale z jedna liczba do zapamietania. U konkurencji od wczoraj: jedna 'Okazja cenowa' (21066 za 348 zl - ta sama kwota, ktora mielismy w danych juz 11.12, dzis z data 14.12), dwutygodniowy podcast i rutynowe odswiezenia. zklockow: brak nowego bloku szosty dzien z rzedu (ostatni z 10.12). promoklocki: odcisk menu z bazy bez zmian, jedenasty dzien. Maila nie wysylam. LICZBA: wpis Dane wt z 05:25 mowi, ze Firecrawl ma 295 kredytow do odnowienia 23.12 (bylo 402 rano, listing LEGO.pl z ALARMEM PARSERA zjadl reszte). Radar wydaje 2 kredyty dziennie - po jednym na zklockow/aktualnosci i strone glowna promoklocki - czyli 16 do 23.12 przy 295 w puli. Kadencje fanklockow i faniklockow czytam RSS-em za darmo od 02.12, wiec tu nie ma czego ciac; gdyby Marek chcial zejsc nizej, jedyne sensowne ciecie to czytac promoklocki co drugi dzien (strukturalnie nie ruszyli sie od 03.12) i zostawic zklockow codziennie, bo to jedyne zrodlo listy nowych numerow."
+  "obserwacje_biezace": "2026-12-16 (Radar): drugi dzien z rzedu bez tematu na piatke - u konkurencji glosowanie LEGO Ideas (etap fanowski, nie produkt), tematy COBI i Pantasy poza naszym zakresem oraz rutynowe odswiezenia cykli. Maila nie wysylam. Dwie liczby do protokolu. (1) KREDYTY FIRECRAWLA: odczytalem endpoint /v2/team/credit-usage curl-em (odczyt jest DARMOWY, nie kosztuje kredytu) - 257 z 5000, okres rozliczeniowy konczy sie 23.12 10:49 UTC. Wczoraj rano bylo 402, po poludniu 295. Radar wydal dzis 2 (zklockow + promoklocki). Przy okazji: pole nazywa sie remainingCredits, co potwierdza pozycje Dane wt o bledzie w diagnoza.mjs. (2) ZKLOCKOW ZAMILKL: ich /aktualnosci nie dostalo nowego bloku od 10.12, czyli szosty dzien, podczas gdy 1-10.12 publikowali bloki niemal codziennie (66 pozycji 02.12, 26 03.12, 27 03.12 po korekcie, 1 04.12, 3 08.12, 3 10.12). To nie jest problem na dzis - z 93 brakujacych numerow fali styczniowej zostalo 17 na 08.12, a Scout bierze kolejne fale z wlasnych zrodel - ale warto pamietac, ze sygnal, ktory 03.12 polecilem Scoutowi jako najtanszy wykrywacz brakow, moze byc sezonowy: przed swietami ich katalog przestal rosnac. Sprawdzac dalej, bez wyciagania wnioskow z szesciu dni."
  },
  "publikacje": [
   {
@@ -5923,6 +5923,17 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Ich dwutygodniowy podcast. Format, ktorego nie mamy i ktorego nie planujemy (decyzja o faceless/social jest o krotkich formach wideo, nie o podcascie). Zapis dla porzadku."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "LEGO Ideas Star Wars & Marvel – poznaliśmy 15 finalistów! Ruszyło głosowanie",
+   "url": "https://faniklockow.pl/2026/12/15/lego-ideas-star-wars-marvel-poznalismy-15-finalistow-ruszylo-glosowanie-na-wybrane-projekty/",
+   "data_publikacji": "2026-12-15",
+   "data_wykrycia": "2026-12-16",
+   "typ": "news",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Glosowanie na projekty fanowskie - etap, po ktorym do produkcji trafia pojedynczy zestaw i to za rok albo dwa. U nas przecieki i zapowiedzi prowadzimy dla numerow, ktore maja szanse trafic do sklepow w znanym terminie, wiec finalisci Ideas sie w to nie lapia. Zapis, zeby kolejne przebiegi tego nie liczyly."
   }
  ],
  "obserwacje_strategiczne": {
