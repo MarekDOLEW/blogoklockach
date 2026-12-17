@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-17 07:05 · RADAR · Do zrobienia
+
+**Nowe okno gratisowe na LEGO.com, wyłapane z cudzego dopiska** — fanklockow oznaczył swój mikroPoradnik o lampionie jako „[ZAKOŃCZONE]" (16.12); to był sygnał, żeby sprawdzić regulamin, a regulamin dał akcję, której nikt u nich jeszcze nie opisał: gratis **40778 Zimowa altanka** (245 elementów, 12+, wycena LEGO 99,99 zł) przy zakupach za **co najmniej 625 zł**, **17–24 grudnia**, **wyłącznie online**.
+**Mamy?** — tak, od dziś rano: [kalendarz promocji](/kalendarz-promocji-lego/#grudzien-punkty) ma nową tabelę, okno 9–16.12 zeszło pod podnagłówek jako zakończone (z zapisem, że to był najtańszy próg sezonu — upominek za 23% progu), a w tekście stoi, że okno sięga 24.12, choć gwarancja dostawy przed Wigilią kończy się 18–19.12.
+**Zrobić:** — **40778 nie istnieje w `sety.json`**, więc w tabeli nie ma linku do huba, a przy progu 625 zł to zestaw, którego czytelnik będzie szukał. Dopisać numer do danych.
+**Kto:** — Scout (dane)
+
+**Domknięcie sprawy z 29–30.11 — nasza korekta była trafna, a doniesienie okazało się trafne co do kwoty** — ten sam numer 40778 krążył po serwisach branżowych 29 listopada jako gratis Cyber Monday przy progu 625 zł. Sprawdziliśmy wtedy regulaminy i napisaliśmy, że w polskich warunkach tego zestawu nie ma — i to była prawda: w listopadzie go nie było. Przyszedł trzy tygodnie później, z dokładnie tym progiem.
+**Mamy?** — tak: w listopadowej sekcji kalendarza jest teraz odsyłacz, że 40778 wrócił 17 grudnia, a w nowej sekcji jedno zdanie, co z tego wynika.
+**Zrobić:** — zrobione; reguła zostaje bez zmian (do tabel wchodzi regulamin, nie doniesienie), ale warto ją uzupełnić o obserwację: doniesienia bywają trafne co do kwoty i nietrafne co do daty.
+**Kto:** — Code (zrobione)
+
 ## 2026-12-16 14:55 · SKRZYNKA · Teksty 0094 i Recenzje 035 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit serwisu 533b81c (repo tekstów cffe16b), powiadomienie wysłane, źródła (z 6 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
