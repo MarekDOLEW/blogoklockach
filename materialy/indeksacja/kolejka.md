@@ -1,4 +1,4 @@
-# Kolejka „Poproś o zindeksowanie" — 2026-12-16
+# Kolejka „Poproś o zindeksowanie" — 2026-12-17
 
 Plik generowany przez `scripts/kolejka-indeksacji.mjs` — nie edytować ręcznie.
 
@@ -15,27 +15,26 @@ Na koniec napisz w rozmowie: ile adresów zgłoszonych, na którym przerwał lim
 
 ## Adresy na dziś
 
-1. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-15, Google nie odwiedził)
-2. https://tylkoklocki.pl/zestaw/11379/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-15, Google nie odwiedził)
-3. https://tylkoklocki.pl/zestaw/42176/ — Excluded by ‘noindex’ tag, crawl 2026-09-11 (ponownie: w kolejce 2026-12-15, Google nie odwiedził) (to stary odczyt Google — w serwisie strona już nie ma noindex)
-4. https://tylkoklocki.pl/zestaw/31220/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-15, Google nie odwiedził)
-5. https://tylkoklocki.pl/zestaw/40814/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-15, Google nie odwiedził)
-6. https://tylkoklocki.pl/zestaw/77262/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-15, Google nie odwiedził)
-7. https://tylkoklocki.pl/artykuly/jak-sortowac-klocki-lego-sposob-dopasowany-do-wielkosci-kolekcji/ — URL is unknown to Google
-8. https://tylkoklocki.pl/artykuly/lego-75448-mech-klona-shock-troopera-recenzja/ — Discovered - currently not indexed
-9. https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-skraca-zycie-12-zestawow-dom-w-stylu-angielskim/ — URL is unknown to Google
-10. https://tylkoklocki.pl/artykuly/przeciek-lego-wladca-pierscieni-11395-olifant-2017-elementow-i-piec/ — URL is unknown to Google
-11. https://tylkoklocki.pl/zestaw/72051/ — Discovered - currently not indexed
-12. https://tylkoklocki.pl/zestaw/77260/ — Discovered - currently not indexed
-13. https://tylkoklocki.pl/zestaw/42214/ — Discovered - currently not indexed
-14. https://tylkoklocki.pl/zestaw/42229/ — Discovered - currently not indexed
-15. https://tylkoklocki.pl/zestaw/42231/ — Discovered - currently not indexed
+1. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
+2. https://tylkoklocki.pl/zestaw/77260/ — URL is unknown to Google (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
+3. https://tylkoklocki.pl/zestaw/42214/ — URL is unknown to Google (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
+4. https://tylkoklocki.pl/zestaw/42229/ — URL is unknown to Google (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
+5. https://tylkoklocki.pl/zestaw/42231/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
+6. https://tylkoklocki.pl/artykuly/lego-76466-kamien-filozoficzny-edycja-kolekcjonerska-recenzja/ — URL is unknown to Google
+7. https://tylkoklocki.pl/artykuly/lego-ideas-star-wars-i-marvel-fani-wybieraja-sposrod-15-projektow/ — URL is unknown to Google
+8. https://tylkoklocki.pl/deale/deal-72160-pokemon-arcanine-minimum/ — Discovered - currently not indexed
+9. https://tylkoklocki.pl/zestaw/31167/ — Discovered - currently not indexed
+10. https://tylkoklocki.pl/zestaw/71849/ — URL is unknown to Google
+11. https://tylkoklocki.pl/zestaw/71862/ — Discovered - currently not indexed
+12. https://tylkoklocki.pl/zestaw/71870/ — URL is unknown to Google
+13. https://tylkoklocki.pl/zestaw/71871/ — Discovered - currently not indexed
+14. https://tylkoklocki.pl/zestaw/72154/ — Discovered - currently not indexed
+15. https://tylkoklocki.pl/zestaw/72157/ — Discovered - currently not indexed
 
 ## Stan sprawdzonych adresów
 
-Sprawdzone dziś w API: 50. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 6. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
+Sprawdzone dziś w API: 50. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 5. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
 - Submitted and indexed: 17
-- Discovered - currently not indexed: 13
-- Excluded by ‘noindex’ tag: 1
-- URL is unknown to Google: 3
-- Crawled - currently not indexed: 16
+- Discovered - currently not indexed: 9
+- URL is unknown to Google: 7
+- Crawled - currently not indexed: 17
