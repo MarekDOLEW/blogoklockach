@@ -863,9 +863,9 @@
  "76471": {
   "nazwa": "Magiczne sklepy na ulicy Śmiertelnego Nokturnu",
   "cena_katalogowa": 419.99,
-  "najnizsza_cena": 275,
-  "najnizsza_data": "2026-11-12",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 249,
+  "najnizsza_data": "2026-12-17",
+  "najnizsza_sklep": "mediaexpert"
  },
  "77977": {
   "nazwa": "Mały dinozaur: Pteranodon",
@@ -2181,8 +2181,8 @@
  "76262": {
   "nazwa": "Tarcza Kapitana Ameryki",
   "cena_katalogowa": 929.99,
-  "najnizsza_cena": 935,
-  "najnizsza_data": "2026-09-04",
+  "najnizsza_cena": 827.85,
+  "najnizsza_data": "2026-12-17",
   "najnizsza_sklep": "allegro"
  },
  "42156": {
@@ -3394,8 +3394,8 @@
  "40957": {
   "nazwa": "Wiosenny wieniec",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 164.99,
-  "najnizsza_data": "2026-12-15",
+  "najnizsza_cena": 162.99,
+  "najnizsza_data": "2026-12-17",
   "najnizsza_sklep": "allegro"
  },
  "42663": {
@@ -4798,9 +4798,9 @@
  "77249": {
   "nazwa": "Bolid F1 Williams Racing FW46",
   "cena_katalogowa": 114.99,
-  "najnizsza_cena": 69.96,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 69.95,
+  "najnizsza_data": "2026-12-17",
+  "najnizsza_sklep": "allegro"
  },
  "76967": {
   "nazwa": "Tyranozaur Mały",
@@ -5166,8 +5166,8 @@
  "42204": {
   "nazwa": "Fast and Furious Toyota Supra MK4",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 159,
-  "najnizsza_data": "2026-12-12",
+  "najnizsza_cena": 154.99,
+  "najnizsza_data": "2026-12-17",
   "najnizsza_sklep": "mediaexpert"
  },
  "43264": {
@@ -5740,9 +5740,9 @@
  "77242": {
   "nazwa": "Bolid F1 Ferrari SF-24",
   "cena_katalogowa": 114.99,
-  "najnizsza_cena": 65.37,
-  "najnizsza_data": "2026-09-08",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 64.99,
+  "najnizsza_data": "2026-12-17",
+  "najnizsza_sklep": "mediaexpert"
  },
  "10280": {
   "nazwa": "Creator Bukiet kwiatów",
@@ -6652,8 +6652,8 @@
  "40892": {
   "nazwa": "Kolekcja odznak z regionu Kanto",
   "cena_katalogowa": 129.99,
-  "najnizsza_cena": 568.99,
-  "najnizsza_data": "2026-12-14",
+  "najnizsza_cena": 567.89,
+  "najnizsza_data": "2026-12-17",
   "najnizsza_sklep": "allegro"
  },
  "76900": {
@@ -8448,9 +8448,9 @@
  "10461": {
   "nazwa": "Ogród i szklarnia Dziadka Świnki",
   "cena_katalogowa": 339.99,
-  "najnizsza_cena": 237.99,
-  "najnizsza_data": "2026-10-14",
-  "najnizsza_sklep": "lego"
+  "najnizsza_cena": 236.99,
+  "najnizsza_data": "2026-12-17",
+  "najnizsza_sklep": "allegro"
  },
  "21271": {
   "nazwa": "Komnata prób",
@@ -8588,8 +8588,8 @@
  "40801": {
   "nazwa": "Figurki Dustina, Mike'a, Willa i Lucasa",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 158.98,
-  "najnizsza_data": "2026-12-16",
+  "najnizsza_cena": 158,
+  "najnizsza_data": "2026-12-17",
   "najnizsza_sklep": "allegro"
  },
  "40802": {
@@ -8602,8 +8602,8 @@
  "40803": {
   "nazwa": "Robot i pojazd Optimus Prime",
   "cena_katalogowa": 104.99,
-  "najnizsza_cena": 99.99,
-  "najnizsza_data": "2026-12-15",
+  "najnizsza_cena": 98.84,
+  "najnizsza_data": "2026-12-17",
   "najnizsza_sklep": "allegro"
  },
  "40804": {
