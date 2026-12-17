@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-17 09:55 · SKRZYNKA · Tekst 0095 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit serwisu d6f354b (repo tekstów a60a667), powiadomienie wysłane, źródło (z 4 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
+- 0095 Aktualności: https://tylkoklocki.pl/artykuly/zimowa-altanka-40778-gratis-na-lego-pl-od-625-zl-do-24-grudnia/
+
 ## 2026-12-17 07:05 · RADAR · Do zrobienia
 
 **Nowe okno gratisowe na LEGO.com, wyłapane z cudzego dopiska** — fanklockow oznaczył swój mikroPoradnik o lampionie jako „[ZAKOŃCZONE]" (16.12); to był sygnał, żeby sprawdzić regulamin, a regulamin dał akcję, której nikt u nich jeszcze nie opisał: gratis **40778 Zimowa altanka** (245 elementów, 12+, wycena LEGO 99,99 zł) przy zakupach za **co najmniej 625 zł**, **17–24 grudnia**, **wyłącznie online**.
