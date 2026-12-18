@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-18 14:55 · SKRZYNKA · Tekst 0097 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit serwisu 40c21f3 (repo tekstów 28e34c9), powiadomienie wysłane, źródło (z 7 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
+- 0097 Historyczne: https://tylkoklocki.pl/artykuly/poczatki-modularow-lego-od-cafe-corner-do-ratusza-czyli-jak-w-piec-lat/
+
 ## 2026-12-18 09:55 · SKRZYNKA · Tekst 0096 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit serwisu 4054e9f (repo tekstów 344aa84), powiadomienie wysłane, źródło (z 4 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
