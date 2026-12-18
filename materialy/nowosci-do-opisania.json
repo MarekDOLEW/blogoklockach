@@ -4,7 +4,7 @@
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
     "aktualizacja": "2026-12-18",
-    "liczba_pozycji": 259
+    "liczba_pozycji": 260
   },
   "baza": [
     "10280",
@@ -3111,6 +3111,13 @@
       "nazwa": "Rok Kozy",
       "seria": "Seasonal",
       "premiera": "2026",
+      "dodano": "2026-12-18"
+    },
+    {
+      "nr": "40778",
+      "nazwa": "Zimowa altanka",
+      "seria": "Seasonal",
+      "premiera": "2025",
       "dodano": "2026-12-18"
     }
   ]

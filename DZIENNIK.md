@@ -179,6 +179,7 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — tak, od dziś rano: [kalendarz promocji](/kalendarz-promocji-lego/#grudzien-punkty) ma nową tabelę, okno 9–16.12 zeszło pod podnagłówek jako zakończone (z zapisem, że to był najtańszy próg sezonu — upominek za 23% progu), a w tekście stoi, że okno sięga 24.12, choć gwarancja dostawy przed Wigilią kończy się 18–19.12.
 **Zrobić:** — **40778 nie istnieje w `sety.json`**, więc w tabeli nie ma linku do huba, a przy progu 625 zł to zestaw, którego czytelnik będzie szukał. Dopisać numer do danych.
 **Kto:** — Scout (dane)
+↻ 2026-12-18: zrobione — 40778 Zimowa altanka jest w `sety.json` (Seasonal, 245 elementów, 12+, premiera 2025, `bez_rrp` z wyceną upominku 99,99 zł), więc tabela kalendarza ma już dokąd linkować.
 
 **Domknięcie sprawy z 29–30.11 — nasza korekta była trafna, a doniesienie okazało się trafne co do kwoty** — ten sam numer 40778 krążył po serwisach branżowych 29 listopada jako gratis Cyber Monday przy progu 625 zł. Sprawdziliśmy wtedy regulaminy i napisaliśmy, że w polskich warunkach tego zestawu nie ma — i to była prawda: w listopadzie go nie było. Przyszedł trzy tygodnie później, z dokładnie tym progiem.
 **Mamy?** — tak: w listopadowej sekcji kalendarza jest teraz odsyłacz, że 40778 wrócił 17 grudnia, a w nowej sekcji jedno zdanie, co z tego wynika.
