@@ -1,7 +1,7 @@
 {
  "_meta": {
   "opis": "Adresy, które scripts/kolejka-indeksacji.mjs dał do „Poproś o zindeksowanie\" w GSC, według dnia (zgloszenia), oraz ostatni odczyt stanu z URL Inspection API per adres (stany: v = werdykt, s = coverageState, c = ostatni crawl, d = dzień odczytu; od 06.11.2026). Skrypt nie wybiera ponownie adresu przez 14 dni, chyba że Google go od tego dnia nie odwiedził (wtedy wraca następnego dnia); adresu z PASS nie sprawdza przez 30 dni. Plik generowany — nie edytować ręcznie.",
-  "zaktualizowano": "2026-12-17"
+  "zaktualizowano": "2026-12-18"
  },
  "zgloszenia": {
   "2026-10-14": [
@@ -1039,6 +1039,23 @@
    "https://tylkoklocki.pl/zestaw/71871/",
    "https://tylkoklocki.pl/zestaw/72154/",
    "https://tylkoklocki.pl/zestaw/72157/"
+  ],
+  "2026-12-18": [
+   "https://tylkoklocki.pl/artykuly/lego-76466-kamien-filozoficzny-edycja-kolekcjonerska-recenzja/",
+   "https://tylkoklocki.pl/artykuly/lego-ideas-star-wars-i-marvel-fani-wybieraja-sposrod-15-projektow/",
+   "https://tylkoklocki.pl/serie/the-lego-movie/",
+   "https://tylkoklocki.pl/deale/deal-72160-pokemon-arcanine-minimum/",
+   "https://tylkoklocki.pl/zestaw/77260/",
+   "https://tylkoklocki.pl/zestaw/42229/",
+   "https://tylkoklocki.pl/zestaw/71849/",
+   "https://tylkoklocki.pl/zestaw/71870/",
+   "https://tylkoklocki.pl/zestaw/42214/",
+   "https://tylkoklocki.pl/zestaw/31167/",
+   "https://tylkoklocki.pl/zestaw/42231/",
+   "https://tylkoklocki.pl/zestaw/71862/",
+   "https://tylkoklocki.pl/zestaw/71871/",
+   "https://tylkoklocki.pl/zestaw/72154/",
+   "https://tylkoklocki.pl/zestaw/72157/"
   ]
  },
  "stany": {
@@ -1218,9 +1235,9 @@
   },
   "https://tylkoklocki.pl/serie/the-lego-movie/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/deale/deal-42689-domek-klubu-heartlake-minimum/": {
    "v": "PASS",
@@ -5442,9 +5459,9 @@
   },
   "https://tylkoklocki.pl/zestaw/77260/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/42207/": {
    "v": "PASS",
@@ -5454,9 +5471,9 @@
   },
   "https://tylkoklocki.pl/zestaw/42214/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/42224/": {
    "v": "PASS",
@@ -5472,15 +5489,15 @@
   },
   "https://tylkoklocki.pl/zestaw/42229/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/42231/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/42240/": {
    "v": "PASS",
@@ -5510,25 +5527,25 @@
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/artykuly/lego-ideas-star-wars-i-marvel-fani-wybieraja-sposrod-15-projektow/": {
    "v": "NEUTRAL",
    "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/deale/deal-72160-pokemon-arcanine-minimum/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/31167/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/43304/": {
    "v": "NEUTRAL",
@@ -5562,15 +5579,15 @@
   },
   "https://tylkoklocki.pl/zestaw/71849/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/71862/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/71864/": {
    "v": "PASS",
@@ -5580,15 +5597,15 @@
   },
   "https://tylkoklocki.pl/zestaw/71870/": {
    "v": "NEUTRAL",
-   "s": "URL is unknown to Google",
+   "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/71871/": {
    "v": "NEUTRAL",
-   "s": "Discovered - currently not indexed",
+   "s": "URL is unknown to Google",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/72038/": {
    "v": "PASS",
@@ -5600,13 +5617,13 @@
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/72157/": {
    "v": "NEUTRAL",
    "s": "Discovered - currently not indexed",
    "c": null,
-   "d": "2026-12-17"
+   "d": "2026-12-18"
   },
   "https://tylkoklocki.pl/zestaw/72161/": {
    "v": "NEUTRAL",

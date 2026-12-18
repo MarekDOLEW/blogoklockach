@@ -1,4 +1,4 @@
-# Kolejka „Poproś o zindeksowanie" — 2026-12-17
+# Kolejka „Poproś o zindeksowanie" — 2026-12-18
 
 Plik generowany przez `scripts/kolejka-indeksacji.mjs` — nie edytować ręcznie.
 
@@ -15,26 +15,24 @@ Na koniec napisz w rozmowie: ile adresów zgłoszonych, na którym przerwał lim
 
 ## Adresy na dziś
 
-1. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
-2. https://tylkoklocki.pl/zestaw/77260/ — URL is unknown to Google (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
-3. https://tylkoklocki.pl/zestaw/42214/ — URL is unknown to Google (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
-4. https://tylkoklocki.pl/zestaw/42229/ — URL is unknown to Google (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
-5. https://tylkoklocki.pl/zestaw/42231/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-16, Google nie odwiedził)
-6. https://tylkoklocki.pl/artykuly/lego-76466-kamien-filozoficzny-edycja-kolekcjonerska-recenzja/ — URL is unknown to Google
-7. https://tylkoklocki.pl/artykuly/lego-ideas-star-wars-i-marvel-fani-wybieraja-sposrod-15-projektow/ — URL is unknown to Google
-8. https://tylkoklocki.pl/deale/deal-72160-pokemon-arcanine-minimum/ — Discovered - currently not indexed
-9. https://tylkoklocki.pl/zestaw/31167/ — Discovered - currently not indexed
-10. https://tylkoklocki.pl/zestaw/71849/ — URL is unknown to Google
-11. https://tylkoklocki.pl/zestaw/71862/ — Discovered - currently not indexed
-12. https://tylkoklocki.pl/zestaw/71870/ — URL is unknown to Google
-13. https://tylkoklocki.pl/zestaw/71871/ — Discovered - currently not indexed
-14. https://tylkoklocki.pl/zestaw/72154/ — Discovered - currently not indexed
-15. https://tylkoklocki.pl/zestaw/72157/ — Discovered - currently not indexed
+1. https://tylkoklocki.pl/artykuly/lego-76466-kamien-filozoficzny-edycja-kolekcjonerska-recenzja/ — URL is unknown to Google (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+2. https://tylkoklocki.pl/artykuly/lego-ideas-star-wars-i-marvel-fani-wybieraja-sposrod-15-projektow/ — URL is unknown to Google (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+3. https://tylkoklocki.pl/serie/the-lego-movie/ — URL is unknown to Google (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+4. https://tylkoklocki.pl/deale/deal-72160-pokemon-arcanine-minimum/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+5. https://tylkoklocki.pl/zestaw/77260/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+6. https://tylkoklocki.pl/zestaw/42229/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+7. https://tylkoklocki.pl/zestaw/71849/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+8. https://tylkoklocki.pl/zestaw/71870/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+9. https://tylkoklocki.pl/zestaw/42214/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+10. https://tylkoklocki.pl/zestaw/31167/ — URL is unknown to Google (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+11. https://tylkoklocki.pl/zestaw/42231/ — URL is unknown to Google (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+12. https://tylkoklocki.pl/zestaw/71862/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+13. https://tylkoklocki.pl/zestaw/71871/ — URL is unknown to Google (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+14. https://tylkoklocki.pl/zestaw/72154/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
+15. https://tylkoklocki.pl/zestaw/72157/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-17, Google nie odwiedził)
 
 ## Stan sprawdzonych adresów
 
-Sprawdzone dziś w API: 50. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 5. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
-- Submitted and indexed: 17
+Sprawdzone dziś w API: 15. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 15. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
+- URL is unknown to Google: 6
 - Discovered - currently not indexed: 9
-- URL is unknown to Google: 7
-- Crawled - currently not indexed: 17
