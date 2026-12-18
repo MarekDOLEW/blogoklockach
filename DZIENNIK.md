@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-18 09:55 · SKRZYNKA · Tekst 0096 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit serwisu 4054e9f (repo tekstów 344aa84), powiadomienie wysłane, źródło (z 4 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
+- 0096 Aktualności: https://tylkoklocki.pl/artykuly/zamowienia-na-lego-pl-przed-swietami-do-21-grudnia-zwykla-wysylka/
+
 ## 2026-12-17 09:55 · SKRZYNKA · Tekst 0095 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit serwisu d6f354b (repo tekstów a60a667), powiadomienie wysłane, źródło (z 4 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
