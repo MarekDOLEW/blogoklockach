@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-15",
-    "liczba_pozycji": 258
+    "aktualizacja": "2026-12-18",
+    "liczba_pozycji": 259
   },
   "baza": [
     "10280",
@@ -3105,6 +3105,13 @@
       "seria": "Technic",
       "premiera": "2027",
       "dodano": "2026-12-12"
+    },
+    {
+      "nr": "50028",
+      "nazwa": "Rok Kozy",
+      "seria": "Seasonal",
+      "premiera": "2026",
+      "dodano": "2026-12-18"
     }
   ]
 }
