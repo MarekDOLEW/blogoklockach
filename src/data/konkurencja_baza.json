@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-17",
-  "przebieg": "scheduled 2026-12-17 07:00",
+  "ostatnia_aktualizacja": "2026-12-18",
+  "przebieg": "scheduled 2026-12-18 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 504,
+  "liczba_wpisow": 506,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-17 (Radar): NOWE OKNO GRATISOWE, wylapane z cudzego dopisku. fanklockow oznaczyl swoj mikroPoradnik o lampionie jako ZAKONCZONE (16.12) - to byl sygnal, zeby sprawdzic regulamin, i sprawdzenie dalo akcje, ktorej nikt u nich jeszcze nie opisal: gratis 40778 Zimowa altanka (245 el., 12+, wycena 99,99 zl) przy zakupach za CO NAJMNIEJ 625 zl, 17-24 grudnia, WYLACZNIE ONLINE. Prog wrocil z 330 na 625 zl, a akcja stracila LEGO Store i telefon. Kalendarz przepisany: nowa tabela, okno 9-16.12 zeszlo pod podnaglowek jako zakonczone (z zapisem, ze to byl najtanszy prog sezonu - upominek za 23% progu), naglowki i spis okien zaktualizowane, plus zdanie o tym, ze okno siega 24.12, a gwarancja dostawy przed Wigilia konczy sie 18-19.12. DOMKNIECIE SPRAWY Z LISTOPADA: ten sam numer 40778 krazyl 29.11 jako gratis Cyber Monday przy progu 625 zl; sprawdzilismy wtedy regulaminy i napisali, ze w polskich warunkach go nie ma - i to bylo prawda, a zestaw przyszedl trzy tygodnie pozniej z dokladnie tym progiem. Wniosek do kalendarza dopisany: doniesienie bywa trafne co do kwoty i nietrafne co do daty, wiec czekanie na regulamin nadal sie oplaca. LUKA W DANYCH: 40778 nie istnieje w sety.json, wiec w tabeli nie ma linku do huba - do Scouta. zklockow: brak nowego bloku siodmy dzien (ostatni 10.12). promoklocki: odcisk bez zmian, dwunasty dzien; sprawdzilem mimo napietych kredytow, bo decyzji o rzadszej kontroli nikt nie podjal."
+  "obserwacje_biezace": "2026-12-18 (Radar): domkniecie wczorajszego zlecenia i jeden fakt dolozony z wlasnych danych. Scout dopisal 40778 Zimowa altanka do sety.json (commit e333f28, wprost 'zlecenie Radaru z 17.12'), wiec tabela grudniowego okna ma juz link do huba zamiast golego numeru. Przy okazji ich wczorajszy tekst dal rzecz, ktorej my nie mielismy: 40778 byl gratisem juz w zeszlym sezonie swiatecznym. Sprawdzilem to w naszych danych, nie u nich - rocznik 2025, Seasonal, 245 elementow - i dopisalem do kalendarza zdanie, ze to NIE jest nowy zestaw, bo przy progu 625 zl pierwsze pytanie kolekcjonera brzmi 'czy juz tego nie mam'. Reszta dnia: ich wersja warunkow zgadza sie z regulaminem co do joty (625 zl, 17-24.12, tylko online), fanklockow wrzucil plotke o nowej serii 'Chilli' na 2027 (sama nazwa, bez numerow - za malo na /przecieki/) i odswiezyl dziesiec stron cyklu 2027. zklockow: brak nowego bloku osmy dzien. promoklocki: odcisk bez zmian, trzynasty dzien. Maila nie wysylam - nic nie zasluguje na piatke, a wczorajsza akcja jest juz opisana."
  },
  "publikacje": [
   {
@@ -5958,6 +5958,30 @@
    "ocena": "LUKA",
    "sklepy_linkowane": [],
    "notatki": "Drugi serwis w trzy dni bierze temat Marvela pod premiere filmu (faniklockow mial swoj 13.12). U nas pozycja z Radaru 14.12 jest w kolejce Piotra - Kontroler wymienil ja jako pierwsza z trzech propozycji. Nasz kat zostaje ten sam i nadal zaden z nich go nie ma: fala filmowa stoi w cenie katalogowej, rabaty siedza na starszych zestawach i na grudniowych wycofaniach."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "LEGO 40778 Zimowa Altanka powraca jako świąteczny gratis! Co warto kupić?",
+   "url": "https://faniklockow.pl/2026/12/17/lego-40778-zimowa-altanka-powraca-jako-swiateczny-gratis-co-warto-kupic/",
+   "data_publikacji": "2026-12-17",
+   "data_wykrycia": "2026-12-18",
+   "typ": "promocja",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [
+    "lego.com"
+   ],
+   "notatki": "Ich wersja wyszla tego samego dnia co nasza tabela i zgadza sie z regulaminem co do joty: 625 zl, 17-24.12, tylko sklep internetowy. Jedna rzecz mieli wczesniej od nas i warto ja bylo sprawdzic: pisza, ze 40778 byl gratisem juz w zeszlym sezonie swiatecznym. Potwierdzilem to WLASNYMI danymi (Scout dopisal numer wczoraj na zlecenie Radaru: rocznik 2025, Seasonal, 245 el.), wiec dopisalem do kalendarza zdanie, ze to nie jest nowy zestaw i czesc kolekcjonerow ma go z poprzedniej akcji."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Nowa seria LEGO na 2027 będzie… ostra? (Chilli)",
+   "url": "https://fanklockow.pl/nowa-seria-lego-chilli-2027/",
+   "data_publikacji": "2026-12-17",
+   "data_wykrycia": "2026-12-18",
+   "typ": "premiera",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Plotka o nowej serii 'Chilli' na 2027. U nas przecieki wchodza na /przecieki/ przez Scouta, gdy maja numer albo termin - sama nazwa serii bez numerow to za malo. Do obserwacji przy kolejnych falach 2027."
   }
  ],
  "obserwacje_strategiczne": {

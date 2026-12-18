@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-17"
+zaktualizowano: "2026-12-18"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -687,7 +687,9 @@ Wyjątkiem są zestawy w dystrybucji wyłącznie LEGO.com, oznaczone u nas jako 
 
 | Akcja | Warunek | Termin |
 |---|---|---|
-| gratis **40778 Zimowa altanka** (245 elementów, 12+, wycena LEGO 99,99 zł) | zakupy LEGO za **co najmniej 625 zł** | **17–24.12**, **wyłącznie zamówienia online** |
+| gratis [40778 Zimowa altanka](/zestaw/40778/) (245 elementów, 12+, wycena LEGO 99,99 zł) | zakupy LEGO za **co najmniej 625 zł** | **17–24.12**, **wyłącznie zamówienia online** |
+
+**To nie jest nowy zestaw.** [40778](/zestaw/40778/) ma w naszych danych rocznik **2025** i był gratisem już w zeszłym sezonie świątecznym, więc część kolekcjonerów ma go z poprzedniej akcji — przy progu 625 zł to pierwsza rzecz do sprawdzenia, zanim dołożysz cokolwiek do koszyka.
 
 Trzy rzeczy, które z tego wynikają. **Pierwsza: tańsze okno minęło.** Od 9 do 16 grudnia gratis szedł od 330 zł; teraz trzeba wydać prawie dwa razy tyle, żeby dostać upominek wart o 25 zł więcej. Kto planował mniejsze zamówienie i czekał, czekał na gorsze warunki. **Druga: ta akcja jest tylko online** — poprzednia obejmowała też LEGO Store i zamówienia telefoniczne, ta nie. **Trzecia i najważniejsza przed świętami: okno sięga 24 grudnia, ale [gwarancja dostawy przed Wigilią kończy się wcześniej](#grudzien-dostawy)** — w ostatnich dniach tej akcji gratis dostaniesz, prezent pod choinkę niekoniecznie.
 
