@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-18",
-  "przebieg": "scheduled 2026-12-18 07:00",
+  "ostatnia_aktualizacja": "2026-12-19",
+  "przebieg": "scheduled 2026-12-19 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 506,
+  "liczba_wpisow": 508,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-18 (Radar): domkniecie wczorajszego zlecenia i jeden fakt dolozony z wlasnych danych. Scout dopisal 40778 Zimowa altanka do sety.json (commit e333f28, wprost 'zlecenie Radaru z 17.12'), wiec tabela grudniowego okna ma juz link do huba zamiast golego numeru. Przy okazji ich wczorajszy tekst dal rzecz, ktorej my nie mielismy: 40778 byl gratisem juz w zeszlym sezonie swiatecznym. Sprawdzilem to w naszych danych, nie u nich - rocznik 2025, Seasonal, 245 elementow - i dopisalem do kalendarza zdanie, ze to NIE jest nowy zestaw, bo przy progu 625 zl pierwsze pytanie kolekcjonera brzmi 'czy juz tego nie mam'. Reszta dnia: ich wersja warunkow zgadza sie z regulaminem co do joty (625 zl, 17-24.12, tylko online), fanklockow wrzucil plotke o nowej serii 'Chilli' na 2027 (sama nazwa, bez numerow - za malo na /przecieki/) i odswiezyl dziesiec stron cyklu 2027. zklockow: brak nowego bloku osmy dzien. promoklocki: odcisk bez zmian, trzynasty dzien. Maila nie wysylam - nic nie zasluguje na piatke, a wczorajsza akcja jest juz opisana."
+  "obserwacje_biezace": "2026-12-19 (Radar): jedna rzecz do kalendarza i jedna obserwacja o kierunku konkurencji. (1) KOLEJNE OKNO ZAPOWIEDZIANE, ale nie przez nich - przez Scouta: jego dzisiejszy przebieg (158b7b8) dolozyl do 50028 Rok Kozy warunki z dwoch niemieckich zrodel (StoneWars i PromoBricks, 18.12): prog 70 euro, start pod koniec grudnia, przy czym jeden podaje 23.12, drugi 26.12, a konca nie podaje zaden. Dopisalem to do kalendarza jako DONIESIENIE, z linkiem do huba 50028 i z wyraznym zdaniem, ze na stronie promocji LEGO.com tej akcji jeszcze nie ma. Przy okazji dolozylem czytelnikowi argument z naszej wlasnej historii miesiaca: w grudniu progi zmienily sie trzy razy (625 -> 330 -> 625 zl) i zaden nie byl taki, jak zapowiadaly serwisy - wiec regulamin sprawdza sie w dniu zakupu. Przy okazji zmiana kotwicy: akapit o styczniu ma teraz #grudzien-styczen, a #grudzien-po-swietach wskazuje nowa sekcje (sprawdzilem, nic w repo do tej kotwicy nie linkowalo). (2) KONKURENCJA IDZIE W NARZEDZIA: fanklockow zaktualizowal swoj skaner QR do rozpoznawania minifigurek o serie 30 (71054). To ich trzecie narzedzie po mapie salonow i dwoch kalendarzach. Dla nas zerowe przelozenie na ruch zakupowy, ale kierunek warto widziec: oni buduja warstwe uzytkowa, my mamy huby z cenami i filtry wycofan. zklockow: brak nowego bloku dziewiaty dzien. promoklocki: odcisk bez zmian, czternasty dzien."
  },
  "publikacje": [
   {
@@ -5982,6 +5982,28 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Plotka o nowej serii 'Chilli' na 2027. U nas przecieki wchodza na /przecieki/ przez Scouta, gdy maja numer albo termin - sama nazwa serii bez numerow to za malo. Do obserwacji przy kolejnych falach 2027."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Aktualizacja naszego skanera QR: Seria 30 (71054)",
+   "url": "https://fanklockow.pl/aktualizacja-naszego-skanera-qr-seria-30-71054/",
+   "data_publikacji": "2026-12-18",
+   "data_wykrycia": "2026-12-19",
+   "typ": "produkt",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "NARZEDZIE, nie tresc: maja wlasny skaner kodow QR do rozpoznawania minifigurek z saszetek i wlasnie dodali do niego serie 30 (71054). To trzecie ich narzedzie po mapie salonow i dwoch kalendarzach - buduja warstwe uzytkowa wokol bloga. U nas odpowiednikiem sa huby z cenami i filtry wycofan; skanera nie mamy i nie jest to nasz kierunek (zera przelozenia na ruch zakupowy), ale warto widziec, ze oni ida w narzedzia, a nie tylko w teksty."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Bla, bla o klockach: podsumowanie roku 2026 w świecie LEGO (podcast)",
+   "url": "https://faniklockow.pl/2026/12/18/zapraszamy-na-kolejny-odcinek-z-cyklu-bla-bla-o-klockach-tym-razem-podsumujemy-rok-2026-w-swiecie-lego/",
+   "data_publikacji": "2026-12-18",
+   "data_wykrycia": "2026-12-19",
+   "typ": "inne",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Odcinek ich podcastu z podsumowaniem roku. Drugi serwis z podcastem (fanklockow ma KLOCkast) - format, ktorego nie mamy i nie planujemy."
   }
  ],
  "obserwacje_strategiczne": {

@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-19 07:05 · RADAR · Do zrobienia
+
+**Kolejne okno gratisowe zapowiedziane — i wszedł do kalendarza jako doniesienie, nie fakt.** Scout dołożył dziś do [50028 Rok Kozy](/zestaw/50028/) warunki z dwóch niemieckich źródeł (StoneWars i PromoBricks, 18.12): próg **70 euro**, start pod koniec grudnia — jeden podaje 23.12, drugi 26.12 — a końca nie podaje żaden.
+**Mamy?** — tak: [kalendarz](/kalendarz-promocji-lego/#grudzien-po-swietach) ma nową sekcję ze statusem „doniesienie", z linkiem do huba i z wyraźnym zdaniem, że na stronie promocji LEGO.com tej akcji jeszcze nie ma. Dołożyłem argument z własnej historii miesiąca: progi zmieniły się w grudniu trzy razy (625 → 330 → 625 zł) i **żaden nie był taki, jak zapowiadały serwisy**.
+**Zrobić:** — sprawdzić regulamin **23 i 26 grudnia** (dwie daty, bo źródła się rozchodzą) i wtedy przepisać sekcję na tabelę z warunkami; jeśli próg wyjdzie w okolicach 300 zł, to pierwsza sensowna akcja dla mniejszego zamówienia od czasu lampionu.
+**Kto:** — Code (weryfikacja 23.12 i 26.12)
+
+**Zmiana kotwicy w kalendarzu, do zapamiętania przy linkowaniu** — akapit o styczniu ma teraz `#grudzien-styczen`, a `#grudzien-po-swietach` wskazuje nową sekcję o gratisie noworocznym.
+**Mamy?** — sprawdziłem: nic w repo nie linkowało do starej kotwicy, więc nic się nie zepsuło.
+**Zrobić:** — nic; zapis na wypadek, gdyby ktoś szukał starego odsyłacza.
+**Kto:** — nikt
+
 ## 2026-12-19 05:10 · SCOUT · Do zrobienia
 
 **Nowe okno gratisowe LEGO tuż po świętach: 50028 Rok Kozy przy zamówieniu w sklepie internetowym, w Niemczech od 70 euro, start 23 albo 26 grudnia (źródła się różnią), koniec nieznany.**

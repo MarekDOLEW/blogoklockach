@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-18"
+zaktualizowano: "2026-12-19"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -745,7 +745,18 @@ progu 2500 zł — teraz jest niżej.
 
 W naszych danych **nie ma ani jednego zestawu z premierą w grudniu 2026**, podczas gdy listopad ma ich sześć – m.in. [11388 Wenecka dzielnica](/zestaw/11388/), [21375 Godzilla](/zestaw/21375/) i [21065 Sagrada Família](/zestaw/21065/). To stan naszej wiedzy na dziś, a nie obietnica producenta: zestaw może dojść. Praktyczny wniosek jest jednak taki, że **w grudniu kupuje się to, co już jest w sprzedaży**, a czekanie na nową falę nie ma na czym się oprzeć.
 
-<h3 id="grudzien-po-swietach">Czego o styczniu nie wiemy</h3>
+<h3 id="grudzien-po-swietach">Co po 24 grudnia: zapowiadany gratis noworoczny <span class="status status--maybe">doniesienie</span></h3>
+
+Okno z [Zimową altanką](#grudzien-punkty) kończy się 24 grudnia, a zaraz po nim ma ruszyć akcja
+noworoczna z gratisem [50028 Rok Kozy](/zestaw/50028/) (168 elementów, 8+). **Warunków dla Polski
+nie znamy**: dwa niemieckie serwisy branżowe (StoneWars i PromoBricks, 18 grudnia) podają próg
+**70 euro** i start pod koniec grudnia, ale rozchodzą się co do dnia — 23 albo 26 grudnia — a końca
+akcji nie podaje żaden. Na stronie promocji LEGO.com tej akcji jeszcze nie ma, więc do tabeli jej
+nie wstawiamy. Jeśli planujesz zakup między świętami a Nowym Rokiem, sprawdź regulamin w dniu
+zakupu: w grudniu progi zmieniały się trzy razy (625 → 330 → 625 zł) i żaden z nich nie był taki,
+jak zapowiadały serwisy.
+
+<h3 id="grudzien-styczen">Czego o styczniu nie wiemy</h3>
 
 Krąży opinia, że najgłębsze przeceny wycofywanych zestawów przychodzą dopiero po świętach. Możliwe, ale **nie mamy na to własnych danych** – notowania cen zbieramy od sierpnia 2026, więc nie widzieliśmy jeszcze ani jednego stycznia. Zamiast powtarzać cudzą obserwację, sprawdzimy to na własnych notowaniach i dopiszemy tu wynik. Do tego czasu zasada zostaje ostrożna: jeśli zestaw jest Ci potrzebny na święta, nie odkładaj zakupu w nadziei na styczniową przecenę.
 
