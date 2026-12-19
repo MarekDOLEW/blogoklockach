@@ -168,6 +168,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-19 05:10 · SCOUT · Do zrobienia
+
+**Nowe okno gratisowe LEGO tuż po świętach: 50028 Rok Kozy przy zamówieniu w sklepie internetowym, w Niemczech od 70 euro, start 23 albo 26 grudnia (źródła się różnią), koniec nieznany.**
+**Mamy?** — częściowo: zestaw jest w `sety.json` z pełną metryką i przepisanymi opisami (168 elementów, 8+, `premiera` 2026-12, `bez_rrp` z niemieckim progiem), ale [kalendarz promocji](/kalendarz-promocji-lego/) tego okna nie ma — grep po „50028" w `src/pages/kalendarz-promocji-lego.md` daje 0 trafień.
+**Zrobić:** — sprawdzić w przeglądarce na lego.pl (strona promocji / regulamin), jaki jest **polski próg zakupu** i dokładna data startu, i podać te dwie liczby do dziennika; dopiero z nimi okno wchodzi do kalendarza promocji i do opisu zestawu.
+**Kto:** — Cowork (przeglądarka)
+
+**Rok Kozy domyka dwunastoletnią serię gratisów na chiński Nowy Rok — to jedyny powód, dla którego ten mały zestaw jest tematem.**
+**Mamy?** — nie: tekstu o serii zodiakalnych GWP nie mamy, a lista do opisania w panelu ma 50028 od wczoraj (panel.tylkoklocki.pl/opisy#nowosci).
+**Zrobić:** — krótka forma o zamknięciu serii (dwunasty zestaw, poprzednik Rok Konia 40779 ze stycznia 2026, pierwszy europejski Rok Małpy 40207 z 2016, wszystkie bez naklejek) — do publikacji, gdy znany będzie polski próg zakupu, bo bez niego czytelnik nie wie, ile musi wydać.
+**Kto:** — Piotr (tekst)
+
 ## 2026-12-18 14:55 · SKRZYNKA · Tekst 0097 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit serwisu 40c21f3 (repo tekstów 28e34c9), powiadomienie wysłane, źródło (z 7 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
