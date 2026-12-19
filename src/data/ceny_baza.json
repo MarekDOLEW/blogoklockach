@@ -709,9 +709,9 @@
  "43296": {
   "nazwa": "Stitch i Strupka",
   "cena_katalogowa": 299.99,
-  "najnizsza_cena": 185,
-  "najnizsza_data": "2026-12-09",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 184.9,
+  "najnizsza_data": "2026-12-19",
+  "najnizsza_sklep": "allegro"
  },
  "71872": {
   "nazwa": "Bitwa z ultrasmokiem",
@@ -1570,8 +1570,8 @@
  "76417": {
   "nazwa": "Bank Gringotta — edycja kolekcjonerska",
   "cena_katalogowa": 1849.99,
-  "najnizsza_cena": 2919.99,
-  "najnizsza_data": "2026-11-09",
+  "najnizsza_cena": 2849.99,
+  "najnizsza_data": "2026-12-19",
   "najnizsza_sklep": "allegro"
  },
  "42143": {
@@ -6652,8 +6652,8 @@
  "40892": {
   "nazwa": "Kolekcja odznak z regionu Kanto",
   "cena_katalogowa": 129.99,
-  "najnizsza_cena": 565.66,
-  "najnizsza_data": "2026-12-18",
+  "najnizsza_cena": 565.55,
+  "najnizsza_data": "2026-12-19",
   "najnizsza_sklep": "allegro"
  },
  "76900": {
@@ -8140,8 +8140,8 @@
  "21585": {
   "nazwa": "Farma kurczaków",
   "cena_katalogowa": 81.99,
-  "najnizsza_cena": 51.3,
-  "najnizsza_data": "2026-11-20",
+  "najnizsza_cena": 48.9,
+  "najnizsza_data": "2026-12-19",
   "najnizsza_sklep": "allegro"
  },
  "21586": {
