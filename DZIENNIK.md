@@ -168,6 +168,11 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-19 14:55 · SKRZYNKA · Recenzje 036 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit serwisu 4460b27 (repo tekstów 2042085), powiadomienie wysłane, źródło (z 5 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
+- Recenzje 036 (75406 Wahadłowiec dowodzenia Kylo Rena): https://tylkoklocki.pl/artykuly/lego-75406-wahadlowiec-dowodzenia-kylo-rena-recenzja/
+
 ## 2026-12-19 07:05 · RADAR · Do zrobienia
 
 **Kolejne okno gratisowe zapowiedziane — i wszedł do kalendarza jako doniesienie, nie fakt.** Scout dołożył dziś do [50028 Rok Kozy](/zestaw/50028/) warunki z dwóch niemieckich źródeł (StoneWars i PromoBricks, 18.12): próg **70 euro**, start pod koniec grudnia — jeden podaje 23.12, drugi 26.12 — a końca nie podaje żaden.
