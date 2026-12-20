@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-19",
-  "przebieg": "scheduled 2026-12-19 07:00",
+  "ostatnia_aktualizacja": "2026-12-20",
+  "przebieg": "scheduled 2026-12-20 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 508,
+  "liczba_wpisow": 509,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-19 (Radar): jedna rzecz do kalendarza i jedna obserwacja o kierunku konkurencji. (1) KOLEJNE OKNO ZAPOWIEDZIANE, ale nie przez nich - przez Scouta: jego dzisiejszy przebieg (158b7b8) dolozyl do 50028 Rok Kozy warunki z dwoch niemieckich zrodel (StoneWars i PromoBricks, 18.12): prog 70 euro, start pod koniec grudnia, przy czym jeden podaje 23.12, drugi 26.12, a konca nie podaje zaden. Dopisalem to do kalendarza jako DONIESIENIE, z linkiem do huba 50028 i z wyraznym zdaniem, ze na stronie promocji LEGO.com tej akcji jeszcze nie ma. Przy okazji dolozylem czytelnikowi argument z naszej wlasnej historii miesiaca: w grudniu progi zmienily sie trzy razy (625 -> 330 -> 625 zl) i zaden nie byl taki, jak zapowiadaly serwisy - wiec regulamin sprawdza sie w dniu zakupu. Przy okazji zmiana kotwicy: akapit o styczniu ma teraz #grudzien-styczen, a #grudzien-po-swietach wskazuje nowa sekcje (sprawdzilem, nic w repo do tej kotwicy nie linkowalo). (2) KONKURENCJA IDZIE W NARZEDZIA: fanklockow zaktualizowal swoj skaner QR do rozpoznawania minifigurek o serie 30 (71054). To ich trzecie narzedzie po mapie salonow i dwoch kalendarzach. Dla nas zerowe przelozenie na ruch zakupowy, ale kierunek warto widziec: oni buduja warstwe uzytkowa, my mamy huby z cenami i filtry wycofan. zklockow: brak nowego bloku dziewiaty dzien. promoklocki: odcisk bez zmian, czternasty dzien."
+  "obserwacje_biezace": "2026-12-20 (Radar): jeden temat, za to dotyczy wiarygodnosci naszych tabel. Konkurencja wydala wieczorem trzy 'Okazje cenowe' i wszystkie trzy podaja ceny nizsze niz nasze: 10316 Rivendell 1689 zl wobec naszych 1979 (allegro, 19.12), 76269 Wieza Avengersow 1842,03 wobec naszych 2825,95 (allegro, 19.12; nasze minimum w ogole to LEGO.com 2149,99), 60367 Samolot 267,92 wobec naszego Smyka 284,49. Zanim to zglosilem, sprawdzilem swoja strone: scripts/feedy-lego.py bierze z feedu Allegro MINIMUM po ofertach (linia 468), wiec to nie jest blad wyboru oferty ani nieswiezosc - dane Allegro mamy z 19.12. Roznica siedzi miedzy FEEDEM AFILIACYJNYM a pelnym marketplace'em: feed obejmuje tylko czesc sprzedawcow, wiec najtansza oferta na stronie Allegro bywa poza nim. Ich cen nie weryfikowalem (strony Allegro nie czytamy, zgodnie z RUNBOOKIEM mamy tylko feed), ale skala - 290 zl na Rivendellu i blisko tysiac na Wiezy - jest za duza, zeby to zignorowac: czytelnik, ktory porowna nasza tabele z Allegro, zobaczy, ze u nas jest drozej. To pytanie o opis kolumny i o to, czy nie oznaczac wiersza Allegro jako 'oferta z programu partnerskiego', tak jak Ceneo jest oznaczone jako porownywarka. Do decyzji Marka. zklockow: brak nowego bloku dziesiaty dzien. promoklocki: odcisk bez zmian, pietnasty dzien."
  },
  "publikacje": [
   {
@@ -6004,6 +6004,20 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Odcinek ich podcastu z podsumowaniem roku. Drugi serwis z podcastem (fanklockow ma KLOCkast) - format, ktorego nie mamy i nie planujemy."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Trzy „Okazje cenowe” z 19.12: 10316 Rivendell, 76269 Wieża Avengersów, 60367 Samolot pasażerski",
+   "url": "https://faniklockow.pl/2026/12/19/okazja-cenowa-lotr-10316-rivendell-9/",
+   "data_publikacji": "2026-12-19",
+   "data_wykrycia": "2026-12-20",
+   "typ": "deal",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "allegro",
+    "amazon"
+   ],
+   "notatki": "Trzy wpisy jednego wieczoru i wszystkie trzy podaja ceny NIZSZE niz nasze tabele: 10316 Rivendell za 1689 zl na Allegro (u nas allegro 1979 zl, dane z 19.12), 76269 Wieza Avengersow za 1842,03 zl na Allegro (u nas allegro 2825,95 zl z 19.12, a najnizsza w ogole to LEGO.com 2149,99), 60367 Samolot za 267,92 zl (ich tekst mowi Amazon, a link prowadzi na Allegro; u nas najtaniej Smyk 284,49 z 11.12, historyczne minimum 269 zl z 17.11 w ME). ICH CEN NIE WERYFIKOWALEM - strony Allegro nie czytamy, mamy tylko feed. Sprawdzilem za to SWOJA strone: scripts/feedy-lego.py bierze z feedu Allegro MINIMUM po ofertach (linia 468), wiec to nie jest blad wyboru oferty - roznica siedzi miedzy feedem afiliacyjnym a pelnym marketplace'em. Dla czytelnika znaczy to tyle, ze nasza kolumna Allegro potrafi byc o kilkaset zlotych wyzsza od tego, co widzi na Allegro."
   }
  ],
  "obserwacje_strategiczne": {

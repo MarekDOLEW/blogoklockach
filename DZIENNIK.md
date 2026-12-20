@@ -168,6 +168,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-20 07:05 · RADAR · Do zrobienia
+
+**faniklockow.pl · 19.12** — trzy „Okazje cenowe" jednego wieczoru i **wszystkie trzy podają ceny niższe niż nasze tabele**: [10316 Rivendell](/zestaw/10316/) za 1689 zł na Allegro (u nas Allegro 1979 zł, dane z 19.12), [76269 Wieża Avengersów](/zestaw/76269/) za 1842,03 zł na Allegro (u nas Allegro 2825,95 zł z 19.12, a nasze minimum w ogóle to LEGO.com 2149,99), [60367 Samolot pasażerski](/zestaw/60367/) za 267,92 zł (ich tekst mówi Amazon, a link prowadzi na Allegro; u nas najtaniej Smyk 284,49 zł z 11.12).
+**Mamy?** — dane mamy świeże i wybór oferty jest poprawny: sprawdziłem `scripts/feedy-lego.py` i z feedu Allegro bierzemy **minimum po ofertach** (linia 468), a daty to 19.12. Różnica siedzi gdzie indziej — **między feedem afiliacyjnym a pełnym marketplace'em**: feed obejmuje tylko część sprzedawców, więc najtańsza oferta widoczna na Allegro bywa poza nim. Ich cen nie weryfikowałem, bo strony Allegro nie czytamy (RUNBOOK: mamy tylko feed).
+**Zrobić:** — decyzja o opisie wiersza Allegro w tabelach cen: czy nie oznaczyć go jako „oferta z programu partnerskiego", tak jak Ceneo jest oznaczone jako porównywarka i wyłączone z „najniższej ceny". Skala tych trzech przypadków (290 zł na Rivendellu, blisko tysiąc na Wieży) jest za duża, żeby czytelnik, który porówna naszą tabelę z Allegro, uznał ją za wiarygodną.
+**Kto:** — Marek (decyzja), potem Code (komponent)
+
 ## 2026-12-20 05:15 · SCOUT · Do zrobienia
 
 **W kolejce redakcyjnej siedzi 16 pozycji, które nie są zestawami: breloki z serii „Gadżety" (854114–854328), puzzle 5007851, komponenty Power Functions (88012, 88013, 88015) i zbiorczy 5007061 — wszystkie trafiły tam jako „zestawy bez ceny katalogowej".**
