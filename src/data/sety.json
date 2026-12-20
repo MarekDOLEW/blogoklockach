@@ -50754,12 +50754,13 @@
  "71054": {
   "nazwa": "Seria 30",
   "seria": "Minifigurki",
-  "cena_katalogowa": null,
-  "elementy": null,
+  "cena_katalogowa": 16.79,
+  "elementy": 9,
+  "wiek": "6+",
   "premiera": "2027-01",
-  "opis": "Trzydziesta seria kolekcjonerskich minifigurek: dwanaście wzorów w losowych saszetkach, premiera 1 stycznia 2027 roku. Jedna saszetka kosztuje 3,99 euro.",
-  "dla_rodzica": "Saszetki kupuje się „na ślepo” — figurka w środku jest losowa, co bywa źródłem rozczarowania u młodszych dzieci. Pełny komplet to dwanaście figurek, więc zebranie wszystkich wymaga kilkudziesięciu saszetek albo wymiany z innymi zbieraczami. Wieku LEGO dla tej serii jeszcze nie podało.",
-  "dla_afol": "Cena jednej saszetki w strefie euro to 3,99 euro, a w Stanach 4,99 dolara. Seria liczy dwanaście wzorów, ale które postacie się w niej znajdą, LEGO ujawnia dopiero przy premierze; liczby elementów w figurce nie publikuje w ogóle. Polskiej ceny katalogowej LEGO jeszcze nie podało.",
+  "opis": "Trzydziesta seria kolekcjonerskich minifigurek: dwanaście postaci, po jednej losowej w opakowaniu z dziewięciu elementów. Premiera 1 stycznia 2027 roku, cena katalogowa 16,79 zł za opakowanie.",
+  "dla_rodzica": "Opakowania kupuje się „na ślepo” — figurka w środku jest losowa, co bywa źródłem rozczarowania u młodszych dzieci. Pełny komplet to dwanaście postaci, więc zebranie wszystkich wymaga kilkudziesięciu opakowań albo wymiany z innymi zbieraczami. LEGO oznaczyło serię od 6 lat.",
+  "dla_afol": "Cena katalogowa 16,79 zł za opakowanie jest o 30 groszy wyższa od serii 29 (16,49 zł); w strefie euro to 3,99 euro, w Stanach 4,99 dolara. Seria liczy dwanaście postaci, wśród nich rycerza z krukiem w herbie, gondoliera i panią z corgim. Jubileuszowy numer serii nie zmienia formatu: dalej jedno opakowanie, jedna losowa figurka, bez okienka pozwalającego sprawdzić zawartość.",
   "oferty": []
  },
  "71055": {
