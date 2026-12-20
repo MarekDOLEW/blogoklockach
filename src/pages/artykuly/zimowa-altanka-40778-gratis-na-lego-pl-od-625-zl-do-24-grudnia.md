@@ -12,6 +12,8 @@ zestawy: ["40778"]
 
 Od 17 grudnia 2026 roku LEGO.pl dodaje zestaw 40778 Zimowa altanka do zamówień internetowych o wartości co najmniej 625 zł. Akcja jest oficjalna i według regulaminu LEGO.pl potrwa do 24 grudnia albo do wyczerpania zapasów upominków.
 
+**Aktualizacja (20 grudnia 2026):** LEGO.pl podało terminy zamówień na święta. Żeby paczka przyszła przed Bożym Narodzeniem, trzeba złożyć zamówienie najpóźniej 21 grudnia do 14:00 przy wysyłce standardowej albo 22 grudnia do 13:00 przy dostawie następnego dnia (pod część kodów pocztowych paczka jedzie 1–2 dni robocze). Upominek jest dodawany do 24 grudnia, ale zamówienia złożone 23 i 24 grudnia najpewniej dotrą już po świętach. Więcej w artykule [Zamówienia na LEGO.pl przed świętami](/artykuly/zamowienia-na-lego-pl-przed-swietami-do-21-grudnia-zwykla-wysylka/).
+
 ![LEGO 40778 Zimowa altanka – gotowy model z trzema minifigurkami muzyków](/zdjecia/artykuly/zimowa-altanka-40778-gratis-na-lego-pl-od-625-zl-do-24-grudnia/1.webp)
 ## Zimowa altanka z 245 elementów
 
