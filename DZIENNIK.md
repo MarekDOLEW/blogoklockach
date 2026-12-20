@@ -387,6 +387,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Zrobić:** — zweryfikować cenę katalogową 40892 (LEGO.com/katalog) i poprawić `cena_katalogowa` w `src/data/ceny_baza.json` (prawdopodobnie ~599,99)
 **Kto:** — Code
 ↻ 13.12: nadal aktualne — ta sama klasa błędu w dwóch kolejnych zestawach: 40891 Stranger Things Stacja radiowa (RRP 109,99 vs rynek ~450) i 40917 Mroczny miecz (RRP 124,99 vs rynek ~172); poprawić wszystkie trzy za jednym razem.
+↻ 20.12: nadal aktualne — czwarty przypadek: 40893 Lord of the Rings (RRP 124,99 vs rynek ~650); do poprawki razem z 40892/40891/40917.
 
 ## 2026-12-12 07:05 · RADAR · Do zrobienia
 

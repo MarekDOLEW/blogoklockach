@@ -709,8 +709,8 @@
  "43296": {
   "nazwa": "Stitch i Strupka",
   "cena_katalogowa": 299.99,
-  "najnizsza_cena": 184.9,
-  "najnizsza_data": "2026-12-19",
+  "najnizsza_cena": 184.25,
+  "najnizsza_data": "2026-12-20",
   "najnizsza_sklep": "allegro"
  },
  "71872": {
@@ -989,9 +989,9 @@
  "71871": {
   "nazwa": "Bitwa o Smocze Ostrze",
   "cena_katalogowa": 379.99,
-  "najnizsza_cena": 238.99,
-  "najnizsza_data": "2026-08-28",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 219,
+  "najnizsza_data": "2026-12-20",
+  "najnizsza_sklep": "mediaexpert"
  },
  "11216": {
   "nazwa": "Babunie z Bingo i Blue",
@@ -6190,8 +6190,8 @@
  "40893": {
   "nazwa": "Grond",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 698.99,
-  "najnizsza_data": "2026-09-19",
+  "najnizsza_cena": 649.99,
+  "najnizsza_data": "2026-12-20",
   "najnizsza_sklep": "allegro"
  },
  "42201": {
@@ -6512,8 +6512,8 @@
  "43185": {
   "nazwa": "Łódź Bouna",
   "cena_katalogowa": 229.99,
-  "najnizsza_cena": 173.99,
-  "najnizsza_data": "2026-12-14",
+  "najnizsza_cena": 169,
+  "najnizsza_data": "2026-12-20",
   "najnizsza_sklep": "allegro"
  },
  "71839": {
@@ -8497,8 +8497,8 @@
  "31171": {
   "nazwa": "Dzikie zwierzęta: dumny nosorożec z ptakami",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 218,
-  "najnizsza_data": "2026-09-18",
+  "najnizsza_cena": 215.89,
+  "najnizsza_data": "2026-12-20",
   "najnizsza_sklep": "allegro"
  },
  "31172": {
@@ -8539,8 +8539,8 @@
  "40674": {
   "nazwa": "Stitch",
   "cena_katalogowa": 54.99,
-  "najnizsza_cena": 54.96,
-  "najnizsza_data": "2026-12-09",
+  "najnizsza_cena": 54.49,
+  "najnizsza_data": "2026-12-20",
   "najnizsza_sklep": "allegro"
  },
  "40708": {
@@ -8588,8 +8588,8 @@
  "40801": {
   "nazwa": "Figurki Dustina, Mike'a, Willa i Lucasa",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 158,
-  "najnizsza_data": "2026-12-17",
+  "najnizsza_cena": 154.74,
+  "najnizsza_data": "2026-12-20",
   "najnizsza_sklep": "allegro"
  },
  "40802": {
@@ -8924,8 +8924,8 @@
  "75691": {
   "nazwa": "Glinda & Elphaba Bookends",
   "cena_katalogowa": 519.99,
-  "najnizsza_cena": 389,
-  "najnizsza_data": "2026-11-20",
+  "najnizsza_cena": 388,
+  "najnizsza_data": "2026-12-20",
   "najnizsza_sklep": "allegro"
  },
  "80040": {
