@@ -168,6 +168,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-20 05:15 · SCOUT · Do zrobienia
+
+**W kolejce redakcyjnej siedzi 16 pozycji, które nie są zestawami: breloki z serii „Gadżety" (854114–854328), puzzle 5007851, komponenty Power Functions (88012, 88013, 88015) i zbiorczy 5007061 — wszystkie trafiły tam jako „zestawy bez ceny katalogowej".**
+**Mamy?** — tak, i to jest problem: arkusz `materialy/kolejka-redakcyjna.xlsx` (wygenerowany 11.12) zawiera wszystkie te numery — sprawdzone dziś wprost w arkuszu, znalezione m.in. 854305, 854312, 854328, 88012, 88013, 5007061. W moim raporcie luk stoją od trzech przebiegów i będą stać dalej, bo nic ich nie odsiewa.
+**Zrobić:** — odsiać w `scripts/kolejka-redakcyjna.py` (i w liczeniu luk) serie „Gadżety" i „Power Functions" oraz numery 5007xxx, albo zdecydować inaczej. Uwaga: `bez_rrp` się tu **nie** nadaje — breloki LEGO mają własną cenę katalogową, więc wpisanie im „nigdy nie miały polskiej ceny" byłoby nieprawdą; to filtr, nie wyjątek cenowy.
+**Kto:** — Code (skrypt)
+
 ## 2026-12-19 14:55 · SKRZYNKA · Recenzje 036 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty, commit serwisu 4460b27 (repo tekstów 2042085), powiadomienie wysłane, źródło (z 5 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
@@ -396,6 +403,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: tekst mówi „oficjalnie, 16,79 zł”, a `przecieki.json` ma wpis 71054 z pewnością „niska” bez rozstrzygnięcia, w `sety.json` brak ceny katalogowej
 **Zrobić:** — rozstrzygnąć przeciek 71054 (potwierdzony) i dopisać cenę katalogową 16,79 zł w `sety.json` po sprawdzeniu karty LEGO.pl
 **Kto:** — Scout (następny przebieg)
+→ zamknięte 2026-12-20: `sety.json` ma 16,79 zł, 9 elementów i wiek 6+, przeciek 71054 rozstrzygnięty jako potwierdzony (pewność bez zmian), opisy przepisane na dwanaście postaci i premierę 1 stycznia 2027.
 
 ## 2026-12-11 08:55 · SKRZYNKA · 0086 nowy, 0085 zaktualizowany (GitHub)
 
@@ -431,6 +439,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: oba numery od dziś w `sety.json` z hubami, ale bez liczby elementów, bez wieku i bez polskiej ceny — LEGO nie publikuje tych danych dla serii kolekcjonerskich przed premierą, a składu serii też jeszcze nie pokazało.
 **Zrobić:** — krótka forma o obu seriach pod frazy „minifigurki seria 30” i „bolidy F1 LEGO saszetki”, z wyraźnym ostrzeżeniem o losowości saszetek; pełny skład obu serii dopisze Scout, gdy LEGO go poda.
 **Kto:** — Piotr (tekst)
+↻ 2026-12-20: nadal aktualne — dla 71054 dane są już komplet (16,79 zł, 9 elementów, 6+, dwanaście postaci, premiera 1 stycznia 2027), więc tekst o tej serii można pisać od ręki; 71055 dalej bez ceny, wieku i składu.
 
 ## 2026-12-10 08:55 · SKRZYNKA · 0080 i 0084–0085 nowe; 0081–0083 i 032 zaktualizowane (GitHub)
 
