@@ -3,7 +3,7 @@
   "opis": "Karty katalogowo-sprzedażowe zestawów: akapity opisu + FAQ. Renderowane na /zestaw/<nr>/ POD tabelą cen.",
   "zrodlo": "teksty Piotra Maculewicza (docx), przetworzone: usunięte odwołania do danych historycznych (nie mamy ich), dopisane akapity redakcyjne wg progu elementów (501-1200: +1, 1201+: +2), placeholdery zamienione na linki wewnętrzne",
   "pola": "akapity[] (HTML z linkami), faq[{q,a}], metryka{}, elementy, seria, nazwa",
-  "zaktualizowano": "2026-12-06",
+  "zaktualizowano": "2026-12-20",
   "serie_wgrane": [
    "Animal Crossing",
    "Architecture",
@@ -15597,49 +15597,43 @@
   "nazwa": "Skrzydłokwiat",
   "elementy": 474,
   "akapity": [
-   "LEGO Botanicals 11504 Skrzydłokwiat to dekoracyjna roślina doniczkowa z 2026 roku. Roślina przedstawia dwa zwinięte pąki, dwa częściowo otwarte i dwa w pełni rozwinięte białe kwiaty pośród szerokich liści.",
-   "Przebarwiona marchew tworzy kolbę częściowo otwartych kwiatów, a element popcornu detal w rozkwitniętych okazach. Doniczka jest częścią modelu.",
-   "Skrzydłokwiat stanowi zwartą dekorację bez potrzeby dobierania wazonu. Największą wartość daje pomysłowe użycie części i zróżnicowanie etapów kwitnienia. Gotową kompozycję można delikatnie przearanżować dzięki ruchomym łodygom, liściom i płatkom. Przy ocenie ważniejsze od funkcji zabawowych są proporcje, kolorystyka oraz sposób prezentacji w domowym wnętrzu. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie."
+   "Skrzydłokwiat z serii LEGO Botanicals pokazuje roślinę w trzech fazach kwitnienia: dwa zwinięte pąki, dwa częściowo otwarte kwiaty i dwa w pełnym rozkwicie.",
+   "Ciekawostką są nietypowe części: przemalowana marchewka udaje kolbę na półotwartym kwiecie, a element popcornu wieńczy kolbę kwiatu w pełni rozwiniętego. Roślina stoi w brzoskwiniowej doniczce i ma 30 cm wysokości, 25 cm szerokości oraz 22 cm głębokości.",
+   "Zestaw Skrzydłokwiat (11504) jest nowością z 2026 roku, liczy 474 elementy i jest przeznaczony dla dorosłych. Sprawdzi się jako dekoracja domu lub biura albo prezent na parapetówkę, walentynki czy Dzień Matki. Na półce można go zestawić z innymi roślinami z tej kolekcji, w której są m.in. róże i drzewka bonsai."
   ],
   "metryka": {
    "Numer": "11504",
    "Nazwa": "Skrzydłokwiat",
-   "Seria": "LEGO Botanicals",
-   "Premiera": "1 stycznia 2026",
+   "Seria": "Botanicals",
+   "Premiera": "2026",
    "Liczba elementów": "474",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,53 zł",
-   "Typ zestawu": "dekoracyjna roślina doniczkowa",
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,53 zł",
+   "Typ zestawu": "dekoracyjny",
    "Kolekcja / system": "LEGO Botanicals",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 11504?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Na ile LEGO wyceniło Skrzydłokwiat?",
+    "a": "Na 249,99 zł – to aktualna cena katalogowa w Polsce. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,53 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Przy którym kwiecie użyto marchewki?",
+    "a": "Przy częściowo otwartym – przemalowana marchewka imituje tam kolbę; szczyt kolby kwiatu w pełnym rozkwicie tworzy element popcornu."
+   },
+   {
+    "q": "Jakich faz kwitnienia dotyczy model?",
+    "a": "Trzech: zwiniętych pąków, kwiatów częściowo otwartych i kwiatów w pełnym rozkwicie, po dwa z każdego rodzaju."
+   },
+   {
+    "q": "Jakiej wysokości jest skrzydłokwiat?",
+    "a": "Ma 30 cm wysokości, 25 cm szerokości i 22 cm głębokości."
    },
    {
     "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Botanicals w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/botanicals/\">zobacz wszystkie zestawy LEGO Botanicals</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 11504?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 11504 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanicals. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/botanicals/\">zobacz wszystkie zestawy LEGO Botanicals</a>."
+    "a": "Klon palmowy bonsai (10348) kosztuje tyle samo i ma identyczną liczbę elementów, 474; Bukiet z polnych kwiatów (10313) za 249,99 zł daje 939 elementów, ale bez wazonu. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
    }
   ]
  },
@@ -31953,106 +31947,94 @@
   ]
  },
  "10313": {
-  "seria": "Icons",
-  "nazwa": "Botanicals Bukiet z polnych kwiatów",
+  "seria": "Botanicals",
+  "nazwa": "Bukiet z polnych kwiatów",
   "elementy": 939,
   "akapity": [
-   "LEGO Icons 10313 Botanicals Bukiet z polnych kwiatów to dekoracyjny bukiet z 2023 roku. Kompozycja odtwarza polne kwiaty, między innymi chabry, lawendę, maki, łubin i skórzaste paprocie.",
-   "Szesnaście regulowanych łodyg można dzielić między różne wazony i łączyć z innymi zestawami botanicznymi. W komplecie nie ma naczynia.",
-   "Bogata kolorystyka i różne wysokości tworzą swobodniejszy efekt niż w klasycznym bukiecie róż. Model służy wyłącznie do aranżacji i ekspozycji. To model pomyślany głównie jako spokojny projekt konstrukcyjny i dekoracja. Jego wartość wynika z rozpoznawalnego tematu, zastosowanych technik oraz jakości gotowej sylwetki. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Botanical Collection”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem. Przed zakupem dobrze jest uwzględnić nie tylko liczbę klocków, lecz także funkcje, elementy charakterystyczne i przestrzeń potrzebną po zakończeniu budowy. To szczególnie ważne, gdy model ma pozostać na stałej ekspozycji.",
-   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 17. co do wielkości. Za element płaci się tu katalogowo 0,27 zł, przy typowych dla serii 0,45 zł."
+   "Bukiet z polnych kwiatów łączy osiem gatunków roślin: chabry, lawendę, maki walijskie, trybulę leśną, paproć skórzastą, gerbery, ostróżki i łubin. Całość zbudowano wyłącznie ze szczegółowych klocków LEGO, dlatego kwiaty nie więdną i nie wymagają podlewania. Kompozycja może ozdobić każde pomieszczenie.",
+   "Kwiaty rozpisano na 16 pojedynczych łodyg o regulowanej wysokości, dzięki czemu kompozycję można układać na różne sposoby. Łodygi mają różną długość – na przykład prosta łodyga ostróżki ma 47 cm. Wazonu w zestawie nie ma, bukiet wstawia się do własnego naczynia. Budowanie i poznawanie kolejnych gatunków to według LEGO zajęcie na wiele godzin, w sam raz dla początkujących florystów i wielbicieli kwiatów.",
+   "Model 10313 z kolekcji LEGO Botanicals pojawił się w 2023 roku. Składa się z 939 elementów i jest przeznaczony dla dorosłych. Bukiet da się połączyć z zestawem Bukiet kwiatów (10280), tworząc jedną dużą kompozycję albo dwie osobne. Według LEGO to prezent, dzięki któremu floryści i miłośnicy kwiatów mogą rozwijać swoją pasję.",
+   "Gdyby stanął obok 22 zestawów LEGO Botanicals z 2026 roku, byłby 16. co do wielkości. Za element płaci się tu katalogowo 0,27 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "10313",
-   "Nazwa": "Botanicals Bukiet z polnych kwiatów",
-   "Seria": "LEGO Icons",
-   "Premiera": "1 lutego 2023",
+   "Nazwa": "Bukiet z polnych kwiatów",
+   "Seria": "Botanicals",
+   "Premiera": "2023",
    "Liczba elementów": "939",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,27 zł",
-   "Typ zestawu": "dekoracyjny bukiet",
-   "Kolekcja / system": "LEGO Botanical Collection",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,27 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10313?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Za ile LEGO sprzedaje Bukiet z polnych kwiatów?",
+    "a": "Cena katalogowa to 249,99 zł; uczestnicy programu LEGO Insiders dostają za ten zakup 375 punktów. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,27 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Z jakich kwiatów składa się bukiet?",
+    "a": "Z ośmiu gatunków: chabrów, lawendy, maków walijskich, trybuli leśnej, paproci skórzastej, gerber, ostróżek i łubinu."
    },
    {
-    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Icons w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Do jakiego wazonu wstawić kwiaty?",
+    "a": "Do własnego – wazonu w zestawie nie ma."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Jakiej długości jest łodyga ostróżki?",
+    "a": "Prosta łodyga ostróżki ma 47 cm; pozostałe łodygi mają różne długości."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 10313?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10313 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanical Collection. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Pokrewne są pozostałe bukiety z kolekcji Botanicals dla dorosłych. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
    }
   ]
  },
  "10328": {
-  "seria": "Icons",
-  "nazwa": "Botanicals Bukiet róż",
+  "seria": "Botanicals",
+  "nazwa": "Bukiet róż",
   "elementy": 822,
   "akapity": [
-   "LEGO Icons 10328 Botanicals Bukiet róż to dekoracyjny bukiet róż z 2024 roku. Bukiet obejmuje dwanaście czerwonych róż w trzech fazach rozkwitu oraz gałązki białej gipsówki.",
-   "Długie zielone łodygi można układać w dowolnym wazonie, a zróżnicowane pąki nadają kompozycji bardziej naturalny rytm.",
-   "To elegancki model ekspozycyjny bez wazonu i funkcji zabawowych. Powtarzalność róż jest celowa i pozwala budować kilka kwiatów równolegle. To model pomyślany głównie jako spokojny projekt konstrukcyjny i dekoracja. Jego wartość wynika z rozpoznawalnego tematu, zastosowanych technik oraz jakości gotowej sylwetki. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Botanical Collection”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem. Przed zakupem dobrze jest uwzględnić nie tylko liczbę klocków, lecz także funkcje, elementy charakterystyczne i przestrzeń potrzebną po zakończeniu budowy. To szczególnie ważne, gdy model ma pozostać na stałej ekspozycji.",
-   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 18. co do wielkości. Za element płaci się tu katalogowo 0,30 zł, przy typowych dla serii 0,45 zł."
+   "Dwanaście czerwonych róż w trzech fazach rozwoju – po cztery w pełnym rozkwicie, rozkwitające i w pąkach – tworzy Bukiet róż z kolekcji LEGO Botanicals.",
+   "Każdy kwiat ma długą, zieloną łodygę, więc bukiet można elegancko ułożyć w wazonie. Kompozycję uzupełniają cztery gałązki gipsówki z drobnymi białymi kwiatkami. Najwyższa róża ma ponad 31 cm długości. LEGO opisuje całość jako wiosenny bukiet, który wnosi do wnętrza odrobinę koloru. Bukiet łączy się też z innymi kwiatowymi zestawami LEGO w większe kompozycje.",
+   "Model 10328 ukazał się w 2024 roku, jeszcze pod szyldem LEGO Icons, a dziś LEGO zalicza go do Botanicals. Liczy 822 elementy i jest przeznaczony dla dorosłych, którzy szukają relaksującego projektu albo prezentu na walentynki, Dzień Matki, urodziny czy rocznicę ślubu. Budowę można potraktować jako zajęcie na spokojny wieczór albo wspólny projekt z rodziną czy przyjaciółmi. Zestaw spodoba się też osobom, które interesują się roślinami i różnymi gatunkami kwiatów. Gotowe róże stają się dekoracją domu lub biura.",
+   "Gdyby stanął obok 22 zestawów LEGO Botanicals z 2026 roku, byłby 17. co do wielkości. Za element płaci się tu katalogowo 0,30 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "10328",
-   "Nazwa": "Botanicals Bukiet róż",
-   "Seria": "LEGO Icons",
-   "Premiera": "1 stycznia 2024",
+   "Nazwa": "Bukiet róż",
+   "Seria": "Botanicals",
+   "Premiera": "2024",
    "Liczba elementów": "822",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,30 zł",
-   "Typ zestawu": "dekoracyjny bukiet róż",
-   "Kolekcja / system": "LEGO Botanical Collection",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,30 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10328?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaką cenę katalogową ma Bukiet róż?",
+    "a": "249,99 zł, tyle samo co Bukiet z polnych kwiatów z tej kolekcji. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,30 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Z ilu róż składa się bukiet?",
+    "a": "Z dwunastu: czterech w pełnym rozkwicie, czterech rozkwitających i czterech pąków."
    },
    {
-    "q": "Jaki zestaw LEGO Icons warto kupić zamiast tego modelu?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Które kwiaty towarzyszą różom w bukiecie?",
+    "a": "Cztery gałązki gipsówki z drobnymi białymi kwiatkami."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Komu LEGO poleca bukiet?",
+    "a": "Dorosłym, także jako prezent na walentynki, Dzień Matki, urodziny czy rocznicę ślubu."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 10328?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10328 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanical Collection. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "W tej samej cenie, 249,99 zł, są Bukiet z polnych kwiatów (10313) z ośmioma gatunkami kwiatów i Skrzydłokwiat (11504) w brzoskwiniowej doniczce. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
    }
   ]
  },
@@ -32217,49 +32199,43 @@
   "nazwa": "Klon palmowy bonsai",
   "elementy": 474,
   "akapity": [
-   "LEGO Botanicals 10348 Klon palmowy bonsai to dekoracyjne drzewko bonsai z 2025 roku. Niewielkie drzewko ma rozłożystą koronę w czerwonych i bursztynowych odcieniach oraz ciemnozieloną donicę.",
-   "Gałęzie i liście można subtelnie ustawiać, korygując kształt korony. Widoczne korzenie i warstwa podłoża wzmacniają wrażenie miniaturowego drzewa.",
-   "Model zajmuje mniej miejsca niż bukiety i dobrze działa jako całoroczna dekoracja biurka. Nie zawiera mechanizmów ani postaci. Gotową kompozycję można delikatnie przearanżować dzięki ruchomym łodygom, liściom i płatkom. Przy ocenie ważniejsze od funkcji zabawowych są proporcje, kolorystyka oraz sposób prezentacji w domowym wnętrzu. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie."
+   "Klon palmowy bonsai z serii LEGO Botanicals odtwarza drzewko w jesiennych barwach: korona ma czerwone i bursztynowe liście, a całość stoi w ciemnozielonej doniczce.",
+   "Gotowe drzewko ma 24 cm wysokości, 22 cm szerokości i 26 cm głębokości. Jako dekoracja domu lub biura nie więdnie i nie wymaga podlewania, a w ekspozycji można je zestawić z innymi drzewami i kwiatami z tej samej kolekcji.",
+   "Numer 10348 trafił do sprzedaży w 2025 roku i obejmuje 474 elementy. To zestaw dla dorosłych miłośników roślin i przyrody, który LEGO proponuje też jako prezent na parapetówkę lub urodziny. Klony palmowe uchodzą bowiem za symbol pokoju i równowagi, a także szczęścia i pomyślności."
   ],
   "metryka": {
    "Numer": "10348",
    "Nazwa": "Klon palmowy bonsai",
-   "Seria": "LEGO Botanicals",
-   "Premiera": "1 czerwca 2025",
+   "Seria": "Botanicals",
+   "Premiera": "2025",
    "Liczba elementów": "474",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,53 zł",
-   "Typ zestawu": "dekoracyjne drzewko bonsai",
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,53 zł",
+   "Typ zestawu": "dekoracyjny",
    "Kolekcja / system": "LEGO Botanicals",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10348?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Po ile LEGO sprzedaje Klon palmowy bonsai?",
+    "a": "Za 249,99 zł; to cena katalogowa w Polsce. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,53 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jakiego koloru są liście?",
+    "a": "Czerwonego i bursztynowego, jak u jesiennego klonu."
    },
    {
-    "q": "Jaki zestaw LEGO Botanicals warto kupić zamiast tego modelu?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/botanicals/\">zobacz wszystkie zestawy LEGO Botanicals</a>."
+    "q": "Gdzie postawić drzewko?",
+    "a": "W salonie lub w biurze; to dekoracja, która nie więdnie i nie wymaga podlewania."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Dla kogo jest ten zestaw?",
+    "a": "Dla dorosłych, którzy lubią rośliny i przyrodę."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 10348?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10348 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanicals. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/botanicals/\">zobacz wszystkie zestawy LEGO Botanicals</a>."
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Najbliżej są inne drzewka bonsai z kolekcji Botanicals. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
    }
   ]
  },
@@ -123483,6 +123459,2068 @@
    {
     "q": "Jakie są podobne zestawy LEGO Speed Champions?",
     "a": "Bliskie są inne supersamochody w skali minifigurek z linii Speed Champions. <a href=\"/serie/speed-champions/\">Zobacz wszystkie zestawy LEGO Speed Champions</a>"
+   }
+  ]
+ },
+ "11046": {
+  "seria": "Classic",
+  "nazwa": "Kreatywny ogród kwiatowy ze zwierzętami",
+  "elementy": 333,
+  "akapity": [
+   "Jedenaście kolorowych minimodeli składa się na ogród w zestawie Kreatywny ogród kwiatowy ze zwierzętami z serii LEGO Classic, oznaczonym numerem 11046. Wśród nich są kwiaty, motyl na przezroczystej podstawce, ślimak z tęczową muszlą, urocze pisklę i pulchna pszczółka, a także konewka do zabawy w podlewanie i puszysta chmurka nad roślinami.",
+   "Ten zestaw jest jedną z nowości zaplanowanych na 1 stycznia 2027; ma 333 elementy i oznaczenie 4+. Dodatkowe klocki pozwalają budować własne projekty i rozbudowywać ogród. W komplecie jest 12 par oczu i 9 ust, które nadadzą minę każdej roślinie, zwierzęciu czy przedmiotowi. Motyl na podstawce ma 12 cm wysokości, a konewka 7 cm długości."
+  ],
+  "metryka": {
+   "Numer": "11046",
+   "Nazwa": "Kreatywny ogród kwiatowy ze zwierzętami",
+   "Seria": "Classic",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "333",
+   "Wiek": "4+",
+   "Cena katalogowa w Polsce": "104,99 zł",
+   "Cena katalogowa za element": "0,32 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Classic",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę katalogową ma Kreatywny ogród kwiatowy ze zwierzętami?",
+    "a": "104,99 zł w Polsce. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie zwierzęta pojawiają się w ogrodzie?",
+    "a": "Motyl, ślimak z tęczową muszlą, pisklę i pszczółka."
+   },
+   {
+    "q": "Do czego służą oczy i usta w zestawie?",
+    "a": "Dwanaście par oczu i 9 ust pozwala dodać minę roślinom, zwierzętom i przedmiotom."
+   },
+   {
+    "q": "Na ile minimodeli rozpisano instrukcję?",
+    "a": "Na jedenaście; resztę klocków można wykorzystać do własnych pomysłów."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Classic?",
+    "a": "Pokrewne są kreatywne zestawy z wieloma minimodelami i dodatkowymi klockami do swobodnej zabawy. <a href=\"/serie/classic/\">Zobacz wszystkie zestawy LEGO Classic</a>"
+   }
+  ]
+ },
+ "11088": {
+  "seria": "DUPLO",
+  "nazwa": "Księżniczka Bella w zaczarowanym zamku",
+  "elementy": 40,
+  "akapity": [
+   "Bella z filmu Disneya „Piękna i Bestia” dostaje w serii LEGO DUPLO własny zamek. Księżniczka Bella w zaczarowanym zamku (11088) ma dwie wieże, z których jedna służy jako schowek na skarby, a także otwierane okna i przezroczysty klocek z wizerunkiem zaczarowanej róży. Premierę wyznaczono na 1 stycznia 2027.",
+   "Bella nosi zdejmowaną żółtą satynową spódniczkę; można jej czesać włosy, położyć ją do łóżka albo urządzić podwieczorek z Panią Imbryk i Bryczkiem. Zamek mierzy 25 cm wysokości, 32 cm szerokości i 16 cm głębokości, a w zabawie bierze udział także koń Filip. Bellę można posadzić na jego grzbiecie, a konia nakarmić dwustronnym klockiem z marchewką i wyczesać szczotką. Cztery postacie pozwalają odtwarzać sceny z filmu albo wymyślać nowe."
+  ],
+  "metryka": {
+   "Numer": "11088",
+   "Nazwa": "Księżniczka Bella w zaczarowanym zamku",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "40",
+   "Wiek": "2+",
+   "Minifigurki / postacie": "Bella, Pani Imbryk, Bryczek i koń Filip",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "3,17 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO DUPLO, licencja Disney (Piękna i Bestia)",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena zamku Belli?",
+    "a": "Zamek wyceniono na 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto towarzyszy Belli w zestawie?",
+    "a": "Pani Imbryk, Bryczek i koń Filip."
+   },
+   {
+    "q": "Czy spódniczkę Belli można zdjąć?",
+    "a": "Tak, żółta satynowa spódniczka jest zdejmowana."
+   },
+   {
+    "q": "Gdzie można schować skarby?",
+    "a": "W jednej z dwóch wież zamku."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO DUPLO?",
+    "a": "Pokrewny jest Urodzinowy pociąg myszek Miki i Minnie (10941) z bohaterami Disneya: 22 elementy, oznaczenie 2+ i cena 144,99 zł. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11091": {
+  "seria": "DUPLO",
+  "nazwa": "Szkółka dla zwierzątek na farmie",
+  "elementy": 15,
+  "akapity": [
+   "Mała wiejska zagroda z miejscem do karmienia i przesuwanym okienkiem to sceneria Szkółki dla zwierzątek na farmie z serii LEGO DUPLO. Figurka dziecka opiekuje się owieczką, prosiaczkiem i króliczkiem: karmi je, a potem przygotowuje do snu, co pozwala odgrywać codzienne czynności w ustalonej kolejności.",
+   "Szkółkę 11091 można połączyć z innymi rolniczymi zestawami DUPLO, sprzedawanymi osobno. Do zabawy w posiłki służą dwustronny klocek z nadrukiem marchewki i garnek, a przesuwane okienko urozmaica scenki w domku. Farma ma wymiary 11 × 12 × 6 cm (wysokość, szerokość, głębokość) i składa się z 15 elementów. Premiera wypada 1 stycznia 2027. Duże klocki DUPLO są dostosowane do małych rąk i pomagają ćwiczyć sprawność manualną."
+  ],
+  "metryka": {
+   "Numer": "11091",
+   "Nazwa": "Szkółka dla zwierzątek na farmie",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "15",
+   "Wiek": "2+",
+   "Minifigurki / postacie": "figurka dziecka oraz owieczka, prosiaczek i króliczek",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "2,80 zł",
+   "Typ zestawu": "zabawowy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie dostępna Szkółka dla zwierzątek na farmie?",
+    "a": "Za 41,99 zł według polskiej ceny katalogowej. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie czynności odgrywa się w szkółce?",
+    "a": "Karmienie zwierzątek, a potem przygotowanie ich do snu."
+   },
+   {
+    "q": "Co służy do zabawy w karmienie?",
+    "a": "Dwustronny klocek z marchewką i garnek."
+   },
+   {
+    "q": "Z ilu elementów składa się szkółka?",
+    "a": "Z 15."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO DUPLO?",
+    "a": "Większą farmą z tej samej serii są Zwierzątka hodowlane w oborze i traktor (11094), a z dostępnych już zestawów warto spojrzeć na Pociąg ze zwierzątkami (10412) z 19 elementami. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11092": {
+  "seria": "DUPLO",
+  "nazwa": "Remiza strażacka i wóz strażacki z drabiną",
+  "elementy": 80,
+  "akapity": [
+   "W remizie z zestawu LEGO DUPLO 11092 Remiza strażacka i wóz strażacki z drabiną jest sala dowodzenia misją, strefa odpoczynku, toaleta i jadalnia, a strażacy mogą zjechać na dół zjeżdżalnią. Takie pomieszczenia pomagają dzieciom poznawać codzienne czynności i kolejność wydarzeń w pracy strażaków.",
+   "Ruchome drzwi, przesuwane wyjście, brama i szlaban dają sporo elementów do otwierania i przesuwania. Budynek ma 29 cm wysokości, 35 cm szerokości i 14 cm głębokości. Do sprzedaży ta nowość trafi 1 stycznia 2027. Wóz strażacki z odchylaną drabiną i elastycznym wężem ożywia scenki ratownicze, a dwie figurki strażaków DUPLO i akcesoria pozwalają odgrywać codzienną pracę ekipy."
+  ],
+  "metryka": {
+   "Numer": "11092",
+   "Nazwa": "Remiza strażacka i wóz strażacki z drabiną",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "80",
+   "Wiek": "2+",
+   "Minifigurki / postacie": "2 figurki strażaków DUPLO",
+   "Cena katalogowa w Polsce": "259,99 zł",
+   "Cena katalogowa za element": "3,25 zł",
+   "Typ zestawu": "zabawowy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować remiza strażacka DUPLO?",
+    "a": "Remiza będzie kosztować 259,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie pomieszczenia ma remiza?",
+    "a": "Salę dowodzenia misją, strefę odpoczynku, toaletę i jadalnię."
+   },
+   {
+    "q": "Co potrafi wóz strażacki?",
+    "a": "Ma odchylaną drabinę i elastyczny wąż."
+   },
+   {
+    "q": "Jakie elementy można otwierać i przesuwać?",
+    "a": "Ruchome drzwi, przesuwane wyjście, bramę i szlaban."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO DUPLO w podobnej cenie?",
+    "a": "Wśród nowości DUPLO droższy o 40 zł jest 3 w 1 Dzikie zwierzęta z młodymi (11096), a tańsze są Zwierzątka hodowlane w oborze i traktor (11094) za 174,99 zł oraz Księżniczka Bella w zaczarowanym zamku (11088) za 126,99 zł. Z 80 elementami remiza jest z tej czwórki największa. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11093": {
+  "seria": "DUPLO",
+  "nazwa": "Bolidy F1 i LEGO Racing F1 ACADEMY",
+  "elementy": 25,
+  "akapity": [
+   "W zestawie Bolidy F1 i LEGO Racing F1 ACADEMY z serii LEGO DUPLO są dwa bolidy z obracającymi się kołami, figurka kierowcy i figurka kierowczyni. Do kompletu należą puchar, klucz i łuk z metą, wystarczające do rozegrania własnego wyścigu inspirowanego Formułą 1 i F1 Academy. Nowość o numerze 11093 trafi do sprzedaży 1 stycznia 2027.",
+   "Klucz służy do zabawy w mechanika: podczas pit stopu dzieci udają naprawianie i ulepszanie bolidów. Każdy z nich ma 5 cm wysokości, 12 cm długości i 6 cm szerokości, a cały komplet liczy 25 elementów. Zabawa w wyścigi pomaga maluchom poznać uczucia związane ze zwycięstwem, porażką i ponownymi próbami, a budowanie rozwija koordynację wzrokowo-ruchową i motorykę małą."
+  ],
+  "metryka": {
+   "Numer": "11093",
+   "Nazwa": "Bolidy F1 i LEGO Racing F1 ACADEMY",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "25",
+   "Wiek": "2+",
+   "Minifigurki / postacie": "figurka kierowcy i figurka kierowczyni",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "3,40 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO DUPLO, licencja F1 i F1 Academy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztował zestaw z bolidami DUPLO?",
+    "a": "LEGO wyceniło go w Polsce na 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak wygląda zabawa w pit stopie?",
+    "a": "Dzieci używają klucza, udając, że naprawiają i ulepszają bolidy."
+   },
+   {
+    "q": "Jakie akcesoria wyścigowe zawiera zestaw?",
+    "a": "Puchar, klucz do zabawy w mechanika i łuk z metą."
+   },
+   {
+    "q": "Czy bolidy mają obracające się koła?",
+    "a": "Obydwa mają obracające się koła."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO DUPLO?",
+    "a": "Pokrewne są zestawy DUPLO z pojazdami, np. Kreatywne pojazdy (10474) z 42 elementami do budowania i przebudowywania pojazdów. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11094": {
+  "seria": "DUPLO",
+  "nazwa": "Zwierzątka hodowlane w oborze i traktor",
+  "elementy": 47,
+  "akapity": [
+   "Zestaw Zwierzątka hodowlane w oborze i traktor (11094) z serii LEGO DUPLO łączy oborę z otwieranym oknem i panelami słonecznymi na dachu z klasycznym czerwonym traktorem. Na farmie żyje pięć zwierząt – krowa, cielaczek, pies, kura i pszczoła miodna – a figurki rolnika i dziecka pomagają opowiadać, skąd bierze się jedzenie.",
+   "Do sprzedaży zestaw wejdzie 1 stycznia 2027. Kolorowe elementy przedstawiają truskawki, jajka i ul, a butelka mleka, konewka i łopatka uzupełniają scenerię. Rolnika można posadzić na traktorze, a przez okno zajrzeć do obory, gdzie kryje się niespodzianka. Obora ma 17 cm wysokości, 19 cm szerokości i 9 cm głębokości; całość to 47 elementów."
+  ],
+  "metryka": {
+   "Numer": "11094",
+   "Nazwa": "Zwierzątka hodowlane w oborze i traktor",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "47",
+   "Wiek": "2+",
+   "Minifigurki / postacie": "figurki rolnika i dziecka oraz krowa, cielaczek, pies, kura i pszczoła",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "3,72 zł",
+   "Typ zestawu": "zabawowy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką kwotę LEGO podało dla obory z traktorem?",
+    "a": "Polska cena katalogowa to 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie zwierzęta są w zestawie?",
+    "a": "Krowa, cielaczek, pies, kura i pszczoła miodna."
+   },
+   {
+    "q": "Co jest na dachu obory?",
+    "a": "Panele słoneczne."
+   },
+   {
+    "q": "Kto prowadzi traktor?",
+    "a": "Figurka rolnika; w zestawie jest też figurka dziecka."
+   },
+   {
+    "q": "Jaki zestaw LEGO DUPLO warto kupić zamiast tego modelu?",
+    "a": "Mniejszą i tańszą farmą jest Szkółka dla zwierzątek na farmie (11091) za 41,99 zł, z owieczką, prosiaczkiem i króliczkiem. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11096": {
+  "seria": "DUPLO",
+  "nazwa": "3 w 1 Dzikie zwierzęta z młodymi",
+  "elementy": 61,
+  "akapity": [
+   "Lwy w jaskini przy wodospadzie, tygrysy pod drzewami, pandy przy bambusie, małpy na pnączu, słonie nad wodą i żyrafa z ruchomą szyją sięgającą po liście – zestaw 3 w 1 Dzikie zwierzęta z młodymi z serii LEGO DUPLO pokazuje rodziny zwierząt w ich siedliskach.",
+   "Elementy zestawu 11096 da się ułożyć na trzy sposoby: jako osobne siedliska dla każdej rodziny, jedno wspólne środowisko albo wieżę z zabawą na kilku poziomach. Słoniątko trzyma się mamy trąbą, a mała małpka siedzi na grzbiecie dorosłego osobnika. Jaskinia mierzy 18 cm wysokości, 21 cm szerokości i 12 cm głębokości, a debiut zestawu zaplanowano na 1 stycznia 2027. Dzieci łączą rodziców z młodymi i dobierają każdemu właściwe jedzenie."
+  ],
+  "metryka": {
+   "Numer": "11096",
+   "Nazwa": "3 w 1 Dzikie zwierzęta z młodymi",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "61",
+   "Wiek": "2+",
+   "Minifigurki / postacie": "rodziny lwów, tygrysów, pand, małp i słoni oraz żyrafa",
+   "Cena katalogowa w Polsce": "299,99 zł",
+   "Cena katalogowa za element": "4,92 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO DUPLO, zestaw 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena katalogowa zestawu 3 w 1 Dzikie zwierzęta z młodymi?",
+    "a": "Wynosi 299,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Na czym polega przebudowa 3 w 1?",
+    "a": "Zwierzęta mogą mieć osobne siedliska, jedno wspólne środowisko albo wieżę z kilkoma poziomami."
+   },
+   {
+    "q": "Które rodziny zwierząt są w zestawie?",
+    "a": "Lwy, tygrysy, pandy, małpy i słonie, a do tego żyrafa."
+   },
+   {
+    "q": "Czy żyrafa ma ruchomą szyję?",
+    "a": "Ruchoma szyja pozwala jej sięgać po liście."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO DUPLO?",
+    "a": "Mniejszym zestawem 3 w 1 ze zwierzętami jest Kreatywne zwierzaki 3 w 1 (10477) za 41,99 zł, z 24 elementami. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11098": {
+  "seria": "DUPLO",
+  "nazwa": "Wieża do nauki układania i liczenia z Hopsy",
+  "elementy": 21,
+  "akapity": [
+   "Marchewkowy domek króliczycy Hopsy z otwieranymi drzwiczkami jest punktem wyjścia zestawu Wieża do nauki układania i liczenia z Hopsy z serii LEGO DUPLO. Trzy duże klocki z cyframi 1, 2 i 3 tworzą wieżę, przy której maluchy uczą się rozpoznawać pierwsze liczby oraz ćwiczą motorykę małą i koordynację wzrokowo-ruchową.",
+   "Z tych samych klocków rodzic może zbudować z dzieckiem jeden z 10 projektów, między innymi rakietę, lody, kwiatek i różne domki, układając i sortując elementy. Wieża mierzy 18 cm wysokości, 6 cm szerokości i 12 cm głębokości, a do oferty LEGO trafi 1 stycznia 2027. Oznaczenie 1,5+ odpowiada dzieciom od 18 miesięcy."
+  ],
+  "metryka": {
+   "Numer": "11098",
+   "Nazwa": "Wieża do nauki układania i liczenia z Hopsy",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "21",
+   "Wiek": "1,5+",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "2,00 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO DUPLO z króliczycą Hopsy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile wyniesie cena wieży z Hopsy?",
+    "a": "41,99 zł według cennika LEGO w Polsce. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Od jakiego wieku jest zestaw?",
+    "a": "Od 18 miesięcy (oznaczenie 1,5+)."
+   },
+   {
+    "q": "Ile projektów można zbudować?",
+    "a": "Dziesięć, w tym rakietę, lody, kwiatek i domki."
+   },
+   {
+    "q": "Jakie cyfry są na klockach?",
+    "a": "1, 2 i 3."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO DUPLO?",
+    "a": "Liczenie ćwiczy też Pociąg z cyferkami – nauka liczenia (10954) z 23 elementami, przeznaczony, podobnie jak wieża z Hopsy, dla dzieci od 18 miesięcy. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11100": {
+  "seria": "DUPLO",
+  "nazwa": "Zabawa w kąpieli: Zwierzątka na pływających kółkach",
+  "elementy": 16,
+  "akapity": [
+   "Kot, pies i kaczuszka płyną na czerwonym, niebieskim i żółtym kółku w zestawie Zabawa w kąpieli: Zwierzątka na pływających kółkach z serii LEGO DUPLO, przeznaczonym do zabawy w wannie. Kolorowe kółka łączy się w pociąg, a wiaderko służy do przelewania, napełniania i opróżniania. Nowość będzie dostępna od 1 stycznia 2027.",
+   "Zwierzątka buduje się z klocków, a dzieci mogą też tworzyć własne postacie, puszczać je po wodzie i zatapiać. Taka zabawa uczy przewidywać ruchy obiektów i odkrywać zachowanie wody. Kot po zbudowaniu ma 8 cm wysokości, 7 cm szerokości i 3 cm głębokości. Dwuczęściowe pierścienie rozkłada się, aby łatwo je wyczyścić, a zabawa jest możliwa zarówno w wodzie, jak i na lądzie."
+  ],
+  "metryka": {
+   "Numer": "11100",
+   "Nazwa": "Zabawa w kąpieli: Zwierzątka na pływających kółkach",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "16",
+   "Wiek": "1,5+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "5,31 zł",
+   "Typ zestawu": "zabawowy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić zestaw do kąpieli?",
+    "a": "Za 84,99 zł, bo tyle wynosi polska cena katalogowa. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy zestaw można łatwo umyć?",
+    "a": "Tak, dwuczęściowe pierścienie rozkłada się do czyszczenia."
+   },
+   {
+    "q": "Jakie zwierzęta pływają na kółkach?",
+    "a": "Kot, pies i kaczuszka."
+   },
+   {
+    "q": "Co można robić z wiaderkiem?",
+    "a": "Przelewać, napełniać i opróżniać wodę."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO DUPLO w podobnej cenie?",
+    "a": "Tyle samo, 84,99 zł, kosztują Bolidy F1 i LEGO Racing F1 ACADEMY (11093) z 25 elementami oraz Lotnisko: Pierwszy lot samolotem (11102) z 23 elementami. Zestaw do kąpieli ma ich 16 i jako jedyny z tej trójki nadaje się do zabawy w wodzie. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11102": {
+  "seria": "DUPLO",
+  "nazwa": "Lotnisko: Pierwszy lot samolotem",
+  "elementy": 23,
+  "akapity": [
+   "Lotnisko: Pierwszy lot samolotem z serii LEGO DUPLO pozwala przejść w zabawie całą podróż lotniczą – od odprawy aż po start. Bagaż przechodzi przez strefę imitującą skaner rentgenowski, w której widać pluszowego misia, okulary przeciwsłoneczne i piłkę, a potem zsuwa się po zjeżdżalni.",
+   "W zestawie 11102 samolot otwiera się, by figurki pilota i dziecka weszły na pokład z bagażem i aparatem fotograficznym; przesuwając maszynę, odtwarza się moment startu. Samolot mierzy 10 cm wysokości, 18 cm długości i 18 cm szerokości, a całość obejmuje 23 elementy. Taka zabawa pomaga oswoić lotnisko jeszcze przed prawdziwą podróżą malucha. Data premiery to 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "11102",
+   "Nazwa": "Lotnisko: Pierwszy lot samolotem",
+   "Seria": "DUPLO",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "23",
+   "Wiek": "2+",
+   "Minifigurki / postacie": "figurki pilota i dziecka",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "3,70 zł",
+   "Typ zestawu": "zabawowy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka cena katalogowa obowiązuje dla lotniska DUPLO?",
+    "a": "Cennik LEGO w Polsce podaje 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co widać w skanerze bagażu?",
+    "a": "Pluszowego misia, okulary przeciwsłoneczne i piłkę."
+   },
+   {
+    "q": "Co pasażer zabiera na pokład?",
+    "a": "Bagaż i aparat fotograficzny."
+   },
+   {
+    "q": "Czy samolot się otwiera?",
+    "a": "Otwiera się, by pasażer i pilot mogli wejść na pokład z bagażem."
+   },
+   {
+    "q": "Jaki zestaw LEGO DUPLO warto kupić zamiast tego modelu?",
+    "a": "Za te same 84,99 zł można wybrać Bolidy F1 i LEGO Racing F1 ACADEMY (11093) z wyścigiem i pit stopem albo Zabawę w kąpieli: Zwierzątka na pływających kółkach (11100) dla dzieci od 18 miesięcy. <a href=\"/serie/duplo/\">Zobacz wszystkie zestawy LEGO DUPLO</a>"
+   }
+  ]
+ },
+ "11222": {
+  "seria": "Marvel",
+  "nazwa": "Monster truck Spidey’ego kontra Zielony Goblin",
+  "elementy": 86,
+  "akapity": [
+   "Monster truck Spidey’ego kontra Zielony Goblin przenosi pościg z serialu Spidey i super-kumple do pokoju przedszkolaka w wieku od 4 lat. Ten zestaw z linii LEGO Marvel ma duże klocki startowe, dzięki którym budowa szybko przechodzi w zabawę.",
+   "Spidey jedzie swoim monster truckiem z pomocnym robopająkiem Trace-E, którego można wystrzelić z pojazdu. Zielony Goblin ucieka na deskorolce z dyniową bombą, a otwierane pajęczyny Trace-E pozwalają go uwięzić. Do budowania historii przydają się też sygnalizacja świetlna i rampa.",
+   "Monster truck ma 6 cm wysokości, 10 cm długości i 6 cm szerokości, a cały komplet liczy 86 elementów. Premiera zestawu 11222 przypada na 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "11222",
+   "Nazwa": "Monster truck Spidey’ego kontra Zielony Goblin",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "86",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "Spidey, Zielony Goblin, robopająk Trace-E",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,73 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "Spidey i super-kumple",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena monster trucka Spidey’ego?",
+    "a": "Cena katalogowa wynosi 62,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kogo ściga Spidey?",
+    "a": "Zielonego Goblina, który ucieka na deskorolce z dyniową bombą."
+   },
+   {
+    "q": "Jakiej wielkości jest monster truck?",
+    "a": "Ma 6 cm wysokości, 10 cm długości i 6 cm szerokości."
+   },
+   {
+    "q": "Dla jakiego wieku jest ten zestaw?",
+    "a": "Dla dzieci od 4 lat; duże klocki startowe ułatwiają budowę."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Marvel?",
+    "a": "Z tego samego serialu pochodzi Helikopter Spidey’ego, Hulk i samochód Electro (11223) – większy, ze 114 elementami, za 84,99 zł. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "11223": {
+  "seria": "Marvel",
+  "nazwa": "Helikopter Spidey’ego, Hulk i samochód Electro",
+  "elementy": 114,
+  "akapity": [
+   "Urodzinowe przyjęcie Hulka z serialu Spidey i super-kumple zamienia się w akcję ratunkową w zestawie Helikopter Spidey’ego, Hulk i samochód Electro.",
+   "W zestawie 11223 Electro podjeżdża samochodem z miotaczami i hakiem na łańcuchu, żeby ukraść tort. Spidey przylatuje helikopterem z obrotowymi wirnikami i siatką, a razem z Hulkiem może wystrzelić sieć i powstrzymać kradzież. Do trzech minifigurek dołączono balony, prezent i tort ze świeczką.",
+   "Ten zestaw LEGO Marvel dla dzieci od 4 lat będzie dostępny od 1 stycznia 2027. Całość liczy 114 elementów, a sam helikopter mierzy 8 cm w pionie, 13 cm długości i 9 cm szerokości. Duże klocki startowe i kolorowe instrukcje ułatwiają pracę początkującym, a każda torebka zawiera elementy jednego modelu."
+  ],
+  "metryka": {
+   "Numer": "11223",
+   "Nazwa": "Helikopter Spidey’ego, Hulk i samochód Electro",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "114",
+   "Wiek": "4+",
+   "Minifigurki / postacie": "3 minifigurki: Spidey, Hulk, Electro",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,75 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "Spidey i super-kumple",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na ile wyceniono zestaw z Hulkiem i Electro?",
+    "a": "Na 84,99 zł, czyli o 22 zł więcej niż monster truck Spidey’ego z tego samego serialu. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie minifigurki są w zestawie?",
+    "a": "Spidey, Hulk i Electro."
+   },
+   {
+    "q": "Co chce ukraść Electro?",
+    "a": "Tort urodzinowy Hulka; do kradzieży służy hak na łańcuchu."
+   },
+   {
+    "q": "Czym porusza się Spidey?",
+    "a": "Helikopterem z obrotowymi wirnikami i siatką."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Marvel?",
+    "a": "Zestawy ze Spideyem dla dzieci od 4 lat to też Monster truck Spidey’ego kontra Zielony Goblin (11222, 86 elementów) oraz Spidey na motocyklu kontra Rhino (11206, 61 elementów). <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "11229": {
+  "seria": "Classic",
+  "nazwa": "Kreatywne kwiatki",
+  "elementy": 117,
+  "akapity": [
+   "Pięć kolorowych kwiatów, które dziecko może składać, rozbierać i komponować od nowa, to podstawa zestawu Kreatywne kwiatki. Numer 11229 łączy duże klocki startowe z ilustrowaną instrukcją, dzięki czemu maluchy od 4 lat poradzą sobie z budową krok po kroku. Płatki łączy się z ozdobami w kształcie uśmiechniętych buziek i w ten sposób tworzy własne kwiaty.",
+   "Gotowy bukiet mieści się w zabawkowym wazonie, który służy też jako pojemnik na zapasowe elementy. Do zabawy w ogrodnika albo w kwiaciarnię przydadzą się konewka, pszczółka i motyl. Każdy kwiat ma 15 cm wysokości, a cały komplet obejmuje 117 elementów. Premierę nowości zaplanowano na 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "11229",
+   "Nazwa": "Kreatywne kwiatki",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "117",
+   "Wiek": "4+",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,54 zł",
+   "Typ zestawu": "zabawowy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027",
+   "Seria": "LEGO Classic"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę będą miały Kreatywne kwiatki?",
+    "a": "62,99 zł; zestaw debiutuje 1 stycznia 2027. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Do czego służy wazon z zestawu?",
+    "a": "Mieści wszystkie pięć kwiatów, a w środku można schować dodatkowe elementy."
+   },
+   {
+    "q": "Gdzie można postawić gotowy bukiet?",
+    "a": "Razem z wazonem nadaje się na półkę w sypialni albo na stolik nocny."
+   },
+   {
+    "q": "Jakie zwierzątka i akcesoria dołączono do kwiatów?",
+    "a": "Pszczółkę i motyla, a do udawanego podlewania – konewkę."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Classic?",
+    "a": "Kwiatowy motyw ma też Kreatywny ogród kwiatowy ze zwierzętami (11046): większy zestaw Classic z 333 elementami za 104,99 zł, również od 4 lat i z premierą 1 stycznia 2027. <a href=\"/serie/classic/\">Zobacz wszystkie zestawy LEGO Classic</a>"
+   }
+  ]
+ },
+ "11391": {
+  "seria": "Icons",
+  "nazwa": "Wieża zegarowa",
+  "elementy": 3264,
+  "akapity": [
+   "Dwudziestolecie budynków modułowych LEGO upamiętnia Wieża zegarowa, zabytkowy, elegancki, pięciopiętrowy gmach z serii Icons przeznaczony dla dorosłych. Model ma ponad 41 cm wysokości oraz po 25 cm szerokości i głębokości. Należy do kolekcji modułowych zestawów, z których da się złożyć całą ulicę z klocków, i powstał z myślą o kolekcjonerach oraz miłośnikach klasycznej architektury.",
+   "Kręte schody prowadzą przez kolejne kondygnacje: delikatesy, sklep z artykułami metalowymi i ogrodniczymi, przytulne mieszkanie oraz pracownię architekta, aż po taras widokowy na szczycie wieży. Piętra się zdejmuje, co odsłania wnętrza z drobnymi niespodziankami. W piecu delikatesów da się „upiec” chleb, a pokrętło ustawia godzinę na mechanicznym zegarze z tarczą z trójwymiarowym nadrukiem. Wśród detali są też architektoniczne projekty modułowych budynków LEGO.",
+   "Zestaw 11391 liczy 3264 elementy i trafi do ogólnej sprzedaży 4 stycznia 2027. Siedem minifigurek pozwala ustawiać sceny z życia sąsiedztwa, od kupowania piętrowych kanapek po przyjęcie z okazji ponownego uruchomienia zegara na tarasie na dachu."
+  ],
+  "metryka": {
+   "Numer": "11391",
+   "Nazwa": "Wieża zegarowa",
+   "Seria": "Icons",
+   "Premiera": "4 stycznia 2027",
+   "Liczba elementów": "3264",
+   "Wiek": "18+",
+   "Minifigurki / postacie": "7 minifigurek",
+   "Cena katalogowa w Polsce": "1 119,99 zł",
+   "Cena katalogowa za element": "0,34 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Icons, budynki modułowe",
+   "Dystrybucja": "sprzedaż detaliczna od 4 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile LEGO będzie sprzedawać Wieżę zegarową?",
+    "a": "Cena katalogowa w Polsce to 1 119,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kiedy uczestnicy LEGO Insiders dostaną wcześniejszy dostęp?",
+    "a": "Od 1 stycznia 2027, czyli trzy dni przed ogólną premierą 4 stycznia."
+   },
+   {
+    "q": "Ile minifigurek dołączono do Wieży zegarowej?",
+    "a": "Siedem; razem z nimi można odtwarzać sceny w delikatesach i na tarasie na dachu."
+   },
+   {
+    "q": "Przez jakie pomieszczenia prowadzą kręte schody?",
+    "a": "Przez delikatesy, sklep z artykułami metalowymi i ogrodniczymi, mieszkanie i pracownię architekta, aż na taras widokowy."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Icons?",
+    "a": "Najbliżej są pozostałe budynki modułowe Icons dla dorosłych, które razem tworzą ulicę z klocków. <a href=\"/serie/icons/\">Zobacz wszystkie zestawy LEGO Icons</a>"
+   }
+  ]
+ },
+ "11392": {
+  "seria": "Icons",
+  "nazwa": "Diuna: Szej-Hulud – czerw pustyni z Arrakis",
+  "elementy": 1837,
+  "akapity": [
+   "Szej-Hulud wyłaniający się z pustynnego piasku z szeroko otwartym pyskiem i groźnymi zębami to scena, którą odtwarza diorama Diuna: Szej-Hulud – czerw pustyni z Arrakis. Według LEGO to pierwszy model marki przedstawiający czerwia z Arrakis, a jego zakrzywiony kształt uzyskano pomysłowymi technikami budowania. To kolekcjonerski model science fiction, pomyślany jako ozdoba półki.",
+   "Całość ma oddać potęgę jednej z najbardziej rozpoznawalnych ikon świata Diuny. Wielkiego Stwórcę przywołuje sprężynowy ubijak, a skalę sceny podkreślają mikromodele dwóch ornitopterów i żniwiarki. Po zdjęciu fragmentu ciała czerwia odsłaniają się ukryte detale: herb rodu Atrydów, piasek z ukrytą „przyprawą” i zbudowana z klocków „Woda Życia”. Minifigurka Paula Atrydy jako „Lisana al-Gaiba” ma haki do jazdy na czerwiu, a nad żniwiarką krążą ornitoptery.",
+   "Premiera modelu z serii LEGO Icons, numer 11392, przypada na 1 stycznia 2027. Składa się on z 1837 elementów i jest skierowany do dorosłych fanów filmu Diuna. Gotowa diorama mierzy ponad 22 cm w pionie, 26 cm wszerz i 24 cm w głąb.",
+   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 7. co do wielkości. Za element płaci się tu katalogowo 0,36 zł, przy typowych dla serii 0,45 zł.",
+   "Jeśli budżet jest ustalony, naturalne punkty porównania w tej samej serii to <a href=\"/zestaw/11381/\">LEGO 11381 Jaguar Type E</a> (599,99 zł katalogowo) i <a href=\"/zestaw/11384/\">LEGO 11384 Szczeniak golden retriever</a> (599,99 zł)."
+  ],
+  "metryka": {
+   "Numer": "11392",
+   "Nazwa": "Diuna: Szej-Hulud – czerw pustyni z Arrakis",
+   "Seria": "Icons",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1837",
+   "Wiek": "18+",
+   "Minifigurki / postacie": "Paul Atryda",
+   "Cena katalogowa w Polsce": "669,99 zł",
+   "Cena katalogowa za element": "0,36 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Icons, Diuna",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena dioramy z czerwiem z Arrakis?",
+    "a": "LEGO wyceniło ją na 669,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co kryje się pod zdejmowanym fragmentem czerwia?",
+    "a": "Herb rodu Atrydów, piasek z ukrytą „przyprawą” oraz zbudowana z klocków „Woda Życia”."
+   },
+   {
+    "q": "Kogo przedstawia minifigurka z zestawu?",
+    "a": "Paula Atrydę jako „Lisana al-Gaiba”, z hakami do jazdy na czerwiu."
+   },
+   {
+    "q": "Jakimi mikromodelami uzupełniono scenę?",
+    "a": "Dwoma ornitopterami i żniwiarką, które podkreślają rozmiar czerwia."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Icons w podobnej cenie?",
+    "a": "Szczeniak buldoga francuskiego (11394) za 579,99 zł ma 1417 elementów; diorama kosztuje 90 zł więcej, a dokłada 420 elementów, minifigurkę i mikromodele. <a href=\"/serie/icons/\">Zobacz wszystkie zestawy LEGO Icons</a>"
+   }
+  ]
+ },
+ "11394": {
+  "seria": "Icons",
+  "nazwa": "Szczeniak buldoga francuskiego",
+  "elementy": 1417,
+  "akapity": [
+   "Muskularna sylwetka, masywna głowa i charakterystyczne „nietoperzowe uszy” – Szczeniak buldoga francuskiego z serii LEGO Icons odtwarza najbardziej rozpoznawalne cechy tej rasy, którą LEGO nazywa jedną z najpopularniejszych na świecie. Proporcje i wyraz pyszczka oddano pomysłowymi technikami konstrukcyjnymi. To uroczy, realistyczny model ekspozycyjny dla dorosłych, który ma stanąć na biurku albo półce.",
+   "Głowę szczeniaka można obracać, uszy ustawiać, a ogonem poruszać, tak by oddać zaciekawione spojrzenie skierowane w stronę właściciela. Pyszczek się otwiera, żeby podać pupilowi smakołyk zbudowany z klocków. W kilku prostych krokach model przechodzi z pozycji stojącej do siedzącej, co pozwala odświeżyć ekspozycję bez rozbierania całości.",
+   "Stojący pies ma ponad 28 cm wysokości, 33 cm długości i 15 cm szerokości. Zestaw o numerze 11394 obejmuje 1417 elementów, a premiera przypada na 1 stycznia 2027. LEGO kieruje go do wszystkich miłośników psów i zwierząt, w tym właścicieli buldogów francuskich, i podsuwa jako prezent dla każdej „psiej mamy” albo „psiego taty”."
+  ],
+  "metryka": {
+   "Numer": "11394",
+   "Nazwa": "Szczeniak buldoga francuskiego",
+   "Seria": "Icons",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1417",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "579,99 zł",
+   "Cena katalogowa za element": "0,41 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Icons",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie pojawi się buldog francuski z klocków?",
+    "a": "W cenie katalogowej 579,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy psa można posadzić?",
+    "a": "Tak, w kilku prostych krokach model przechodzi z pozycji stojącej do siedzącej."
+   },
+   {
+    "q": "Którymi częściami ciała szczeniaka da się poruszać?",
+    "a": "Głową, uszami i ogonem; otwiera się też pyszczek."
+   },
+   {
+    "q": "Jakim przysmakiem można nagrodzić pupila?",
+    "a": "Smakołykiem zbudowanym z klocków, podawanym do otwartego pyszczka."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Icons?",
+    "a": "Pokrewne są pozostałe modele ekspozycyjne Icons dla dorosłych. <a href=\"/serie/icons/\">Zobacz wszystkie zestawy LEGO Icons</a>"
+   }
+  ]
+ },
+ "11518": {
+  "seria": "Botanicals",
+  "nazwa": "Zakochane roślinki",
+  "elementy": 274,
+  "akapity": [
+   "Zakochane roślinki to para uśmiechniętych doniczek z serii LEGO Botanicals: czerwona i różowa, obie z buziami i z regulowanymi ramionami. Jeśli długie ramię czerwonej doniczki zamieni się na krótkie, można je połączyć z ramieniem różowej, tak by roślinki się obejmowały.",
+   "Nowość pojawi się 1 stycznia 2027. W doniczkach rosną dwie wymienne roślinki z klocków – serduszka okazałe i niezapominajki. Pierwsze mają symbolizować wieczną miłość, drugie trwałą więź. Cała kompozycja ma 14 cm wysokości, 13 cm szerokości i 11 cm głębokości.",
+   "Zestaw 11518 liczy 274 elementy i ma oznaczenie 9+, a LEGO poleca go zarówno dzieciom, jak i dorosłym, np. na walentynki i Dzień Matki."
+  ],
+  "metryka": {
+   "Numer": "11518",
+   "Nazwa": "Zakochane roślinki",
+   "Seria": "Botanicals",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "274",
+   "Wiek": "9+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,31 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę LEGO ustaliło dla Zakochanych roślinek?",
+    "a": "Cenę katalogową ustalono na 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakimi kwiatami ozdobiono doniczki?",
+    "a": "Serduszkami okazałymi i niezapominajkami, które można zamieniać miejscami."
+   },
+   {
+    "q": "Od ilu lat jest ten zestaw?",
+    "a": "Ma oznaczenie 9+, więc nadaje się dla starszych dzieci i dorosłych."
+   },
+   {
+    "q": "Jakiej wielkości jest kompozycja?",
+    "a": "Ma 14 cm wysokości, 13 cm szerokości i 11 cm głębokości."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Zestawy Botanicals z oznaczeniem 9+ i w zbliżonej cenie to Wesołe roślinki (10349, 217 elementów) i Bujające się roślinki (11506, 253 elementy), oba po 81,99 zł. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
+   }
+  ]
+ },
+ "31222": {
+  "seria": "Art",
+  "nazwa": "Vincent van Gogh – Kwitnący migdałowiec",
+  "elementy": 2903,
+  "akapity": [
+   "Słynny obraz Vincenta van Gogha Kwitnący migdałowiec w nowatorskiej wersji z klocków to tryptyk: obraz rozpisany na trzy kwadratowe panele, każdy o wymiarach 27 na 27 cm i o głębokości 3 cm. Zestaw Vincent van Gogh – Kwitnący migdałowiec z serii LEGO Art pokazuje go w alternatywnej wersji, przeznaczonej do powieszenia na ścianie. Cały zestaw zadebiutuje 1 stycznia 2027.",
+   "Kolory i kompozycję dopracowano we współpracy z Muzeum Van Gogha w Amsterdamie, tak by jak najwierniej oddać oryginał. Każdy panel ma dwa haczyki, dzięki którym obraz można zawiesić w pionie albo w poziomie. Tryptyk jako dekoracja ścienna pasuje do salonu, sypialni lub biura, a panele da się też wyeksponować obok ozdobnego pudełka.",
+   "Numer 31222 obejmuje 2903 elementy i powstał z myślą o dorosłych miłośnikach sztuki oraz rękodzieła. Częścią zestawu jest też ozdobne pudełko w stylu japońskiego lakierowanego puzderka. W środku leżą cztery płytki z cytatami z listów artysty i jego podpisem, które przybliżają sposób myślenia malarza."
+  ],
+  "metryka": {
+   "Numer": "31222",
+   "Nazwa": "Vincent van Gogh – Kwitnący migdałowiec",
+   "Seria": "Art",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "2903",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "979,99 zł",
+   "Cena katalogowa za element": "0,34 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Art, współpraca z Muzeum Van Gogha w Amsterdamie",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jak wysoka jest cena katalogowa tryptyku z migdałowcem?",
+    "a": "Polska cena katalogowa wynosi 979,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak można powiesić panele?",
+    "a": "Każdy z trzech paneli ma dwa haczyki, które pozwalają zawiesić go w pionie lub w poziomie."
+   },
+   {
+    "q": "Co zawiera dekoracyjne pudełko?",
+    "a": "Cztery płytki z cytatami z listów Vincenta van Gogha wraz z jego podpisem."
+   },
+   {
+    "q": "Z kim współpracowało LEGO przy tym zestawie?",
+    "a": "Z Muzeum Van Gogha w Amsterdamie; współpraca miała zapewnić kolory i kompozycję zgodne z oryginałem."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Art?",
+    "a": "Van Gogha można też zbudować w zestawie „Słoneczniki” Vincenta van Gogha (31215): 2615 elementów za 869,99 zł, również dla dorosłych. <a href=\"/serie/art/\">Zobacz wszystkie zestawy LEGO Art</a>"
+   }
+  ]
+ },
+ "31395": {
+  "seria": "Creator",
+  "nazwa": "Urocze zwierzątka: Małe pingwiny",
+  "elementy": 190,
+  "akapity": [
+   "Dwa małe pingwiny w miniaturowej lodowej scenerii to podstawowy model zestawu Urocze zwierzątka: Małe pingwiny (31395) z serii LEGO Creator 3 w 1. Gotowe figurki mają ponad 7 cm wysokości. Jeden ptak stoi, drugi siedzi i zjeżdża po zboczu do wody, gdzie czeka na niego ciekawska rybka, a płetwy obu pingwinów można ustawiać w różnych pozach.",
+   "Premiera przypada na 1 stycznia 2027, a oznaczenie wieku to 7+. Z tych samych 190 elementów powstaje też foka z ruchomą głową, płetwami i ogonem, bawiąca się z rybką, albo maskonur z ruchomymi skrzydłami, stojący na skalnym występie. Klocki wystarczą na jeden model naraz, a kolejną wersję buduje się po rozebraniu poprzedniej. W linii Urocze zwierzątka styczniowa fala obejmuje także Wesołego króliczka."
+  ],
+  "metryka": {
+   "Numer": "31395",
+   "Nazwa": "Urocze zwierzątka: Małe pingwiny",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "190",
+   "Wiek": "7+",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,33 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1, linia Urocze zwierzątka",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować zestaw z małymi pingwinami?",
+    "a": "Polski katalog LEGO podaje 62,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy foka i maskonur powstają z tych samych klocków co pingwiny?",
+    "a": "Owszem: to alternatywne modele z jednego kompletu, a pingwiny trzeba przed ich budową rozebrać."
+   },
+   {
+    "q": "Kto towarzyszy pingwinom w lodowej scenerii?",
+    "a": "Ciekawska rybka, która pojawia się także przy modelu foki."
+   },
+   {
+    "q": "Jak wysokie są zbudowane pingwiny?",
+    "a": "Mają ponad 7 cm wysokości."
+   },
+   {
+    "q": "Jaki zestaw LEGO Creator 3 w 1 warto kupić zamiast tego modelu?",
+    "a": "Najbliżej jest Urocze zwierzątka: Wesoły króliczek (31400) z tej samej linii, droższy o 22 zł: ma 244 elementy zamiast 190, a zamiast foki i maskonura pozwala zbudować kozę i kapibarę. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31396": {
+  "seria": "Creator",
+  "nazwa": "Magiczna syrenka",
+  "elementy": 245,
+  "akapity": [
+   "Magiczna syrenka łączy w jednym pudełku stworzenie z legend i dwa prawdziwe zwierzęta morskie. Podstawowy model LEGO 31396 Magiczna syrenka to syrena o falujących niebieskich włosach, którą można posadzić wśród kolorowych roślin na dnie morza, razem z rybką, albo unieść i poruszać jej ramionami oraz ogonem, jakby płynęła.",
+   "Po rozebraniu syreny te same klocki posłużą do zbudowania eleganckiego konika morskiego albo narwala z charakterystycznym kłem; obu modelom towarzyszą kolorowe koralowce. Gotowa syrenka sięga 16 cm i daje się ustawić także w pozycji siedzącej. Ten zestaw LEGO Creator 3 w 1 liczy 245 elementów i zadebiutuje 1 stycznia 2027. Dzieci od 7 lat dostają w nim wybór między postacią z baśni a zwierzętami, które naprawdę żyją w oceanach."
+  ],
+  "metryka": {
+   "Numer": "31396",
+   "Nazwa": "Magiczna syrenka",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "245",
+   "Wiek": "7+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,35 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena katalogowa Magicznej syrenki?",
+    "a": "Wyniesie 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które zwierzęta morskie można zbudować zamiast syreny?",
+    "a": "Konika morskiego albo narwala z charakterystycznym kłem, oba wśród kolorowych koralowców."
+   },
+   {
+    "q": "Czy syrenka może siedzieć?",
+    "a": "Tak, figurkę można ustawić w pozycji siedzącej, np. na biurku albo półce."
+   },
+   {
+    "q": "Co przedstawia otoczenie syreny?",
+    "a": "Kolorowe rośliny na dnie morza i rybka."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Creator 3 w 1 w podobnej cenie?",
+    "a": "Za tę samą kwotę, 84,99 zł, pojawi się 1 stycznia 2027 także Urocze zwierzątka: Wesoły króliczek (31400) z 244 elementami. Syrenka ma o jeden element więcej i motyw fantasy, a króliczek stawia na zwierzęta lądowe. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31397": {
+  "seria": "Creator",
+  "nazwa": "Bento box w stylu kawaii",
+  "elementy": 274,
+  "akapity": [
+   "Zamiast pojazdu czy zwierzęcia ten zestaw z serii LEGO Creator 3 w 1 proponuje zabawkowe jedzenie. Bento box w stylu kawaii mieści liście sałaty, plasterki brokuła, truskawkę i awokado, a do tego uśmiechnięte postacie: pierożek, dwa kawałki jajka i ryż zawinięty w wodorosty. Całości dopełniają „lewitujące” pałeczki, a ozdoby da się przyczepiać do pudełka i układać jedzenie na różne sposoby.",
+   "Po przebudowie zestawu 31397 powstaje tablica menu z głową świnki morskiej w roli szefa kuchni, ołówkiem i notatnikiem albo uśmiechnięte lody z dwoma cukierkami. Złożone pudełko ma 10 cm wysokości, 12 cm szerokości i 9 cm głębokości, a premierę zaplanowano na 1 stycznia 2027. Komplet obejmuje 274 elementy."
+  ],
+  "metryka": {
+   "Numer": "31397",
+   "Nazwa": "Bento box w stylu kawaii",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "274",
+   "Wiek": "7+",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,46 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Creator 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile będzie można kupić Bento box w stylu kawaii?",
+    "a": "Za 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co znajduje się w pudełku bento?",
+    "a": "Liście sałaty, plasterki brokuła, truskawka, awokado, pierożek, dwa kawałki jajka i ryż zawinięty w wodorosty, a do tego pałeczki."
+   },
+   {
+    "q": "W jakiej roli występuje świnka morska?",
+    "a": "Jest szefem kuchni w modelu tablicy menu."
+   },
+   {
+    "q": "Czy pudełko można ozdobić?",
+    "a": "Ozdoby przyczepia się do pudełka, a jedzenie układa na różne sposoby."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Creator 3 w 1?",
+    "a": "Pokrewne są dekoracyjne modele Creator 3 w 1 z motywami z codziennego życia, które po zabawie zdobią biurko albo półkę. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31398": {
+  "seria": "Creator",
+  "nazwa": "Super robot Mecha",
+  "elementy": 222,
+  "akapity": [
+   "Opancerzony, ruchomy wojownik z metaliczną maską przyjmuje dynamiczne pozy, a przed walką dostaje miecz i tarczę. Taki robot w stylistyce anime powstaje w zestawie Super robot Mecha z serii LEGO Creator 3 w 1. Na rynek model 31398 wejdzie 1 stycznia 2027.",
+   "Te same 222 elementy można przebudować w mechanicznego dinozaura z kłapiącą paszczą albo w śmigający odrzutowiec naddźwiękowy, który w dziecięcej wyobraźni lata szybciej niż dźwięk. Sam mecha sięga ponad 16 cm wysokości, a każdy z trzech modeli może między zabawami ozdobić półkę, szafkę nocną lub biurko w dziecięcym pokoju. Zestaw rozbudza w dzieciach pasję do technologii i science fiction."
+  ],
+  "metryka": {
+   "Numer": "31398",
+   "Nazwa": "Super robot Mecha",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "222",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,28 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę LEGO ustaliło dla zestawu 31398?",
+    "a": "62,99 zł w polskim katalogu LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie uzbrojenie ma robot?",
+    "a": "Miecz i tarczę."
+   },
+   {
+    "q": "Na co można przebudować mecha?",
+    "a": "Na mechanicznego dinozaura z kłapiącą paszczą albo na naddźwiękowy odrzutowiec."
+   },
+   {
+    "q": "Ile wynosi cena za jeden element?",
+    "a": "Około 0,28 zł (62,99 zł za 222 elementy). Ten przelicznik ma charakter pomocniczy, bo z jednego kompletu powstają trzy różne modele."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Creator 3 w 1?",
+    "a": "Dla dzieci od 9 lat seria proponuje Średniowiecznego smoka (31161) z 715 elementami, również z trzema modelami do zbudowania. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31399": {
+  "seria": "Creator",
+  "nazwa": "Mikro cyberstatek kosmiczny",
+  "elementy": 126,
+  "akapity": [
+   "Statek kosmiczny z silnikiem odrzutowym i kolorowymi przezroczystymi klockami, które dodają mu tego „czegoś”, buduje się w zestawie Mikro cyberstatek kosmiczny z serii LEGO Creator 3 w 1. Joystickiem steruje się nim w wyobraźni jak w grze zręcznościowej, a po zdjęciu ze stojaka statek rusza na kosmiczne przygody.",
+   "Z tych samych klocków powstaje kontroler do gier z dwoma ruchomymi joystickami i ozdobnym ekranem, ustawiany na zawiasach z tyłu, albo latający samochód z motywem błyskawicy, któremu przezroczyste elementy nadają efekt lewitowania. Wysokość statku to 12 cm, długość 12 cm, a szerokość 10 cm. Nowość 31399 będzie dostępna od 1 stycznia 2027 i zawiera 126 elementów."
+  ],
+  "metryka": {
+   "Numer": "31399",
+   "Nazwa": "Mikro cyberstatek kosmiczny",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "126",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,33 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie będzie sprzedawany Mikro cyberstatek kosmiczny?",
+    "a": "41,99 zł – tyle wynosi polska cena katalogowa. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czym steruje się statkiem?",
+    "a": "Joystickiem, jak w grze zręcznościowej."
+   },
+   {
+    "q": "Czy statek można zdjąć ze stojaka?",
+    "a": "Tak, a potem odgrywać z nim kosmiczne przygody."
+   },
+   {
+    "q": "Jakie wymiary ma statek?",
+    "a": "12 cm wysokości, 12 cm długości i 10 cm szerokości."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Creator 3 w 1?",
+    "a": "Podobnie futurystyczny jest Super robot Mecha (31398) za 62,99 zł, a wśród większych modeli 3 w 1 jest Średniowieczny smok (31161) z 715 elementami. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31400": {
+  "seria": "Creator",
+  "nazwa": "Urocze zwierzątka: Wesoły króliczek",
+  "elementy": 244,
+  "akapity": [
+   "Króliczek o zaokrąglonych kształtach i wyrazistym pyszczku jest bohaterem zestawu Urocze zwierzątka: Wesoły króliczek z serii LEGO Creator 3 w 1. Ma ponad 15 cm wysokości, a łapki ustawia się tak, by siedział albo stał. Głowę, uszy i pyszczek można obracać, podkreślając jego charakter, a do zabawy dołączono trzy marchewki. Można go sobie wyobrazić na farmie, na łonie natury albo jako domowego pupila.",
+   "Klocki zestawu 31400 posłużą też do zbudowania ruchomych modeli kozy i kapibary z Ameryki Południowej, każdego z roślinami do skubania. Po zabawie zwierzątko może ozdobić półkę lub biurko w dziecięcym pokoju. Debiut przewidziano na 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "31400",
+   "Nazwa": "Urocze zwierzątka: Wesoły króliczek",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "244",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "84,99 zł",
+   "Cena katalogowa za element": "0,35 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1, linia Urocze zwierzątka",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na ile LEGO wyceniło Wesołego króliczka?",
+    "a": "Polska cena katalogowa to 84,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Ile marchewek dołączono do króliczka?",
+    "a": "Trzy."
+   },
+   {
+    "q": "Czy króliczek może stać?",
+    "a": "Może: łapki ustawia się w pozycji stojącej albo siedzącej."
+   },
+   {
+    "q": "Jaki jest koszt jednego elementu?",
+    "a": "Wychodzi mniej więcej 0,35 zł (84,99 zł / 244). Przy trzech modelach z jednego kompletu traktuj tę liczbę orientacyjnie."
+   },
+   {
+    "q": "Jaki zestaw LEGO Creator 3 w 1 warto kupić zamiast tego modelu?",
+    "a": "Mniejszą opcją z tej samej linii są Urocze zwierzątka: Małe pingwiny (31395) za 62,99 zł, a większą – tropikalna papuga ara (31401) z 326 elementami. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31401": {
+  "seria": "Creator",
+  "nazwa": "Dzikie zwierzęta: tropikalna papuga ara",
+  "elementy": 326,
+  "akapity": [
+   "Mieniące się kolorami pióra ary odtworzono w zestawie Dzikie zwierzęta: tropikalna papuga ara z serii LEGO Creator 3 w 1. Ptak siedzi na gałęzi wśród tropikalnych kwiatów, a po zdjęciu z niej można obrócić mu głowę i ustawić skrzydła oraz ogon w dynamicznej pozie.",
+   "Alternatywą jest egzotyczna rybka z ustawianymi płetwami, pływająca wśród wodnych roślin, albo motyl z eleganckimi skrzydłami, siadający na kwiatku. Ara ma ponad 16 cm wysokości, a jej premiera przypada na 1 stycznia 2027. Do każdego z trzech modeli powstają egzotyczne rośliny, dzięki czemu zwierzę zawsze ma swoje tło. Komplet liczy 326 elementów, a zabawa różnymi modelami zachęca dzieci do wyobrażania sobie życia każdego zwierzęcia w jego naturalnym środowisku."
+  ],
+  "metryka": {
+   "Numer": "31401",
+   "Nazwa": "Dzikie zwierzęta: tropikalna papuga ara",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "326",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,39 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Creator 3 w 1, linia Dzikie zwierzęta",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena papugi ary?",
+    "a": "Ara będzie kosztować 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy papugę można zdjąć z gałęzi?",
+    "a": "Ptaka się zdejmuje i ustawia mu głowę, skrzydła oraz ogon."
+   },
+   {
+    "q": "Ile modeli można zbudować z zestawu?",
+    "a": "Trzy: arę, egzotyczną rybkę albo motyla, jeden naraz."
+   },
+   {
+    "q": "Na czym siedzi papuga?",
+    "a": "Na gałęzi wśród tropikalnych kwiatów."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Creator 3 w 1?",
+    "a": "Inne zwierzęta z linii Dzikie zwierzęta i modele z egzotyczną roślinnością znajdziesz w serii Creator 3 w 1. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31403": {
+  "seria": "Creator",
+  "nazwa": "Fajna ozdobna deskorolka",
+  "elementy": 244,
+  "akapity": [
+   "Minideskorolka w stylu graffiti na opływowej podstawce i trzy puszki farby w sprayu, które grzechoczą po podniesieniu, składają się na Fajną ozdobną deskorolkę z serii LEGO Creator 3 w 1. Wzór na desce można zmienić: dołączonym kluczem wyjmuje się klocki i układa nowe kolorowe motywy. Model o numerze 31403 zadebiutuje 1 stycznia 2027.",
+   "Z tych samych 244 elementów można złożyć płótno z graffiti przedstawiającym panoramę miasta, ustawione na sztaludze, albo rzeźbę samochodu wyścigowego. Deskorolka na podstawce ma ponad 18 cm wysokości, 16 cm szerokości i 8 cm głębokości. Przy każdym modelu powstają też przybory artystyczne, a grafikę z panoramą miasta dzieci mogą dowolnie dostosować."
+  ],
+  "metryka": {
+   "Numer": "31403",
+   "Nazwa": "Fajna ozdobna deskorolka",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "244",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,52 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Creator 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile LEGO sprzeda Fajną ozdobną deskorolkę?",
+    "a": "Cena katalogowa w Polsce to 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Do czego służy klucz w zestawie?",
+    "a": "Do wyjmowania klocków z deski, co pozwala zmieniać jej kolorowy wzór."
+   },
+   {
+    "q": "Czy puszki z farbą coś robią?",
+    "a": "Grzechoczą po podniesieniu, jak prawdziwe puszki ze sprayem."
+   },
+   {
+    "q": "Po ile wypada jeden element?",
+    "a": "Około 0,52 zł (126,99 zł za 244 elementy). To wartość wyłącznie poglądowa."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Creator 3 w 1 w podobnej cenie?",
+    "a": "Za tę samą kwotę, 126,99 zł, styczniowa fala obejmuje Bento box w stylu kawaii (31397) z 274 elementami i tropikalną papugę arę (31401) z 326 elementami. Deskorolka ma ich najmniej, ale spośród tych trzech jako jedyna pozwala przestawiać wzór kluczem. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31404": {
+  "seria": "Creator",
+  "nazwa": "Muzyczne dekoracje: różowa gitara",
+  "elementy": 394,
+  "akapity": [
+   "Różowa gitara o zaokrąglonych kształtach, z maskownicą i sześcioma gumowymi strunami, na których można „zagrać”, to główny model zestawu Muzyczne dekoracje: różowa gitara (31404). Instrument stoi na ozdobnym stojaku otoczonym kolorowymi kwiatami, a kilka łodyg mocuje się bezpośrednio do gitary.",
+   "Na premierę trzeba poczekać do 1 stycznia 2027. Ten zestaw LEGO Creator 3 w 1 ma dwie inne wersje: wazon w kształcie serca z kwiatami, który można ozdobić motylem, oraz dekorację w kształcie nuty z drobnymi kwiatami. Wszystkie trzy modele są różowe i budowane z tych samych 394 elementów, jeden po drugim. Gitara z podstawką zajmuje 24 cm wysokości, 15 cm szerokości i 14 cm głębokości."
+  ],
+  "metryka": {
+   "Numer": "31404",
+   "Nazwa": "Muzyczne dekoracje: różowa gitara",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "394",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Creator 3 w 1, linia Muzyczne dekoracje",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po jakiej cenie trafi do sprzedaży różowa gitara?",
+    "a": "Za 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy struny gitary są prawdziwe?",
+    "a": "To gumowe struny, na których można udawać grę."
+   },
+   {
+    "q": "Jakie modele można zbudować zamiast gitary?",
+    "a": "Wazon w kształcie serca z kwiatami i motylem albo dekorację w kształcie nuty."
+   },
+   {
+    "q": "Ile miejsca zajmuje gitara ze stojakiem?",
+    "a": "24 cm wysokości, 15 cm szerokości i 14 cm głębokości."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Creator 3 w 1?",
+    "a": "Pokrewne są dekoracyjne modele z kwiatami, np. Cudowne motyle z kwiatkiem (31411) z tej samej fali. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "31411": {
+  "seria": "Creator",
+  "nazwa": "Cudowne motyle z kwiatkiem",
+  "elementy": 231,
+  "akapity": [
+   "Trzy motyle – niebieski, żółty i fioletowy – unoszą się na przezroczystych elementach nad kwiatem w filiżance. Tak wygląda podstawowy układ zestawu Cudowne motyle z kwiatkiem z serii LEGO Creator 3 w 1, oznaczonego numerem 31411. Skrzydła są pełne detali i dają się ustawiać, a motyle można zamieniać miejscami.",
+   "Po przebudowie powstaje pastelowa skrzynka na skarby z różową kokardą i unoszącymi się serduszkami, mieszcząca drobiazgi lub malutkie zabawki, albo płaska ozdoba 2D z różowym ptakiem o ogonie w kształcie kwiatka, chmurką i słońcem. Klocki tworzą jedną wersję naraz. Nowość zadebiutuje 1 stycznia 2027 jako komplet 231 elementów z oznaczeniem 8+. Filiżanka z motylami ma 13 cm wysokości, 21 cm szerokości i 10 cm głębokości."
+  ],
+  "metryka": {
+   "Numer": "31411",
+   "Nazwa": "Cudowne motyle z kwiatkiem",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "231",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,27 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Creator 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena zestawu Cudowne motyle z kwiatkiem?",
+    "a": "62,99 zł według polskiego cennika LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy w skrzynce na skarby można coś schować?",
+    "a": "Tak, mieszczą się w niej drobiazgi i malutkie zabawki."
+   },
+   {
+    "q": "Z ilu motyli składa się podstawowy model?",
+    "a": "Z trzech: niebieskiego, żółtego i fioletowego."
+   },
+   {
+    "q": "Jak duża jest filiżanka z motylami?",
+    "a": "13 cm wysokości, 21 cm szerokości i 10 cm głębokości."
+   },
+   {
+    "q": "Jaki zestaw LEGO Creator 3 w 1 warto kupić zamiast tego modelu?",
+    "a": "Większą kwiatową dekoracją z tej fali są Muzyczne dekoracje: różowa gitara (31404) za 174,99 zł, z 394 elementami. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "40977": {
+  "seria": "Seasonal",
+  "nazwa": "Serca pełne miłości",
+  "elementy": 158,
+  "akapity": [
+   "Dwa serca ozdobione kwiatami i zielenią składają się na zestaw Serca pełne miłości (40977). Oba mają wbudowane zawieszki, dlatego można je powiesić osobno, ustawić obok siebie albo połączyć w jedną ozdobę. Układ kwiatów i listków dobiera się według własnego gustu. Kwiaty z klocków nie przekwitają, a gotowa ozdoba pasuje do każdego pokoju.",
+   "Dekoracja mierzy 14 cm szerokości i 12 cm głębokości przy wysokości ponad 3 cm. Zestaw liczy 158 elementów i ma oznaczenie 9+. LEGO proponuje go jako upominek na walentynki albo Dzień Matki, zarówno dla dzieci, jak i dorosłych. Należy do oferty sezonowej, a premierę wyznaczono na 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "40977",
+   "Nazwa": "Serca pełne miłości",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "158",
+   "Wiek": "9+",
+   "Cena katalogowa w Polsce": "54,99 zł",
+   "Cena katalogowa za element": "0,35 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027",
+   "Seria": "LEGO Seasonal"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę katalogową mają Serca pełne miłości?",
+    "a": "Wynosi ona 54,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czy serca trzeba łączyć?",
+    "a": "Nie, każde da się powiesić osobno; można je też zestawić obok siebie albo spiąć w jedną dekorację."
+   },
+   {
+    "q": "Na jaką okazję LEGO poleca tę ozdobę?",
+    "a": "Na walentynki, Dzień Matki albo każdy inny dzień, w którym chce się komuś okazać uczucie."
+   },
+   {
+    "q": "Gdzie można wyeksponować serca?",
+    "a": "Na ścianie, bo mają wbudowane zawieszki."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Seasonal?",
+    "a": "Walentynkowy motyw mają też Zakochane roślinki (11518) z serii Botanicals, a kwiaty do komponowania – Kreatywne kwiatki (11229) dla młodszych dzieci; oba debiutują tego samego dnia. <a href=\"/serie/seasonal/\">Zobacz wszystkie zestawy LEGO Seasonal</a>"
+   }
+  ]
+ },
+ "40993": {
+  "seria": "BrickHeadz",
+  "nazwa": "Stitch w stroju hula i Eksperyment 626",
+  "elementy": 333,
+  "akapity": [
+   "Dwa oblicza tej samej postaci z filmu Disneya „Lilo i Stitch” z 2002 roku trafiają do serii BrickHeadz. Stitch w stroju hula i Eksperyment 626 to para figurek: hawajski Stitch w spódniczce z trawy i nakryciu głowy oraz czteroręki kosmita uzbrojony w cztery blastery.",
+   "Pierwsza figurka wnosi do pokoju odrobinę tropikalnej magii Disneya, druga pokazuje bohatera jako Eksperyment 626, gotowego do międzygalaktycznej akcji; razem oddają dwie strony jego charakteru. Obie mają ponad 9 cm wysokości, powstają z 333 elementów i będą dostępne od 1 stycznia 2027. Fani filmu rozpoznają w nich obie wersje uwielbianego bohatera, a po zbudowaniu para nadaje się do ekspozycji."
+  ],
+  "metryka": {
+   "Numer": "40993",
+   "Nazwa": "Stitch w stroju hula i Eksperyment 626",
+   "Seria": "BrickHeadz",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "333",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "2 figurki BrickHeadz: Stitch w stroju hula i czteroręki Stitch jako Eksperyment 626",
+   "Cena katalogowa w Polsce": "104,99 zł",
+   "Cena katalogowa za element": "0,32 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO BrickHeadz, licencja Disney (Lilo i Stitch)",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po jakiej cenie trafi do sprzedaży zestaw ze Stitchem?",
+    "a": "Ma kosztować 104,99 zł (polska cena katalogowa). <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czym różnią się obie figurki?",
+    "a": "Jedna przedstawia Stitcha w spódniczce z trawy i nakryciu głowy, druga czterorękiego kosmitę z czterema blasterami."
+   },
+   {
+    "q": "Z którego filmu pochodzi Stitch?",
+    "a": "Z filmu Disneya „Lilo i Stitch” z 2002 roku."
+   },
+   {
+    "q": "Ile elementów potrzeba do zbudowania obu figurek?",
+    "a": "Obie powstają z 333 elementów."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO BrickHeadz?",
+    "a": "Warto sięgnąć po inne komplety figurek BrickHeadz z licencji Disneya i z filmów animowanych. <a href=\"/serie/brickheadz/\">Zobacz wszystkie zestawy LEGO BrickHeadz</a>"
+   }
+  ]
+ },
+ "40994": {
+  "seria": "BrickHeadz",
+  "nazwa": "Batman – figurki z okazji 10-lecia",
+  "elementy": 482,
+  "akapity": [
+   "Seria BrickHeadz świętuje dziesięciolecie zestawem Batman – figurki z okazji 10-lecia. Pod numerem 40994 kryją się cztery postacie z filmu „LEGO BATMAN: FILM” z 2017 roku – Batman, Batgirl, Robin i Joker – w nowej interpretacji pierwszych czterech figurek BrickHeadz w historii.",
+   "Do kompletu należą linka z hakiem, batarangi dla Batmana i Batgirl oraz dwie bomby Jokera. Logo nietoperza na piersi Batmana występuje w trzech kolorach – złotym, srebrnym i żółtym – ale w pojedynczym pudełku jest tylko jedno z nich. Figurki stoją na podstawkach z jubileuszową płytką, mają ponad 9 cm wysokości i powstają łącznie z 482 elementów. Jubileuszowy komplet pojawi się w sprzedaży 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "40994",
+   "Nazwa": "Batman – figurki z okazji 10-lecia",
+   "Seria": "BrickHeadz",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "482",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "4 figurki BrickHeadz: Batman, Batgirl, Robin i Joker",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,36 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO BrickHeadz, jubileusz 10-lecia serii, licencja DC",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka cena obowiązuje dla zestawu Batman - figurki z okazji 10-lecia?",
+    "a": "Jubileuszowy komplet będzie kosztować 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które postacie znalazły się w zestawie?",
+    "a": "Batman, Batgirl, Robin i Joker z filmu „LEGO BATMAN: FILM”."
+   },
+   {
+    "q": "Dlaczego to zestaw jubileuszowy?",
+    "a": "Upamiętnia 10-lecie serii BrickHeadz i w nowej formie odtwarza pierwsze cztery figurki tej serii."
+   },
+   {
+    "q": "W jakim kolorze jest logo na piersi Batmana?",
+    "a": "Jedno z trzech, zależnie od egzemplarza: złote, srebrne albo żółte."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO BrickHeadz?",
+    "a": "Kategoria LEGO BrickHeadz obejmuje też inne jubileuszowe i licencyjne komplety figurek, m.in. z postaciami DC. <a href=\"/serie/brickheadz/\">Zobacz wszystkie zestawy LEGO BrickHeadz</a>"
+   }
+  ]
+ },
+ "40995": {
+  "seria": "BrickHeadz",
+  "nazwa": "Władca Pierścieni: Figurki bohaterów i złoczyńców",
+  "elementy": 530,
+  "akapity": [
+   "Cztery postacie ze Śródziemia w stylu BrickHeadz pozwalają stworzyć scenę epickiego starcia w zestawie Władca Pierścieni: Figurki bohaterów i złoczyńców. Po stronie Drużyny Pierścienia stają Gandalf Biały z laską i Aragorn ze swoim niezawodnym mieczem, do walki z nimi – Czarnoksiężnik z Angmaru z przeklętym ostrzem Morgulu i Lurtz Uruk-hai z brutalnym mieczem.",
+   "Detale figurek są wierne filmowemu pierwowzorowi, a broń każdej postaci pozwala od razu rozpoznać, po której stronie walczy. Czarnoksiężnik z Angmaru ma ponad 14 cm wysokości, a cały zestaw 40995 składa się z 530 elementów. Sprzedaż ruszy 1 stycznia 2027. Adresatami są zarówno fani „Władcy Pierścieni”, jak i kolekcjonerzy modeli BrickHeadz.",
+   "Gdyby stanął obok 15 zestawów LEGO BrickHeadz z 2026 roku, byłby 5. co do wielkości. Za element płaci się tu katalogowo 0,33 zł, przy typowych dla serii 0,36 zł."
+  ],
+  "metryka": {
+   "Numer": "40995",
+   "Nazwa": "Władca Pierścieni: Figurki bohaterów i złoczyńców",
+   "Seria": "BrickHeadz",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "530",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "4 figurki BrickHeadz: Gandalf Biały, Aragorn, Czarnoksiężnik z Angmaru i Lurtz Uruk-hai",
+   "Cena katalogowa w Polsce": "174,99 zł",
+   "Cena katalogowa za element": "0,33 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO BrickHeadz, licencja Władca Pierścieni",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Którzy bohaterowie walczą po stronie Drużyny Pierścienia?",
+    "a": "Gandalf Biały z laską i Aragorn z mieczem."
+   },
+   {
+    "q": "Kto stoi po stronie zła?",
+    "a": "Czarnoksiężnik z Angmaru z ostrzem Morgulu i Lurtz Uruk-hai z mieczem."
+   },
+   {
+    "q": "Za ile będzie można kupić figurki ze Śródziemia?",
+    "a": "Według cennika LEGO 174,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Ile kosztuje jeden element?",
+    "a": "W przybliżeniu 0,33 zł (174,99 zł za 530 elementów). Wskaźnik pomaga porównać zestawy BrickHeadz, ale nie uwzględnia licencji ani liczby postaci."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO BrickHeadz w podobnej cenie?",
+    "a": "Tyle samo kosztuje Batman – figurki z okazji 10-lecia (40994) z czterema postaciami i 482 elementami, a tańszy jest Stitch w stroju hula i Eksperyment 626 (40993) za 104,99 zł, z dwiema figurkami. Władca Pierścieni ma najwięcej elementów: 530. <a href=\"/serie/brickheadz/\">Zobacz wszystkie zestawy LEGO BrickHeadz</a>"
+   }
+  ]
+ },
+ "42243": {
+  "seria": "Technic",
+  "nazwa": "Potężne maszyny – Seria 2",
+  "elementy": 48,
+  "akapity": [
+   "Potężne maszyny – Seria 2 to losowe pudełka LEGO Technic: w każdym kryje się jeden z ośmiu pojazdów rolniczych i leśnych. Można trafić skider chwytakowy, żniwiarkę, forwarder, buldożer, sieczkarnię polową, ciągnik z prasą zwijającą, kombajn zbożowy albo chwytak do bel.",
+   "Modele mają ruchome części, od przegubowego układu kierowniczego po podnoszone chwytaki. Do każdego pojazdu dołączono kartę z grafiką drogi; z kolejnych kart układa się coraz dłuższą trasę. Przykładowy pojazd ma ponad 4 cm wysokości i 8 cm długości, choć wymiary poszczególnych modeli się różnią.",
+   "Pudełko zawiera 48 elementów, a zestaw 42243 ma oznaczenie 8+ i zadebiutuje 1 stycznia 2027. Niewielkie modele nadają się do zabawy w podróży, a po niej mogą stanąć na półce."
+  ],
+  "metryka": {
+   "Numer": "42243",
+   "Nazwa": "Potężne maszyny – Seria 2",
+   "Seria": "Technic",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "48",
+   "Wiek": "8+",
+   "Cena katalogowa w Polsce": "20,99 zł",
+   "Cena katalogowa za element": "0,44 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "Potężne maszyny, seria 2 (8 pojazdów)",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po ile będą pudełka z drugiej serii Potężnych maszyn?",
+    "a": "Polski katalog LEGO podaje 20,99 zł za pudełko z jednym losowym pojazdem. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co może kryć pudełko?",
+    "a": "Jeden z ośmiu pojazdów: skider chwytakowy, żniwiarkę, forwarder, buldożer, sieczkarnię polową, ciągnik z prasą zwijającą, kombajn zbożowy albo chwytak do bel."
+   },
+   {
+    "q": "Do czego służy karta z grafiką drogi?",
+    "a": "Z kolejnych kart układa się trasę dla pojazdów; im więcej kart, tym dłuższa droga."
+   },
+   {
+    "q": "Na czym polega zabawa ruchomymi częściami?",
+    "a": "Pojazdy mają przegubowy układ kierowniczy albo podnoszone chwytaki, zależnie od modelu."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "Poprzednia seria to Seria 1 – Potężne maszyny (42233, 44 elementy), a losowe pudełka z miniaturowymi bolidami oferują Kolekcjonerskie bolidy F1 Seria 2 (71055). <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42244": {
+  "seria": "Technic",
+  "nazwa": "Pustynny pojazd terenowy",
+  "elementy": 113,
+  "akapity": [
+   "Mały buggy Pustynny pojazd terenowy (42244) z serii LEGO Technic zadebiutuje 1 stycznia 2027 i pozwoli dzieciom od 7 lat poznać podstawy mechaniki. Ma kieszonkowe rozmiary i łatwo zabrać go ze sobą, dokądkolwiek dziecko się wybiera.",
+   "Pokrętło na dachu skręca kołami, a tylne zawieszenie pracuje na nierównym terenie, podobnie jak w prawdziwych autach terenowych. Buggy ma też ruchomy, dwucylindrowy silnik. LEGO podkreśla, że każda z tych funkcji odpowiada prawdziwej zasadzie mechanicznej, dzięki czemu przy zabawie widać, jak działają skręt, amortyzacja i napęd pojazdu. Model złożony ze 113 elementów ma ponad 10 cm długości, ponad 7 cm wysokości i około 7 cm szerokości."
+  ],
+  "metryka": {
+   "Numer": "42244",
+   "Nazwa": "Pustynny pojazd terenowy",
+   "Seria": "Technic",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "113",
+   "Wiek": "7+",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,37 zł",
+   "Typ zestawu": "mechaniczny",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po ile LEGO będzie sprzedawać Pustynny pojazd terenowy?",
+    "a": "41,99 zł – tyle wynosi polska cena katalogowa. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Którą częścią steruje się kołami?",
+    "a": "Pokrętłem umieszczonym na dachu buggy."
+   },
+   {
+    "q": "Czy buggy ma zawieszenie?",
+    "a": "Tak, tylne, które amortyzuje wstrząsy na wybojach."
+   },
+   {
+    "q": "Jaki silnik ma buggy?",
+    "a": "Ruchomy, dwucylindrowy."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Technic w podobnej cenie?",
+    "a": "Tyle samo, 41,99 zł, będzie kosztować Niebieski helikopter (42245) ze 133 elementami, otwieraną rampą i obracanymi wirnikami; buggy stawia zamiast tego na skręt, zawieszenie i silnik. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42245": {
+  "seria": "Technic",
+  "nazwa": "Niebieski helikopter",
+  "elementy": 133,
+  "akapity": [
+   "Niebieski helikopter z serii LEGO Technic zapowiedziano na 1 marca 2027 jako prosty zestaw startowy dla dzieci od 7 lat, które dopiero zaczynają przygodę z budowaniem mechanizmów. Ma w przystępny sposób wprowadzać w podstawy inżynierii i nauk ścisłych.",
+   "Pokrętło pod kadłubem obraca wirniki, a tylną rampę można otwierać i zamykać przed „startem”. Model jest na tyle poręczny, że dziecko może trzymać go w ręce i „latać” nim po pokoju, a po lądowaniu odstawić na półkę lub biurko obok innych konstrukcji. Helikopter ma ponad 8 cm wysokości, 18 cm długości i 13 cm szerokości razem z wirnikiem, a zestaw 42245 liczy 133 elementy."
+  ],
+  "metryka": {
+   "Numer": "42245",
+   "Nazwa": "Niebieski helikopter",
+   "Seria": "Technic",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "133",
+   "Wiek": "7+",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,32 zł",
+   "Typ zestawu": "zabawowy",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena Niebieskiego helikoptera?",
+    "a": "41,99 zł, tyle samo co Pustynny pojazd terenowy. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kiedy helikopter trafi do sprzedaży?",
+    "a": "1 marca 2027."
+   },
+   {
+    "q": "Jak uruchomić wirniki?",
+    "a": "Obracając pokrętło pod kadłubem."
+   },
+   {
+    "q": "Jak działa tylna rampa?",
+    "a": "Można ją otwierać i zamykać, np. przed „startem” helikoptera."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "W tej samej cenie, 41,99 zł, będzie dostępny Pustynny pojazd terenowy (42244), a mniejsze modele Technic, po jednym losowym pojeździe rolniczym lub leśnym w pudełku, oferują Potężne maszyny – Seria 2 (42243). <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42246": {
+  "seria": "Technic",
+  "nazwa": "Monster Jam Classroom Crusher z napędem typu pull-back",
+  "elementy": 320,
+  "akapity": [
+   "Zestaw Monster Jam Classroom Crusher z napędem typu pull-back (42246) odtwarza prawdziwy monster truck z pokazów Monster Jam i ukaże się 1 stycznia 2027 jako propozycja dla dzieci od 7 lat. Żółta karoseria nawiązuje do szkolnego autobusu, w oknach widać postacie z Monster Jam, a na boku rozkłada się tabliczka z napisem „GO”.",
+   "Napęd pull-back działa prosto: pojazd odciąga się do tyłu i puszcza, a wtedy sam pędzi po rampach, skacze i znosi zderzenia. Gotowy model z 320 elementów ma 18 cm długości, a jego wysokość i szerokość wynoszą po 11 cm. Wytrzymała konstrukcja jeździ zarówno po kafelkach w kuchni, jak i po dywanie."
+  ],
+  "metryka": {
+   "Numer": "42246",
+   "Nazwa": "Monster Jam Classroom Crusher z napędem typu pull-back",
+   "Seria": "Technic",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "320",
+   "Wiek": "7+",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,40 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "Monster Jam",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile LEGO liczy sobie za Classroom Crusher?",
+    "a": "Cena katalogowa wynosi 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak działa napęd pull-back?",
+    "a": "Pojazd odciąga się do tyłu i puszcza, a mechanizm sam rozpędza go do przodu."
+   },
+   {
+    "q": "Czym Classroom Crusher nawiązuje do szkolnego autobusu?",
+    "a": "Żółtą karoserią w stylu autobusu szkolnego; wśród detali są też postacie z Monster Jam w oknach i rozkładana tabliczka „GO” na boku."
+   },
+   {
+    "q": "Jakie wymiary ma model?",
+    "a": "11 cm wysokości, 18 cm długości i 11 cm szerokości."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Technic w podobnej cenie?",
+    "a": "Za te same 126,99 zł będzie dostępny Monster Jam DinoSPIKE z napędem typu pull-back (42247), który ma mniej elementów (249), ale jest dłuższy: 23 cm wobec 18 cm. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42247": {
+  "seria": "Technic",
+  "nazwa": "Monster Jam DinoSPIKE z napędem typu pull-back",
+  "elementy": 249,
+  "akapity": [
+   "Rogi triceratopsa, kości stegozaura i wyraziste niebiesko-zielone malowanie wyróżniają model Monster Jam DinoSPIKE z napędem typu pull-back. To replika prawdziwego monster trucka z pokazów Monster Jam: zestaw 42247 z 249 klocków LEGO Technic, który pojawi się 1 stycznia 2027.",
+   "Po odciągnięciu i puszczeniu auto rusza samo, pokonuje wyboje, wjeżdża na rampy i wykonuje akrobacje. Solidna konstrukcja ma znosić zderzenia i przewroty, dlatego nadaje się do zabawy na różnych powierzchniach. Monster truck mierzy 23 cm długości, 14 cm wysokości i 11 cm szerokości. Po zabawie auto może stanąć na półce albo na stoliku nocnym, obok innych pojazdów z kolorowej kolekcji Monster Jam."
+  ],
+  "metryka": {
+   "Numer": "42247",
+   "Nazwa": "Monster Jam DinoSPIKE z napędem typu pull-back",
+   "Seria": "Technic",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "249",
+   "Wiek": "7+",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,51 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "Monster Jam",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Na ile wyceniono DinoSPIKE?",
+    "a": "Na 126,99 zł, tyle samo co Classroom Crusher. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które dinozaury zainspirowały wygląd auta?",
+    "a": "Triceratops, od którego pochodzą rogi, oraz stegozaur, do którego nawiązują kości."
+   },
+   {
+    "q": "Czy model wytrzyma zderzenia?",
+    "a": "Tak, LEGO opisuje go jako odporny na gwałtowne zderzenia i przewroty."
+   },
+   {
+    "q": "Jakiego koloru jest DinoSPIKE?",
+    "a": "Niebiesko-zielonego."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "Najbliżej są inne repliki monster trucków Monster Jam z napędem pull-back, które razem tworzą kolorową kolekcję do pokazów. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "42248": {
+  "seria": "Technic",
+  "nazwa": "Samochód Ferrari F80",
+  "elementy": 2689,
+  "akapity": [
+   "Model Samochód Ferrari F80 z serii LEGO Technic odtwarza w skali 1:10 hybrydowy supersamochód wraz z układem napędowym i trafi do ogólnej sprzedaży 4 stycznia 2027. Złożona konstrukcja jest przeznaczona dla osób szukających wrażeń z budowania na najwyższym poziomie, a po ukończeniu może zdobić salon lub biuro.",
+   "Silnik V6 łączy się z tylnymi kołami przez mechanizm różnicowy, a przednia oś dostała imitację silników elektrycznych, która pokazuje zasadę napędu hybrydowego. Wszystkie koła mają niezależne zawieszenie. Drzwi motylkowe otwierają się z pomocą sprężynowego mechanizmu, tylna klapa odsłania wnętrze, a pokrętło z tyłu reguluje tylne skrzydło. Kołami steruje się kierownicą albo odczepianym pokrętłem na górze, co pozwala urządzić gotowemu autu krótką jazdę próbną.",
+   "Zestaw 42248 z 2689 elementów powstał z myślą o dorosłych, w tym fanach Ferrari i szybkich samochodów. Kierownicę do jazdy próbnej zaprojektowano specjalnie na potrzeby tego modelu. Czerwony model z wiernie odwzorowanymi detalami ma 46 cm długości, 22 cm szerokości i 12 cm wysokości."
+  ],
+  "metryka": {
+   "Numer": "42248",
+   "Nazwa": "Samochód Ferrari F80",
+   "Seria": "Technic",
+   "Premiera": "4 stycznia 2027",
+   "Liczba elementów": "2689",
+   "Wiek": "18+",
+   "Cena katalogowa w Polsce": "1 199,99 zł",
+   "Cena katalogowa za element": "0,45 zł",
+   "Typ zestawu": "mechaniczny",
+   "Kolekcja / system": "LEGO Technic, licencja Ferrari",
+   "Dystrybucja": "sprzedaż detaliczna od 4 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę katalogową ma Samochód Ferrari F80?",
+    "a": "1 199,99 zł w polskim katalogu LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Od kiedy F80 będzie dostępne?",
+    "a": "Od 4 stycznia 2027; uczestnicy programu LEGO Insiders mają dostać wcześniejszy dostęp od 1 stycznia."
+   },
+   {
+    "q": "W jakiej skali zbudowano model?",
+    "a": "W skali 1:10."
+   },
+   {
+    "q": "Co da się otworzyć i wyregulować?",
+    "a": "Drzwi motylkowe i tylną klapę, a pokrętłem z tyłu – tylne skrzydło."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "Wśród dużych modeli Technic dla dorosłych są bolidy F1, np. Bolid McLaren MCL39 F1 (42228, 1675 elementów) i Bolid F1 Ferrari SF-24 (42207, 1361 elementów), oba za 999,99 zł. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "43057": {
+  "seria": "Editions",
+  "nazwa": "Kalendarz tygodnia wyścigowego F1 2027",
+  "elementy": 1006,
+  "akapity": [
+   "Kalendarz tygodnia wyścigowego F1 2027 (43057) rozkłada budowanie na cały sezon Formuły 1. Działa podobnie jak kalendarz adwentowy, tyle że zamiast dni ma 24 osobno zapakowane konstrukcje, po jednej na każdy weekend Grand Prix.",
+   "Każdy fragment toru nawiązuje do konkretnego wyścigu, a wszystkie 24 odcinki łączą się w jedną pełną trasę. Stają na niej mikrobolidy w barwach inspirowanych zespołami ze stawki, a ostatnią konstrukcją sezonu jest puchar. Budowę można rozłożyć na wyścigowe weekendy, składając odpowiedni fragment toru podczas oglądania kolejnego Grand Prix, albo otwierać kolejne torebki według własnego rytmu.",
+   "Gotowy minitor ma ponad 5 cm wysokości, 40 cm szerokości i 30 cm głębokości i może stanąć na stoliku kawowym albo półce. Zestaw z serii LEGO Editions liczy 1006 elementów, jest oznaczony jako 10+ i trafi do sprzedaży 1 stycznia 2027, z myślą o całym sezonie F1 2027. LEGO podsuwa go jako prezent na urodziny lub z okazji ważnego wydarzenia dla młodych fanów i kolekcjonerów F1."
+  ],
+  "metryka": {
+   "Numer": "43057",
+   "Nazwa": "Kalendarz tygodnia wyścigowego F1 2027",
+   "Seria": "Editions",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "1006",
+   "Wiek": "10+",
+   "Cena katalogowa w Polsce": "389,99 zł",
+   "Cena katalogowa za element": "0,39 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO Editions, kolekcja F1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile kalendarz F1 2027 trafi do sprzedaży?",
+    "a": "Za 389,99 zł – taką cenę podaje polski katalog LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Ile konstrukcji zawiera kalendarz?",
+    "a": "24, po jednej na każdy weekend Grand Prix sezonu 2027."
+   },
+   {
+    "q": "Czym kończy się sezon w kalendarzu?",
+    "a": "Pucharem, który powstaje jako ostatnia konstrukcja."
+   },
+   {
+    "q": "Jakie bolidy jeżdżą po zbudowanym torze?",
+    "a": "Mikrobolidy w barwach inspirowanych wszystkimi zespołami w stawce."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Editions?",
+    "a": "Bolidy F1 do zbudowania, po jednym w pudełku-niespodziance, ma też zestaw Kolekcjonerskie bolidy F1 Seria 2 (71055), choć LEGO zalicza go do serii Technic. <a href=\"/serie/editions/\">Zobacz wszystkie zestawy LEGO Editions</a>"
+   }
+  ]
+ },
+ "43058": {
+  "seria": "Editions",
+  "nazwa": "Bolid F1 Ferrari SF-26",
+  "elementy": 740,
+  "akapity": [
+   "Aerodynamiczną sylwetkę współczesnego bolidu Formuły 1 odtwarza Bolid F1 Ferrari SF-26 z serii LEGO Editions, model przeznaczony do ekspozycji. Można w nim wybrać, którego kierowcę reprezentuje: numer 44 Lewisa Hamiltona albo 16 Charlesa Leclerca. W zestawie 43058 do wyboru służą naklejka z numerem, dopasowany element tylnej płetwy oraz żółta lub czarna kamera T-cam.",
+   "Obracające się koła i regulowany układ kierowniczy pozwalają ustawić samochód w dynamicznej pozie, a szczegółowe wykończenie oddaje aerodynamiczną precyzję współczesnego bolidu. Model o długości 37 cm ma ponad 8 cm wysokości i 13 cm szerokości, a do jego zbudowania służy 740 elementów. Oznaczenie 14+ wskazuje na nastolatków i miłośników Formuły 1, dla których bolid będzie ozdobą półki, biurka lub sypialni.",
+   "Premierę Ferrari zaplanowano na 1 marca 2027, a tego samego dnia ma zadebiutować Bolid F1 Cadillac MAC-26 w identycznej cenie. Oba modele LEGO Editions mogą stanąć w jednym rzędzie z innymi samochodami LEGO F1, tworząc wspólną ekspozycję wyścigową."
+  ],
+  "metryka": {
+   "Numer": "43058",
+   "Nazwa": "Bolid F1 Ferrari SF-26",
+   "Seria": "Editions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "740",
+   "Wiek": "14+",
+   "Cena katalogowa w Polsce": "389,99 zł",
+   "Cena katalogowa za element": "0,53 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Editions, modele bolidów F1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Kiedy Bolid F1 Ferrari SF-26 trafi do sprzedaży?",
+    "a": "Premierę zaplanowano na 1 marca 2027."
+   },
+   {
+    "q": "Ile będzie kosztował model Ferrari SF-26?",
+    "a": "Cena katalogowa w Polsce ma wynieść 389,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Których kierowców Ferrari można odwzorować?",
+    "a": "Lewisa Hamiltona (numer 44) albo Charlesa Leclerca (numer 16)."
+   },
+   {
+    "q": "Jakie wymiary ma gotowy bolid?",
+    "a": "Ponad 8 cm wysokości, 37 cm długości i 13 cm szerokości."
+   },
+   {
+    "q": "Jak wypada cena w przeliczeniu na element?",
+    "a": "Około 0,53 zł (389,99 zł za 740 elementów). To liczba orientacyjna: w modelu licencyjnym o cenie decyduje też licencja F1 i Ferrari."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Editions?",
+    "a": "Najbliżej jest Bolid F1 Cadillac MAC-26 (43059) z tej samej serii i w tej samej cenie, a mniejszą wersję Ferrari SF-26 ma seria Speed Champions (77267): 230 elementów za 126,99 zł. <a href=\"/serie/editions/\">Zobacz wszystkie zestawy LEGO Editions</a>"
+   }
+  ]
+ },
+ "43059": {
+  "seria": "Editions",
+  "nazwa": "Bolid F1 Cadillac MAC-26",
+  "elementy": 712,
+  "akapity": [
+   "Smukły samochód wyścigowy z sezonu Formuły 1 2026 trafia do serii LEGO Editions jako model kolekcjonerski. Bolid F1 Cadillac MAC-26 (43059) wiernie oddaje charakterystyczne wzornictwo nowoczesnego samochodu F1 i jego aerodynamiczne szczegóły.",
+   "Bolid można spersonalizować numerem 11 Sergio Péreza albo 77 Valtteriego Bottasa: wymienne naklejki z numerami trafiają na przednie i tylne skrzydło, a do tego dochodzi kamera T-cam kierowcy. Przy wymiarach ponad 8 cm wysokości, 37 cm długości i 14 cm szerokości model zmieści się na półce, biurku albo w sypialni. Bolid trafi na rynek 1 marca 2027. Obracane koła zmieniają ustawienie samochodu i nadają mu dynamiczny wygląd.",
+   "Komplet 712 elementów i oznaczenie 14+ odpowiadają nastolatkom i miłośnikom F1, którzy rozbudowują ekspozycję o kolejne bolidy LEGO F1, np. o zapowiedziane na ten sam dzień Ferrari SF-26 w tej samej cenie."
+  ],
+  "metryka": {
+   "Numer": "43059",
+   "Nazwa": "Bolid F1 Cadillac MAC-26",
+   "Seria": "Editions",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "712",
+   "Wiek": "14+",
+   "Cena katalogowa w Polsce": "389,99 zł",
+   "Cena katalogowa za element": "0,55 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Editions, modele bolidów F1",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "Z którego sezonu pochodzi Cadillac MAC-26?",
+    "a": "Z sezonu Formuły 1 2026."
+   },
+   {
+    "q": "Jaką cenę katalogową ma Bolid F1 Cadillac MAC-26?",
+    "a": "W Polsce ma ona wynieść 389,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie numery startowe można umieścić na bolidzie?",
+    "a": "11 Sergio Péreza albo 77 Valtteriego Bottasa."
+   },
+   {
+    "q": "Od kiedy zestaw będzie dostępny?",
+    "a": "Od 1 marca 2027."
+   },
+   {
+    "q": "Czy koła bolidu się obracają?",
+    "a": "Obracane koła pozwalają zmienić ustawienie samochodu i nadać mu dynamiczny wygląd."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Editions?",
+    "a": "Bezpośrednim odpowiednikiem jest Bolid F1 Ferrari SF-26 (43058), a mniejszy bolid F1 do kolekcji to Bolid Audi Revolut F1 Team R26 (77259) z serii Speed Champions, z 216 elementami. <a href=\"/serie/editions/\">Zobacz wszystkie zestawy LEGO Editions</a>"
+   }
+  ]
+ },
+ "67021": {
+  "seria": "Marvel",
+  "nazwa": "Doctor Doom – edycja kolekcjonerska",
+  "elementy": 1421,
+  "akapity": [
+   "Doctor Doom – edycja kolekcjonerska (67021) przedstawia głównego superzłoczyńcę filmu Avengers: Doomsday jako ruchomą figurę z klocków o wysokości ponad 38 cm. Postać odtworzono w najdrobniejszych detalach, a gotowa figura może być efektownym prezentem urodzinowym lub świątecznym dla fanów Marvela.",
+   "Rysy twarzy oddają specjalnie zdobione klocki, a materiałowe elementy – peleryna, kaptur i opaska na ramię – nadają postaci filmowy wygląd. Głowę, dłonie i palce można ustawiać, a ramiona złożyć w pozę ze skrzyżowanymi rękami lub zamienić na wersję z zielonymi magicznymi płomieniami w dłoniach. Wersja z płomieniami podkreśla mroczne moce postaci i zagrożenie, jakie stanowi dla multiwersum. Gotową figurę wystawia się na podstawce z tabliczką i minifigurką Doktora Dooma, a całość może ozdobić półkę albo biurko.",
+   "Ten model z serii LEGO Marvel liczy 1421 elementów, a jego premierę zapowiedziano na 1 marca 2027. LEGO opisuje go jako wymagającą konstrukcję i kieruje zestaw do dorosłych, doświadczonych konstruktorów, kolekcjonerów oraz fanów filmów Marvel Studios."
+  ],
+  "metryka": {
+   "Numer": "67021",
+   "Nazwa": "Doctor Doom – edycja kolekcjonerska",
+   "Seria": "Marvel",
+   "Premiera": "1 marca 2027",
+   "Liczba elementów": "1421",
+   "Wiek": "18+",
+   "Minifigurki / postacie": "minifigurka Doktora Dooma",
+   "Cena katalogowa w Polsce": "669,99 zł",
+   "Cena katalogowa za element": "0,47 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "LEGO Marvel, edycje kolekcjonerskie",
+   "Dystrybucja": "sprzedaż detaliczna od 1 marca 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie wejdzie Doctor Doom – edycja kolekcjonerska?",
+    "a": "669,99 zł, czyli o 110 zł więcej niż Iron Man Mark 3 – edycja kolekcjonerska. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kiedy Doctor Doom trafi do sprzedaży?",
+    "a": "1 marca 2027."
+   },
+   {
+    "q": "Z jakiego materiału jest peleryna?",
+    "a": "Z tkaniny; materiałowe są także kaptur i opaska na ramię."
+   },
+   {
+    "q": "W którym filmie występuje ta wersja postaci?",
+    "a": "W filmie Marvel Studios Avengers: Doomsday, gdzie Doom jest głównym superzłoczyńcą."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Marvel?",
+    "a": "Tę samą formułę dużej, kolekcjonerskiej figury ma Iron Man Mark 3 – edycja kolekcjonerska (76344): 1297 elementów za 559,99 zł. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "71054": {
+  "seria": "Minifigurki",
+  "nazwa": "Seria 30",
+  "elementy": 9,
+  "akapity": [
+   "Seria 30 (71054) to kolejna odsłona kolekcjonerskich minifigurek LEGO: w każdym zamkniętym pudełku czeka jedna z 12 losowych postaci. W anglojęzycznych materiałach LEGO noszą one nazwy m.in. Cyber Samurai, Spring Elf, Champion Knight, Neo Drifter, Kaiju Crab Monster i Treehouse Defender.",
+   "Każda postać ma dodatek do zabawy. Spa Customer ma na twarzy ogórkową maseczkę, a w pudełku gumową kaczkę i butelkę wody, Kaiju Crab Monster dostaje miniaturowe budynki pokazujące jego skalę, a Gameshow Host – mikrofon i ogromny czek. W niektórych pudełkach są też dodatkowe figurki, np. jeż przy Spring Elf i corgi z pachołkami treningowymi przy Dog Agility Trainer.",
+   "Jedno pudełko z serii LEGO Minifigurki zawiera 9 elementów i ma oznaczenie 6+. Pierwsze pudełka pojawią się 1 stycznia 2027."
+  ],
+  "metryka": {
+   "Numer": "71054",
+   "Nazwa": "Seria 30",
+   "Seria": "Minifigurki",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "9",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "1 z 12 minifigurek serii",
+   "Cena katalogowa w Polsce": "16,79 zł",
+   "Cena katalogowa za element": "1,87 zł",
+   "Typ zestawu": "seria minifigurek",
+   "Kolekcja / system": "LEGO Minifigures, seria 30 (12 postaci)",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po ile będą pudełka z Serii 30?",
+    "a": "Za jedno pudełko z losową minifigurką polski katalog LEGO podaje 16,79 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Ile postaci liczy cała seria?",
+    "a": "12; w zamkniętym pudełku nie widać, która z nich jest w środku."
+   },
+   {
+    "q": "Czym wyróżniają się dodatki?",
+    "a": "Każda postać ma akcesorium do zabawy, a w niektórych pudełkach są też dodatkowe figurki, np. jeż i corgi."
+   },
+   {
+    "q": "Dla kogo przeznaczono serię?",
+    "a": "Dla dzieci i kolekcjonerów od 6 lat."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Minifigurki w podobnej cenie?",
+    "a": "Poprzednia Seria 29 (71052) kosztuje 16,49 zł, czyli o 30 groszy mniej, a jej pudełko ma 8 elementów zamiast 9. <a href=\"/serie/minifigurki/\">Zobacz wszystkie zestawy LEGO Minifigurki</a>"
+   }
+  ]
+ },
+ "71055": {
+  "seria": "Technic",
+  "nazwa": "Kolekcjonerskie bolidy F1 Seria 2",
+  "elementy": 36,
+  "akapity": [
+   "W każdym pudełku-niespodziance z zestawu Kolekcjonerskie bolidy F1 Seria 2 (71055) czeka jeden z 12 miniaturowych bolidów do zbudowania, a sprzedaż ma ruszyć 1 kwietnia 2027. Jedenaście modeli nosi barwy zespołów Formuły 1 z sezonu 2026, m.in. McLarena, Scuderia Ferrari, Williamsa, Aston Martina, Audi i Cadillaca, a dwunasty to bolid F1 ACADEMY LEGO Racing.",
+   "Budowa polega na zamontowaniu kół, dodaniu kasku, który imituje kierowcę w kokpicie, i naklejeniu logotypów zespołu. W porównaniu z pierwszą serią bolidy mają inny wygląd i koła. Dzieci od 6 lat mogą ścigać się nimi same albo z przyjaciółmi, a kolejne modele tworzą coraz większą kolekcję.",
+   "Każdy 36-elementowy pojazd ma 7 cm długości i 4 cm szerokości. Na stronie LEGO zestaw figuruje w serii Technic."
+  ],
+  "metryka": {
+   "Numer": "71055",
+   "Nazwa": "Kolekcjonerskie bolidy F1 Seria 2",
+   "Seria": "Technic",
+   "Premiera": "1 kwietnia 2027",
+   "Liczba elementów": "36",
+   "Wiek": "6+",
+   "Cena katalogowa w Polsce": "16,79 zł",
+   "Cena katalogowa za element": "0,47 zł",
+   "Typ zestawu": "kolekcjonerski",
+   "Kolekcja / system": "12 bolidów w pudełkach-niespodziankach",
+   "Dystrybucja": "sprzedaż detaliczna od 1 kwietnia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena jednego pudełka?",
+    "a": "16,79 zł za pudełko z jednym losowym bolidem. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Od kiedy będzie można zbierać drugą serię?",
+    "a": "Od 1 kwietnia 2027."
+   },
+   {
+    "q": "Z jakich zespołów pochodzą barwy bolidów?",
+    "a": "Z jedenastu zespołów Formuły 1 w barwach sezonu 2026: McLarena, Mercedes-AMG, RB22, Scuderia Ferrari, Williamsa, VCARB, Aston Martina, Haasa, Audi, Alpine i Cadillaca; dwunasty model to F1 ACADEMY LEGO Racing."
+   },
+   {
+    "q": "Czym druga seria różni się od pierwszej?",
+    "a": "Bolidy mają inny wygląd i inne koła."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Technic?",
+    "a": "Na tej samej zasadzie losowego pudełka działają Potężne maszyny – Seria 2 (42243), a dłuższą zabawę z F1 daje Kalendarz tygodnia wyścigowego F1 2027 (43057) z serii Editions. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
+   }
+  ]
+ },
+ "76479": {
+  "seria": "Harry Potter",
+  "nazwa": "Spotkanie Harry’ego i Zgredka",
+  "elementy": 102,
+  "akapity": [
+   "Sypialnia Harry’ego w domu Dursleyów przy Privet Drive 4 to sceneria zestawu Spotkanie Harry’ego i Zgredka z serii LEGO Harry Potter. Odtwarza zabawną i chaotyczną chwilę z filmu Harry Potter i Komnata Tajemnic, w której młody czarodziej spotyka skrzata.",
+   "W pokoju stoją łóżko, szafka nocna i szafa. Ta ostatnia jest na tyle duża, że mieści Zgredka trzymającego list, tak jak w filmie, gdy Harry chowa go przed wujem Vernonem. Do minifigurek Harry’ego i Zgredka dołączono miotłę, różdżkę, czekoladową żabę i list z Hogwartu.",
+   "Komplet 102 elementów tworzy scenkę o wysokości 7 cm i po 8 cm szerokości i głębokości. Numer 76479 zadebiutuje 1 stycznia 2027 i jest oznaczony 7+."
+  ],
+  "metryka": {
+   "Numer": "76479",
+   "Nazwa": "Spotkanie Harry’ego i Zgredka",
+   "Seria": "Harry Potter",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "102",
+   "Wiek": "7+",
+   "Minifigurki / postacie": "Harry Potter, Zgredek",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,62 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "Harry Potter i Komnata Tajemnic",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka będzie cena zestawu ze Zgredkiem?",
+    "a": "62,99 zł według polskiego cennika LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Gdzie można ukryć Zgredka?",
+    "a": "W szafie, razem z listem, jak w scenie z filmu."
+   },
+   {
+    "q": "Jakie akcesoria dołączono do minifigurek?",
+    "a": "Miotłę, różdżkę, czekoladową żabę i list z Hogwartu."
+   },
+   {
+    "q": "Który film przypomina ta scena?",
+    "a": "Harry Potter i Komnata Tajemnic."
+   },
+   {
+    "q": "Jaki zestaw LEGO Harry Potter warto kupić zamiast tego modelu?",
+    "a": "W zbliżonej cenie, 61,99 zł, jest Zamek Hogwart: Ceremonia przydziału (76460) ze 124 elementami, również od 7 lat; to scena z Hogwartu zamiast domu Dursleyów. <a href=\"/serie/harry-potter/\">Zobacz wszystkie zestawy LEGO Harry Potter</a>"
+   }
+  ]
+ },
+ "76483": {
+  "seria": "Harry Potter",
+  "nazwa": "Pierwszy rok w Zamku Hogwart",
+  "elementy": 773,
+  "akapity": [
+   "Zimowy Hogwart z pierwszego filmu, Harry Potter i Kamień Filozoficzny, to motyw zestawu Pierwszy rok w Zamku Hogwart z serii LEGO Harry Potter. Zamek łączy kilka szczegółowo odwzorowanych, znanych z ekranu miejsc w jednej budowli do zabawy i postawienia na półce.",
+   "Wewnątrz znalazły się sala eliksirów Snape’a, pokój wspólny Gryffindoru i Wielka Sala z zaczarowanym niebem. Obrotowe schody odsłaniają Zwierciadło Ain Eingarp, podstawa Tiary Przydziału obraca się i wskazuje kolor domu, a drzwi do łazienki można przewrócić, odtwarzając starcie z trollem górskim.",
+   "Siedem minifigurek obejmuje m.in. Hermionę Granger, Rona Weasleya, Severusa Snape’a i Albusa Dumbledore’a; do tego dochodzą figurki Hedwigi i trolla. Postacie pozwalają odgrywać sceny z filmu albo wymyślać własne opowieści, a sam zamek może być prezentem urodzinowym lub świątecznym dla młodego fana Harry’ego Pottera. Zestaw 76483 jest oznaczony 8+ i pojawi się 1 stycznia 2027. Model z 773 elementów ma 30 cm wysokości, 33 cm szerokości i 18 cm głębokości.",
+   "Gdyby stanął obok 21 zestawów LEGO Harry Potter z 2026 roku, byłby 10. co do wielkości. Za element płaci się tu katalogowo 0,56 zł, przy typowych dla serii 0,46 zł."
+  ],
+  "metryka": {
+   "Numer": "76483",
+   "Nazwa": "Pierwszy rok w Zamku Hogwart",
+   "Seria": "Harry Potter",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "773",
+   "Wiek": "8+",
+   "Minifigurki / postacie": "7 minifigurek, w tym Hermiona Granger, Ron Weasley, Severus Snape i Albus Dumbledore; figurki Hedwigi i trolla górskiego",
+   "Cena katalogowa w Polsce": "429,99 zł",
+   "Cena katalogowa za element": "0,56 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "Harry Potter i Kamień Filozoficzny",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztował Pierwszy rok w Zamku Hogwart?",
+    "a": "Polska cena katalogowa wynosi 429,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Które miejsca Hogwartu odtworzono?",
+    "a": "Salę eliksirów Snape’a, pokój wspólny Gryffindoru i Wielką Salę z zaczarowanym niebem."
+   },
+   {
+    "q": "Kogo przedstawiają minifigurki?",
+    "a": "Wśród siedmiu minifigurek są Hermiona Granger, Ron Weasley, Severus Snape i Albus Dumbledore; zestaw ma też figurki Hedwigi i trolla górskiego."
+   },
+   {
+    "q": "Gdzie ukryto Zwierciadło Ain Eingarp?",
+    "a": "Odsłaniają je obrotowe schody."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Harry Potter?",
+    "a": "Mniejsze sceny z Hogwartu to np. Zamek Hogwart: Ceremonia przydziału (76460, 124 elementy), a skrzata Zgredka przedstawia zestaw Wolny skrzat Zgredek (76469, 379 elementów, 8+). <a href=\"/serie/harry-potter/\">Zobacz wszystkie zestawy LEGO Harry Potter</a>"
    }
   ]
  }
