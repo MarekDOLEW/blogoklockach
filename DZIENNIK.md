@@ -168,6 +168,12 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-20 22:05 · SKRZYNKA · 50 kart P07 + poprawka 0095 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty (paczka z commitu bdcb266), commity serwisu 2e492df (karty) i 8f5dcf4 (0095), repo tekstów 7aa185f, powiadomienie wysłane.**
+- 50 kart P07 na hubach /zestaw/: 10313, 10328, 10348, 11046, 11088, 11091–11094, 11096, 11098, 11100, 11102, 11222, 11223, 11229, 11391, 11392, 11394, 11504, 11518, 31222, 31395–31401, 31403, 31404, 31411, 40977, 40993–40995, 42243–42248, 43057–43059, 67021, 71054, 71055, 76479, 76483. Nadpisane starsze karty: 10313, 10328, 10348, 11504. Seria uzupełniona z katalogu: 11229 (Classic), 40977 (Seasonal).
+- Poprawka 0095 (dopisany akapit „Aktualizacja (20 grudnia 2026)” z terminami zamówień): https://tylkoklocki.pl/artykuly/zimowa-altanka-40778-gratis-na-lego-pl-od-625-zl-do-24-grudnia/ — plik przyszedł w formacie strony (frontmatter), importer go odrzuca („Pierwszy wiersz pliku powinien być # Tytuł”); różnica wobec strony to wyłącznie ten akapit, więc plik wgrany bez zmian ręcznie. Na przyszłość: poprawki artykułów Piotr powinien wysyłać w układzie źródłowym („# Tytuł” + metadane), nie jako kopię `__wersja-ze-strony`.
+
 ## 2026-12-20 07:05 · RADAR · Do zrobienia
 
 **faniklockow.pl · 19.12** — trzy „Okazje cenowe" jednego wieczoru i **wszystkie trzy podają ceny niższe niż nasze tabele**: [10316 Rivendell](/zestaw/10316/) za 1689 zł na Allegro (u nas Allegro 1979 zł, dane z 19.12), [76269 Wieża Avengersów](/zestaw/76269/) za 1842,03 zł na Allegro (u nas Allegro 2825,95 zł z 19.12, a nasze minimum w ogóle to LEGO.com 2149,99), [60367 Samolot pasażerski](/zestaw/60367/) za 267,92 zł (ich tekst mówi Amazon, a link prowadzi na Allegro; u nas najtaniej Smyk 284,49 zł z 11.12).
