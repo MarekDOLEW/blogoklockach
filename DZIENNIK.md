@@ -168,6 +168,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-21 07:05 · RADAR · Do zrobienia
+
+**Firecrawl ma dziś 60 kredytów, odnowienie 23.12 o 10:49 UTC** — odczyt z `/v2/team/credit-usage` (darmowy). Dziennik notował 402 (14.12) i 295 (15.12), ja czytałem 257 (16.12): od 16 grudnia ubyło około dwustu, a Radar wydaje **2 dziennie** (zklockow + promoklocki), więc to nie my. Najprawdopodobniej kolejne podejścia do listingu LEGO.pl po alarmie parsera — według wpisu „Dane wt" każda próba kosztuje pełny zaciąg stron niezależnie od wyniku (~75–105).
+**Mamy?** — tak, liczba jest sprawdzona dziś; czego nie mam, to rozbicia zużycia na zadania — API podaje tylko saldo.
+**Zrobić:** — przez dwa dni **nie uruchamiać pełnego listingu LEGO.pl**: przy 60 kredytach przerwie się w połowie i zostawi dane w gorszym stanie niż teraz. Test regresji parsera robi się bez kredytów (RUNBOOK „Czwarta pułapka": zapisany markdown działu wyprzedaży + `node scripts/parser-legopl.mjs`), więc poprawkę da się domknąć przed odnowieniem i puścić zaciąg 23.12.
+**Kto:** — Code (Dane wt), Marek (jeśli jednak dokupujemy kredyty)
+
 ## 2026-12-20 22:05 · SKRZYNKA · 50 kart P07 + poprawka 0095 (GitHub)
 
 **Źródło: repo tylkoklocki-teksty (paczka z commitu bdcb266), commity serwisu 2e492df (karty) i 8f5dcf4 (0095), repo tekstów 7aa185f, powiadomienie wysłane.**
