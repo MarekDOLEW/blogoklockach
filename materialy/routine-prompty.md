@@ -1,7 +1,7 @@
 # Prompty Routines LEGO — kopia z konta
 
 *Plik w całości generuje `scripts/harmonogram-z-konta.mjs` z odpowiedzi `list_triggers`;
-odczyt z konta: 14.12.2026, 07:46 (CET). Nie edytuj ręcznie — źródłem prawdy
+odczyt z konta: 21.12.2026, 07:46 (CET). Nie edytuj ręcznie — źródłem prawdy
 jest panel claude.ai, a ten plik odświeża sesja Code (Routine „Harmonogram z konta", pon 07:45) co poniedziałek. Diff w git
 pokazuje, co i kiedy zmieniło się w promptach. Zmiana promptu: Routine ze stałą sesją
 wymaga delete + create (sesja Code), Routine ze świeżą sesją edytuje się w panelu.*
@@ -170,7 +170,7 @@ Codzienna weryfikacja ofert do slajderów (decyzja Marka 26.10.2026; opis: scrip
 
 ## Kolejka GSC — zgłoszenia
 
-- ID: `trig_01NNqijkQrcpLpD89bVW8ST6` · cron `CRON_TZ=Europe/Warsaw 24 10 * * *` · włączony · świeża sesja na każdy przebieg
+- ID: `trig_01NNqijkQrcpLpD89bVW8ST6` · cron `CRON_TZ=Europe/Warsaw 24 10 * * *` · WYŁĄCZONY · świeża sesja na każdy przebieg
 
 ```
 Codzienne zgłoszenia do indeksu Google dla tylkoklocki.pl (zadanie ustawione przez Marka 14.10.2026). Pracujesz w Chrome Marka przez rozszerzenie Claude in Chrome — najpierw przeczytaj skill chrome-browser i załaduj narzędzia mcp__claude-in-chrome__* jednym wywołaniem ToolSearch. Pracuj w nowej karcie.
@@ -229,7 +229,7 @@ DZIENNIK: pozycje, w których „Kto" to nie Ty, a „Zrobić" to nie „nic", d
 
 ## LEGO pt 05:30 — Smyk: drugi odczyt cen w tygodniu (runner z pushem, do 31.12)
 
-- ID: `trig_01SLg8WTqDmV7GW29RJKpgpG` · cron `CRON_TZ=Europe/Warsaw 30 5 * * 5` · włączony · stała sesja (zmiana promptu = delete + create)
+- ID: `trig_01SLg8WTqDmV7GW29RJKpgpG` · cron `CRON_TZ=Europe/Warsaw 30 5 * * 5` · WYŁĄCZONY · stała sesja (zmiana promptu = delete + create)
 
 ```
 Piątkowe odświeżenie cen Smyka dla tylkoklocki.pl (decyzja Marka 16.11.2026, raport Kontrolera: środowa akcja Smyka 11.11 była dwa dni niewidoczna przy jednym odczycie w tygodniu; zadanie do końca grudnia 2026). To jest skrócony wariant wtorkowego przebiegu „Dane wt": TYLKO krok Smyka, bez LEGO.pl, bez Firecrawla, bez feedów Tradedoublera, 0 kredytów. Ty tylko uruchamiasz skrypty z repo w podanej kolejności i czytasz ich wyniki; skrypty same walidują dane (append-only) i przerywają przy błędzie.
@@ -393,7 +393,7 @@ Nie rób niczego poza tym: żadnych zmian w repo, żadnych innych skryptów, ża
 
 ## Kontrola linków w przeglądarce
 
-- ID: `trig_01NRYdRPRMVTYZTGDf5C8iH6` · cron `CRON_TZ=Europe/Warsaw 45 11 20 * *` · włączony · świeża sesja na każdy przebieg
+- ID: `trig_01NRYdRPRMVTYZTGDf5C8iH6` · cron `CRON_TZ=Europe/Warsaw 45 11 20 * *` · WYŁĄCZONY · świeża sesja na każdy przebieg
 
 ```
 Miesięczna kontrola linków sklepowych, których nie da się sprawdzić z serwera (decyzja Marka 19.10.2026, wariant A). Allegro, Empik, Media Expert, LEGO.com i x-kom odrzucają ruch serwerowy, więc cotygodniowa kontrola w repo pisze o nich „blokada sklepu” i nie wie nic — a to one zbierają większość kliknięć czytelników. Dlatego raz w miesiącu te linki otwiera przeglądarka.
@@ -467,7 +467,7 @@ Odpowiedz dwiema linijkami: hash pushu plus rozkład listy (ile adresów z któr
 
 ## Skrzynka tekstów Piotra
 
-- ID: `trig_011U7xwBt1Mp16jRhaMMaiFJ` · cron `CRON_TZ=Europe/Warsaw 52 8,14,21 * * *` · włączony · stała sesja (zmiana promptu = delete + create)
+- ID: `trig_011U7xwBt1Mp16jRhaMMaiFJ` · cron `CRON_TZ=Europe/Warsaw 52 9,14,21 * * *` · włączony · stała sesja (zmiana promptu = delete + create)
 
 ```
 Zadanie cykliczne „Skrzynka tekstów Piotra” (decyzja Marka 24.10.2026: publikujemy bez przeglądu, do Marka i Piotra idą same linki; od 01.11.2026 także pliki wgrane w panelu panel.tylkoklocki.pl → Wgraj; od 02.11.2026 także pliki z repo GitHub MarekDOLEW/tylkoklocki-teksty). Opis obiegu: scripts/README.md (skrzynka-tekstow.py, panel-wplywy.mjs, github-teksty.py), redakcja/skrzynka-instrukcja.md, panel/README.md.
