@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-21 09:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano Recenzje 037 — LEGO Creator 31376 Uroczy chomik z kwiatkiem (3 zdjęcia): https://tylkoklocki.pl/artykuly/lego-31376-uroczy-chomik-z-kwiatkiem-recenzja/ — commit `51599e9`, repo tekstów `520aaba` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-21 10:05 · KONTROLER · Do zrobienia
 
 Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez właściciela — 21.12.2026" (id `01a297c4`): 108 pozycji — Piotr 20, Marek 29, Code 57, Cowork 2 (tydzień temu 100; zamknięte 5). Archiwum: 12 wpisów → nowy `materialy/dziennik-archiwum-2026-12.md`. Kamienie: 1 = 2 z 3 (**Performers zatwierdził 5 konwersji z października za 254,40 zł**, w tym 199,96 zł; TD — pierwsza transakcja Media Markt), 2 = 2 sklepy, 3 = **102,4/dzień** (7 dni; okno 28 dni **54,9**), 4 = 903 (45 dni). Kliknięcia z Polski 717 (14–17.12 po 112–179), huby 687, ChatGPT 82%, Empik 54%. **Boty 38 367 odrzucone, ale 930 przeszło 19.12 z refererem `/wycofania/`** (spoza PL, 432 zestawy, 363 do TD jako Empik) — decyzja 1. Zamknięte dziś: Performers (zatwierdzenia), Firecrawl 402 (odnowienie 23.12), Botanicals (okno minęło). ↻ przy: panel GSC (45 dni), kontrola w przeglądarce (20.12 znów bez wyniku), daty (9), Empik/TD kliknięcia, lista Piotra (20), diagnoza, swiezosc, MediaMarkt (3 karty), konwencja Radaru (46). Pozycje poniżej są nowe.
