@@ -448,6 +448,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — tak po stronie danych: `sety.json` i hub `/zestaw/67021/`, bez polskiej ceny; tekstu nie ma.
 **Zrobić:** — tekst premierowy; moment jest dobry, bo film „Avengers: Doomsday”, z którego pochodzi postać, wchodzi do kin w grudniu, a zestaw dopiero w marcu — to gotowy wątek „co kupić po filmie”. Zestaw jest bez naklejek, a sprzedaż zaplanowana do końca 2028 roku.
 **Kto:** — Piotr (tekst)
+↻ 2026-12-21: nadal aktualne — doszedł drugi zestaw z tej samej podserii: 67003 Pojedynek mechów: Doctor Doom kontra Thor (237 elementów, 29,99 euro, premiera 1 stycznia 2027, wyłączna minifigurka wiedźmy Dooma), więc tekst „co kupić po filmie” może objąć oba numery, a nie tylko figurę 67021.
 
 **Ruszyła przedsprzedaż dwóch styczniowych serii kolekcjonerskich: 71054 Minifigurki seria 30 i 71055 kolekcjonerskie bolidy F1 seria 2 — po 3,99 euro za saszetkę (4,99 dolara w Stanach).**
 **Mamy?** — częściowo: oba numery od dziś w `sety.json` z hubami, ale bez liczby elementów, bez wieku i bez polskiej ceny — LEGO nie publikuje tych danych dla serii kolekcjonerskich przed premierą, a składu serii też jeszcze nie pokazało.

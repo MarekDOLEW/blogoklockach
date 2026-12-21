@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-20",
-    "liczba_pozycji": 260
+    "aktualizacja": "2026-12-21",
+    "liczba_pozycji": 261
   },
   "baza": [
     "10280",
@@ -3119,6 +3119,13 @@
       "seria": "Seasonal",
       "premiera": "2025",
       "dodano": "2026-12-18"
+    },
+    {
+      "nr": "67003",
+      "nazwa": "Pojedynek mechów: Doctor Doom kontra Thor",
+      "seria": "Marvel",
+      "premiera": "2027-01",
+      "dodano": "2026-12-21"
     }
   ]
 }
