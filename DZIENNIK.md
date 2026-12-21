@@ -337,6 +337,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — tak: wpisy w redirects.mediamarkt, raport materialy/kontrola-linkow-2026-12-14.md
 **Zrobić:** — zdecydować, czy dopisać `redirects.mediamarkt` do wyjątków w CLAUDE.md (analogicznie do Lidla 03.11); po zgodzie Łowca skasuje 21034 i 60373 przy najbliższej kontroli
 **Kto:** — Marek
+↻ 2026-12-21: nadal aktualne — trzecia martwa karta MediaMarkt (410): 10473 Wóz strażacki z wężem i strażakiem (`materialy/kontrola-linkow-2026-12-21.md`); po zgodzie do skasowania będą już trzy wpisy.
 
 ## 2026-12-14 07:05 · RADAR · Do zrobienia
 
