@@ -149,9 +149,9 @@
  "75455": {
   "nazwa": "Boba Fett",
   "cena_katalogowa": 729.99,
-  "najnizsza_cena": 489,
-  "najnizsza_data": "2026-12-15",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 488.89,
+  "najnizsza_data": "2026-12-22",
+  "najnizsza_sklep": "allegro"
  },
  "40925": {
   "nazwa": "Alicja w Krainie Czarów",
@@ -163,8 +163,8 @@
  "72150": {
   "nazwa": "Munchlax",
   "cena_katalogowa": 299.99,
-  "najnizsza_cena": 179,
-  "najnizsza_data": "2026-12-15",
+  "najnizsza_cena": 177,
+  "najnizsza_data": "2026-12-22",
   "najnizsza_sklep": "allegro"
  },
  "43302": {
@@ -198,8 +198,8 @@
  "72154": {
   "nazwa": "Kultowy Pokéball z Trenerami",
   "cena_katalogowa": 1129.99,
-  "najnizsza_cena": 758.99,
-  "najnizsza_data": "2026-12-21",
+  "najnizsza_cena": 757.78,
+  "najnizsza_data": "2026-12-22",
   "najnizsza_sklep": "allegro"
  },
  "42238": {
@@ -723,9 +723,9 @@
  "31390": {
   "nazwa": "Dekoracyjny obraz z kwiatami",
   "cena_katalogowa": 124.99,
-  "najnizsza_cena": 72.97,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 69.99,
+  "najnizsza_data": "2026-12-22",
+  "najnizsza_sklep": "allegro"
  },
  "60480": {
   "nazwa": "Żółta koparko-ładowarka",
@@ -1850,8 +1850,8 @@
  "11375": {
   "nazwa": "Ferrari F2004 i Michael Schumacher",
   "cena_katalogowa": 379.99,
-  "najnizsza_cena": 238,
-  "najnizsza_data": "2026-11-09",
+  "najnizsza_cena": 229,
+  "najnizsza_data": "2026-12-22",
   "najnizsza_sklep": "allegro"
  },
  "75447": {
@@ -4826,9 +4826,9 @@
  "40867": {
   "nazwa": "Litery pełne miłości",
   "cena_katalogowa": 81.99,
-  "najnizsza_cena": 69.99,
-  "najnizsza_data": "2026-10-22",
-  "najnizsza_sklep": "mediaexpert"
+  "najnizsza_cena": 68.16,
+  "najnizsza_data": "2026-12-22",
+  "najnizsza_sklep": "allegro"
  },
  "76917": {
   "nazwa": "Nissan Skyline GT-R (R34) z filmu „Za szybcy, za wściekli\"",
@@ -5411,8 +5411,8 @@
  "77238": {
   "nazwa": "Lamborghini Revuelto i Huracán STO",
   "cena_katalogowa": 209.99,
-  "najnizsza_cena": 138.24,
-  "najnizsza_data": "2026-11-30",
+  "najnizsza_cena": 135,
+  "najnizsza_data": "2026-12-22",
   "najnizsza_sklep": "allegro"
  },
  "10344": {
@@ -8497,8 +8497,8 @@
  "31171": {
   "nazwa": "Dzikie zwierzęta: dumny nosorożec z ptakami",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 215.89,
-  "najnizsza_data": "2026-12-20",
+  "najnizsza_cena": 204.95,
+  "najnizsza_data": "2026-12-22",
   "najnizsza_sklep": "allegro"
  },
  "31172": {
