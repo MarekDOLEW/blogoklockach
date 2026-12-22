@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-21",
-    "liczba_pozycji": 261
+    "aktualizacja": "2026-12-22",
+    "liczba_pozycji": 265
   },
   "baza": [
     "10280",
@@ -3126,6 +3126,34 @@
       "seria": "Marvel",
       "premiera": "2027-01",
       "dodano": "2026-12-21"
+    },
+    {
+      "nr": "67001",
+      "nazwa": "Spider-Man kontra Demogoblin",
+      "seria": "Marvel",
+      "premiera": "2027-01",
+      "dodano": "2026-12-22"
+    },
+    {
+      "nr": "67002",
+      "nazwa": "Mech Szkarłatnego Pająka kontra Lasher",
+      "seria": "Marvel",
+      "premiera": "2027-01",
+      "dodano": "2026-12-22"
+    },
+    {
+      "nr": "67004",
+      "nazwa": "Epicki pojedynek: Spider-Man kontra Zielony Goblin",
+      "seria": "Marvel",
+      "premiera": "2027-01",
+      "dodano": "2026-12-22"
+    },
+    {
+      "nr": "67022",
+      "nazwa": "Logo Spider-Mana 3",
+      "seria": "Marvel",
+      "premiera": "2027-01",
+      "dodano": "2026-12-22"
     }
   ]
 }

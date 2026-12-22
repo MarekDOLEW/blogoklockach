@@ -169,6 +169,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-22 05:15 · SCOUT · Do zrobienia
+
+**Styczniowa fala Spider-Mana jest kompletna: cztery nowe zestawy na 1 stycznia 2027 — 67022 Logo Spider-Mana 3 (480 elementów, 54,99 euro, 12+), 67004 Epicki pojedynek: Spider-Man kontra Zielony Goblin (240, 29,99 euro, 9+), 67002 Mech Szkarłatnego Pająka kontra Lasher (146, 14,99 euro, 6+) i 67001 Spider-Man kontra Demogoblin (82, 9,99 euro, 6+).**
+**Mamy?** — tak po stronie danych: wszystkie cztery w `sety.json` z hubami, liczbami elementów, cenami euro i wiekiem; polskich cen katalogowych LEGO jeszcze nie podało. Tekstu o tej fali nie ma — jest tylko wcześniejszy 0089 o parze 11222/11223 dla najmłodszych.
+**Zrobić:** — tekst o powrocie trylogii Raimiego w klockach: 67004 odtwarza walkę na moście Queensboro z filmu z 2002 roku, 67022 to godło ze „Spider-Mana 3”, a Zielony Goblin dostał nowy element maski bliższy filmowej masce Willema Dafoe. Dwa pozostałe numery (67001, 67002) sięgają po postacie komiksowe i wchodzą do tekstu jako tańsze alternatywy.
+**Kto:** — Piotr (tekst)
+
 
 ## 2026-12-21 09:52 · CODE · Skrzynka tekstów Piotra
 

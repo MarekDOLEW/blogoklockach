@@ -50479,9 +50479,10 @@
   "seria": "Marvel",
   "cena_katalogowa": null,
   "elementy": 86,
+  "wiek": "4+",
   "premiera": "2027-01",
-  "opis": "Monster truck Spider-Mana w starciu z Zielonym Goblinem — zestaw z serialu „Spidey i super-kumple”, w sprzedaży od stycznia 2027 roku.",
-  "dla_rodzica": "Osiemdziesiąt sześć dużych elementów i gotowe pojazdy: to półka dla przedszkolaka, który zna serial, a nie dla kogoś, kto chce budować. Numer 112xx oznacza u LEGO linię dla najmłodszych widzów. Wieku LEGO dla tego zestawu jeszcze nie podało.",
+  "opis": "Monster truck Spider-Mana w starciu z Zielonym Goblinem — zestaw z serialu „Spidey i super-kumple”, w sprzedaży od 1 stycznia 2027 roku.",
+  "dla_rodzica": "Osiemdziesiąt sześć dużych elementów i gotowe pojazdy: to półka dla przedszkolaka, który zna serial, a nie dla kogoś, kto chce budować. Numer 112xx oznacza u LEGO linię dla najmłodszych widzów, a oznaczenie wiekowe to 4+.",
   "dla_afol": "Cena w strefie euro to 14,99 euro, czyli około 0,17 euro za element — w zestawach dla najmłodszych płaci się za duże elementy specjalne, nie za ich liczbę. Polskiej ceny katalogowej LEGO jeszcze nie podało.",
   "oferty": [
    {
@@ -50496,9 +50497,10 @@
   "seria": "Marvel",
   "cena_katalogowa": null,
   "elementy": 114,
+  "wiek": "4+",
   "premiera": "2027-01",
-  "opis": "Helikopter Spider-Mana, Hulk i samochód Electro w jednym pudełku z serialu „Spidey i super-kumple”, premiera w styczniu 2027 roku.",
-  "dla_rodzica": "Sto czternaście elementów i trzy osobne zabawki, co przy młodszym dziecku bywa ważniejsze niż jeden większy model. Wieku LEGO dla tego zestawu jeszcze nie podało.",
+  "opis": "Helikopter Spider-Mana, Hulk i samochód Electro w jednym pudełku z serialu „Spidey i super-kumple”, premiera 1 stycznia 2027 roku.",
+  "dla_rodzica": "Sto czternaście elementów i trzy osobne zabawki, co przy młodszym dziecku bywa ważniejsze niż jeden większy model. Oznaczenie wiekowe to 4+, więc elementy są duże, a budowa krótka.",
   "dla_afol": "Cena w strefie euro to 19,99 euro, czyli około 0,18 euro za element. Polskiej ceny katalogowej LEGO jeszcze nie podało.",
   "oferty": [
    {
@@ -50634,6 +50636,54 @@
   "opis": "Dwa mechy do odgrywania pojedynku — jeden Doctora Dooma, drugi Thora — i 237 elementów. W pudełku jest minifigurka wiedźmy Dooma (Doom Witch) występująca tylko w tym zestawie. Premiera 1 stycznia 2027 roku; w strefie euro zestaw kosztuje 29,99 euro, polskiej ceny katalogowej LEGO jeszcze nie podało.",
   "dla_rodzica": "Zestaw jest pomyślany do zabawy, nie na półkę: dwie figurki w mechach, które da się ustawiać naprzeciwko siebie. 237 elementów to budowa na godzinę dla dziecka, które radzi sobie samodzielnie z instrukcją. Wieku LEGO dla tego zestawu jeszcze nie podało.",
   "dla_afol": "Cena w strefie euro to 29,99 euro, czyli około 0,13 euro za element — zwykła stawka dla pudełkowych zestawów Marvela tej wielkości. Powód, dla którego zestaw w ogóle zainteresuje kolekcjonera, to wyłączna minifigurka wiedźmy Dooma; mechy są konstrukcyjnie proste. Zestaw należy do podserii związanej z filmem „Avengers: Doomsday”.",
+  "oferty": []
+ },
+ "67001": {
+  "nazwa": "Spider-Man kontra Demogoblin",
+  "seria": "Marvel",
+  "cena_katalogowa": null,
+  "elementy": 82,
+  "wiek": "6+",
+  "premiera": "2027-01",
+  "opis": "Pojedynek Spider-Mana z Demogoblinem na szybowcu: 82 elementy i dwie minifigurki, premiera 1 stycznia 2027 roku. W strefie euro zestaw kosztuje 9,99 euro, polskiej ceny katalogowej LEGO jeszcze nie podało.",
+  "dla_rodzica": "Najtańsze wejście w styczniową falę Spider-Mana: 82 elementy to budowa na kwadrans, a dziecko dostaje dwie figurki do zabawy od razu. Wiek 6+ i mała skala sprawiają, że to raczej dodatek do większego prezentu niż prezent sam w sobie.",
+  "dla_afol": "Cena w strefie euro to 9,99 euro, czyli około 0,12 euro za element. Zestaw sięga po komiksowego Demogoblina, postać rzadko pojawiającą się w minifigurkowej formie — to jedyny powód, dla którego warto go mieć na oku poza samą ceną.",
+  "oferty": []
+ },
+ "67002": {
+  "nazwa": "Mech Szkarłatnego Pająka kontra Lasher",
+  "seria": "Marvel",
+  "cena_katalogowa": null,
+  "elementy": 146,
+  "wiek": "6+",
+  "premiera": "2027-01",
+  "opis": "Mech Bena Reilly’ego, czyli Szkarłatnego Pająka, w starciu z symbiontem Lasherem: 146 elementów i dwie minifigurki, premiera 1 stycznia 2027 roku. W strefie euro zestaw kosztuje 14,99 euro, polskiej ceny katalogowej LEGO jeszcze nie podało.",
+  "dla_rodzica": "Mech do ręki, nie na półkę: ruchome ramiona i figurka w kokpicie to format, który dzieci znają z innych serii. 146 elementów przy wieku 6+ oznacza budowę na pół godziny z niewielką pomocą.",
+  "dla_afol": "Cena w strefie euro to 14,99 euro, czyli około 0,10 euro za element. Ben Reilly jako Szkarłatny Pająk i symbiont Lasher to postacie z komiksów, nie z filmów — LEGO sięga tu głębiej w materiał źródłowy niż zwykle w tej półce cenowej.",
+  "oferty": []
+ },
+ "67004": {
+  "nazwa": "Epicki pojedynek: Spider-Man kontra Zielony Goblin",
+  "seria": "Marvel",
+  "cena_katalogowa": null,
+  "elementy": 240,
+  "wiek": "9+",
+  "premiera": "2027-01",
+  "opis": "Scena walki na moście Queensboro z filmu Sama Raimiego z 2002 roku, zbudowana na podstawce ekspozycyjnej: 240 elementów i cztery minifigurki, wśród nich Mary Jane Watson i Zielony Goblin z nowym elementem maski. Premiera 1 stycznia 2027 roku, cena w strefie euro 29,99 euro; polskiej ceny katalogowej LEGO jeszcze nie podało.",
+  "dla_rodzica": "To zestaw do ustawienia na półce, nie do zabawy: podstawka i scenka z filmu zajmują większość pudełka. Dla dziewięciolatka, który filmu nie zna, atrakcją będą cztery figurki; dla rodzica — że po zbudowaniu rzecz się nie rozsypuje po pokoju.",
+  "dla_afol": "Cena w strefie euro to 29,99 euro, czyli 0,13 euro za element. Zestaw należy do serii „epickich momentów” odtwarzających pojedyncze sceny z filmów i jest rocznicowym ukłonem w stronę trylogii Raimiego. Nowy element maski Zielonego Goblina jest wyraźnie bliższy filmowej masce Willema Dafoe niż figurki z początku lat dwutysięcznych.",
+  "oferty": []
+ },
+ "67022": {
+  "nazwa": "Logo Spider-Mana 3",
+  "seria": "Marvel",
+  "cena_katalogowa": null,
+  "elementy": 480,
+  "wiek": "12+",
+  "premiera": "2027-01",
+  "opis": "Budowane godło Spider-Mana w wersji z filmu „Spider-Man 3”, na podstawce, z jedną minifigurką: 480 elementów, premiera 1 stycznia 2027 roku. W strefie euro zestaw kosztuje 54,99 euro, polskiej ceny katalogowej LEGO jeszcze nie podało.",
+  "dla_rodzica": "Model wisi albo stoi na podstawce i po zbudowaniu nie wymaga miejsca do zabawy — dobry wybór dla nastolatka, który chce mieć coś na ścianie nad biurkiem. 480 elementów przy wieku 12+ to spokojny wieczór budowania.",
+  "dla_afol": "Cena w strefie euro to 54,99 euro, czyli 0,11 euro za element. LEGO powtarza tu format znany z logo Batmana 76330: samo godło na podstawce plus figurka, bez napisu. Wersja symbolu pochodzi z trzeciej części trylogii, tej z Venomem.",
   "oferty": []
  }
 }
