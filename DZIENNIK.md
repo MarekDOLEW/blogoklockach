@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-22 14:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano 0098 Historyczne — 10 lat LEGO BrickHeadz (6 zdjęć): https://tylkoklocki.pl/artykuly/10-lat-lego-brickheadz-od-batmana-za-9-99-dolara-do-jubileuszowej/ — commit `7d76be6`, repo tekstów `007a0cb` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-22 · CODE · Zrzuty Empiku i x-komu z 22.12
 
 Zrzuty od Marka (przeglądarka) zaimportowane. **Empik:** 5602 pozycji → 4833 cen; w feedzie 190 nowych ofert, 2994 zmiany cen, 483 oferty zdjęte (brak w zrzucie); `sety.json` 1229 ofert; 1 nowe minimum (40896, 398 zł). `redirects.empik` 5267 → 5025 (187 nowych adresów, 117 zaktualizowanych, 429 kart zniknęło z oferty → wyszukiwarka). **x-kom:** 496 pozycji, z czego 204 niedostępne (przedświąteczne braki) → 285 cen; 95 zmian, 193 oferty zdjęte. `redirects.xkom` 562 → 496 (67 kart zniknęło z listingu; niedostępne zostają z linkiem). Historia cen +3958 wpisów. `kontrola-rrp`: bez nowych rozbieżności (44 puste wpisy katalogu i podejrzane ceny były przed importem). Zamyka pozycję Kontrolera z 21.12 „zrzut Empiku i x-komu dziś albo jutro".
