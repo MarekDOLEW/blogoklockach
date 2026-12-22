@@ -336,6 +336,7 @@ Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: RUNBOOK „lego.pl: dostępne przez Firecrawl", „Czwarta pułapka" (14.10.2026) opisuje bardzo podobny objaw — kafelek przeceniony z ceną i rabatem sklejonymi w jednej linii wypadał z parsera. Dzisiejszy wzorzec pasuje: strony z brakami to prawdopodobnie te z większą liczbą przecen, a dział wyprzedaży (same przeceny) stracił 100%, nie część.
 **Zrobić:** — poprawić `scripts/parser-legopl.mjs` według RUNBOOK „Czwarta pułapka" (prawdopodobnie LEGO.pl znów zmieniło format sklejonej ceny/etykiety na kafelku przecenionym) i puścić zaciąg ręcznie; test regresji bez kredytów opisany w tej samej sekcji RUNBOOK (zapisany markdown działu wyprzedaży + `node scripts/parser-legopl.mjs`).
 **Kto:** — Code
+↻ 2026-12-22 (Dane wt): nadal aktualne, drugi tydzień z rzędu — ten sam objaw (dział wyprzedaży 0 z 44 kafelków na obu stronach, zero pozycji w promocji, rozrzucone braki 12–21 z 24 na zwykłych stronach katalogu). Nic nie wczytane drugi raz pod rząd; katalog i RRP u nas stoją na danych z 08.12.2026.
 
 ## 2026-12-15 05:20 · SCOUT · Do zrobienia
 
