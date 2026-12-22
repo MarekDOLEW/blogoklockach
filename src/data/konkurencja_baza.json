@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-21",
-  "przebieg": "scheduled 2026-12-21 07:00",
+  "ostatnia_aktualizacja": "2026-12-22",
+  "przebieg": "scheduled 2026-12-22 07:00",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 510,
+  "liczba_wpisow": 511,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-21 (Radar): niedziela pusta po stronie tresci - faniklockow nie wydal nic, fanklockow zaprosil na live z otwierania saszetek serii 30 i wrzucil przeglad popkultury. zklockow: brak nowego bloku jedenasty dzien. promoklocki: odcisk bez zmian, szesnasty dzien. Maila nie wysylam. JEDNA LICZBA, KTORA TRZEBA PODAC DALEJ: Firecrawl ma dzis 60 KREDYTOW (odczyt z /v2/team/credit-usage, darmowy), odnowienie 23.12 o 10:49 UTC. Dziennik notowal 402 (14.12) i 295 (15.12), ja czytalem 257 (16.12) - czyli od 16.12 ubylo ich okolo dwustu, a Radar wydaje 2 dziennie (zklockow + promoklocki), wiec to nie my. Najprawdopodobniej kolejne podejscia do listingu LEGO.pl po ALARMIE PARSERA: wedlug wpisu Dane wt kazda proba kosztuje pelny zaciag stron niezaleznie od wyniku (~75-105 kredytow). Praktyczny wniosek na najblizsze dwa dni: przy 60 kredytach pelny listing LEGO.pl sie NIE zmiesci i przerwie sie w polowie, a smyk-odswiez.mjs i tak nie ruszy (zapas 800). Radar moze dzialac dalej - 2 kredyty dziennie to 4 do odnowienia."
+  "obserwacje_biezace": "2026-12-22 (Radar): u konkurencji nic na piatke drugi dzien z rzedu - faniklockow znowu nie wydal nic, fanklockow ma recenzje spolecznosciowa zestawu LesDiy (nie LEGO) i rutynowe odswiezenia. zklockow: brak nowego bloku dwunasty dzien. promoklocki: odcisk bez zmian, siedemnasty dzien. Maila nie wysylam. DWIE RZECZY Z WLASNEGO PODworka, obie wazne dla tego, co Radar moze dzis zweryfikowac. (1) ALARM PARSERA LEGO.pl POWTORZYL SIE - drugi wtorek z rzedu (wpis Dane wt z 05:15). Skutek dla nas: ceny LEGO.pl w hubach stoja z 08.12 (971 ofert z ta data), czyli dwa tygodnie, a _meta oferty_feed ma 11.12. Dopoki parser nie jest naprawiony, Radar NIE MOZE rzetelnie zderzac cen LEGO.pl z doniesieniami konkurencji - i tak to bede opisywal w raportach, zamiast udawac, ze porownanie jest aktualne. (2) KREDYTY: wczoraj bylo 60, odnowienie jutro o 10:49 UTC; dzisiejszy przebieg wydal 2 (zklockow + promoklocki), wiec do odnowienia zostaje okolo 58 i nie starczy ich na probe pelnego listingu (75-105). To potwierdza wczorajsza rekomendacje: poprawke parsera testowac na zapisanym markdownie, a zaciag puscic po odnowieniu."
  },
  "publikacje": [
   {
@@ -6029,6 +6029,17 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Transmisja na zywo z otwierania saszetek serii 30 (71054) plus ich cotygodniowy przeglad popkultury. Format wideo na zywo - czwarta rzecz w tym tygodniu, ktora robia poza tekstem (skaner QR, podcast, kalendarze, teraz live). faniklockow w niedziele nie wydal nic."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Recenzja społecznościowa: Steampunk Goldfish od LesDiy",
+   "url": "https://fanklockow.pl/recenzja-steampunk-goldfish-od-lesdiy/",
+   "data_publikacji": "2026-12-21",
+   "data_wykrycia": "2026-12-22",
+   "typ": "recenzja",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Recenzja zestawu marki LesDiy napisana przez czytelnika - nie LEGO i nie nasz zakres (decyzja o markach obcych i podrobkach jest w ustaleniach). Zwraca uwage model: recenzje spolecznosciowe, czyli tresc od czytelnikow pod ich redakcja. U nas recenzje pisze Piotr i tylko on."
   }
  ],
  "obserwacje_strategiczne": {
