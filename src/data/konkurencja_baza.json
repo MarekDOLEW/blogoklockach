@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-22",
-  "przebieg": "scheduled 2026-12-22 07:00",
+  "ostatnia_aktualizacja": "2026-12-23",
+  "przebieg": "scheduled 2026-12-23 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 511,
+  "liczba_wpisow": 517,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-22 (Radar): u konkurencji nic na piatke drugi dzien z rzedu - faniklockow znowu nie wydal nic, fanklockow ma recenzje spolecznosciowa zestawu LesDiy (nie LEGO) i rutynowe odswiezenia. zklockow: brak nowego bloku dwunasty dzien. promoklocki: odcisk bez zmian, siedemnasty dzien. Maila nie wysylam. DWIE RZECZY Z WLASNEGO PODworka, obie wazne dla tego, co Radar moze dzis zweryfikowac. (1) ALARM PARSERA LEGO.pl POWTORZYL SIE - drugi wtorek z rzedu (wpis Dane wt z 05:15). Skutek dla nas: ceny LEGO.pl w hubach stoja z 08.12 (971 ofert z ta data), czyli dwa tygodnie, a _meta oferty_feed ma 11.12. Dopoki parser nie jest naprawiony, Radar NIE MOZE rzetelnie zderzac cen LEGO.pl z doniesieniami konkurencji - i tak to bede opisywal w raportach, zamiast udawac, ze porownanie jest aktualne. (2) KREDYTY: wczoraj bylo 60, odnowienie jutro o 10:49 UTC; dzisiejszy przebieg wydal 2 (zklockow + promoklocki), wiec do odnowienia zostaje okolo 58 i nie starczy ich na probe pelnego listingu (75-105). To potwierdza wczorajsza rekomendacje: poprawke parsera testowac na zapisanym markdownie, a zaciag puscic po odnowieniu."
+  "obserwacje_biezace": "2026-12-23 (Radar): jedna rzecz na piatke i dwie wlasne. (1) KONKURENCJA: fanklockow wydal 22.12 stala rozpiske rocznicowych dodatkow na 50-lecie Star Wars - tabela przypisuje 10 minifigurek i 10 plytek z plakatami do konkretnych zestawow od stycznia do listopada 2027. Numery z tej roadmapy mamy co do jednego w przecieki.json, wiec nie chodzi o informacje, tylko o forme: oni przeszli z czyszczonych artykulow na jedna stale tabele, czyli robia to, co u nas robia huby. Nasz artykul o siedmiu zestawach na 50-lecie mowi o dodatkach ogolnikiem, bez przypisania. (2) WLASNE: zamkniete zadanie z 19.12 - regulamin LEGO.pl sprawdzony dzis swiezo (maxAge 0), sekcja 'Zasady i warunki' nadal zawiera wylacznie 40778 Zimowa altanka (17-24.12, prog 625 zl, tylko online). Noworocznego upominku 50028 Rok Kozy w regulaminie NIE MA - 23.12 byla wczesniejsza z dwoch dat podawanych przez zrodla, wiec doniesienie zostaje doniesieniem, a sprawdzenie przechodzi na 26.12. Nie piszemy 'nie bedzie', tylko 'nie potwierdzono'. (3) WLASNE, WAZNE: kredyty Firecrawla to dzis 9472 z planu 15029, a nie 60, jak wynikalo z odczytu z 21-22.12 - okres rozliczeniowy konczy sie 23.12 10:49 UTC. Trzy tygodnie decyzji Radaru (rezygnacja z pelnego listingu LEGO.pl, oszczedzanie na kontroli promoklocki) byly podejmowane przy zalozeniu kilkudziesieciu kredytow. Przyczyny zmiany nie sprawdzilem - to moze byc dokupienie pakietu (punkt z listy decyzji Marka) albo zmiana planu. Fakt jest zweryfikowany realnym wywolaniem /v2/team/credit-usage, powod nie. Skutek praktyczny: nic juz nie blokuje zaciagu pelnego listingu LEGO.pl po naprawie parsera. (4) Ceny LEGO.pl w hubach nadal stoja z 08.12 - alarm parsera powtorzyl sie w drugi wtorek z rzedu, wiec cen LEGO.pl dalej nie zderzam z doniesieniami konkurencji. zklockow.pl: trzynasty dzien bez wpisu nowszego niz 10 grudnia."
  },
  "publikacje": [
   {
@@ -6040,6 +6040,76 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Recenzja zestawu marki LesDiy napisana przez czytelnika - nie LEGO i nie nasz zakres (decyzja o markach obcych i podrobkach jest w ustaleniach). Zwraca uwage model: recenzje spolecznosciowe, czyli tresc od czytelnikow pod ich redakcja. U nas recenzje pisze Piotr i tylko on."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "50-lecie Gwiezdnych wojen w LEGO - przewodnik kolekcjonera",
+   "url": "https://fanklockow.pl/50-lecie-gwiezdnych-wojen-lego-2027-przewodnik/",
+   "data_publikacji": "2026-12-22",
+   "data_wykrycia": "2026-12-23",
+   "typ": "poradnik",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Stala rozpiska (kategoria Poradniki), nie newsowa zapowiedz: tabela przypisuje 10 rocznicowych minifigurek i 10 kolekcjonerskich plytek z plakatami do konkretnych zestawow, uporzadkowana wg daty premiery - od stycznia do listopada 2027, lacznie 19 pozycji plus dwa zestawy nieznane. Przy okazji wyklada cala przyszloroczna fale Star Wars: 75468, 75469, 75477, 75494 (04.2027), 75475 TIE Advanced UCS (05.2027), 75465 Gwiazda Smierci II midi i 75486 Kapitan Rex (07.2027), 75474 Yoda, 75484 Jedi Interceptor UCS i Wioska Ewokow (08.2027), 75487 Sokol Millennium UCS (11.2027). Wszystkie te numery mamy juz w przecieki.json, wiec roadmapa nie jest dla nas nowoscia - nowoscia jest FORMAT: jedna stale aktualizowana tabela zamiast czyszczonych artykulow z zapowiedziami, czyli dokladnie to, co u nas robia huby zestawow. Nasz artykul /artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/ mowi o dodatkach tylko ogolnie ('m.in. Luke, Leia, Han, Vader'), bez przypisania do zestawow."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi LEGO 2027: Editions - aktualizacja 22.12 (Moment Yamala oficjalnie ujawniony)",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-editions/",
+   "data_publikacji": "2026-12-22",
+   "data_wykrycia": "2026-12-23",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Aktualizacja istniejacego artykulu zbiorczego, nie nowy tekst. Zestaw 43036 Lamine Yamal - piłkarskie momenty mamy w sety.json od dzis (dopisal go Scout ze zrodla StoneWars z 22.12: 430 elementow, 29,99 euro, premiera 01.01.2027, brak polskiej ceny katalogowej), wiec hub /zestaw/43036/ juz stoi. Luki nie ma."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Zapowiedzi serii LEGO Editions na 2027 rok",
+   "url": "https://faniklockow.pl/2026/12/22/zapowiedzi-serii-lego-editions-na-2027-rok/",
+   "data_publikacji": "2026-12-22",
+   "data_wykrycia": "2026-12-23",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Ten sam temat tego samego dnia co fanklockow - obaj odswiezaja Editions 2027 po ujawnieniu zestawu Yamala. U faniklockow to juz czwarta odslona tego wpisu (poprzednia 09.12). Pokrycie u nas: artykul o 43057 (kalendarz tygodnia wyscigowego F1) plus 43036, 43058, 43059 w danych."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Film: Moja makieta LEGO: Rewolucja listopadowo-grudniowa, cz. 2",
+   "url": "https://fanklockow.pl/moja-makieta-lego-rewolucja-listopadowo-grudniowa-cz-2/",
+   "data_publikacji": "2026-12-22",
+   "data_wykrycia": "2026-12-23",
+   "typ": "inne",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Material wideo z prywatnej makiety autora - format, ktorego u nas nie ma i ktorego nie planujemy."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Aktualizowane premiery COBI na 12.2026 (aktualizacja 23.12)",
+   "url": "https://fanklockow.pl/aktualizowane-premiery-cobi-na-12-2026/",
+   "data_publikacji": "2026-12-22",
+   "data_wykrycia": "2026-12-23",
+   "typ": "zapowiedz",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "COBI, nie LEGO - poza naszym zakresem."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 23.12 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-23",
+   "data_wykrycia": "2026-12-23",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Osiemnasty dzien bez zmiany struktury: te same 14 kategorii w menu co w odcisku zapisanym w obserwacje_strategiczne, nadal tag/kalendarz-adwentowy mimo konca adwentu, nadal brak /black-friday-lego. Zadnych nowych sekcji, poradnikow ani funkcji serwisu; zmieniaja sie wylacznie karty ofert, ktorych z definicji nie raportujemy."
   }
  ],
  "obserwacje_strategiczne": {

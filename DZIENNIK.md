@@ -169,6 +169,23 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-12-23 06:30 · RADAR · Do zrobienia
+
+**fanklockow.pl · 22.12** — stała rozpiska rocznicowych dodatków na 50-lecie Star Wars datuje następcę 75192 (Sokół UCS, numer 75487) na listopad 2027.
+**Mamy?** — częściowo: przeciek jest w `src/data/przecieki.json`, ale deal `/deale/deal-75192-sokol-millennium-minimum-przed-wycofaniem/` nie mówił o następcy ani słowem, za to straszył minioną już falą listopadowych promocji.
+**Zrobić:** — zrobione w tym przebiegu: deal 75192 dostał akapit o przecieku 75487 (niska pewność, bez planu zakupowego) i aktualne zdanie o resztkach zapasów; wpis 75487 w `przecieki.json` ma dopisany rozjazd terminu 10 vs 11.2027.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**fanklockow.pl · 22.12** — tabela przypisuje 10 rocznicowych minifigurek i 10 kolekcjonerskich płytek z plakatami do konkretnych zestawów, od stycznia do listopada 2027.
+**Mamy?** — częściowo: `/artykuly/lego-star-wars-na-50-lecie-sagi-siedem-zestawow-od-1-stycznia-2027/` wymienia dodatki ogólnikiem („m.in. Luke, Leia, Han, Vader"), bez przypisania do zestawów, a przedsprzedaż rusza 1 stycznia.
+**Zrobić:** — uzupełnić ten artykuł o tabelę „który zestaw ma którą minifigurkę i którą płytkę" dla siedmiu potwierdzonych zestawów styczniowych; dane mamy w `przecieki.json` i w komunikacie LEGO z 12.11, więc to robota na naszych danych, nie przepisywanie cudzej tabeli.
+**Kto:** — Code (dane, strona)
+
+**Przy okazji (nie pozycja Radaru):** regulamin LEGO.pl sprawdzony 23.12 świeżo — noworocznego upominku **50028 Rok Kozy nadal w nim nie ma**, jest wyłącznie 40778 (17–24.12, próg 625 zł, online). To była wcześniejsza z dwóch dat podawanych przez źródła, więc zadanie z 19.12 przechodzi na **26.12**; sekcja `#grudzien-po-swietach` zostaje doniesieniem.
+
+**Do decyzji Marka:** kredyty Firecrawla to dziś **9472 z planu 15029**, a nie 60 — odczyt z 21–22.12 mówił co innego. Jeśli to dokupiony pakiet, warto to potwierdzić, bo trzy tygodnie decyzji Radaru (rezygnacja z pełnego zaciągu LEGO.pl, oszczędzanie na kontroli promoklocki) opierały się na kilkudziesięciu kredytach. Powodu zmiany nie sprawdziłem.
+
 ## 2026-12-23 05:10 · SCOUT · Do zrobienia
 
 **LEGO ujawniło 22 grudnia piątego piłkarza serii Editions: 43036 Lamine Yamal – piłkarskie momenty, 430 elementów, 29,99 euro, 10+, premiera 1 stycznia 2027 — dołożony pół roku po czwórce Messi/Ronaldo/Mbappé/Vini Jr. z maja 2026.**
