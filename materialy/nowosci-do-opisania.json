@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-22",
-    "liczba_pozycji": 265
+    "aktualizacja": "2026-12-23",
+    "liczba_pozycji": 266
   },
   "baza": [
     "10280",
@@ -3154,6 +3154,13 @@
       "seria": "Marvel",
       "premiera": "2027-01",
       "dodano": "2026-12-22"
+    },
+    {
+      "nr": "43036",
+      "nazwa": "Lamine Yamal – piłkarskie momenty",
+      "seria": "Editions",
+      "premiera": "2027-01",
+      "dodano": "2026-12-23"
     }
   ]
 }

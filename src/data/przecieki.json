@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-20",
+  "zaktualizowano": "2026-12-23",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -4096,6 +4096,27 @@
    "dodano": "2026-12-09",
    "uwagi": "09.12.2026: podstawą jest zdjęcie opublikowane przez samo LEGO na stronie dwudziestolecia kolekcji modularnej (według StoneWars prawdopodobnie przez pomyłkę) — widać na nim Wieżę zegarową 11391 razem z małym pawilonem z tablicą „TICKETS HERE”, rowerzystką z fioletowym rowerem i sprzedawcą biletów. Numeru, nazwy ani liczby elementów LEGO nie podało. Pewność „srednia”: jedno źródło branżowe, ale dowodem jest oficjalne zdjęcie producenta, nie przeciek ze sklepu. Dwa poprzednie lata: do 11371 Ulicy handlowej gratisem była 40913 Parada zabytkowych samochodów, do 10350 Eckhausu — 40757 Kiosk na rogu.",
    "opis": "Do modularnych budynków LEGO dokłada w sklepie firmowym pasujący tematycznie gratis i tak ma być również przy Wieży zegarowej (11391). Na zdjęciu, które LEGO opublikowało na swojej stronie dwudziestolecia kolekcji, obok wieży stoi mały okrągły pawilon z tablicą „TICKETS HERE”, a przed nim dwie minifigurki: rowerzystka i sprzedawca biletów. Numeru, nazwy i liczby elementów producent nie podał, a sam zestaw najpewniej wejdzie do koszyka 1 stycznia 2027 roku, przy przedsprzedaży modularu dla członków Insiders. Do potwierdzenia brakuje oficjalnej zapowiedzi z numerem i progiem zakupu.",
+   "rozstrzygniecie": null
+  },
+  {
+   "id": "43035",
+   "numer": "43035",
+   "nazwa": "Editions 43035 (nazwa nieznana)",
+   "seria": "Editions",
+   "elementy": 1804,
+   "cena_wg_zrodla": 640,
+   "premiera_wg_zrodla": "2027-08",
+   "pewnosc": "niska",
+   "zrodla": [
+    {
+     "nazwa": "StoneWars",
+     "url": "https://www.stonewars.de/news/lego-editions-lamine-yamal-fussball-highlights-43036/",
+     "data": "2026-12-22"
+    }
+   ],
+   "dodano": "2026-12-23",
+   "uwagi": "23.12.2026: numer wychwycony z tabeli zbiorczej „LEGO Editions Neuheiten 2027\" w artykule StoneWars o 43036 — tabela podaje 1804 elementy, 149,99 euro i sierpień 2027, ale nazwę zostawia jako „???\". Lista Bricksetu brickset.com/sets/theme-Editions/year-2027 ma dziś tylko cztery rekordy (43036, 43057, 43058, 43059), więc numeru 43035 nie ma jeszcze w katalogu. Jedno źródło branżowe i brak nazwy, stąd pewność „niska\". Do podniesienia, gdy numer pojawi się u Bricksetu albo opisze go PromoBricks. Obok w tej samej tabeli stoją 30754 i 43037 bez żadnych danych poza numerem — tych nie zapisuję.",
+   "opis": "Najliczniejszy zapowiadany zestaw serii Editions: 1804 elementy i cena 149,99 euro w strefie euro, według niemieckiego zestawienia nowości na sierpień 2027. Nie wiadomo, co przedstawia — nazwy nie podał ani producent, ani serwisy branżowe, a numeru nie ma jeszcze w katalogu Bricksetu. Dotychczasowe zestawy tej serii mieściły się w okolicach 400–1000 elementów, więc byłby to wyraźny skok wielkości. Do czasu, aż LEGO pokaże zestaw albo potwierdzi go drugie źródło, pozostaje tylko numerem z liczbami.",
    "rozstrzygniecie": null
   }
  ]

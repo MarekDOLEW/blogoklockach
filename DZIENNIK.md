@@ -169,6 +169,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-23 05:10 · SCOUT · Do zrobienia
+
+**LEGO ujawniło 22 grudnia piątego piłkarza serii Editions: 43036 Lamine Yamal – piłkarskie momenty, 430 elementów, 29,99 euro, 10+, premiera 1 stycznia 2027 — dołożony pół roku po czwórce Messi/Ronaldo/Mbappé/Vini Jr. z maja 2026.**
+**Mamy?** — tak po stronie danych: `sety.json` i hub `/zestaw/43036/` z liczbą elementów, ceną euro, wiekiem i wymiarami; polskiej ceny katalogowej LEGO jeszcze nie podało. Tekstu nie ma.
+**Zrobić:** — krótka forma o skompletowaniu piłkarskiej serii Editions: pięć dioram po 29,99 euro, każda z jedną minifigurką zawodnika; u Yamala podstawka w kształcie inicjałów LY, zawieszona dziewiętnastka i liczba 304 z jego cieszynki. Dobry moment, bo zestaw wchodzi 1 stycznia razem z resztą styczniowej fali.
+**Kto:** — Piotr (tekst)
+
 
 ## 2026-12-22 14:52 · CODE · Skrzynka tekstów Piotra
 
