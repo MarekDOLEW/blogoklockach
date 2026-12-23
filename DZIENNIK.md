@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-23 14:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0100 Premiery — LEGO Editions 43036 Lamine Yamal (5 zdjęć): https://tylkoklocki.pl/artykuly/lego-editions-43036-lamine-yamal-pilkarskie-momenty-oficjalnie-diorama/ oraz Recenzje 038 — LEGO Technic 42232 Koenigsegg Sadair's Spear (5 zdjęć): https://tylkoklocki.pl/artykuly/lego-42232-koenigsegg-sadairs-spear-megacar-recenzja/ — commit `3ee5c6b`, repo tekstów `b847b14` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-23 06:30 · RADAR · Do zrobienia
 
 **fanklockow.pl · 22.12** — stała rozpiska rocznicowych dodatków na 50-lecie Star Wars datuje następcę 75192 (Sokół UCS, numer 75487) na listopad 2027.
