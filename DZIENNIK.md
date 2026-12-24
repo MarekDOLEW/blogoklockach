@@ -196,6 +196,7 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — tak po stronie danych: `sety.json` i hub `/zestaw/43036/` z liczbą elementów, ceną euro, wiekiem i wymiarami; polskiej ceny katalogowej LEGO jeszcze nie podało. Tekstu nie ma.
 **Zrobić:** — krótka forma o skompletowaniu piłkarskiej serii Editions: pięć dioram po 29,99 euro, każda z jedną minifigurką zawodnika; u Yamala podstawka w kształcie inicjałów LY, zawieszona dziewiętnastka i liczba 304 z jego cieszynki. Dobry moment, bo zestaw wchodzi 1 stycznia razem z resztą styczniowej fali.
 **Kto:** — Piotr (tekst)
+→ zamknięte 2026-12-24: tekst jest — `src/pages/artykuly/lego-editions-43036-lamine-yamal-pilkarskie-momenty-oficjalnie-diorama.md` wszedł do repo dziś rano.
 
 
 ## 2026-12-22 14:52 · CODE · Skrzynka tekstów Piotra
@@ -297,6 +298,7 @@ Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: zestaw jest w `sety.json` z pełną metryką i przepisanymi opisami (168 elementów, 8+, `premiera` 2026-12, `bez_rrp` z niemieckim progiem), ale [kalendarz promocji](/kalendarz-promocji-lego/) tego okna nie ma — grep po „50028" w `src/pages/kalendarz-promocji-lego.md` daje 0 trafień.
 **Zrobić:** — sprawdzić w przeglądarce na lego.pl (strona promocji / regulamin), jaki jest **polski próg zakupu** i dokładna data startu, i podać te dwie liczby do dziennika; dopiero z nimi okno wchodzi do kalendarza promocji i do opisu zestawu.
 **Kto:** — Cowork (przeglądarka)
+↻ 2026-12-24: nadal aktualne, ale termin się przesunął — StoneWars poprawił wczoraj swój wpis: LEGO pomyliło się w komunikacie i akcja z 50028 rusza dopiero **21 stycznia 2027 i trwa do 31 stycznia**, nie w grudniu. To wyjaśnia, dlaczego 23.12 nie było jej w regulaminie na LEGO.pl; sprawdzenie zaplanowane na 26.12 nic nie da, próg i polskie warunki będą do odczytania dopiero w drugiej połowie stycznia.
 
 **Rok Kozy domyka dwunastoletnią serię gratisów na chiński Nowy Rok — to jedyny powód, dla którego ten mały zestaw jest tematem.**
 **Mamy?** — nie: tekstu o serii zodiakalnych GWP nie mamy, a lista do opisania w panelu ma 50028 od wczoraj (panel.tylkoklocki.pl/opisy#nowosci).
