@@ -604,6 +604,46 @@
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
   },
+  "11046": {
+    "cena": 104.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11088": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11091": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11092": {
+    "cena": 259.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11093": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11094": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11096": {
+    "cena": 299.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11102": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "11198": {
     "cena": 81.99,
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
@@ -694,10 +734,25 @@
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
   },
+  "11222": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "11223": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "11227": {
     "cena": 84.99,
     "zrodlo": "lego.pl — karty produktów, potwierdzone przez Marka",
     "data": "04.11.2026"
+  },
+  "11229": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "11370": {
     "cena": 1199.99,
@@ -804,6 +859,11 @@
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "13.10.2026"
   },
+  "11392": {
+    "cena": 669.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "11501": {
     "cena": 249.99,
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
@@ -883,6 +943,11 @@
     "cena": 126.99,
     "zrodlo": "lego.pl — lista „Wkrótce dostępne\" (za tekstem Piotra z 07.11.2026), polecenie Marka",
     "data": "09.11.2026"
+  },
+  "11518": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "11519": {
     "cena": 259.99,
@@ -1274,6 +1339,46 @@
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
   },
+  "21599": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "21600": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "21601": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "21602": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "21603": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "21604": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "21605": {
+    "cena": 219.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "21606": {
+    "cena": 259.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "30638": {
     "cena": 16.99,
     "zrodlo": "karta P07 Piotra (metryka „Cena katalogowa w Polsce”)",
@@ -1588,6 +1693,86 @@
     "cena": 124.99,
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
+  },
+  "31395": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31396": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31397": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31398": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31399": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31400": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31401": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31403": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31404": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "31411": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "34101": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "34102": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "34103": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "34104": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "34105": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "34106": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "40179": {
     "cena": 419.99,
@@ -2119,10 +2304,30 @@
     "zrodlo": "lego.pl — lista „Wkrótce dostępne\" (za tekstem Piotra z 07.11.2026), polecenie Marka",
     "data": "09.11.2026"
   },
+  "40977": {
+    "cena": 54.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "40992": {
     "cena": 104.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "01.12.2026"
+  },
+  "40993": {
+    "cena": 104.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "40994": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "40995": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "41805": {
     "cena": 109.99,
@@ -2419,6 +2624,31 @@
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
   },
+  "42244": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42246": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42247": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42249": {
+    "cena": 219.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42250": {
+    "cena": 349.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "42254": {
     "cena": 429.99,
     "zrodlo": "lego.pl — karty produktów, potwierdzone przez Marka",
@@ -2679,10 +2909,45 @@
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
   },
+  "42706": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42708": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "42709": {
     "cena": 219.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "03.11.2026"
+  },
+  "42711": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42712": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42713": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42714": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42715": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "42717": {
     "cena": 174.99,
@@ -2698,6 +2963,16 @@
     "cena": 429.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "03.11.2026"
+  },
+  "42726": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "42728": {
+    "cena": 329.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "43008": {
     "cena": 419.99,
@@ -3078,6 +3353,56 @@
     "cena": 249.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "15.09.2026"
+  },
+  "43308": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43309": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43310": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43311": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43313": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43314": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43315": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43324": {
+    "cena": 349.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43332": {
+    "cena": 259.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "43340": {
+    "cena": 429.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "45200": {
     "cena": 209.99,
@@ -3468,6 +3793,121 @@
     "cena": 81.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "15.09.2026"
+  },
+  "60513": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60514": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60515": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60516": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60517": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60518": {
+    "cena": 75.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60519": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60520": {
+    "cena": 149.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60521": {
+    "cena": 149.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60526": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60527": {
+    "cena": 259.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60528": {
+    "cena": 539.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60530": {
+    "cena": 54.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60532": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60533": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60534": {
+    "cena": 259.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60535": {
+    "cena": 429.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60536": {
+    "cena": 789.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60539": {
+    "cena": 104.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "60541": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "67001": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "67002": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "67004": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "67005": {
     "cena": 429.99,
@@ -3964,10 +4404,55 @@
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "13.10.2026"
   },
+  "71876": {
+    "cena": 84.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "71877": {
+    "cena": 174.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "71879": {
+    "cena": 219.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "71880": {
+    "cena": 41.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "71881": {
+    "cena": 279.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "71882": {
+    "cena": 389.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "71883": {
+    "cena": 629.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
+  "71887": {
+    "cena": 579.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "71888": {
     "cena": 1249.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "17.11.2026"
+  },
+  "71889": {
+    "cena": 299.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "72035": {
     "cena": 169.99,
@@ -4548,6 +5033,11 @@
     "cena": 174.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "24.11.2026"
+  },
+  "75476": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "75478": {
     "cena": 349.99,
@@ -5134,6 +5624,11 @@
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
     "data": "28.08.2026"
   },
+  "76479": {
+    "cena": 62.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "76481": {
     "cena": 259.99,
     "zrodlo": "lego.pl (Firecrawl)",
@@ -5143,6 +5638,11 @@
     "cena": 389.99,
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "01.12.2026"
+  },
+  "76483": {
+    "cena": 429.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
   },
   "76487": {
     "cena": 429.99,
@@ -5684,6 +6184,11 @@
     "zrodlo": "lego.pl (Firecrawl)",
     "data": "01.12.2026"
   },
+  "77280": {
+    "cena": 126.99,
+    "zrodlo": "lego.pl (Firecrawl)",
+    "data": "24.12.2026"
+  },
   "77977": {
     "cena": 104.99,
     "zrodlo": "lego.com/pl-pl — pełny katalog (Firecrawl, 28.08.2026)",
@@ -5900,7 +6405,7 @@
     "dlaczego_istnieje": "Backfill RRP w katalog.json przeliczal ceny z Bricksetu (GBP/USD/EUR) kursem, a polski cennik LEGO ma wlasna drabine — 59,99 EUR to 249,99 zl, nie 259,99 zl. Kontrola 25.08.2026 znalazla 22 bledy na 198 porownywalnych setow.",
     "jak_dopisac": "Jeden wpis = jeden numer zestawu. Pola: cena (liczba), zrodlo (skad potwierdzenie), data (DD.MM.RRRR). Dopisujemy wylacznie ceny sprawdzone u zrodla przez czlowieka — nie zgadywane, nie przeliczane z walut.",
     "kontrola": "node scripts/kontrola-rrp.mjs",
-    "zaktualizowano": "2026-12-08",
+    "zaktualizowano": "2026-12-24",
     "karty_p07": "06.11.2026: dopisane RRP z kart Piotra (karty_setow.json, metryka „Cena katalogowa w Polsce” / „Polska cena katalogowa RRP”) dla hubow, ktorych lancuch cenaKatalogowaSetu nie znal zadnej ceny (audyt 06.11, pkt 3.2a). Nie nadpisano zadnego istniejacego wpisu. Karty z samym opisem „sposobu uzyskania” (gratisy, nagrody Insiders, BDP) bez kwoty pominiete."
   }
 }

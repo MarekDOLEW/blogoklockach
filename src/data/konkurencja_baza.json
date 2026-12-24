@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-23",
-  "przebieg": "scheduled 2026-12-23 05:53",
+  "ostatnia_aktualizacja": "2026-12-24",
+  "przebieg": "scheduled 2026-12-24 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 517,
+  "liczba_wpisow": 524,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-23 (Radar): jedna rzecz na piatke i dwie wlasne. (1) KONKURENCJA: fanklockow wydal 22.12 stala rozpiske rocznicowych dodatkow na 50-lecie Star Wars - tabela przypisuje 10 minifigurek i 10 plytek z plakatami do konkretnych zestawow od stycznia do listopada 2027. Numery z tej roadmapy mamy co do jednego w przecieki.json, wiec nie chodzi o informacje, tylko o forme: oni przeszli z czyszczonych artykulow na jedna stale tabele, czyli robia to, co u nas robia huby. Nasz artykul o siedmiu zestawach na 50-lecie mowi o dodatkach ogolnikiem, bez przypisania. (2) WLASNE: zamkniete zadanie z 19.12 - regulamin LEGO.pl sprawdzony dzis swiezo (maxAge 0), sekcja 'Zasady i warunki' nadal zawiera wylacznie 40778 Zimowa altanka (17-24.12, prog 625 zl, tylko online). Noworocznego upominku 50028 Rok Kozy w regulaminie NIE MA - 23.12 byla wczesniejsza z dwoch dat podawanych przez zrodla, wiec doniesienie zostaje doniesieniem, a sprawdzenie przechodzi na 26.12. Nie piszemy 'nie bedzie', tylko 'nie potwierdzono'. (3) WLASNE, WAZNE: kredyty Firecrawla to dzis 9472 z planu 15029, a nie 60, jak wynikalo z odczytu z 21-22.12 - okres rozliczeniowy konczy sie 23.12 10:49 UTC. Trzy tygodnie decyzji Radaru (rezygnacja z pelnego listingu LEGO.pl, oszczedzanie na kontroli promoklocki) byly podejmowane przy zalozeniu kilkudziesieciu kredytow. Przyczyny zmiany nie sprawdzilem - to moze byc dokupienie pakietu (punkt z listy decyzji Marka) albo zmiana planu. Fakt jest zweryfikowany realnym wywolaniem /v2/team/credit-usage, powod nie. Skutek praktyczny: nic juz nie blokuje zaciagu pelnego listingu LEGO.pl po naprawie parsera. (4) Ceny LEGO.pl w hubach nadal stoja z 08.12 - alarm parsera powtorzyl sie w drugi wtorek z rzedu, wiec cen LEGO.pl dalej nie zderzam z doniesieniami konkurencji. zklockow.pl: trzynasty dzien bez wpisu nowszego niz 10 grudnia."
+  "obserwacje_biezace": "2026-12-24 (Radar): najwazniejszy przebieg od tygodni, bo doniesienie konkurencji trafilo w nasza wlasna awarie. fanklockow napisal 23.12 o 23:32, ze na LEGO.pl ruszyla swiateczna wyprzedaz do -50%. Sprawdzenie u zrodla potwierdzilo to z nawiazka (194 przecenione pozycje, 128 zestawow, 45 po -50%), ale przy okazji pokazalo, ze PARSER LISTINGU LEGO.pl czytal 0 produktow z 22 kafelkow - a wiec przez pierwsza dobe najwiekszej przeceny miesiaca nasze huby pokazywalyby ceny LEGO.pl z 08.12, czyli sprzed obnizki. Przyczyna (piata pulapka parsera): linia ceny w markdownie dostala angielskie etykiety sklejone z kwotami - 'Price54,99 zlSale Price27,49 zl- 50%' - a test 'po wycieciu kwot nie zostaje nic poza zl, rabatem i interpunkcja' odrzucal wtedy cala linie. Poprawka wycina te dwie etykiety przed testem; po niej listing wyprzedazy czyta sie 22/22, strona promocji 20/20, a pelny zaciag 1510/1510 kafelkow na 66 stronach ze strażnikiem bez alarmu. Zaciag puszczony do konca: 940 zestawow ma cene LEGO.pl z 24.12 (bylo 971 z 08.12), rejestr RRP dostal 101 nowych cen przy zerowej liczbie konfliktow. DWIE RZECZY DO SPRAWDZENIA PRZEZ CZLOWIEKA. Pierwsza: lego-ceny.mjs oznaczyl 147 zestawow jako EOL z reguly 'nieobecne na listingu ponad 14 dni', a okno 14 dni wypada w okresie, w ktorym przez 16 dni w ogole nie zagladalismy na listing - wiec czesc tej nieobecnosci jest nasza slepota, nie faktem. Probka, ktora skrypt wypisal (20 numerow), jest w 20 na 20 juz w wycofania.json jako wycofania potwierdzone, wiec partia wyglada na trafiona, ale calosc nalezy do audytu runnera Wycofan. Druga: oferty_feed.json._meta.zaktualizowano nadal pokazuje 2026-12-11, bo lego-ceny.mjs tego pola nie rusza - pole mowi wiec co innego niz daty w rekordach. Zamkniete tez zadanie z 19.12: regulamin LEGO.pl sprawdzony 23 i 24 grudnia zawiera wylacznie 40778, a Scout ustalil dzis w nocy, ze 50028 Rok Kozy wchodzi 21-31 stycznia 2027 (LEGO pomylilo sie we wlasnym komunikacie). Sekcja #grudzien-po-swietach przepisana z doniesienia na potwierdzone. zklockow ruszyl po trzynastu dniach, ale tylko dwiema kartami produktow; promoklocki bez zmian strukturalnych dziewietnasty dzien."
  },
  "publikacje": [
   {
@@ -6110,6 +6110,85 @@
    "ocena": "POMIJAMY",
    "sklepy_linkowane": [],
    "notatki": "Osiemnasty dzien bez zmiany struktury: te same 14 kategorii w menu co w odcisku zapisanym w obserwacje_strategiczne, nadal tag/kalendarz-adwentowy mimo konca adwentu, nadal brak /black-friday-lego. Zadnych nowych sekcji, poradnikow ani funkcji serwisu; zmieniaja sie wylacznie karty ofert, ktorych z definicji nie raportujemy."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Swiateczne przeceny (nawet -50%) na LEGO.pl 2026!",
+   "url": "https://fanklockow.pl/swiateczne-przeceny-lego-pl-2026/",
+   "data_publikacji": "2026-12-23",
+   "data_wykrycia": "2026-12-24",
+   "typ": "promocja",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Wpis z 23.12 o 23:32: tuz po polnocy na LEGO.pl ruszyla swiateczna wyprzedaz, rabaty do 50% takze na EOL-e i zestawy ekskluzywne. Sprawdzone u zrodla, nie przepisane: zaciagnelismy caly listing LEGO.pl 24.12 rano - 1510 kafelkow na 66 stronach, 194 przecenione pozycje, w tym 128 zestawow (45 po -50%, 16 po -40%, 44 po -30%, 23 po -20%) i 66 akcesoriow. Ich 'nawet -50%' sie zgadza. WAZNE: do dzis ceny LEGO.pl w naszych hubach staly z 08.12, bo parser listingu czytal 0 produktow z 22 kafelkow - czyli przez pierwsza doba wyprzedazy pokazywalibysmy ceny sprzed obnizki. Naprawione w tym przebiegu (piata pulapka parsera: etykiety 'Price'/'Sale Price' sklejone z kwotami), 940 zestawow ma dzis cene LEGO.pl z 24.12, kalendarz dostal sekcje #grudzien-wyprzedaz."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Cieszynka Messiego z historycznym giga-rabatem!",
+   "url": "https://fanklockow.pl/cieszynka-messiego-z-historycznym-giga-rabatem/",
+   "data_publikacji": "2026-12-23",
+   "data_wykrycia": "2026-12-24",
+   "typ": "promocja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zapowiadaja rabat 'niemal 75%' na 43018 Lionel Messi - cieszynka. Nasze dane tego nie potwierdzaja w zadnym z dwoch punktow: przy cenniku 779,99 zl najtansza biezaca oferta to okolo 299 zl (Allegro, 23.12), czyli okolo -62%, a 'historyczny' rabat nie jest historyczny, bo ceny_baza.json notuje minimum 287 zl z 27.11.2026 - przed swietami bylo taniej. Na samym LEGO.pl zestaw stoi w pelnej cenie katalogowej (odczyt z listingu 24.12). Nasza sekcja #grudzien-me-gratis w kalendarzu juz ostrzegala, ze wartosc gratisu Media Expert podaje sie w cenie katalogowej; dopisalismy do niej proporcje (okolo dwoch piatych cennika) i to, ze minimum padlo w listopadzie."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Premiery zestawow LEGO na styczen 2027 z dystrybucja",
+   "url": "https://faniklockow.pl/2026/12/23/premiery-zestawow-lego-na-styczen-2027-z-dystrybucja/",
+   "data_publikacji": "2026-12-23",
+   "data_wykrycia": "2026-12-24",
+   "typ": "zapowiedz",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [],
+   "notatki": "Zestawienie styczniowych premier z kolumna DYSTRYBUCJI (szeroka / ekskluzywna dla LEGO) - ten sam wymiar, ktory dzien wczesniej dolozyl fanklockow w rozpisce rocznicowej. U nas tego wymiaru nie ma dla zestawow jeszcze niesprzedawanych: pole ekskluzyw w sety.json bierze sie z etykiety 'Ekskluzywne' na listingu LEGO.pl, a styczniowe zestawy maja dzis etykiety 'Nowosc' albo 'Wkrotce dostepne' (sprawdzone na zaciagu z 24.12 dla 75466, 75467, 75470, 75478, 75480, 75482, 75495, 43036, 11391). Dla czytelnika to roznica zakupowa, a nie ciekawostka: zestaw w dystrybucji wylacznie LEGO nie dostanie rabatu w sklepie zewnetrznym, wiec czekanie na przecene nie ma sensu."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Recenzja LEGO 67023 Marvel Rivals: Jeff the Land Shark",
+   "url": "https://faniklockow.pl/2026/12/23/recenzja-lego-67023-marvel-rivals-jeff-the-land-shark-czy-ten-uroczy-rekin-zasluguje-na-miejsce-w-waszej-kolekcji/",
+   "data_publikacji": "2026-12-23",
+   "data_wykrycia": "2026-12-24",
+   "typ": "recenzja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zestaw mamy w sety.json i mamy o nim tekst /artykuly/lego-marvel-67023-jeff-the-land-shark-oficjalnie-pierwszy-zestaw-z-gry/. Recenzji nie dublujemy - recenzje u nas pisze Piotr i decyduje o kolejce."
+  },
+  {
+   "serwis": "zklockow.pl",
+   "tytul": "Aktualnosci 23.12: dwa nowe produkty (43036 Yamal, 67003 Doktor Doom kontra Thor)",
+   "url": "https://zklockow.pl/aktualnosci",
+   "data_publikacji": "2026-12-23",
+   "data_wykrycia": "2026-12-24",
+   "typ": "produkt",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Pierwszy ruch na tej stronie od 10 grudnia - trzynascie dni przerwy. Oba numery mamy: 43036 w sety.json plus tekst Piotra opublikowany 24.12 rano, 67003 w sety.json. To katalog produktowy, nie publikacje redakcyjne."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi COBI 2027: Historical Collection oraz aktualizacja Armed Forces 2026",
+   "url": "https://fanklockow.pl/zapowiedzi-cobi-2027-historical-collection/",
+   "data_publikacji": "2026-12-23",
+   "data_wykrycia": "2026-12-24",
+   "typ": "zapowiedz",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "COBI, nie LEGO - poza naszym zakresem. Dwa wpisy tego samego dnia (Historical Collection 11:55, Armed Forces 11:26)."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 24.12 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-24",
+   "data_wykrycia": "2026-12-24",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Dziewietnasty dzien bez zmiany struktury: te same 14 kategorii, nadal tag/kalendarz-adwentowy, nadal brak /black-friday-lego. Zadnej nowej sekcji ani funkcji; zmieniaja sie tylko karty ofert."
   }
  ],
  "obserwacje_strategiczne": {

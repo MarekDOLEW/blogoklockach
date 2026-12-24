@@ -170,6 +170,29 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-24 06:20 · RADAR · Do zrobienia
+
+**fanklockow.pl · 23.12** — o 23:32 napisali, że tuż po północy na LEGO.pl ruszyła świąteczna wyprzedaż z rabatami do 50%.
+**Mamy?** — teraz tak; do dziś **nie**: ceny LEGO.pl w hubach stały z 08.12, bo parser listingu czytał **0 produktów z 22 kafelków**, więc przez pierwszą dobę największej przeceny miesiąca pokazywalibyśmy kwoty sprzed obniżki.
+**Zrobić:** — zrobione w tym przebiegu: piąta pułapka parsera (etykiety `Price`/`Sale Price` sklejone z kwotami) naprawiona i przetestowana na dwóch zapisanych stronach, pełny zaciąg puszczony (1510/1510 kafelków, 66 stron, strażnik bez alarmu), 940 zestawów ma cenę LEGO.pl z 24.12, rejestr RRP +101 wpisów przy zerowej liczbie konfliktów, kalendarz dostał sekcję `#grudzien-wyprzedaz` (128 zestawów: 45 × −50%, 16 × −40%, 44 × −30%, 23 × −20%).
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Sprawdzić po tym zaciągu (nie moja decyzja):** `lego-ceny.mjs` oznaczył **147 zestawów jako EOL** z reguły „nieobecne na listingu ponad 14 dni". Okno 14 dni wypada w okresie, w którym **przez 16 dni w ogóle nie zaglądaliśmy na listing**, więc część tej nieobecności jest naszą ślepotą, nie faktem. Próbka wypisana przez skrypt (20 numerów) jest w 20 na 20 już w `wycofania.json` jako wycofania potwierdzone, więc partia wygląda na trafioną — ale całość należy do audytu runnera Wycofań.
+**Kto:** — Code (runner Wycofania) / Marek (decyzja, jeśli audyt pokaże fałszywe EOL-e)
+
+**faniklockow.pl · 23.12** — zestawienie styczniowych premier z kolumną **dystrybucji** (szeroka / ekskluzywna dla LEGO); dzień wcześniej ten sam wymiar dołożył fanklockow w rozpisce rocznicowej.
+**Mamy?** — nie dla zestawów jeszcze niesprzedawanych: pole `ekskluzyw` bierze się z etykiety „Ekskluzywne" na listingu, a styczniowe zestawy mają dziś „Nowość" albo „Wkrótce dostępne" (sprawdzone na zaciągu z 24.12).
+**Zrobić:** — po 1 stycznia odczytać etykiety ze świeżego zaciągu i dopisać kolumnę dystrybucji do zapowiedzi 2027; dla czytelnika to różnica zakupowa, bo zestaw wyłącznie od LEGO nie dostanie rabatu w sklepie zewnętrznym, więc czekanie na przecenę nie ma sensu.
+**Kto:** — Code (dane, strona)
+
+**fanklockow.pl · 23.12** — „Cieszynka Messiego z historycznym giga-rabatem!" (zapowiadają niemal −75% na 43018).
+**Mamy?** — tak: `/zestaw/43018/` i sekcja `#grudzien-me-gratis`; ich liczba nie broni się w naszych danych — przy cenniku 779,99 zł najtańsza bieżąca oferta to około 299 zł (≈ −62%), a minimum 287 zł padło **27 listopada**, więc „historyczny" rabat historyczny nie jest. Na samym LEGO.pl zestaw stoi w pełnej cenie.
+**Zrobić:** — zrobione: do sekcji o gratisie Media Expert dopisana proporcja (około dwóch piątych cennika) i to, że minimum padło przed świętami.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Drobne:** `sety.json` mówił przy 43036, że „polskiej ceny katalogowej LEGO jeszcze nie podało", a listing z 24.12 pokazuje przedsprzedaż po **126,99 zł** — tyle samo, co tekst Piotra opublikowany dziś rano. Zdanie poprawione; do rejestru write-once cena wejdzie normalną ścieżką po 1 stycznia, bo `--rrp` pomija pozycje „Wkrótce dostępne". Drugie drobne: `oferty_feed.json._meta.zaktualizowano` nadal pokazuje 2026-12-11, bo `lego-ceny.mjs` tego pola nie rusza.
+
+
 ## 2026-12-23 14:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0100 Premiery — LEGO Editions 43036 Lamine Yamal (5 zdjęć): https://tylkoklocki.pl/artykuly/lego-editions-43036-lamine-yamal-pilkarskie-momenty-oficjalnie-diorama/ oraz Recenzje 038 — LEGO Technic 42232 Koenigsegg Sadair's Spear (5 zdjęć): https://tylkoklocki.pl/artykuly/lego-42232-koenigsegg-sadairs-spear-megacar-recenzja/ — commit `3ee5c6b`, repo tekstów `b847b14` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.

@@ -34,6 +34,12 @@
 const NAGLOWEK = /^###\s+\[(.+?)\]\((https:\/\/www\.lego\.com\/pl-pl\/product\/[^)]+)\)\s*$/;
 const KWOTA = /(\d[\d\s ]*,\d{2})\s*zł/g;
 const CENA_30_DNI = /^Najniższa cena z 30 dni/i;
+// PIATA PULAPKA (24.12.2026): linia ceny dostala angielskie etykiety sklejone
+// z kwotami - `Price54,99 zlSale Price27,49 zl\- 50%`. Test „po wycieciu kwot
+// nie zostaje nic poza zl, rabatem i interpunkcja" odrzucal wtedy cala linie,
+// wiec listing wyprzedazy parsowal sie na 0 produktow z 22 kafelkow. Wycinamy
+// te dwie etykiety przed testem - tylko je, zeby zdanie z kwota dalej odpadalo.
+const ETYKIETY_CENY = /Sale\s*Price|Price/g;
 const LICZBA = /^(\d{1,5})$/;
 const NUMER_Z_URL = /-(\d{4,7})(?:[/?#]|$)/;
 
@@ -48,7 +54,7 @@ function kwotyZLinii(linia) {
   if (CENA_30_DNI.test(linia)) return [];
   const znalezione = [...linia.matchAll(KWOTA)].map((m) => naLiczbe(m[1]));
   if (znalezione.length === 0) return [];
-  const reszta = linia.replace(KWOTA, '').replace(/zł/g, '').replace(/[\\\s %+\-.,\d]/g, '');
+  const reszta = linia.replace(KWOTA, '').replace(ETYKIETY_CENY, '').replace(/zł/g, '').replace(/[\\\s %+\-.,\d]/g, '');
   return reszta === '' ? znalezione : [];
 }
 
