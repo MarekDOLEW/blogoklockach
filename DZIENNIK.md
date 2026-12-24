@@ -170,6 +170,14 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-24 08:00 · ŁOWCA · Do zrobienia
+
+**43018 Lionel Messi — cieszynka spadł w Media Expert do 199 zł (−74% od RRP 779,99; wczoraj 309 zł) — nowe minimum historyczne (poprzednio 287 zł, Allegro 27.11), cena potwierdzona na karcie produktu przez kontrolę me-ceny-stron; to materializacja zapowiedzi fanklockow.pl z 23.12.**
+**Mamy?** — częściowo: cena w danych i w hubie /zestaw/43018/, ale blok ofert ukrywa ją jako niepotwierdzoną (<50% potwierdzonego RRP); mail „podejrzany rynek" z 24.12 wysłany
+**Zrobić:** — potwierdzić deal w panelu (`deale_potwierdzone.json`), żeby oferta pokazała się na stronie — albo skorygować RRP 779,99, jeśli uznajemy go za nierynkowy; przy −74% w regularnym sklepie decyzja jest pilna, bo zapas może zejść w dni
+**Kto:** — Marek (decyzja, panel)
+
+
 ## 2026-12-24 06:20 · RADAR · Do zrobienia
 
 **fanklockow.pl · 23.12** — o 23:32 napisali, że tuż po północy na LEGO.pl ruszyła świąteczna wyprzedaż z rabatami do 50%.

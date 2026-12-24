@@ -646,9 +646,9 @@
  "43018": {
   "nazwa": "Lionel Messi — cieszynka",
   "cena_katalogowa": 779.99,
-  "najnizsza_cena": 287,
-  "najnizsza_data": "2026-11-27",
-  "najnizsza_sklep": "allegro"
+  "najnizsza_cena": 199,
+  "najnizsza_data": "2026-12-24",
+  "najnizsza_sklep": "mediaexpert"
  },
  "21595": {
   "nazwa": "Smok Kresu",
@@ -1570,8 +1570,8 @@
  "76417": {
   "nazwa": "Bank Gringotta — edycja kolekcjonerska",
   "cena_katalogowa": 1849.99,
-  "najnizsza_cena": 2849.99,
-  "najnizsza_data": "2026-12-19",
+  "najnizsza_cena": 2839.99,
+  "najnizsza_data": "2026-12-24",
   "najnizsza_sklep": "allegro"
  },
  "42143": {
@@ -4826,8 +4826,8 @@
  "40867": {
   "nazwa": "Litery pełne miłości",
   "cena_katalogowa": 81.99,
-  "najnizsza_cena": 67.4,
-  "najnizsza_data": "2026-12-23",
+  "najnizsza_cena": 58.76,
+  "najnizsza_data": "2026-12-24",
   "najnizsza_sklep": "allegro"
  },
  "76917": {
