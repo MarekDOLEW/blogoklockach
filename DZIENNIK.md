@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-24 14:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano 0101 Aktualności — wyprzedaż na LEGO.pl do 31 grudnia (5 zdjęć): https://tylkoklocki.pl/artykuly/wyprzedaz-na-lego-pl-do-31-grudnia-114-zestawow-taniej-o-20-50-zamek/ — commit `c2eef6d`, repo tekstów `f5a9441` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-24 08:00 · ŁOWCA · Do zrobienia
 
 **43018 Lionel Messi — cieszynka spadł w Media Expert do 199 zł (−74% od RRP 779,99; wczoraj 309 zł) — nowe minimum historyczne (poprzednio 287 zł, Allegro 27.11), cena potwierdzona na karcie produktu przez kontrolę me-ceny-stron; to materializacja zapowiedzi fanklockow.pl z 23.12.**
