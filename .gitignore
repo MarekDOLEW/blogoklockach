@@ -15,3 +15,6 @@ routines.json
 # Rolki wideo: projekty i MP4 generowane przez scripts/rolka-deal.mjs
 materialy/rolki/wyjscie/
 .hyperframes/
+
+# Zrzut listingu LEGO.pl z firecrawl-legopl.mjs (domyslne wyjscie w katalogu repo)
+katalog-legopl.json
