@@ -170,6 +170,20 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-25 06:30 · RADAR · Do zrobienia
+
+**KOREKTA WŁASNA — pozycja o rabacie na 43018 z wpisu 24.12 jest nieprawdziwa.** Napisałem wczoraj, także w mailu do redakcji, że zapowiadany przez fanklockow rabat „niemal −75%" się nie broni, bo wychodzi około −62%, a minimum 287 zł padło w listopadzie. Tymczasem **24.12 Media Expert zszedł na 199 zł**, czyli dokładnie 74% poniżej cennika 779,99 zł — i to jest **nowe minimum wszech czasów w naszym własnym rejestrze** (`ceny_baza.json`: 199 zł, 24.12.2026, mediaexpert). Runner Weryfikacja ofert zapisał tę cenę o 08:24, mój przebieg szedł o 06:00, więc w ręku miałem odczyt z 23.12 (309 zł). Błąd nie polegał na złych danych, tylko na postawieniu mocnej tezy („nie broni się w żadnym z dwóch punktów") na odczycie sprzed doby, w dniu, w którym ceny zmieniały się co godzinę. **Zasada na przyszłość:** zanim obalę czyjąś liczbę cenową, sprawdzam datę NASZEGO odczytu — starsza niż kilka godzin znaczy „czytam u źródła". 25.12 karta Media Expert pokazuje znowu 309,00 zł, więc okazja trwała około doby. Zdanie w kalendarzu o wartości gratisu Media Expert poprawione.
+**Kto:** — Code — wykonane.
+
+**LEGO.pl · 24–25.12** — wyprzedaż kurczy się szybciej, niż trwa: 24.12 rano 170 pozycji i 114 zestawów (34 po −50%), 25.12 rano **142 pozycje i 94 zestawy, a −50% tylko 20**.
+**Mamy?** — tak, ale z rozjazdem: tekst Piotra z 24.12 podawał 114 zestawów (z listingu wyprzedaży), moja wczorajsza sekcja w kalendarzu 128 (z całego katalogu) — dwie różne podstawy pod tym samym nagłówkiem.
+**Zrobić:** — zrobione: sekcja `#grudzien-wyprzedaz` przepisana na podstawę z regulaminu (24–31.12, do wyczerpania zapasów) z tabelą dwóch odczytów; tekst Piotra dostał datowaną aktualizację, bo **72039 i 75684 z jego tytułu mają dziś „Chwilowo niedostępne"** przy wciąż widocznej cenie po −50%.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Do decyzji: tytuł tekstu Piotra.** Nagłówek obiecuje „zamek Bowsera i Emerald City za pół ceny", a obu zestawów nie da się dziś kupić. W treści jest już aktualizacja, ale tytuł idzie do wyszukiwarki i do kolejki indeksacji. Nie zmieniam go sam, bo przepisanie tytułu opublikowanego tekstu to decyzja redakcyjna i SEO-wa, nie poprawka cenowa.
+**Kto:** — Marek (decyzja) / Piotr (tekst)
+
+
 ## 2026-12-24 14:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano 0101 Aktualności — wyprzedaż na LEGO.pl do 31 grudnia (5 zdjęć): https://tylkoklocki.pl/artykuly/wyprzedaz-na-lego-pl-do-31-grudnia-114-zestawow-taniej-o-20-50-zamek/ — commit `c2eef6d`, repo tekstów `f5a9441` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
@@ -197,7 +211,7 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — po 1 stycznia odczytać etykiety ze świeżego zaciągu i dopisać kolumnę dystrybucji do zapowiedzi 2027; dla czytelnika to różnica zakupowa, bo zestaw wyłącznie od LEGO nie dostanie rabatu w sklepie zewnętrznym, więc czekanie na przecenę nie ma sensu.
 **Kto:** — Code (dane, strona)
 
-**fanklockow.pl · 23.12** — „Cieszynka Messiego z historycznym giga-rabatem!" (zapowiadają niemal −75% na 43018).
+~~**fanklockow.pl · 23.12** — „Cieszynka Messiego z historycznym giga-rabatem!" (zapowiadają niemal −75% na 43018).~~ **SKREŚLONE 25.12 — moja ocena była błędna, patrz wpis z 25.12 niżej.**
 **Mamy?** — tak: `/zestaw/43018/` i sekcja `#grudzien-me-gratis`; ich liczba nie broni się w naszych danych — przy cenniku 779,99 zł najtańsza bieżąca oferta to około 299 zł (≈ −62%), a minimum 287 zł padło **27 listopada**, więc „historyczny" rabat historyczny nie jest. Na samym LEGO.pl zestaw stoi w pełnej cenie.
 **Zrobić:** — zrobione: do sekcji o gratisie Media Expert dopisana proporcja (około dwóch piątych cennika) i to, że minimum padło przed świętami.
 **Kto:** — Code (dane, strona) — wykonane.

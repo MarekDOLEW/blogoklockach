@@ -4,11 +4,14 @@ title: "Wyprzedaż na LEGO.pl do 31 grudnia – 114 zestawów taniej o 20–50%,
 opis: "Od 24 do 31 grudnia LEGO.pl przecenia 114 zestawów o 20–50%. Sprawdź warunki wyprzedaży i najciekawsze okazje."
 seo_tytul: "Wyprzedaż na LEGO.pl do 31 grudnia – rabaty do 50%"
 data: "2026-12-24"
+zaktualizowano: "2026-12-25"
 kategoria: "Aktualności"
 wazne_do: "2026-12-31"
 okladka: "72039"
 zestawy: ["72039", "75684", "76470", "80118", "42228"]
 ---
+
+**Aktualizacja (25 grudnia 2026).** Akcja działa do wyczerpania zapasów i widać to po jednym dniu: na listingu wyprzedaży zostały **142 pozycje i 94 zestawy zamiast 170 i 114**, a rabatów −50% jest już **20, nie 34**. Dwa zestawy z tytułu tego tekstu — **72039 Mario Kart – Bowser i jego zamek** oraz **75684 Powitanie w Emerald City** — mają na swoich kartach nadal cenę po −50%, ale obok niej napis **„Chwilowo niedostępne"**. Przecena więc trwa, tylko towaru nie ma. Pozostałe pozycje z tabeli poniżej (80118, 10461, 40743, 77259) 25 grudnia rano były dostępne.
 
 W Wigilię LEGO.pl uruchomiło poświąteczną wyprzedaż. Według regulaminu w sklepie LEGO przecena obejmuje wybrane zestawy i potrwa od 24 do 31 grudnia 2026 roku albo do wyczerpania zapasów. Na liście jest 170 produktów, w tym 114 zestawów z rabatami od 20 do 50%. Pozostałe pozycje to głównie zawieszki, plecaki, ubrania i buty z kolekcji Nike x LEGO.
 
