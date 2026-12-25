@@ -1,4 +1,4 @@
-# Kolejka „Poproś o zindeksowanie" — 2026-12-24
+# Kolejka „Poproś o zindeksowanie" — 2026-12-25
 
 Plik generowany przez `scripts/kolejka-indeksacji.mjs` — nie edytować ręcznie.
 
@@ -15,24 +15,27 @@ Na koniec napisz w rozmowie: ile adresów zgłoszonych, na którym przerwał lim
 
 ## Adresy na dziś
 
-1. https://tylkoklocki.pl/artykuly/10-lat-lego-brickheadz-od-batmana-za-9-99-dolara-do-jubileuszowej/ — URL is unknown to Google (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-2. https://tylkoklocki.pl/serie/the-lego-movie/ — URL is unknown to Google (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-3. https://tylkoklocki.pl/deale/deal-10427-duplo-pociag-199/ — URL is unknown to Google (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-4. https://tylkoklocki.pl/zestaw/77978/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-5. https://tylkoklocki.pl/zestaw/31149/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-6. https://tylkoklocki.pl/zestaw/40808/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-7. https://tylkoklocki.pl/zestaw/10450/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-8. https://tylkoklocki.pl/zestaw/10415/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-9. https://tylkoklocki.pl/zestaw/10788/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-10. https://tylkoklocki.pl/zestaw/11383/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-11. https://tylkoklocki.pl/zestaw/11386/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-12. https://tylkoklocki.pl/zestaw/42233/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-13. https://tylkoklocki.pl/zestaw/43022/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-14. https://tylkoklocki.pl/zestaw/77264/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
-15. https://tylkoklocki.pl/zestaw/10300/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-23, Google nie odwiedził)
+1. https://tylkoklocki.pl/serie/the-lego-movie/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-24, Google nie odwiedził)
+2. https://tylkoklocki.pl/zestaw/11386/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-24, Google nie odwiedził)
+3. https://tylkoklocki.pl/zestaw/42233/ — URL is unknown to Google (ponownie: w kolejce 2026-12-24, Google nie odwiedził)
+4. https://tylkoklocki.pl/zestaw/43022/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-24, Google nie odwiedził)
+5. https://tylkoklocki.pl/zestaw/77264/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-24, Google nie odwiedził)
+6. https://tylkoklocki.pl/zestaw/10300/ — Discovered - currently not indexed (ponownie: w kolejce 2026-12-24, Google nie odwiedził)
+7. https://tylkoklocki.pl/artykuly/lego-42232-koenigsegg-sadairs-spear-megacar-recenzja/ — Discovered - currently not indexed
+8. https://tylkoklocki.pl/artykuly/lego-editions-43036-lamine-yamal-pilkarskie-momenty-oficjalnie-diorama/ — Discovered - currently not indexed
+9. https://tylkoklocki.pl/artykuly/wyprzedaz-na-lego-pl-do-31-grudnia-114-zestawow-taniej-o-20-50-zamek/ — Discovered - currently not indexed
+10. https://tylkoklocki.pl/zestaw/31391/ — Discovered - currently not indexed
+11. https://tylkoklocki.pl/zestaw/71043/ — Discovered - currently not indexed
+12. https://tylkoklocki.pl/zestaw/71417/ — Excluded by ‘noindex’ tag, crawl 2026-09-11 (to stary odczyt Google — w serwisie strona już nie ma noindex)
+13. https://tylkoklocki.pl/zestaw/71421/ — URL is unknown to Google
+14. https://tylkoklocki.pl/zestaw/71868/ — Discovered - currently not indexed
+15. https://tylkoklocki.pl/zestaw/72039/ — Discovered - currently not indexed
 
 ## Stan sprawdzonych adresów
 
-Sprawdzone dziś w API: 15. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 15. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
-- URL is unknown to Google: 3
-- Discovered - currently not indexed: 12
+Sprawdzone dziś w API: 45. Ponownie w kolejce (bez wizyty Google od zgłoszenia): 6. Huby działów do odświeżenia crawla (tylko w poniedziałek): 0.
+- Submitted and indexed: 14
+- Discovered - currently not indexed: 13
+- URL is unknown to Google: 2
+- Crawled - currently not indexed: 15
+- Excluded by ‘noindex’ tag: 1
