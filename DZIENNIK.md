@@ -194,6 +194,7 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Mamy?** — częściowo: cena w danych i w hubie /zestaw/43018/, ale blok ofert ukrywa ją jako niepotwierdzoną (<50% potwierdzonego RRP); mail „podejrzany rynek" z 24.12 wysłany
 **Zrobić:** — potwierdzić deal w panelu (`deale_potwierdzone.json`), żeby oferta pokazała się na stronie — albo skorygować RRP 779,99, jeśli uznajemy go za nierynkowy; przy −74% w regularnym sklepie decyzja jest pilna, bo zapas może zejść w dni
 **Kto:** — Marek (decyzja, panel)
+↻ 2026-12-25: okno 199 zł w ME zamknęło się po jednym dniu — karta wróciła na 309 zł; w zamian Allegro zeszło na 278 zł (−64%, nadal na sicie). Minimum 199 zł z 24.12 zostaje w ceny_baza.
 
 
 ## 2026-12-24 06:20 · RADAR · Do zrobienia
