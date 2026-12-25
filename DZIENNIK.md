@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-25 21:52 · CODE · Skrzynka tekstów Piotra — 0102 do poprawki
+
+Źródło: GitHub. 0102 Historyczne (LEGO Castle 1978–1992, 8 zdjęć) **nie opublikowany**: importer odrzucił znacznik `[zobacz artykuł o LEGO 375 – link wewnętrzny]` (akapit 13) — artykułu o żółtym zamku 375 jeszcze nie ma, a importer nie zna takiego znacznika. Pliki w `do-poprawki/` z uwagami (repo tekstów `1f33a01`), powiadomienie o błędzie wysłane do Piotra i Marka. Do wyboru: Piotr usuwa znacznik (albo zostawia samo zdanie bez nawiasu) i wrzuca ponownie, albo sesja Code publikuje bez znacznika po zgodzie Marka.
+
 ## 2026-12-25 06:30 · RADAR · Do zrobienia
 
 **KOREKTA WŁASNA — pozycja o rabacie na 43018 z wpisu 24.12 jest nieprawdziwa.** Napisałem wczoraj, także w mailu do redakcji, że zapowiadany przez fanklockow rabat „niemal −75%" się nie broni, bo wychodzi około −62%, a minimum 287 zł padło w listopadzie. Tymczasem **24.12 Media Expert zszedł na 199 zł**, czyli dokładnie 74% poniżej cennika 779,99 zł — i to jest **nowe minimum wszech czasów w naszym własnym rejestrze** (`ceny_baza.json`: 199 zł, 24.12.2026, mediaexpert). Runner Weryfikacja ofert zapisał tę cenę o 08:24, mój przebieg szedł o 06:00, więc w ręku miałem odczyt z 23.12 (309 zł). Błąd nie polegał na złych danych, tylko na postawieniu mocnej tezy („nie broni się w żadnym z dwóch punktów") na odczycie sprzed doby, w dniu, w którym ceny zmieniały się co godzinę. **Zasada na przyszłość:** zanim obalę czyjąś liczbę cenową, sprawdzam datę NASZEGO odczytu — starsza niż kilka godzin znaczy „czytam u źródła". 25.12 karta Media Expert pokazuje znowu 309,00 zł, więc okazja trwała około doby. Zdanie w kalendarzu o wartości gratisu Media Expert poprawione.
