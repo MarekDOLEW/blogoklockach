@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-26 09:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0102 Historyczne — LEGO Castle 1978–1992 (poprawiony przez Piotra po odrzuceniu 25.12 21:52, znacznik linku usunięty): https://tylkoklocki.pl/artykuly/lego-castle-1978-1992-od-zoltego-zamku-do-czarnych-rycerzy-czyli/ oraz Recenzje 039 — LEGO Botanicals 11504 Skrzydłokwiat: https://tylkoklocki.pl/artykuly/lego-11504-skrzydlokwiat-recenzja/ (razem 13 zdjęć) — commit `10b15e1`, repo tekstów `8c23eb9` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików. Zamyka wpis 25.12 21:52.
+
 ## 2026-12-26 06:15 · RADAR · Do zrobienia
 
 **fanklockow.pl · 25.12** — dopisali o 23:41, że weszły podwójne punkty Insiders, „ale nie do końca wiadomo, za co".
