@@ -527,8 +527,8 @@
  "43023": {
   "nazwa": "Kask Lando Norris McLaren Mastercard F1 Team",
   "cena_katalogowa": 379.99,
-  "najnizsza_cena": 249,
-  "najnizsza_data": "2026-08-21",
+  "najnizsza_cena": 235,
+  "najnizsza_data": "2026-12-26",
   "najnizsza_sklep": "allegro"
  },
  "11385": {
@@ -870,9 +870,9 @@
  "77977": {
   "nazwa": "Mały dinozaur: Pteranodon",
   "cena_katalogowa": 104.99,
-  "najnizsza_cena": 67.97,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 66,
+  "najnizsza_data": "2026-12-26",
+  "najnizsza_sklep": "allegro"
  },
  "76475": {
   "nazwa": "Zakazany Las: Expecto Patronum",
@@ -3653,8 +3653,8 @@
  "40913": {
   "nazwa": "Zabytkowy samochód z parady",
   "cena_katalogowa": 109.99,
-  "najnizsza_cena": 61.97,
-  "najnizsza_data": "2026-12-15",
+  "najnizsza_cena": 61.79,
+  "najnizsza_data": "2026-12-26",
   "najnizsza_sklep": "allegro"
  },
  "75448": {
@@ -6132,9 +6132,9 @@
  "75431": {
   "nazwa": "Zestaw bitewny – żołnierze-klony z 327. korpusu galaktycznego",
   "cena_katalogowa": 169.99,
-  "najnizsza_cena": 118.98,
-  "najnizsza_data": "2026-12-07",
-  "najnizsza_sklep": "empik"
+  "najnizsza_cena": 117.59,
+  "najnizsza_data": "2026-12-26",
+  "najnizsza_sklep": "allegro"
  },
  "10967": {
   "nazwa": "Motocykl policyjny",
@@ -7879,8 +7879,8 @@
  "75441": {
   "nazwa": "Krążownik szturmowy typu Venator",
   "cena_katalogowa": 339.99,
-  "najnizsza_cena": 226.99,
-  "najnizsza_data": "2026-11-27",
+  "najnizsza_cena": 222.17,
+  "najnizsza_data": "2026-12-26",
   "najnizsza_sklep": "allegro"
  },
  "76442": {
@@ -8497,8 +8497,8 @@
  "31171": {
   "nazwa": "Dzikie zwierzęta: dumny nosorożec z ptakami",
   "cena_katalogowa": 249.99,
-  "najnizsza_cena": 202,
-  "najnizsza_data": "2026-12-25",
+  "najnizsza_cena": 199.9,
+  "najnizsza_data": "2026-12-26",
   "najnizsza_sklep": "allegro"
  },
  "31172": {
