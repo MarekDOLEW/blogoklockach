@@ -4,6 +4,7 @@ title: "LEGO Speed Champions 77256 Wehikuł czasu z Powrotu do przyszłości –
 opis: "LEGO Speed Champions 77256 to mały DeLorean z Martym, Doktorem i wersją latającą. Sprawdzamy, komu się spodoba i od jakiej ceny warto go kupić."
 seo_tytul: "LEGO 77256 Wehikuł czasu z Powrotu do przyszłości – recenzja"
 data: "2026-11-07"
+zaktualizowano: "2026-12-26"
 kategoria: "Recenzje"
 okladka: "77256"
 zestawy: ["77256"]
@@ -13,8 +14,7 @@ DeLorean z „Powrotu do przyszłości” miał już w LEGO kilka wcieleń, od z
 
 Zestaw trafił do sprzedaży 1 stycznia 2026 roku. Składa się z 357 elementów, ma oznaczenie 9+ i zawiera dwie minifigurki: Marty'ego McFly'a i doktora Emmetta Browna. Gotowy samochód ma około 17 cm długości, 7 cm szerokości i 10 cm wysokości. W sklepie LEGO zestaw kosztuje obecnie 114,99 zł.
 
-<div class="galeria-setow" data-set="77256"></div>
-
+![LEGO Speed Champions 77256 – DeLorean z minifigurkami Marty’ego i Doktora Browna](/zdjecia/artykuly/lego-77256-wehikul-czasu-z-powrotu-do-przyszlosci-recenzja/1.webp)
 ## Najdokładniejszy DeLorean w tej skali
 
 Najmocniejszą stroną zestawu jest sam samochód. Recenzenci są zgodni, że to najczystsza i najwierniejsza wersja wehikułu czasu w skali Speed Champions, a część z nich uznaje ją wręcz za najlepszego DeLoreana, jakiego LEGO wypuściło. Model dostał nowy element maski, srebrno-szare boki dobrze udają nierdzewną stal, a giętkie elementy wzdłuż karoserii przekonująco odwzorowują przewody. Szczególnie dopracowany jest tył auta z reaktorem i aparaturą, który w recenzjach wymienia się jako miejsce najciekawszych rozwiązań konstrukcyjnych.
@@ -23,24 +23,28 @@ Ważne są też nadruki. Kondensator strumienia, panel z datami podróży w czas
 
 Kompromisy wynikają ze skali i należy o nich wiedzieć przed zakupem. Drzwi nie otwierają się do góry, maska nie opada tak łagodnie jak w prawdziwym aucie, a część detali jest uproszczona. Część recenzentów otwarcie pisze, że brak skrzydłowych drzwi to cena za niską kwotę na pudełku – i z tą oceną trudno się nie zgodzić. Kto oczekuje modelu z otwieranymi drzwiami i pełnym wnętrzem, powinien patrzeć na duży zestaw z serii Icons, a nie na ten.
 
+![DeLorean z zestawu 77256 z boku](/zdjecia/artykuly/lego-77256-wehikul-czasu-z-powrotu-do-przyszlosci-recenzja/2.webp)
 ## Dwa samochody w jednym pudełku
 
 Zestaw pozwala zbudować dwie wersje wehikułu. Pierwsza to auto z pierwszego filmu, z hakiem do łapania błyskawicy, reaktorem i tablicą „OUTATIME”. Druga to latająca wersja z drugiej części: koła obracają się na boki, reaktor zastępuje domowa elektrownia Mr. Fusion, a tablicę – rejestracja z przyszłości. Przebudowa ogranicza się do wymiany kilku fragmentów i nie wymaga rozbierania całego modelu, więc łatwo zmieniać wersję w zależności od nastroju.
 
 W recenzjach pojawiają się jednak dwie uwagi. Mocowanie kół w wersji latającej jest mniej stabilne, niż można by oczekiwać, a samo przekładanie drobnych elementów bywa nieco kłopotliwe. Po drugie – zestaw daje dwie wersje, ale tylko jedną naraz. Część recenzentów spodziewa się, że wielu fanów kupi dwa pudełka, żeby postawić obok siebie oba warianty. Przy niskiej cenie rynkowej to rzeczywiście sensowny pomysł, a nie przejaw przesady.
 
+![DeLorean z zestawu 77256 od tyłu](/zdjecia/artykuly/lego-77256-wehikul-czasu-z-powrotu-do-przyszlosci-recenzja/3.webp)
 ## Marty i Doktor w środku
 
 Dwie minifigurki to w Speed Champions rzadkość i duża część wartości tego zestawu. Marty ma czerwoną puchową kamizelkę, a Doktor swój znany strój z pierwszego filmu, oba z nowymi twarzami. Figurki mieszczą się w kabinie, także Marty w kamizelce, co recenzenci wymieniają jako jeden z miłych szczegółów. Dzięki temu model nie jest wyłącznie samochodem na półkę: można posadzić bohaterów za kierownicą, przestawić auto w tryb lotu i odegrać kilka scen.
 
 Sama budowa jest krótka, ale przyjemna. Zestaw podzielono na pięć torebek, a złożenie całości zajmuje zwykle około półtorej godziny. Podwozie jest standardowe dla serii, za to tył samochodu wymaga budowania w kilku kierunkach i daje trochę satysfakcji także dorosłym. Dziewięciolatek powinien poradzić sobie sam, ewentualnie z pomocą przy naklejkach i drobnych elementach wersji latającej.
 
+![Minifigurki Doktora Browna i Marty’ego obok DeLoreana](/zdjecia/artykuly/lego-77256-wehikul-czasu-z-powrotu-do-przyszlosci-recenzja/4.webp)
 ## Dla kogo jest ten zestaw
 
 Wartość tego zestawu w dużym stopniu zależy od licencji. Bez „Powrotu do przyszłości” byłby po prostu zgrabnym srebrnym autkiem ze sprytnym tyłem, a jego siła bierze się z rozpoznawalności filmowego samochodu i postaci. Dlatego najlepiej sprawdzi się u osób, które filmy znają: dorosłych fanów, którzy chcą mieć DeLoreana na biurku bez wydawania kilkuset złotych, oraz u dzieci, którym rodzic pokazał już trylogię. Jeden z recenzentów, który jest też ojcem, zwraca uwagę, że to dobry pretekst do wspólnego wieczoru z filmem – i to może być najlepszy argument prezentowy.
 
 Dla dziecka, które nie zna filmu, zestaw jest poprawnym, ale niezbyt bawialnym samochodem z dwiema postaciami. Właściciele dużego modelu z serii Icons też mogą go rozważyć: mała wersja nie powiela tamtego zestawu, bo jest w skali minifigurek i pokazuje bohaterów w strojach z pierwszego filmu.
 
+![LEGO 77256 Wehikuł czasu na półce](/zdjecia/artykuly/lego-77256-wehikul-czasu-z-powrotu-do-przyszlosci-recenzja/5.webp)
 <div class="ceny-setu" data-set="77256"></div>
 
 ## Ile warto zapłacić
@@ -56,3 +60,5 @@ Naturalnym punktem odniesienia jest LEGO 10300 Wehikuł czasu z „Powrotu do pr
 ## Czy warto kupić LEGO 77256 Wehikuł czasu z Powrotu do przyszłości?
 
 Tak – szczególnie jeśli znasz i lubisz „Powrót do przyszłości” albo szukasz niedrogiego prezentu dla fana filmu. To jeden z najlepiej dopracowanych samochodów w serii Speed Champions: rozpoznawalny od pierwszego spojrzenia, z nadrukowanymi kluczowymi detalami, dwiema minifigurkami i prostą przebudową w wersję latającą. Jego ograniczenia – zamknięte drzwi, uproszczona sylwetka i mniej stabilna wersja latająca – wynikają ze skali i nie przekreślają zestawu. Warto go jednak kupować za około 75 zł lub mniej, a nie w cenie katalogowej, bo właśnie przy cenie rynkowej staje się zestawem, który łatwo polecić.
+
+Zdjęcia: © The LEGO Group.

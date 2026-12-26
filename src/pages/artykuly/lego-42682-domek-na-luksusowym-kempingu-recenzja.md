@@ -4,6 +4,7 @@ title: "LEGO Friends 42682 Domek na luksusowym kempingu – mała chatka, która
 opis: "LEGO Friends 42682 to mała chatka z dwiema minilalkami, kotem, rowerem i piknikiem. Sprawdzamy, dla kogo ma sens i od jakiej ceny warto ją kupić."
 seo_tytul: "LEGO Friends 42682 Domek na luksusowym kempingu – recenzja"
 data: "2026-11-09"
+zaktualizowano: "2026-12-26"
 kategoria: "Recenzje"
 okladka: "42682"
 zestawy: ["42682"]
@@ -29,18 +30,21 @@ Najciekawsze są dwie funkcje. Dach otwiera się, co ułatwia dostęp do wnętrz
 
 Rower jest solidny i łatwo się go składa, ale wyraźnie odstaje skalą od minilalek – autor jednej z recenzji przyznaje wprost, że jest za duży. Dziecku raczej nie będzie to przeszkadzać, choć w zestawieniu z postaciami wygląda trochę jak pojazd z innego zestawu.
 
+![Chatka z zestawu LEGO 42682 otwarta – wnętrze z miejscem do zabawy](/zdjecia/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/3.webp)
 ## Kolory dzielą, postacie łączą
 
 Najwięcej zastrzeżeń dotyczy kolorystyki. Chatka łączy róż, koral i żółć, a w jednej z recenzji to zestawienie oceniono jako rażące i słabsze niż w innych zestawach Friends. W drugiej recenzji kolory nie budzą zastrzeżeń, a model opisano jako uroczy i zgodny z ciepłym, „wakacyjnym” klimatem serii. To kwestia gustu, ale warto o niej wiedzieć, zanim kupimy zestaw dziecku, które lubi bardziej stonowane barwy, albo jeśli domek ma pasować do jesiennych, leśnych zestawów z tej samej fali. Kwitnące drzewo i wiosenne naklejki sprawiają zresztą, że Domek na luksusowym kempingu wygląda raczej na majówkę niż na jesienny wypad.
 
 Postacie są natomiast mocną stroną zestawu. Dwie minilalki i zwierzę w modelu za nieco ponad 100 zł to hojna obsada – recenzenci są zgodni, że to jeden z głównych powodów, dla których zestaw dobrze wypada na tle podobnych cenowo modeli. Obie minilalki mają stroje, których nie ma w innych zestawach, a Liann wraca do serii po dłuższej przerwie. Dla osób przyzwyczajonych do minifigurek warto przypomnieć, że minilalki mają mniejszą ruchomość, ale to cecha całej serii Friends, a nie tego zestawu.
 
+![Minilalki Nova i Liann oraz kotek Shadow z zestawu 42682](/zdjecia/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/4.webp)
 ## Dla kogo
 
 Głównym odbiorcą jest dziecko w wieku 6–8 lat, które lubi zabawę w codzienne scenki i wycieczki. Znajomość bohaterek serialu nie jest potrzebna – chatka z rowerem i kotem jest zrozumiała sama w sobie, więc zestaw sprawdzi się także jako prezent „w ciemno”, o ile kolorystyka nie jest przeszkodą. Dobrze nadaje się na pierwszy zestaw Friends albo dodatek do większej kolekcji o tematyce przyrodniczej. Mniej przekona dziecko, które oczekuje dużego wnętrza z wieloma pomieszczeniami – w domku jest miejsce na łóżka i lodówkę, ale niewiele więcej.
 
 To mały i stosunkowo nowy zestaw, więc recenzji jest niewiele, ale te dostępne są spójne: przyjemny, dobrze wyposażony zestaw do zabawy, bez ambicji kolekcjonerskich.
 
+![Rower górski i kwitnące drzewko z zestawu LEGO 42682](/zdjecia/artykuly/lego-42682-domek-na-luksusowym-kempingu-recenzja/5.webp)
 <div class="ceny-setu" data-set="42682"></div>
 
 ## Ile warto zapłacić

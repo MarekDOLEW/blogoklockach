@@ -4,6 +4,7 @@ title: "LEGO Creator 3 w 1 31169 Maszyna do pisania z kwiatami – urocza ozdoba
 opis: "LEGO Creator 31169 to mała maszyna do pisania z kwiatami, która dobrze wygląda na biurku. Sprawdzamy, co daje zestaw 3 w 1 i od jakiej ceny warto go kupić."
 seo_tytul: "LEGO 31169 Maszyna do pisania z kwiatami – recenzja"
 data: "2026-11-14"
+zaktualizowano: "2026-12-26"
 kategoria: "Recenzje"
 okladka: "31169"
 zestawy: ["31169"]
@@ -20,6 +21,7 @@ Główny model to kompaktowa, pastelowa maszyna do pisania z różowo-białą ob
 
 Mechanizm ma swoje ograniczenia. W jednej z recenzji zwrócono uwagę, że wózek nie dojeżdża do samego końca, więc „przepisanie” całej linijki nie jest możliwe. Dla modelu, który ma przede wszystkim stać na półce, to drobiazg, ale pokazuje, że funkcje są tu raczej zabawnym dodatkiem niż wiernym odwzorowaniem działania maszyny. Kartka papieru powstaje z białych płytek, na które nakleja się jeden z trzech krótkich tekstów do wyboru. Pomysł z wyborem napisu jest miły i pozwala nadać modelowi trochę osobistego charakteru, ale recenzenci żałują, że teksty są naklejkami, a nie nadrukami.
 
+![Maszyna do pisania z zestawu 31169 z kartką papieru](/zdjecia/artykuly/lego-31169-maszyna-do-pisania-z-kwiatami-recenzja/2.webp)
 ## Budowanie: przyjemne, bez wielkich niespodzianek
 
 Budowa jest krótka i nieskomplikowana, a recenzenci opisują ją jako przyjemną i dobrze rozłożoną: najpierw powstaje konstrukcja maszyny, potem dekoracja kwiatowa. W jednej z recenzji podkreślono, że zestaw sprawdza się jako spokojne, niemal relaksujące budowanie dla osoby, która dawno nie miała do czynienia z klockami. Doświadczony budowniczy nie znajdzie tu natomiast wielu zaskakujących technik – część recenzentów mówi wprost, że budowa jest poprawna, ale bez fajerwerków. Dla dziecka od 8 lat model powinien być w pełni do samodzielnego złożenia.
@@ -32,12 +34,15 @@ Formuła 3 w 1 działa tu tylko częściowo. Doniczka z trzema kwiatami, notesem
 
 W praktyce oznacza to, że zestaw kupuje się dla maszyny do pisania, ewentualnie dla doniczki, a trzeci model jest raczej ciekawostką na jedno popołudnie. Nie jest to wada przekreślająca, ale warto o tym wiedzieć, jeśli argument „trzy modele w jednym pudełku” ma przekonać do zakupu.
 
+![Drugi model z zestawu 31169: keytar ze stojakiem](/zdjecia/artykuly/lego-31169-maszyna-do-pisania-z-kwiatami-recenzja/3.webp)
 ## Dla kogo
 
 Najlepiej odnajdzie się w nim dorosły albo nastolatek szukający niedrogiej, ładnej ozdoby na biurko, osoba lubiąca retro przedmioty oraz ktoś, kto chce wrócić do klocków bez inwestowania w duży zestaw. Dobrze sprawdzi się też jako prezent – nie wymaga znajomości żadnej licencji, a motyw kwiatów i maszyny do pisania jest czytelny dla każdego. Trzeba jednak pamiętać o dwóch rzeczach: model jest wyraźnie różowy, co nie każdemu odpowiada, a młodsze dzieci mogą w ogóle nie kojarzyć, czym jest maszyna do pisania. Dla dziecka szukającego zabawki do zabawy lepszym wyborem będzie klasyczny Creator 3 w 1 z pojazdem lub zwierzęciem.
 
+![Trzeci model z zestawu 31169: doniczka z kwiatami, notesem i długopisem](/zdjecia/artykuly/lego-31169-maszyna-do-pisania-z-kwiatami-recenzja/4.webp)
 <div class="ceny-setu" data-set="31169"></div>
 
+![LEGO 31169 Maszyna do pisania z kwiatami na biurku](/zdjecia/artykuly/lego-31169-maszyna-do-pisania-z-kwiatami-recenzja/5.webp)
 ## Ile warto zapłacić
 
 Cena katalogowa 124,99 zł oznacza ok. 34 grosze za element, co jak na mały zestaw dekoracyjny jest poziomem umiarkowanym, ale nie okazyjnym. Rynek wygląda jednak wyraźnie lepiej niż cena katalogowa: zestaw jest w sprzedaży od niemal dwóch lat i w większości dużych sklepów kosztuje ok. 99–105 zł, a w promocjach regularnie spada do ok. 80–85 zł. W sklepach specjalistycznych bywa droższy, nawet 115–120 zł.

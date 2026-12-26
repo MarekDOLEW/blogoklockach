@@ -4,6 +4,7 @@ title: "LEGO Star Wars 75461 Powiększona minifigurka Dartha Vadera – efektown
 opis: "LEGO Star Wars 75461 to wielki, 28-centymetrowy Darth Vader w formie minifigurki. Sprawdzamy, co działa, co rozczarowuje i od jakiej ceny warto go kupić."
 seo_tytul: "LEGO 75461 Powiększona minifigurka Dartha Vadera – recenzja"
 data: "2026-11-12"
+zaktualizowano: "2026-12-26"
 kategoria: "Recenzje"
 okladka: "75461"
 zestawy: ["75461"]
@@ -26,6 +27,7 @@ Recenzenci są dość zgodni, że budowanie jest przyjemnym, kilkugodzinnym zaj�
 
 Słabszym momentem są ręce. W jednej z recenzji zwrócono uwagę, że prawie każdy krok obejmuje tu dodanie pojedynczego elementu, co dla początkującego jest wygodne, ale doświadczonego budowniczego może po prostu nużyć. Część recenzentów zauważa też, że w odróżnieniu od starszych modeli korpus i nogi trudno potem rozdzielić bez ryzyka uszkodzenia – to drobiazg przy modelu, który ma stać na półce, ale warto o nim wiedzieć, jeśli figura ma być często przenoszona.
 
+![Budowa powiększonej minifigurki Dartha Vadera](/zdjecia/artykuly/lego-75461-powiekszona-minifigurka-dartha-vadera-recenzja/2.webp)
 ## Wygląd: Vader rozpoznawalny, minifigurka już mniej
 
 Z odległości kilku metrów efekt jest bardzo dobry. Czarna sylwetka, duża peleryna i czerwony miecz świetlny sprawiają, że figura od razu przyciąga wzrok. Peleryna zasługuje na osobne słowo: to spory kawałek miękkiej tkaniny, w jednej z recenzji określony jako prawdopodobnie największa peleryna minifigurki w historii LEGO. Ładnie układa się na plecach i w dużej mierze odpowiada za to, że model wygląda jak Vader, a nie jak czarny robot.
@@ -34,18 +36,21 @@ Problem pojawia się wtedy, gdy porównamy figurę z prawdziwą minifigurką. Na
 
 Osobną sprawą są naklejki. Zestaw ma ich kilka – na panelu sterowania na piersi, na pasie i na oczach. Recenzenci są zgodni, że przy tej cenie elementy z panelu powinny być nadrukowane. Najwięcej dyskusji budzą jednak naklejki z odblaskami w oczach: bez nich oczy prawie znikają w czarnym hełmie, a z nimi twarz nabiera dość kreskówkowego wyrazu. Kilku autorów przyznaje, że wolałoby pominąć te naklejki, a w jednej z recenzji stwierdzono wprost, że model wygląda bez nich lepiej. To kwestia gustu, ale dobrze, że wybór należy do budującego.
 
+![LEGO 75461 z boku – hełm i peleryna Vadera](/zdjecia/artykuly/lego-75461-powiekszona-minifigurka-dartha-vadera-recenzja/3.webp)
 ## Ograniczenia ekspozycyjne
 
 Miecz świetlny jest na stałe wbudowany w prawą rękę, więc Vadera nie da się pokazać bez niego, a dłoni z mieczem nie można obracać. Recenzenci przyjmują to ze zrozumieniem – takie rozwiązanie chroni rękę przed opadaniem pod ciężarem miecza – ale ogranicza liczbę póz. Pozycja siedząca jest możliwa, choć w praktyce figura najlepiej prezentuje się na stojąco. Trzeba też pamiętać o miejscu: z rozłożoną peleryną i wyciągniętym mieczem model zajmuje na półce więcej miejsca w głąb, niż sugerowałaby sama wysokość.
 
 Część recenzentów żałuje również braku drobnego smaczka, do jakiego przyzwyczaiły wcześniejsze modele tej linii, na przykład zwykłej minifigurki Vadera ukrytej w środku albo dołączonej do zestawu. W modelu za ponad 400 zł taki dodatek byłby miłym gestem, a jego brak wzmacnia wrażenie, że płacimy przede wszystkim za licencję.
 
+![Powiększony Darth Vader na półce](/zdjecia/artykuly/lego-75461-powiekszona-minifigurka-dartha-vadera-recenzja/4.webp)
 ## Dla kogo
 
 LEGO kieruje zestaw do dzieci od 10 lat i fanów sagi, i ten opis dobrze oddaje jego charakter. Najwięcej radości da młodszemu fanowi Gwiezdnych wojen, dla którego wielki Vader w pokoju będzie efektowną ozdobą, oraz dorosłemu, który zbiera powiększone minifigurki albo lubi lżejsze, bardziej zabawne podejście do postaci. Wartość zestawu w dużej mierze zależy od licencji: bez logo i postaci Vadera zostałaby czarna figura o dość prostej konstrukcji, więc poza kręgiem fanów sagi trudno go polecać jako prezent „w ciemno”.
 
 Mniej przekona kolekcjonera szukającego wiernego odwzorowania postaci – dla niego lepszym wyborem będą modele z serii hełmów albo większe figury kolekcjonerskie dla dorosłych. Rozczarować może też osobę, która liczy na zabawkę do zabawy: figura jest ruchoma, ale to przede wszystkim dekoracja.
 
+![Czerwony miecz świetlny w dłoni powiększonego Vadera](/zdjecia/artykuly/lego-75461-powiekszona-minifigurka-dartha-vadera-recenzja/5.webp)
 <div class="ceny-setu" data-set="75461"></div>
 
 ## Ile warto zapłacić
