@@ -170,6 +170,27 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-26 06:15 · RADAR · Do zrobienia
+
+**fanklockow.pl · 25.12** — dopisali o 23:41, że weszły podwójne punkty Insiders, „ale nie do końca wiadomo, za co".
+**Mamy?** — teraz tak, i dokładniej niż oni: regulamin przeczytany u źródła 26.12 rano daje **26–31.12.2026, osiemnaście zestawów wyliczonych imiennie** (od 11387 Świąteczny dom za 469,99 zł do 21065 Sagrada Família za 3199,99 zł), zamówienia online plus LEGO Store plus telefon, do wyczerpania zapasów, wymagany Insiders, **bez łączenia z inną ofertą Insiders, zniżką ani kuponem**.
+**Zrobić:** — zrobione: kalendarz dostał sekcję `#grudzien-punkty-2` z pełną tabelą i dwoma rzeczami z naszych danych, których nie ma nikt — **72154 i 42228 stoją jednocześnie w wyprzedaży po −20%**, więc zakaz łączenia ofert robi z nich wybór, a nie sumę, a **10356 Star Trek Enterprise** to jedyny zestaw z tej osiemnastki na potwierdzonej liście wycofań grudniowych.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**LEGO.pl · 24–26.12** — trzeci odczyt wyprzedaży: **136 pozycji, 88 zestawów, 18 po −50%** (24.12 było 170/114/34).
+**Mamy?** — tak: tabela odczytów w `#grudzien-wyprzedaz`.
+**Zrobić:** — zrobione: trzeci wiersz dopisany, plus zdanie o tym, że tempo kurczenia się spada (−20 zestawów pierwszej doby, −6 drugiej).
+**Kto:** — Code (dane, strona) — wykonane.
+
+**fanklockow.pl · 25.12** — w zapowiedziach ICONS 2027 **Brykający Kucyk** dostał status „wstępnie potwierdzony na listopad" (ok. 850 zł, 8+ minifigurek, w tym Peter Jackson).
+**Mamy?** — nie i tak zostaje: StoneWars na swojej stronie przecieków LOTR 2027 (czytane 26.12) pisze wprost, że **nie wiadomo, czy zestaw wyjdzie w 2027, w 2028, czy w ogóle**, i zostawia puste pola numeru, elementów i ceny.
+**Zrobić:** — nic; to nie luka, tylko różnica progu dowodowego. Dla porządku: nasz rejestr jest w tej fali mocniejszy od ich tabeli — 11395 Olifant mamy z premierą 1 lutego 2027 (oni trzymają go w styczniu), a 11399 Helmowy Jar z datą potwierdzoną wpisem w katalogu Brickset.
+**Kto:** — —
+
+**Lekcja o własnych danych (do RUNBOOK-a, jeśli Kontroler uzna).** Zabrałem się dziś za dopisanie przecieków LOTR 2027 jako „luki", bo grep po rejestrze nic nie znalazł. Nie znalazł, bo szukałem ciągu `ierscien` bez znaków diakrytycznych, a w danych stoi „Pierścieni". Rejestr ma te zestawy od września i października. **Zasada: szukanie po polskich danych normalizuje diakrytyki — inaczej samo produkuje fałszywe luki.** Sprawdziłem przy okazji domniemany duplikat wpisu o Helmowym Jarze (jeden bez numeru, drugi z 11399) — stary wpis już w opisie odsyła do nowszego, więc niczego nie ruszam.
+**Kto:** — Code — wykonane (zapisane w bazie konkurencji).
+
+
 ## 2026-12-25 21:52 · CODE · Skrzynka tekstów Piotra — 0102 do poprawki
 
 Źródło: GitHub. 0102 Historyczne (LEGO Castle 1978–1992, 8 zdjęć) **nie opublikowany**: importer odrzucił znacznik `[zobacz artykuł o LEGO 375 – link wewnętrzny]` (akapit 13) — artykułu o żółtym zamku 375 jeszcze nie ma, a importer nie zna takiego znacznika. Pliki w `do-poprawki/` z uwagami (repo tekstów `1f33a01`), powiadomienie o błędzie wysłane do Piotra i Marka. Do wyboru: Piotr usuwa znacznik (albo zostawia samo zdanie bez nawiasu) i wrzuca ponownie, albo sesja Code publikuje bez znacznika po zgodzie Marka.

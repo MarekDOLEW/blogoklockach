@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-25",
-  "przebieg": "scheduled 2026-12-25 05:53",
+  "ostatnia_aktualizacja": "2026-12-26",
+  "przebieg": "scheduled 2026-12-26 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 530,
+  "liczba_wpisow": 536,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-25 (Radar): przebieg zaczyna sie od WLASNEJ KOREKTY. Wczoraj napisalem - takze w mailu do redakcji - ze zapowiadany przez fanklockow rabat 'niemal 75%' na 43018 sie nie broni, bo wychodzi okolo -62%, a minimum 287 zl padlo w listopadzie. To byla nieprawda: 24.12 Media Expert zszedl na 199 zl, czyli dokladnie 74% ponizej cennika, i jest to nowe minimum wszech czasow w naszym wlasnym rejestrze (ceny_baza.json: 199 zl, 24.12, mediaexpert). Runner Weryfikacja ofert zapisal te cene o 08:24, a moj przebieg szedl o 06:00, wiec w reku mialem odczyt z 23.12 (309 zl) - blad nie polegal na zlych danych, tylko na postawieniu mocnej tezy na odczycie sprzed doby w dniu, w ktorym ceny zmienialy sie co godzine. Zasada na przyszlosc: zanim obale czyjas liczbe cenowa, sprawdzam date NASZEGO odczytu, a gdy jest starsza niz kilka godzin - czytam u zrodla. 25.12 karta Media Expert pokazuje znowu 309,00 zl, wiec okazja trwala okolo doby. Kalendarz poprawiony: zdanie o wartosci gratisu Media Expert nie powoluje sie juz na listopadowe minimum. DRUGI TEMAT: wyprzedaz LEGO.pl kurczy sie szybciej niz trwa. Odczyty z listingu: 24.12 rano 170 pozycji i 114 zestawow (34 po -50%), 25.12 rano 142 pozycje i 94 zestawy (20 po -50%). Z wigilijnej czolowki zeszly 72039 i 75684 - karty produktowe maja nadal cene po -50% i obok 'Chwilowo niedostepne' (sprawdzone u zrodla). Oba zestawy stoja w TYTULE tekstu Piotra z 24.12, wiec tekst dostal datowana aktualizacje, a sekcja #grudzien-wyprzedaz w kalendarzu zostala przepisana: zamiast mojej wczorajszej liczby 128 (liczonej z calego listingu, nie z kampanii) jest tabela dwoch odczytow i termin 24-31.12 z regulaminu. To tez rozwiazuje rozjazd: Piotr liczyl z listingu wyprzedazy, ja z calego katalogu - dwie rozne podstawy przy tym samym naglowku. Zostaje podstawa Piotra, bo to ona odpowiada regulaminowi akcji. promoklocki: pierwsza zmiana strukturalna od 03.12 - zniknal /tag/kalendarz-adwentowy. zklockow bez nowosci od 23.12."
+  "obserwacje_biezace": "2026-12-26 (Radar): jedna czysta wygrana i jedna lekcja o wlasnych danych. WYGRANA: fanklockow dopisal 25.12 o 23:41, ze weszly podwojne punkty Insiders, 'ale nie do konca wiadomo, za co'. Przeczytalismy regulamin u zrodla i wiemy dokladnie: 26-31.12.2026, osiemnascie zestawow wyliczonych imiennie (od 11387 za 469,99 zl do 21065 za 3199,99 zl), online plus LEGO Store plus telefon, do wyczerpania zapasow, wymagany Insiders, bez laczenia z inna oferta Insiders, znizka ani kuponem. Kalendarz ma juz sekcje #grudzien-punkty-2 z pelna tabela. Dwa smaczki z naszych danych, ktorych nie ma nikt: 72154 i 42228 sa jednoczesnie w wyprzedazy po -20%, wiec zakaz laczenia ofert robi z nich wybor, a nie sume; 10356 Star Trek Enterprise to jedyny zestaw z tej osiemnastki na potwierdzonej liscie wycofan grudniowych. LEKCJA: zabralem sie za dopisanie przeciekow LOTR 2027 jako 'luki', bo moj grep po rejestrze nic nie znalazl - a nie znalazl, bo szukalem ciagu 'ierscien' bez znakow diakrytycznych, wiec 'Pierscieni' z kreska nad s przepadlo. Rejestr ma te zestawy od wrzesnia i pazdziernika, i to BOGATSZE: 11395 Olifant z premiera 1 lutego 2027 (oni trzymaja go w styczniu) i 11399 Helmowy Jar z data potwierdzona wpisem w katalogu Brickset. Na przyszlosc: szukanie po polskich danych normalizuje diakrytyki, inaczej sam sobie produkuje falszywe luki. Przy okazji sprawdzony domniemany duplikat wpisu o Helmowym Jarze (jeden bez numeru, drugi z 11399) - stary wpis juz w opisie odsyla do nowszego, wiec nic nie ruszam. ROZBIEZNOSC DO ZAPAMIETANIA: oni pisza o Brykajacym Kucyku jako 'wstepnie potwierdzonym na listopad' 2027, a StoneWars pisze wprost, ze nie wiadomo, czy zestaw wyjdzie w 2027, 2028, czy w ogole. U nas go nie ma i to jest decyzja, nie luka. Wyprzedaz LEGO.pl trzeci odczyt: 136 pozycji, 88 zestawow, 18 po -50% (24.12 bylo 170/114/34). Tempo kurczenia sie spada: -20 zestawow pierwszej doby, -6 drugiej. zklockow bez nowosci od 23.12, faniklockow nic nowego od 24.12."
  },
  "publikacje": [
   {
@@ -6259,6 +6259,76 @@
    "ocena": "NOTUJEMY",
    "sklepy_linkowane": [],
    "notatki": "Pierwsza zmiana struktury od 03.12: ze strony glownej zniknal link /tag/kalendarz-adwentowy, obecny tam jeszcze 24.12. Czternascie kategorii menu bez zmian, nadal brak /black-friday-lego. Wzorzec ten sam co przy Black Friday: sezonowe wejscia sciagaja zaraz po sezonie. Dla naszego ruchu zakupowego bez znaczenia, ale to jedyny sygnal strukturalny od trzech tygodni."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Swiateczne przeceny na LEGO.pl - aktualizacja 25.12: weszly podwojne punkty, ale nie wiadomo za co",
+   "url": "https://fanklockow.pl/swiateczne-przeceny-lego-pl-2026/",
+   "data_publikacji": "2026-12-25",
+   "data_wykrycia": "2026-12-26",
+   "typ": "promocja",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Aktualizacja o 23:41 z dopiskiem, ze weszly podwojne punkty Insiders, 'ale nie do konca wiadomo, za co'. My to wiemy, bo przeczytalismy regulamin u zrodla 26.12 rano: akcja trwa 26-31.12.2026, obejmuje zamowienia online, LEGO Store i telefoniczne z katalogu, tylko do wyczerpania zapasow, wymaga udzialu w Insiders i NIE LACZY SIE z inna oferta Insiders, znizka ani kuponem. Regulamin wylicza OSIEMNASCIE zestawow imiennie: 77984, 11377, 11374, 31221, 76355, 11385, 21373, 11387, 21065, 11370, 75442, 72306, 11371, 10356, 11378, 11386, 72154, 42228 - od 469,99 zl (11387 Swiateczny dom) do 3199,99 zl (21065 Sagrada Familia). Dwa z nich (72154, 42228) stoja jednoczesnie w wyprzedazy po -20%, co przy zakazie laczenia ofert warto sprawdzic w koszyku. Jeden (10356 Star Trek Enterprise, 1649,99 zl) jest na naszej potwierdzonej liscie wycofan na grudzien. Kalendarz dostal sekcje #grudzien-punkty-2 z pelna lista."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi LEGO 2027: ICONS - aktualizacja 25.12 (Brykajacy Kucyk wstepnie potwierdzony na listopad)",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-icons/",
+   "data_publikacji": "2026-12-25",
+   "data_wykrycia": "2026-12-26",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Sprawdzone u zrodla branzowego, nie przepisane z ich tabeli. Nasz rejestr przeciekow jest tu MOCNIEJSZY: 11395 Olifant mamy z pewnoscia 'srednia', 2017 elementow i premiera 1 LUTEGO 2027 (aktualizacja StoneWars z 14.12), podczas gdy oni trzymaja go w styczniu; 11399 Helmowy Jar mamy z 8060 elementow i data 1 czerwca 2027 potwierdzona wpisem w katalogu Brickset, czego ich wpis nie ma. Rozbieznosc wazna: oni pisza o Brykajacym Kucyku jako 'wstepnie potwierdzonym na listopad' z cena ok. 850 zl i 8 minifigurkami, a StoneWars na stronie przeciekow LOTR 2027 (czytane 26.12) pisze wprost, ze NIE MA pewnosci, czy zestaw wyjdzie w 2027, w 2028, czy w ogole, i zostawia pola numeru, elementow i ceny puste. Dlatego u nas tego zestawu w rejestrze nie ma i swiadomie nie dopisujemy - to nie jest luka, tylko roznica progu dowodowego."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "(Video)recenzja: LEGO 11392 Diuna: Szej-Hulud - czerw pustyni z Arrakis",
+   "url": "https://fanklockow.pl/recenzja-lego-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis/",
+   "data_publikacji": "2026-12-25",
+   "data_wykrycia": "2026-12-26",
+   "typ": "recenzja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Recenzja wideo styczniowej premiery ICONS, ktora maja juz fizycznie. Zestaw mamy w sety.json i mamy o nim tekst /artykuly/lego-icons-11392-diuna-szej-hulud-czerw-pustyni-z-arrakis-za-669-99-zl/. Formatu wideo u nas nie ma i recenzje pisze Piotr z wlasnych egzemplarzy, wiec to nie jest luka do zamkniecia."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Wycofania LEGO (EOL) 2026 - aktualizacja 25.12: trzy kolejne wyprzedania na LEGO.pl",
+   "url": "https://fanklockow.pl/wycofania-lego-eol-2026-informacje-biezace/",
+   "data_publikacji": "2026-12-25",
+   "data_wykrycia": "2026-12-26",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zgadza sie z naszym odczytem listingu: miedzy 25 a 26.12 z wyprzedazy LEGO.pl ubylo szesc zestawow (94 -> 88), a dzien wczesniej dwadziescia. Tempo wyprzedawania sie spada."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Najlepsze oferty na LEGO - 25 grudnia 2026 (aktualizacja)",
+   "url": "https://fanklockow.pl/najlepsze-oferty-na-lego-12-2026/",
+   "data_publikacji": "2026-12-25",
+   "data_wykrycia": "2026-12-26",
+   "typ": "promocja",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Rutynowe odswiezenie stalego zestawienia ofert."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 26.12 - bez zmian wobec nowego odcisku",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-26",
+   "data_wykrycia": "2026-12-26",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Te same 14 kategorii, nadal zero linkow /tag/ po wczorajszym zniknieciu kalendarza adwentowego, nadal brak /black-friday-lego."
   }
  ],
  "obserwacje_strategiczne": {
