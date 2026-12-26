@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-26 21:52 · CODE · Skrzynka tekstów Piotra — 9 recenzji ze zdjęciami
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Piotr wrzucił 9 recenzji (014, 016–023) z 5 zdjęciami każda (45 zdjęć). **Nowa:** Recenzje 014 — 11506 Bujające się roślinki: https://tylkoklocki.pl/artykuly/lego-11506-bujajace-sie-roslinki-recenzja/. **Aktualizacje** (ten sam adres, data publikacji zachowana, `zaktualizowano: 2026-12-26`): 016 Creeper 21276, 017 Pokój Autumn 42646, 018 Wehikuł czasu 77256, 019 Domek na kempingu 42682, 020 Darth Vader 75461, 021 Maszyna do pisania 31169, 022 Bolid F1 Alpine 77248, 023 Hogwart skrzydło szpitalne 76463. Commit `f5232fa`, repo tekstów `a350800`. Przed publikacją sprawdzone, że w tych 8 tekstach jedyną zmianą z sesji była galeria producenta w 77256 (`d863dc2`) — nadpisanie ją usunęło, przywrócona w `9702520`. Powiadomienie wysłane (same linki).
+
 ## 2026-12-26 09:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0102 Historyczne — LEGO Castle 1978–1992 (poprawiony przez Piotra po odrzuceniu 25.12 21:52, znacznik linku usunięty): https://tylkoklocki.pl/artykuly/lego-castle-1978-1992-od-zoltego-zamku-do-czarnych-rycerzy-czyli/ oraz Recenzje 039 — LEGO Botanicals 11504 Skrzydłokwiat: https://tylkoklocki.pl/artykuly/lego-11504-skrzydlokwiat-recenzja/ (razem 13 zdjęć) — commit `10b15e1`, repo tekstów `8c23eb9` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików. Zamyka wpis 25.12 21:52.
