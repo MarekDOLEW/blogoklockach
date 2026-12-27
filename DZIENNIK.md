@@ -169,6 +169,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-27 05:10 · SCOUT · Do zrobienia
+
+**Gratis do modularnej Wieży zegarowej ma numer i dane: 50029 Kasa biletowa, 237 elementów, 18+, dodawana wyłącznie do zakupu 11391 w sklepie LEGO od 1 stycznia 2027 — na ścianach pawilonu plakaty odsyłające do wcześniejszych modularów.**
+**Mamy?** — tak po stronie danych: [50029](/zestaw/50029/) w `sety.json` z `bez_rrp` (nie jest sprzedawany osobno), a przeciek `gwp-modular-2027` z 9 grudnia rozstrzygnięty jako potwierdzony. Tekst o samej Wieży zegarowej jest z 15 grudnia, ale o gratisie nie ma w nim ani słowa, bo wtedy nie było wiadomo nic poza zdjęciem.
+**Zrobić:** — dopisać do tekstu o 11391 (albo zrobić krótką formę) informację, co dokładnie dostaje kupujący 1 stycznia: 237-elementowy pawilon z kasą biletową, tylko przy zakupie modularu w sklepie LEGO, bez progu kwotowego. Przy zestawie za 1119,99 zł to realny argument „kup u LEGO, nie w markecie".
+**Kto:** — Piotr (tekst)
+
 
 ## 2026-12-26 21:52 · CODE · Skrzynka tekstów Piotra — 9 recenzji ze zdjęciami
 

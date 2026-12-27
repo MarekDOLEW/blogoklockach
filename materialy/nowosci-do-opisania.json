@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-24",
-    "liczba_pozycji": 266
+    "aktualizacja": "2026-12-27",
+    "liczba_pozycji": 267
   },
   "baza": [
     "10280",
@@ -3161,6 +3161,13 @@
       "seria": "Editions",
       "premiera": "2027-01",
       "dodano": "2026-12-23"
+    },
+    {
+      "nr": "50029",
+      "nazwa": "Kasa biletowa",
+      "seria": "Icons",
+      "premiera": "2027-01",
+      "dodano": "2026-12-27"
     }
   ]
 }

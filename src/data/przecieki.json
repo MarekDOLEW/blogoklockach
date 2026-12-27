@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-23",
+  "zaktualizowano": "2026-12-27",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -4079,10 +4079,10 @@
   },
   {
    "id": "gwp-modular-2027",
-   "numer": null,
+   "numer": "50029",
    "nazwa": "Pawilon z kasą biletową — gratis do Wieży zegarowej",
    "seria": "Ekskluzywne i promocyjne",
-   "elementy": null,
+   "elementy": 237,
    "cena_wg_zrodla": null,
    "premiera_wg_zrodla": "2027-01",
    "pewnosc": "srednia",
@@ -4091,12 +4091,21 @@
      "nazwa": "StoneWars",
      "url": "https://www.stonewars.de/news/modular-building-gwp-lego-uhrturm-erster-blick/",
      "data": "2026-12-08"
+    },
+    {
+     "nazwa": "Brickset",
+     "url": "https://brickset.com/article/137464",
+     "data": "2026-12-27"
     }
    ],
    "dodano": "2026-12-09",
-   "uwagi": "09.12.2026: podstawą jest zdjęcie opublikowane przez samo LEGO na stronie dwudziestolecia kolekcji modularnej (według StoneWars prawdopodobnie przez pomyłkę) — widać na nim Wieżę zegarową 11391 razem z małym pawilonem z tablicą „TICKETS HERE”, rowerzystką z fioletowym rowerem i sprzedawcą biletów. Numeru, nazwy ani liczby elementów LEGO nie podało. Pewność „srednia”: jedno źródło branżowe, ale dowodem jest oficjalne zdjęcie producenta, nie przeciek ze sklepu. Dwa poprzednie lata: do 11371 Ulicy handlowej gratisem była 40913 Parada zabytkowych samochodów, do 10350 Eckhausu — 40757 Kiosk na rogu.",
-   "opis": "Do modularnych budynków LEGO dokłada w sklepie firmowym pasujący tematycznie gratis i tak ma być również przy Wieży zegarowej (11391). Na zdjęciu, które LEGO opublikowało na swojej stronie dwudziestolecia kolekcji, obok wieży stoi mały okrągły pawilon z tablicą „TICKETS HERE”, a przed nim dwie minifigurki: rowerzystka i sprzedawca biletów. Numeru, nazwy i liczby elementów producent nie podał, a sam zestaw najpewniej wejdzie do koszyka 1 stycznia 2027 roku, przy przedsprzedaży modularu dla członków Insiders. Do potwierdzenia brakuje oficjalnej zapowiedzi z numerem i progiem zakupu.",
-   "rozstrzygniecie": null
+   "uwagi": "09.12.2026: podstawą jest zdjęcie opublikowane przez samo LEGO na stronie dwudziestolecia kolekcji modularnej (według StoneWars prawdopodobnie przez pomyłkę) — widać na nim Wieżę zegarową 11391 razem z małym pawilonem z tablicą „TICKETS HERE”, rowerzystką z fioletowym rowerem i sprzedawcą biletów. Numeru, nazwy ani liczby elementów LEGO nie podało. Pewność „srednia”: jedno źródło branżowe, ale dowodem jest oficjalne zdjęcie producenta, nie przeciek ze sklepu. Dwa poprzednie lata: do 11371 Ulicy handlowej gratisem była 40913 Parada zabytkowych samochodów, do 10350 Eckhausu — 40757 Kiosk na rogu. 27.12.2026: rozstrzygnięte jako potwierdzony — Brickset opublikował zapowiedź z numerem 50029 i karta katalogowa podaje 237 elementów, 18+, dostępność „LEGO Gift with Purchase\". Numeru ani ceny przeciek nie podawał, więc nie ma czego porównywać poza terminem (styczeń 2027) i samym przedmiotem, a te się zgadzają. Pewność zostaje „srednia\", bo rozstrzygnięcie jej nie zmienia.",
+   "opis": "Do modularnych budynków LEGO dokłada w sklepie firmowym pasujący tematycznie gratis i przy Wieży zegarowej 11391 jest nim pawilon z kasą biletową. LEGO potwierdziło zestaw 27 grudnia 2026 roku: numer 50029, 237 elementów, oznaczenie 18+, dodawany wyłącznie do zakupu modularu od 1 stycznia 2027 roku. Na ścianach pawilonu są plakaty odsyłające do wcześniejszych budynków kolekcji, co wiąże go z jej dwudziestoleciem. Progu zakupu nie trzeba liczyć — liczy się konkretny zestaw w koszyku, a nie kwota zamówienia.",
+   "rozstrzygniecie": {
+    "kiedy": "2026-12-27",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO ujawniło zestaw jako 50029 Kasę biletową: 237 elementów, oznaczenie 18+ i dodatek wyłącznie do zakupu Wieży zegarowej 11391, od 1 stycznia 2027 roku. Pawilon wygląda tak, jak na zdjęciu sprzed trzech tygodni, a doszły numer, liczba elementów i informacja, że plakaty na ścianach odsyłają do wcześniejszych modularów."
+   }
   },
   {
    "id": "43035",
