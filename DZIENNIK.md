@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-27 14:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0103 Aktualności — Stoisko z gorącą czekoladą 40776 gratis i podwójne punkty Insiders: https://tylkoklocki.pl/artykuly/stoisko-z-goraca-czekolada-40776-gratis-na-lego-pl-i-podwojne-punkty/ ; 0104 Aktualności — nieoficjalnie 50029 Kasa biletowa jako upominek do 11391: https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-50029-kasa-biletowa-ma-byc-upominkiem-do-wiezy/ ; oraz 25 kart P07 (18 nadpisanych nowszą wersją, 7 nowych; 40743 — seria z katalogu: Seasonal). Commit `dce5026`, repo tekstów `29b9c96` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-27 06:20 · RADAR · Do zrobienia
 
 **fanklockow.pl · 26.12** — w dopisku do tekstu o wyprzedaży: „Gratis, punkty i kilka nowych przecen".
