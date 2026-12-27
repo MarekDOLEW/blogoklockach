@@ -3,7 +3,7 @@
   "opis": "Karty katalogowo-sprzedażowe zestawów: akapity opisu + FAQ. Renderowane na /zestaw/<nr>/ POD tabelą cen.",
   "zrodlo": "teksty Piotra Maculewicza (docx), przetworzone: usunięte odwołania do danych historycznych (nie mamy ich), dopisane akapity redakcyjne wg progu elementów (501-1200: +1, 1201+: +2), placeholdery zamienione na linki wewnętrzne",
   "pola": "akapity[] (HTML z linkami), faq[{q,a}], metryka{}, elementy, seria, nazwa",
-  "zaktualizowano": "2026-12-20",
+  "zaktualizowano": "2026-12-27",
   "serie_wgrane": [
    "Animal Crossing",
    "Architecture",
@@ -220,50 +220,45 @@
   "nazwa": "Rakieta SLS NASA Artemis",
   "elementy": 632,
   "akapity": [
-   "LEGO Technic 42221 Rakieta SLS NASA Artemis to mechaniczny model rakiety z 2026 roku. Smukła rakieta Space Launch System stoi pionowo na podstawie i odtwarza konfigurację misji Artemis z kapsułą Orion.",
-   "Obracanie korby uruchamia trzyetapową sekwencję: odłączenie bocznych boosterów, rozdzielenie stopnia głównego, a następnie uwolnienie górnego stopnia z modułem silnikowym, Orionem i systemem ratunkowym.",
-   "Mechanizm pokazuje kolejność separacji w czytelny, edukacyjny sposób. Model ma około 70 cm wysokości, dlatego przed zakupem warto zaplanować stabilne miejsce ekspozycji. Budowa stopniowo odsłania układ konstrukcyjny, dlatego warto obserwować, jak funkcje łączą się z nadwoziem. Przy ekspozycji lub użytkowaniu należy zostawić miejsce na pełny zakres ruchu mechanizmów. Zawartość związana z postaciami została określona jako: 4 mikrofigurki astronautów. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Technic NASA Artemis”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
+   "Obrót korbką pokazuje start rakiety w trzech etapach: najpierw od stopnia głównego odłączają się rakiety nośne, potem odpada sam stopień główny, a na końcu górny stopień oddziela się wraz z modułem silnika, statkiem kosmicznym Orion i systemem ratunkowym. Tak działa Rakieta SLS NASA Artemis (42221) z serii LEGO Technic.",
+   "Zestaw opracowano we współpracy z NASA i ESA. Przedstawia system startowy, który ma wysłać statek Orion na orbitę Księżyca, więc przy okazji budowy można poznać kolejność zdarzeń podczas prawdziwego startu. W komplecie są cztery nanofigurki astronautów i detale w postaci niebieskich płomieni. Dołączona tabliczka informacyjna sprawia, że po zabawie rakieta może stanąć na półce jako dekoracja związana z programem Artemis.",
+   "Model debiutował w 2026 roku, ma 632 elementy i oznaczenie 9+. Z rakietą ustawioną na górze mierzy 70 cm wysokości, 16 cm długości i 8 cm szerokości. LEGO poleca zestaw jako prezent dla miłośników kosmosu, którzy chcieliby zbudować model przedstawiający etapy startu rakiety.",
    "Wśród 30 zestawów LEGO Technic z 2026 roku to 17. największy. Za element płaci się tu katalogowo 0,40 zł, przy typowych dla serii 0,40 zł."
   ],
   "metryka": {
    "Numer": "42221",
    "Nazwa": "Rakieta SLS NASA Artemis",
-   "Seria": "LEGO Technic",
-   "Premiera": "1 stycznia 2026",
+   "Seria": "Technic",
+   "Premiera": "2026",
    "Liczba elementów": "632",
    "Wiek": "9+",
-   "Minifigurki / postacie": "4 mikrofigurki astronautów",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,40 zł",
-   "Typ zestawu": "mechaniczny model rakiety",
-   "Kolekcja / system": "LEGO Technic NASA Artemis",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Minifigurki / postacie": "4 nanofigurki astronautów",
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,40 zł",
+   "Typ zestawu": "mechaniczny",
+   "Kolekcja / system": "LEGO Technic, NASA",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 42221?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Ile LEGO liczy sobie za Rakietę SLS NASA Artemis?",
+    "a": "Cena katalogowa to 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,40 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jak pokazać odłączanie stopni?",
+    "a": "Obracając korbkę; start przebiega w trzech etapach."
+   },
+   {
+    "q": "Kto współpracował przy projekcie?",
+    "a": "NASA i ESA."
+   },
+   {
+    "q": "Jak wysoki jest model?",
+    "a": "Ma 70 cm wysokości, gdy rakieta znajduje się na górze."
    },
    {
     "q": "Jakie są podobne zestawy LEGO Technic?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/technic/\">zobacz wszystkie zestawy LEGO Technic</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 42221?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 42221 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Technic NASA Artemis. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/technic/\">zobacz wszystkie zestawy LEGO Technic</a>."
+    "a": "Najbliżej są inne modele Technic z ruchomymi mechanizmami, odtwarzające prawdziwe maszyny i pojazdy. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
    }
   ]
  },
@@ -8886,50 +8881,45 @@
   "nazwa": "Niezwykła sala zabaw",
   "elementy": 668,
   "akapity": [
-   "LEGO Friends 42686 Niezwykła sala zabaw to modułowa sala zabaw z 2026 roku. Wielopoziomowe centrum łączy strefę wspinaczki, zjeżdżalnię, basen z kulkami i obrotową karuzelę. Segmenty można przestawiać, aby zmienić układ atrakcji.",
-   "Trzy minilaleczki korzystają z automatu z króliczkiem, siatki, huśtawki i drobnych akcesoriów. Otwarta konstrukcja ułatwia sięganie do każdej części budynku.",
-   "Zestaw oferuje wiele równoległych aktywności i dobrze sprawdza się przy wspólnej zabawie. Największą zaletą jest możliwość przebudowy układu sali. Duża liczba drobnych akcesoriów wspiera opowieści o relacjach i codziennych aktywnościach. Moduły można przestawiać tak, aby poprawić dostęp lub dopasować scenerię do innych budynków Friends. Zawartość związana z postaciami została określona jako: Liann, Nova i Sonia. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Friends – Heartlake City”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
+   "Siatka do wspinania, przeszkody, karuzela, basen z piłeczkami, zjeżdżalnia, króliczkowa przejażdżka i bar z przekąskami to atrakcje, które Niezwykła sala zabaw z serii LEGO Friends ma na każdym kroku. Bawią się w niej Liann, Nova i Sonia, trzy figurki w postaci minilaleczek, z którymi od razu można zacząć odgrywać własne historie.",
+   "Do kompletu należą automat do tańca, trampolina, hot dogi, sorbety, automat z gumami do żucia, kasy fiskalne, telefon i moneta. Zabawa w salę zabaw może więc przejść w odgrywanie scenek przy barze albo przy kasie, a akcesoria według LEGO jeszcze bardziej pobudzają kreatywność. Zestaw zachęca do swobodnej zabawy w odgrywanie ról i wymyślanie przygód dla bohaterek.",
+   "Premiera zestawu 42686 przypadła na rok 2026. Do zbudowania sali potrzeba 668 elementów, a gotowy model mierzy 16 cm wysokości, 32 cm szerokości i 15 cm głębokości. Bohaterki znane są z serialu internetowego LEGO Friends: Następny rozdział, a w serii LEGO Friends są też inne zestawy z bohaterami z Heartlake City.",
    "Wśród 38 zestawów LEGO Friends z 2026 roku to 8. największy. Za element płaci się tu katalogowo 0,37 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "42686",
    "Nazwa": "Niezwykła sala zabaw",
-   "Seria": "LEGO Friends",
-   "Premiera": "1 stycznia 2026",
+   "Seria": "Friends",
+   "Premiera": "2026",
    "Liczba elementów": "668",
    "Wiek": "7+",
-   "Minifigurki / postacie": "Liann, Nova i Sonia",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,37 zł",
-   "Typ zestawu": "modułowa sala zabaw",
-   "Kolekcja / system": "LEGO Friends – Heartlake City",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Minifigurki / postacie": "Liann, Nova, Sonia",
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,37 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 42686?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Za ile LEGO wyceniło Niezwykłą salę zabaw?",
+    "a": "Cennik LEGO podaje 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie atrakcje ma sala zabaw?",
+    "a": "Siatkę do wspinania, przeszkody, karuzelę, basen z piłeczkami, zjeżdżalnię, króliczkową przejażdżkę i bar z przekąskami."
+   },
+   {
+    "q": "Które postacie są w zestawie?",
+    "a": "Liann, Nova i Sonia."
    },
    {
     "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,37 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "a": "Około 0,37 zł, licząc od ceny katalogowej 249,99 zł. Przy zestawie z wieloma atrakcjami to tylko orientacyjna liczba."
    },
    {
-    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Friends w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/friends/\">zobacz wszystkie zestawy LEGO Friends</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 42686?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 42686 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Friends – Heartlake City. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/friends/\">zobacz wszystkie zestawy LEGO Friends</a>."
+    "q": "Jaki zestaw LEGO Friends warto kupić zamiast tego modelu?",
+    "a": "Stadnina i szkółka jeździecka (42688) ma 735 elementów, dwa konie i szczeniaka, ale kosztuje więcej: 339,99 zł. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
    }
   ]
  },
@@ -8990,50 +8980,45 @@
   "nazwa": "Stadnina i szkółka jeździecka",
   "elementy": 735,
   "akapity": [
-   "LEGO Friends 42688 Stadnina i szkółka jeździecka to stadnina i ośrodek jeździecki z 2026 roku. Stadnina łączy boksy dla dwóch koni, plac treningowy i pomieszczenia mieszkalne nad stajnią. Drewniana architektura i ogrodzenia tworzą spokojną scenerię codziennej opieki nad zwierzętami.",
-   "Przeszkody służą do ćwiczeń jeździeckich, a taczka, siano, pasza i przybory pomagają odgrywać karmienie oraz czyszczenie. Trzy minilaleczki, dwa konie, szczeniak i kot zapewniają pełną obsadę ośrodka.",
-   "42688 stawia na relacje ze zwierzętami i rutynę stadniny, nie na wyścigi. Otwarty układ ułatwia dostęp, a wyposażenie pozwala prowadzić lekcje, zawody i historie z noclegiem. Duża liczba drobnych akcesoriów wspiera opowieści o relacjach i codziennych aktywnościach. Moduły można przestawiać tak, aby poprawić dostęp lub dopasować scenerię do innych budynków Friends. Zawartość związana z postaciami została określona jako: 3 minilaleczki, 2 konie, szczeniak i kot. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Friends – konie”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat.",
+   "W zestawie LEGO Friends Stadnina i szkółka jeździecka Liann i Aliya biorą lekcje u instruktorki Cindy. Wszystkie trzy postacie to figurki w postaci minilaleczek, a towarzyszą im dwa konie i szczeniak.",
+   "Zabawa obejmuje pełen dzień w stajni: siodłanie koni, jazdę konną, skoki przez przeszkody, wożenie siana na taczce, czyszczenie, mycie i karmienie zwierząt. Wieczorem bohaterki mogą położyć się spać w łóżkach nad stajnią. Wśród akcesoriów są derka dla konia, przeszkody, skrzynki na siano, marchewka, tablica suchościeralna, trofea, książki i stanowisko do mycia, więc za każdym razem można zacząć inną historię.",
+   "Stadnina i szkółka jeździecka jest nowością 2026 roku. Zbudowana stajnia z 735 elementów mierzy 17 cm wysokości, 28 cm szerokości i 16 cm głębokości. Zestaw 42688 trafia do dzieci, które lubią konie, figurki zwierząt i wymyślanie historii o opiece nad nimi. Bohaterowie serii LEGO Friends występują również w internetowym serialu LEGO Friends: Następny rozdział, którego akcja toczy się w Heartlake City.",
    "Wśród 38 zestawów LEGO Friends z 2026 roku to 7. największy. Za element płaci się tu katalogowo 0,46 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "42688",
    "Nazwa": "Stadnina i szkółka jeździecka",
-   "Seria": "LEGO Friends",
-   "Premiera": "1 stycznia 2026",
+   "Seria": "Friends",
+   "Premiera": "2026",
    "Liczba elementów": "735",
    "Wiek": "7+",
-   "Minifigurki / postacie": "3 minilaleczki, 2 konie, szczeniak i kot",
-   "Polska cena katalogowa RRP": "339,99 zł",
-   "Cena katalogowa za element": "około 0,46 zł",
-   "Typ zestawu": "stadnina i ośrodek jeździecki",
-   "Kolekcja / system": "LEGO Friends – konie",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Minifigurki / postacie": "Liann, Aliya, Cindy",
+   "Cena katalogowa w Polsce": "339,99 zł",
+   "Cena katalogowa za element": "0,46 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends, konie",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 42688?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 339,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaka jest cena katalogowa zestawu 42688?",
+    "a": "Cena katalogowa to 339,99 zł, a zakup daje 510 punktów LEGO Insiders. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,46 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Które zwierzęta są w zestawie?",
+    "a": "Dwa konie i szczeniak."
+   },
+   {
+    "q": "Kto prowadzi lekcje jazdy?",
+    "a": "Instruktorka Cindy, a uczą się u niej Liann i Aliya."
+   },
+   {
+    "q": "Gdzie śpią bohaterki?",
+    "a": "W łóżkach nad stajnią."
    },
    {
     "q": "Jakie są podobne zestawy LEGO Friends?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/friends/\">zobacz wszystkie zestawy LEGO Friends</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 42688?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 42688 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Friends – konie. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/friends/\">zobacz wszystkie zestawy LEGO Friends</a>."
+    "a": "W tej serii są też Sklep z akcesoriami dla zwierząt (42650) i Niezwykła sala zabaw (42686), oba z trzema figurkami, ale z mniejszą liczbą elementów: 375 i 668. <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
    }
   ]
  },
@@ -25840,50 +25825,45 @@
   "nazwa": "Williams Racing FW14B i Nigel Mansell",
   "elementy": 799,
   "akapity": [
-   "LEGO Icons 10353 Williams Racing FW14B i Nigel Mansell to licencjonowany samochód wyścigowy do ekspozycji z 2025 roku. Model odtwarza Williamsa FW14B z sezonu 1992 w niebiesko-żółtej kolorystyce. Szerokie tylne opony, niskie skrzydła i smukły kokpit oddają proporcje bolidu Nigela Mansella.",
-   "Przednie koła skręcają, a zdejmowana pokrywa odsłania szczegółowy silnik. Samochód stoi na podstawie ekspozycyjnej, natomiast osobna podstawka mieści minifigurkę Mansella z kaskiem i tabliczką.",
-   "10353 jest modelem historycznym skupionym na wyglądzie i najważniejszych mechanizmach. Dobrze uzupełnia McLarena MP4/4, tworząc przekrój różnych epok F1 w podobnej skali. Model można potraktować jako samodzielną konstrukcję lub część większej kolekcji. O jego wartości decydują przede wszystkim funkcje, temat i jakość wykonania. Zawartość związana z postaciami została określona jako: minifigurka Nigela Mansella. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Icons F1”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 18. co do wielkości. Za element płaci się tu katalogowo 0,43 zł, przy typowych dla serii 0,45 zł."
+   "Nigel Mansell zdobył mistrzostwo świata Formuły 1 w 1992 roku za kierownicą bolidu FW14B i właśnie tę parę przedstawia wydany w 2025 roku zestaw dla dorosłych LEGO Icons Williams Racing FW14B i Nigel Mansell (10353). Replika samochodu ma działający układ kierowniczy, szczegółowy silnik i szerokie tylne opony typu slick z nadrukiem „Goodyear”.",
+   "Bolid stoi na podstawce do ekspozycji z danymi i statystykami pojazdu. Minifigurka Mansella dostaje kask, puchar i osobną podstawkę w kształcie podium ze zdjęciem i cytatem kierowcy, więc obie części ekspozycji tworzą komplet. Zbudowany model ma 31 cm długości, 15 cm szerokości i 7 cm wysokości. LEGO przedstawia zestaw jako ukłon w stronę legendarnych innowacji F1 i zachęca, by przy budowie poznać historię tych rozwiązań.",
+   "LEGO nazywa go modelem premium, a jego budowę przedstawia jako sposób na odprężenie. Model z 799 elementów można zestawić z innymi zestawami LEGO F1, by ustawić kilka bolidów obok siebie albo rozegrać z nimi wyścig z całą rodziną.",
+   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 17. co do wielkości. Za element płaci się tu katalogowo 0,43 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "10353",
    "Nazwa": "Williams Racing FW14B i Nigel Mansell",
-   "Seria": "LEGO Icons",
-   "Premiera": "1 marca 2025",
+   "Seria": "Icons",
+   "Premiera": "2025",
    "Liczba elementów": "799",
    "Wiek": "18+",
-   "Minifigurki / postacie": "minifigurka Nigela Mansella",
-   "Polska cena katalogowa RRP": "339,99 zł",
-   "Cena katalogowa za element": "około 0,43 zł",
-   "Typ zestawu": "licencjonowany samochód wyścigowy do ekspozycji",
-   "Kolekcja / system": "LEGO Icons F1",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Minifigurki / postacie": "Nigel Mansell",
+   "Cena katalogowa w Polsce": "339,99 zł",
+   "Cena katalogowa za element": "0,43 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Icons, F1",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10353?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 339,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Ile kosztuje Williams Racing FW14B i Nigel Mansell?",
+    "a": "Cena katalogowa wynosi 339,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,43 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "W którym roku Mansell wygrał mistrzostwo tym bolidem?",
+    "a": "W 1992 roku."
    },
    {
-    "q": "Jaki zestaw LEGO Icons warto kupić zamiast tego modelu?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Co jest na podstawce minifigurki?",
+    "a": "Zdjęcie i cytat Nigela Mansella; podstawka ma kształt podium."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Czy koła można skręcać?",
+    "a": "Tak, model ma działający układ kierowniczy."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 10353?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10353 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Icons F1. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Icons w podobnej cenie?",
+    "a": "W tej samej cenie 339,99 zł jest McLaren MP4/4 i Ayrton Senna (10330), który ma 693 elementy, czyli o 106 mniej. <a href=\"/serie/icons/\">Zobacz wszystkie zestawy LEGO Icons</a>"
    }
   ]
  },
@@ -29262,50 +29242,45 @@
   "nazwa": "Atak balonowego Ghasta na wioskę",
   "elementy": 555,
   "akapity": [
-   "LEGO Minecraft 21273 Atak balonowego Ghasta na wioskę to wioska z latającym balonem z 2025 roku. Sceneria łączy fragment wioski z dużym balonem w kształcie Ghasta, który przenosi atak ze świata Netheru.",
-   "Model oferuje wyrzutnię dysków, fontannę z funkcją eksplozji oraz wnętrza budynków. Siedem postaci pozwala obsadzić zarówno obrońców, jak i napastników.",
-   "Zestaw zapewnia zamknięty konflikt i dobrze łączy się z innymi biomami Minecraft. Duży Ghast jest jednocześnie pojazdem, przeciwnikiem i najbardziej rozpoznawalnym elementem ekspozycji. Model można potraktować jako samodzielną konstrukcję lub część większej kolekcji. O jego wartości decydują przede wszystkim funkcje, temat i jakość wykonania. Zawartość związana z postaciami została określona jako: 7 postaci, w tym Steve, Natalie, wieśniacy, piglin i 2 Golemy. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Minecraft”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
+   "Scena z filmu „Minecraft” w wersji do zabawy: pigliny w balonowym ghaście atakują wioskę, a dzieci stają w obronie jej mieszkańców. Atak balonowego Ghasta na wioskę (21273) z serii LEGO Minecraft to zestaw z 2025 roku, który łączy kilka budowli z ruchomymi funkcjami.",
+   "W balonie jest miejsce dla piglinów i wyrzutnia dysków, z której ostrzeliwują osadę. Wioska ma stragany na rynku, restaurację Steve'a ze smażonymi kurczakami, jego warsztat i fontannę. Gdy pigliny trafią w cel, wbudowana funkcja pozwala fontannę „wysadzić”, a obrońcy muszą chronić restaurację i warsztat. Na dachu restauracji stoi duży model kurczaka, który znosi jajka.",
+   "Minifigurki to Steve, Natalie, Dawn i osadnik. Do tego dochodzą figurki balonowego ghasta, małego kurczaka, dwóch piglinów i ruchomego żelaznego golema. Zestaw liczy 555 elementów i nosi oznaczenie 10+, a sam ghast ma 18 cm wysokości. To propozycja dla fanów zarówno gry, jak i filmu „Minecraft”, którzy chcą odegrać atak na wioskę po swojemu, z pokładu balonu albo od strony obrońców.",
    "Gdyby stanął obok 27 zestawów LEGO Minecraft z 2026 roku, byłby 5. co do wielkości. Za element płaci się tu katalogowo 0,54 zł, przy typowych dla serii 0,38 zł."
   ],
   "metryka": {
    "Numer": "21273",
    "Nazwa": "Atak balonowego Ghasta na wioskę",
-   "Seria": "LEGO Minecraft",
-   "Premiera": "1 czerwca 2025",
+   "Seria": "Minecraft",
+   "Premiera": "2025",
    "Liczba elementów": "555",
    "Wiek": "10+",
-   "Minifigurki / postacie": "7 postaci, w tym Steve, Natalie, wieśniacy, piglin i 2 Golemy",
-   "Polska cena katalogowa RRP": "299,99 zł",
-   "Cena katalogowa za element": "około 0,54 zł",
-   "Typ zestawu": "wioska z latającym balonem",
-   "Kolekcja / system": "LEGO Minecraft",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Minifigurki / postacie": "Steve, Natalie, Dawn, osadnik",
+   "Cena katalogowa w Polsce": "299,99 zł",
+   "Cena katalogowa za element": "0,54 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Minecraft, film „Minecraft”",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 21273?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 299,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Ile wynosi cena katalogowa zestawu 21273?",
+    "a": "Zestaw kosztuje 299,99 zł w katalogu LEGO. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie minifigurki są w zestawie?",
+    "a": "Steve, Natalie, Dawn i osadnik, a obok nich figurki ghasta, piglinów, kurczaka i żelaznego golema."
+   },
+   {
+    "q": "Co robi kurczak na dachu?",
+    "a": "Znosi jajka dzięki wbudowanej funkcji."
    },
    {
     "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,54 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "a": "Około 0,54 zł. Wskaźnik ma charakter pomocniczy i nie uwzględnia figurek ani ruchomych funkcji."
    },
    {
-    "q": "Jaki zestaw LEGO Minecraft warto kupić zamiast tego modelu?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/minecraft/\">zobacz wszystkie zestawy LEGO Minecraft</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 21273?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 21273 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Minecraft. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/minecraft/\">zobacz wszystkie zestawy LEGO Minecraft</a>."
+    "q": "Jakie są podobne zestawy LEGO Minecraft?",
+    "a": "Mniejszą sceną z walką jest Walka z Witherem (21590, 494 elementy, 274,99 zł), a do ekspozycji pasują Minibiomy (21589). <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
    }
   ]
  },
@@ -31844,105 +31819,93 @@
  },
  "10281": {
   "seria": "Icons",
-  "nazwa": "Botanicals Drzewko bonsai",
+  "nazwa": "Drzewko bonsai",
   "elementy": 878,
   "akapity": [
-   "LEGO Icons 10281 Botanicals Drzewko bonsai to dekoracyjne drzewko bonsai z 2021 roku. Miniaturowe drzewko stoi w prostokątnej donicy na podstawie imitującej drewniany stolik. Czarny pień i gęsta korona tworzą spokojną, wyważoną kompozycję.",
-   "Zielone liście można zastąpić różowymi kwiatami wiśni, których część zbudowano z małych żab. Gałęzie dają się przestawiać, a luźne elementy podłoża wypełniają donicę.",
-   "Dwa warianty korony pozwalają sezonowo zmieniać wygląd dekoracji. Model nie ma funkcji zabawowych, a jego siłą są kompaktowe proporcje i możliwość subtelnej aranżacji. To model pomyślany przede wszystkim jako spokojny projekt konstrukcyjny i dekoracja. O jego wartości decydują proporcje, techniki budowy oraz sposób prezentacji ukończonej bryły. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Botanical Collection”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępność zależna od zapasów. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 17. co do wielkości. Za element płaci się tu katalogowo 0,24 zł, przy typowych dla serii 0,45 zł."
+   "Drzewko bonsai (10281) zadebiutowało w 2021 roku w serii LEGO Icons. Każdy różowy kwiat wiśni w tym modelu kryje niespodziankę, którą widać dopiero przy uważnym przyjrzeniu się z bliska: tworzą go malutkie żabki.",
+   "Koronę można przystroić klasycznymi zielonymi liśćmi albo właśnie kwiatami wiśni. Liście i kwiaty da się też łączyć w dowolne aranżacje, więc kolory drzewka łatwo dopasować do pory roku. Drzewko stoi w prostokątnej doniczce na podstawce LEGO, której konstrukcja imituje drewniane listwy, a całość zaprojektował Nick Vas. Sztuka bonsai od wieków pobudza wyobraźnię miłośników drzew, a LEGO opisuje budowę tego modelu jako spokojne, staranne zajęcie, przy którym można odkrywać niespodziewane kształty i kolory.",
+   "Cały zestaw składa się z 878 elementów, a gotowe drzewko ma około 18 cm wysokości, 21 cm długości i 20 cm szerokości. Według LEGO model będzie się dobrze prezentować w każdym domu lub biurze. LEGO poleca go także jako prezent urodzinowy dla miłośników bonsai i kreatywnych projektów konstrukcyjnych.",
+   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 16. co do wielkości. Za element płaci się tu katalogowo 0,24 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "10281",
-   "Nazwa": "Botanicals Drzewko bonsai",
-   "Seria": "LEGO Icons",
-   "Premiera": "1 stycznia 2021",
+   "Nazwa": "Drzewko bonsai",
+   "Seria": "Icons",
+   "Premiera": "2021",
    "Liczba elementów": "878",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "209,99 zł",
-   "Cena katalogowa za element": "około 0,24 zł",
-   "Typ zestawu": "dekoracyjne drzewko bonsai",
-   "Kolekcja / system": "LEGO Botanical Collection",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępność zależna od zapasów"
+   "Cena katalogowa w Polsce": "209,99 zł",
+   "Cena katalogowa za element": "0,24 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Icons",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10281?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Po ile LEGO sprzedaje Drzewko bonsai?",
+    "a": "Po 209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,24 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Z czego zbudowano kwiaty wiśni?",
+    "a": "Z małych elementów w kształcie żabek."
    },
    {
-    "q": "Jaki zestaw LEGO Icons warto kupić zamiast tego modelu?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Czy koronę można zmienić?",
+    "a": "Tak, do wyboru są zielone liście albo różowe kwiaty wiśni, także w mieszanych aranżacjach."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Jak duże jest gotowe drzewko?",
+    "a": "Ma około 18 cm wysokości, 21 cm długości i 20 cm szerokości."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 10281?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10281 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanical Collection. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Jakie są podobne zestawy LEGO Icons?",
+    "a": "Do tej samej roślinnej formuły nawiązuje Klon palmowy bonsai (10348) z linii Botanicals: 474 elementy za 249,99 zł, z jesienną koroną. <a href=\"/serie/icons/\">Zobacz wszystkie zestawy LEGO Icons</a>"
    }
   ]
  },
  "10311": {
   "seria": "Icons",
-  "nazwa": "Botanicals Kwiaty Orchidea",
+  "nazwa": "Orchidea",
   "elementy": 608,
   "akapity": [
-   "LEGO Icons 10311 Botanicals Kwiaty Orchidea to dekoracyjna orchidea w donicy z 2022 roku. Biała orchidea ma sześć dużych kwiatów, dwa rozwijające się pąki i zielone liście osadzone w niebieskiej donicy. Brązowe elementy imitują korę w podłożu.",
-   "Łodygi, kwiaty, korzenie powietrzne i liście można obracać, aby zbudować własny układ. Model stoi na stabilnej, żebrowanej donicy wykonanej z klocków.",
-   "To spokojna dekoracja o wyraźnie pionowej sylwetce, niewymagająca osobnego wazonu. Najważniejsze są proporcje kwiatów i możliwość dostosowania ich ułożenia. To model pomyślany przede wszystkim jako spokojny projekt konstrukcyjny i dekoracja. O jego wartości decydują proporcje, techniki budowy oraz sposób prezentacji ukończonej bryły. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Botanical Collection”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępność zależna od zapasów. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 19. co do wielkości. Za element płaci się tu katalogowo 0,35 zł, przy typowych dla serii 0,45 zł."
+   "Biało-różowe kwiaty, pięć liści u podstawy i dwa ruchome korzenie powietrzne sprawiają, że Orchidea z 2022 roku przypomina prawdziwą roślinę. Model z serii LEGO Icons stoi w niebieskim, żłobkowanym wazonie, który wypełniają brązowe elementy udające podłoże z kory, czyli takie, w jakim rosną prawdziwe storczyki.",
+   "Łodygi, kwiaty, korzenie i liście można obracać, a same łodygi da się przebudować na nowy układ kwiatów, więc dekoracja nie musi wyglądać tak samo jak na pudełku. Ciekawostką jest wykorzystanie części z innych zestawów: tarcze dla minifigurek pełnią tu rolę działek kielicha, a ogony dinozaurów udają korzenie. Projektanci LEGO wzorowali model na prawdziwych orchideach.",
+   "Ustawiona w wazonie Orchidea (10311) mierzy około 39 cm wysokości, 30 cm szerokości i 24 cm głębokości, a do jej zbudowania potrzeba łącznie 608 elementów. LEGO zalicza ją do kolekcji botanicznej dla miłośników roślin i przedstawia budowę jako chwilę relaksu i ćwiczenie uważności, a gotowy kwiat jako ozdobę każdego domu lub biura.",
+   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 18. co do wielkości. Za element płaci się tu katalogowo 0,35 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "10311",
-   "Nazwa": "Botanicals Kwiaty Orchidea",
-   "Seria": "LEGO Icons",
-   "Premiera": "1 maja 2022",
+   "Nazwa": "Orchidea",
+   "Seria": "Icons",
+   "Premiera": "2022",
    "Liczba elementów": "608",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "209,99 zł",
-   "Cena katalogowa za element": "około 0,35 zł",
-   "Typ zestawu": "dekoracyjna orchidea w donicy",
-   "Kolekcja / system": "LEGO Botanical Collection",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępność zależna od zapasów"
+   "Cena katalogowa w Polsce": "209,99 zł",
+   "Cena katalogowa za element": "0,35 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Icons, kolekcja botaniczna",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10311?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "W jakiej cenie jest Orchidea?",
+    "a": "W katalogu LEGO kosztuje 209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,35 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jakie nietypowe elementy kryje model?",
+    "a": "Tarcze dla minifigurek jako działki kielicha i ogony dinozaurów jako korzenie."
    },
    {
-    "q": "Jakie są podobne zestawy LEGO Icons?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Czy w zestawie jest wazon?",
+    "a": "Jest w nim niebieski wazon z klocków, wypełniony elementami imitującymi korę."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Czy układ kwiatów można zmienić?",
+    "a": "Łodygi można obracać i przebudować na nowy układ."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 10311?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10311 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanical Collection. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Icons w podobnej cenie?",
+    "a": "Za te same 209,99 zł Drzewko bonsai (10281) daje 878 elementów, a Małe roślinki (10329) z linii Botanicals 758 i dziewięć roślin w doniczkach. <a href=\"/serie/icons/\">Zobacz wszystkie zestawy LEGO Icons</a>"
    }
   ]
  },
@@ -32039,54 +32002,48 @@
   ]
  },
  "10329": {
-  "seria": "Icons",
-  "nazwa": "Botanicals Małe roślinki",
+  "seria": "Botanicals",
+  "nazwa": "Małe roślinki",
   "elementy": 758,
   "akapity": [
-   "LEGO Icons 10329 Botanicals Małe roślinki to kolekcja dziewięciu roślin doniczkowych z 2024 roku. Dziewięć niewielkich modeli przedstawia rośliny tropikalne, mięsożerne i pustynne. Każda roślina ma osobną doniczkę w innym kolorze i kształcie.",
-   "Kompozycje można grupować na półce albo rozdzielać między różne pomieszczenia. Trzy zestawy instrukcji umożliwiają wspólne budowanie, a ruchome liście pozwalają poprawić ułożenie.",
-   "Różnorodność ogranicza powtarzalność i ułatwia dopasowanie ekspozycji do małej przestrzeni. To dekoracja bez funkcji zabawowych, której główną zaletą jest modułowy charakter. To model pomyślany przede wszystkim jako spokojny projekt konstrukcyjny i dekoracja. O jego wartości decydują proporcje, techniki budowy oraz sposób prezentacji ukończonej bryły. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Botanical Collection”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Gdyby stanął obok 22 zestawów LEGO Icons z 2026 roku, byłby 18. co do wielkości. Za element płaci się tu katalogowo 0,28 zł, przy typowych dla serii 0,45 zł."
+   "Zestaw Małe roślinki (10329) z linii LEGO Botanicals wszedł do sprzedaży w grudniu 2023 roku. Składa się na niego dziewięć gatunków w doniczkach w kolorze terakoty, wśród nich rośliny mięsożerne, tropikalne i sucholubne.",
+   "Modele różnią się stopniem skomplikowania: są wśród nich łatwe, średnie i zaawansowane, więc budowę można zacząć od prostszych roślin i przejść do trudniejszych. Najwyższa roślina ma 16 cm wysokości, 10 cm długości i 6 cm szerokości, pozostałe są mniejsze. Każda z nich ma własną doniczkę do samodzielnego złożenia, a budowa w pojedynkę albo wspólnie z rodziną i przyjaciółmi ma być chwilą relaksu.",
+   "Zestaw jest przeznaczony dla dorosłych i według LEGO sprawdzi się zarówno u początkujących, jak i u zaawansowanych kolekcjonerów. Liczy 758 elementów, a zaprojektował go Theo Bonner. Rośliny można rozstawić osobno w mieszkaniu lub biurze albo łączyć z innymi zestawami Botanicals w większe kompozycje według własnego pomysłu. LEGO poleca je także jako prezent na urodziny, rocznicę, Dzień Kobiet czy Walentynki.",
+   "Gdyby stanął obok 22 zestawów LEGO Botanicals z 2026 roku, byłby 17. co do wielkości. Za element płaci się tu katalogowo 0,28 zł, przy typowych dla serii 0,45 zł."
   ],
   "metryka": {
    "Numer": "10329",
-   "Nazwa": "Botanicals Małe roślinki",
-   "Seria": "LEGO Icons",
-   "Premiera": "1 grudnia 2023",
+   "Nazwa": "Małe roślinki",
+   "Seria": "Botanicals",
+   "Premiera": "2023",
    "Liczba elementów": "758",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "209,99 zł",
-   "Cena katalogowa za element": "około 0,28 zł",
-   "Typ zestawu": "kolekcja dziewięciu roślin doniczkowych",
-   "Kolekcja / system": "LEGO Botanical Collection",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "209,99 zł",
+   "Cena katalogowa za element": "0,28 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10329?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Za ile można kupić Małe roślinki w cenie katalogowej?",
+    "a": "Za 209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,28 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Ile roślin jest w zestawie?",
+    "a": "Dziewięć, każda w osobnej doniczce."
    },
    {
-    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Icons w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Jakie rodzaje roślin obejmuje?",
+    "a": "Mięsożerne, tropikalne i sucholubne."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Czy wszystkie modele są równie trudne?",
+    "a": "Nie, są wśród nich łatwe, średnie i zaawansowane."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 10329?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10329 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanical Collection. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/icons/\">zobacz wszystkie zestawy LEGO Icons</a>."
+    "q": "Jakie są podobne zestawy LEGO Botanicals?",
+    "a": "Najbliżej są inne zestawy roślin doniczkowych z tej linii. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
    }
   ]
  },
@@ -32147,50 +32104,44 @@
   "nazwa": "Piękny bukiet różowych kwiatów",
   "elementy": 749,
   "akapity": [
-   "LEGO Botanicals 10342 Piękny bukiet różowych kwiatów to dekoracyjny bukiet z 2025 roku. Piętnaście łodyg tworzy pastelową kompozycję z orchideami, jaskrami, daliami, stokrotkami, chabrami, różami i eukaliptusem.",
-   "Kwiaty można ustawiać osobno, grupować według wysokości albo łączyć z innymi bukietami LEGO. Wazon nie znajduje się w pudełku.",
-   "Różnorodność gatunków ogranicza monotonię budowania i daje lekki, nieregularny efekt ekspozycyjny. To dekoracja, a nie model przeznaczony do zabawy. Gotową kompozycję można delikatnie przearanżować dzięki ruchomym łodygom, liściom i płatkom. Przy ocenie ważniejsze od funkcji zabawowych są proporcje, kolorystyka oraz sposób prezentacji w domowym wnętrzu. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Botanicals”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Gdyby stanął obok 17 zestawów LEGO Botanicals z 2026 roku, byłby 3. co do wielkości – więcej elementów ma m.in. <a href=\"/zestaw/11503/\">LEGO 11503 Kwiatowa ścianka</a> (879 el.). Za element płaci się tu katalogowo 0,33 zł, przy typowych dla serii 0,47 zł."
+   "Piętnaście łodyg z kwiatami składa się na Piękny bukiet różowych kwiatów (10342), który w 2025 roku dołączył do linii LEGO Botanicals. Są tu stokrotki, chabry, eukaliptus, kwiaty bzu, róże, jaskry, storczyki cymbidium, lilia wodna i dzwonki, a do tego dalia.",
+   "LEGO podkreśla realistyczny wygląd kwiatów i ich kolory, a budowę bukietu opisuje jako sposób na relaks także dla początkujących florystów. Każdy kwiat ma własną regulowaną łodygę, więc bukiet układa się według własnego pomysłu i w razie potrzeby zmienia kompozycję, przestawiając pojedyncze kwiaty. Długość kwiatów jest różna, na przykład storczyki cymbidium mają 32 cm wysokości. Gotowe kwiaty wstawia się do własnego wazonu, bo naczynia nie ma w zestawie.",
+   "Według LEGO inspirowany przyrodą bukiet ma rozwijać kreatywność, a po złożeniu będzie kolorową ozdobą domu lub biura. Komplet 749 elementów można połączyć z innymi bukietami Botanicals, sprzedawanymi osobno, w większą aranżację kwiatową. Jako okazje do podarowania go LEGO wymienia Dzień Matki, Walentynki albo parapetówkę.",
+   "Gdyby stanął obok 17 zestawów LEGO Botanicals z 2026 roku, byłby 3. co do wielkości – więcej elementów ma m.in. <a href=\"/zestaw/11503/\">LEGO 11503 Kwiatowa ścianka</a> (879 el.). Za element płaci się tu katalogowo 0,33 zł, przy typowych dla serii 0,43 zł."
   ],
   "metryka": {
    "Numer": "10342",
    "Nazwa": "Piękny bukiet różowych kwiatów",
-   "Seria": "LEGO Botanicals",
-   "Premiera": "1 stycznia 2025",
+   "Seria": "Botanicals",
+   "Premiera": "2025",
    "Liczba elementów": "749",
    "Wiek": "18+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,33 zł",
-   "Typ zestawu": "dekoracyjny bukiet",
-   "Kolekcja / system": "LEGO Botanicals",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,33 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "LEGO Botanicals, bukiety",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 10342?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaką cenę ma Piękny bukiet różowych kwiatów w katalogu LEGO?",
+    "a": "Katalog LEGO podaje 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,33 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jakie kwiaty są w bukiecie?",
+    "a": "Między innymi stokrotki, chabry, róże, jaskry, storczyki cymbidium, eukaliptus, kwiaty bzu, lilia wodna i dzwonki."
+   },
+   {
+    "q": "Czy zestaw zawiera wazon?",
+    "a": "Nie, wazon trzeba mieć własny."
+   },
+   {
+    "q": "Ile łodyg można ułożyć?",
+    "a": "Piętnaście, każdą z regulacją."
    },
    {
     "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Botanicals w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/botanicals/\">zobacz wszystkie zestawy LEGO Botanicals</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 10342?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 10342 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Botanicals. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/botanicals/\">zobacz wszystkie zestawy LEGO Botanicals</a>."
+    "a": "Bukiet z polnych kwiatów (10313) kosztuje tyle samo, 249,99 zł, ale ma więcej elementów: 939. <a href=\"/serie/botanicals/\">Zobacz wszystkie zestawy LEGO Botanicals</a>"
    }
   ]
  },
@@ -32911,50 +32862,45 @@
   "nazwa": "Minibiomy",
   "elementy": 797,
   "akapity": [
-   "LEGO Minecraft 21589 Minibiomy to modułowa ekspozycja pięciu biomów z 2026 roku. Pięć wyjmowanych mikromodeli przedstawia góry, kwiatowy las, pola grzybowe, pustynię i sawannę z charakterystycznymi detalami gry.",
-   "Biomy można zamieniać miejscami, a dwustronne tło przełącza scenerię między dniem i nocą. Mikrofigury pozwalają zaludnić poszczególne segmenty.",
-   "To przede wszystkim dekoracja dla starszych fanów, choć moduły zachęcają do przestawiania. Zwarta skala mieści wiele rozpoznawalnych miejsc na jednej półce. Kanciaste bryły i pikselowa kolorystyka świadomie odwzorowują język wizualny gry. Funkcje i postacie pozwalają odtwarzać sytuacje znane z Minecrafta bez potrzeby dokupowania elektronicznych elementów. Zawartość związana z postaciami została określona jako: mikrofigury Steve’a, Creepera, Mooshrooma, Huska i Pillagera. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Minecraft – modele ekspozycyjne”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
+   "Minibiomy z serii LEGO Minecraft to pięć odczepianych modeli, z których każdy pokazuje inny biom znany z gry. Góry mają jaskinię z naciekami, geodę ametystową i wodospad, a las kwiatowy – jaskinię, lawę i złoto.",
+   "Na grzybowych polach jest rafa koralowa, wrak statku, dwa czerwone drzewa grzybowe i brązowy grzyb. Pustynia skrywa świątynię, rafę koralową, ocean, kaktusy i skrzynię skarbów, a sawanna posterunek grabieżców, bujną jaskinię, drzewa akacjowe, dynię, lawę i plażę. Za modelami ustawia się dwustronne tło, które zmienia scenę z dnia na noc. Każdy biom można postawić osobno albo dołączyć do pozostałych, a ich układ zmieniać i przebudowywać, tworząc własne scenki z gry.",
+   "Premiera zestawu 21589 odbyła się w 2026 roku. Ma 797 elementów i wymiary 11 × 24 × 7 cm, a połączone razem biomy tworzą kolekcjonerską ozdobę z gry. Biomy zamieszkują mikrofigurki Steve'a, creepera, grzybowej krowy, posucha i grabieżcy, z którymi można odgrywać scenki z każdego biomu.",
    "Wśród 27 zestawów LEGO Minecraft z 2026 roku to największy. Za element płaci się tu katalogowo 0,31 zł, przy typowych dla serii 0,38 zł."
   ],
   "metryka": {
    "Numer": "21589",
    "Nazwa": "Minibiomy",
-   "Seria": "LEGO Minecraft",
-   "Premiera": "1 stycznia 2026",
+   "Seria": "Minecraft",
+   "Premiera": "2026",
    "Liczba elementów": "797",
    "Wiek": "12+",
-   "Minifigurki / postacie": "mikrofigury Steve’a, Creepera, Mooshrooma, Huska i Pillagera",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,31 zł",
-   "Typ zestawu": "modułowa ekspozycja pięciu biomów",
-   "Kolekcja / system": "LEGO Minecraft – modele ekspozycyjne",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Minifigurki / postacie": "mikrofigurki Steve'a, creepera, grzybowej krowy, posucha i grabieżcy",
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,31 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Minecraft",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 21589?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Ile kosztują Minibiomy?",
+    "a": "249,99 zł; za zakup przysługuje 375 punktów LEGO Insiders. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,31 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jakie biomy obejmuje zestaw?",
+    "a": "Góry, las kwiatowy, grzybowe pola, pustynię i sawannę."
    },
    {
-    "q": "Jaki zestaw LEGO Minecraft warto kupić zamiast tego modelu?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/minecraft/\">zobacz wszystkie zestawy LEGO Minecraft</a>."
+    "q": "Do czego służy tło?",
+    "a": "Jest dwustronne: jedna strona przedstawia dzień, druga noc."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Kto mieszka w biomach?",
+    "a": "Mikrofigurki Steve'a, creepera, grzybowej krowy, posucha i grabieżcy."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 21589?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 21589 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Minecraft – modele ekspozycyjne. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/minecraft/\">zobacz wszystkie zestawy LEGO Minecraft</a>."
+    "q": "Jakie są podobne zestawy LEGO Minecraft?",
+    "a": "Inną ozdobą z gry jest Lis (21588, 497 elementów), a dużą repliką moba Creeper (21276, 665 elementów, 169,99 zł). <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
    }
   ]
  },
@@ -33067,50 +33013,44 @@
   "nazwa": "Średniowieczny smok",
   "elementy": 715,
   "akapity": [
-   "LEGO Creator 31161 Średniowieczny smok to zestaw Creator 3 w 1 z 2025 roku. Główny wariant przedstawia czerwonego smoka z dużymi skrzydłami, ruchomą głową, szczęką, nogami i ogonem.",
-   "Te same klocki można przebudować w morskiego węża albo feniksa. Każdy model ma inną sylwetkę i sposób pozowania.",
-   "Trzy pełne konstrukcje dają długą zabawę w przebudowywanie, choć jednocześnie powstaje tylko jedna. Model dobrze łączy temat fantasy z uniwersalnymi częściami. Alternatywne instrukcje wydłużają życie zestawu, ale wymagają rozłożenia poprzedniego wariantu. To dobry punkt wyjścia do własnych modyfikacji, ponieważ większość elementów pozostaje uniwersalna. Zawartość związana z postaciami została określona jako: brak minifigurek; budowane stworzenia. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Creator 3 w 1 – fantastyczne stworzenia”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Gdyby stanął obok 28 zestawów LEGO Creator z 2026 roku, byłby 5. co do wielkości. Za element płaci się tu katalogowo 0,35 zł, przy typowych dla serii 0,35 zł."
+   "Para dużych skrzydeł porusza się w górę i w dół oraz składa, a ruchome są też kostki, palce u stóp, szyja, pysk, biodra i ręce: tak zbudowany jest smok, pierwszy z trzech modeli zestawu Średniowieczny smok (31161) z serii LEGO Creator 3 w 1, wydanego w 2025 roku. Ze skrzydłami ma 52 cm szerokości, przy 13 cm wysokości i 39 cm długości, a do kompletu dołączono skrzynię ze skarbami.",
+   "Z tych samych klocków powstaje wąż morski albo feniks, a model ptaka można ustawić na podstawce zbudowanej z klocków. Wszystkie trzy stworzenia mają ruchome części ciała i dają się ustawiać w różnych pozach, ale w danej chwili da się złożyć tylko jedno z nich. To trzy mityczne zwierzęta zamiast pojazdów czy budynków, które często pojawiają się w tej serii.",
+   "Smok, wąż morski i feniks pozwalają odgrywać średniowieczne historie z mitycznymi stworzeniami. Komplet liczy 715 elementów, a gotowe figurki po zabawie mogą stanąć na półce lub stoliku nocnym.",
+   "Gdyby stanął obok 29 zestawów LEGO Creator z 2026 roku, byłby 5. co do wielkości. Za element płaci się tu katalogowo 0,35 zł, przy typowych dla serii 0,35 zł."
   ],
   "metryka": {
    "Numer": "31161",
    "Nazwa": "Średniowieczny smok",
-   "Seria": "LEGO Creator",
-   "Premiera": "1 marca 2025",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "2025",
    "Liczba elementów": "715",
    "Wiek": "9+",
-   "Minifigurki / postacie": "brak minifigurek; budowane stworzenia",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,35 zł",
-   "Typ zestawu": "zestaw Creator 3 w 1",
-   "Kolekcja / system": "LEGO Creator 3 w 1 – fantastyczne stworzenia",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,35 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 31161?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaka jest cena LEGO 31161?",
+    "a": "W katalogu LEGO 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,35 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jakie modele można zbudować z zestawu?",
+    "a": "Smoka, węża morskiego albo feniksa."
    },
    {
-    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Creator w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/creator/\">zobacz wszystkie zestawy LEGO Creator</a>."
+    "q": "Jak duży jest smok?",
+    "a": "Ma 13 cm wysokości, 39 cm długości i 52 cm szerokości ze skrzydłami."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Co dołączono do smoka?",
+    "a": "Skrzynię ze skarbami."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 31161?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 31161 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Creator 3 w 1 – fantastyczne stworzenia. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/creator/\">zobacz wszystkie zestawy LEGO Creator</a>."
+    "q": "Jakie są podobne zestawy LEGO Creator 3 w 1?",
+    "a": "Z tej samej serii Zwierzęta morskie: piękny delfin (31385) kosztuje 209,99 zł, a w średniowiecznym klimacie utrzymany jest też Średniowieczny zamek rycerzy konnych (31168, 1371 elementów). <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
    }
   ]
  },
@@ -33686,50 +33626,44 @@
   "nazwa": "Fast and Furious Toyota Supra MK4",
   "elementy": 810,
   "akapity": [
-   "LEGO Technic 42204 Fast and Furious Toyota Supra MK4 to licencjonowany samochód filmowy z 2025 roku. Pomarańczowa Toyota Supra MK4 odtwarza samochód Briana O’Connera z pierwszego filmu „Szybcy i wściekli”.",
-   "Model ma działający układ kierowniczy, sześciocylindrowy silnik, otwierane drzwi i maskę oraz dwie butle podtlenku azotu w bagażniku.",
-   "To średniej wielkości auto mechaniczne, które łączy licencję filmową z czytelnymi funkcjami Technic. Nie zawiera napędu ani figurki kierowcy. Budowa stopniowo odsłania układ konstrukcyjny, dlatego warto obserwować, jak funkcje łączą się z nadwoziem. Przy ekspozycji lub użytkowaniu należy zostawić miejsce na pełny zakres ruchu mechanizmów. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Technic Fast & Furious”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
+   "Toyota Supra MK4 z filmu Szybcy i wściekli w wersji LEGO Technic ma pod otwieraną maską sześciocylindrowy silnik, a w bagażniku dwie butle z nitro, takie same jak w pierwszej części serii. Zestaw Fast and Furious Toyota Supra MK4 (42204) pojawił się w 2025 roku.",
+   "Układem kierowniczym steruje się pokrętłem na górze samochodu, a dach typu targa można zdjąć. Model z 810 elementów ma 30 cm długości, 13 cm szerokości i 8 cm wysokości. Odtwarza jeden z najbardziej kultowych samochodów w historii kina, pełen szczegółów i ciekawych elementów, więc obok funkcji liczy się tu także wygląd znany z ekranu. Po złożeniu można nim odtwarzać ulubione sceny z filmu Szybcy i wściekli.",
+   "Zestaw nadaje się do wspólnego budowania i wspominania ulubionych scen z rodziną i przyjaciółmi, którzy również są fanami filmowej serii Szybcy i wściekli. Realistycznie poruszające się mechanizmy serii Technic mają przy tym w przystępny sposób wprowadzać młodych konstruktorów w świat inżynierii.",
    "Gdyby stanął obok 30 zestawów LEGO Technic z 2026 roku, byłby 10. co do wielkości. Za element płaci się tu katalogowo 0,31 zł, przy typowych dla serii 0,40 zł."
   ],
   "metryka": {
    "Numer": "42204",
    "Nazwa": "Fast and Furious Toyota Supra MK4",
-   "Seria": "LEGO Technic",
-   "Premiera": "1 marca 2025",
+   "Seria": "Technic",
+   "Premiera": "2025",
    "Liczba elementów": "810",
    "Wiek": "9+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,31 zł",
-   "Typ zestawu": "licencjonowany samochód filmowy",
-   "Kolekcja / system": "LEGO Technic Fast & Furious",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,31 zł",
+   "Typ zestawu": "mechaniczny",
+   "Kolekcja / system": "LEGO Technic, Szybcy i wściekli",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 42204?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaką cenę katalogową ma Toyota Supra MK4?",
+    "a": "Zestaw kosztuje 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,31 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Co jest w bagażniku?",
+    "a": "Dwie butle z nitro, jak w pierwszym filmie."
+   },
+   {
+    "q": "Jak skręca się koła?",
+    "a": "Pokrętłem na górze samochodu."
+   },
+   {
+    "q": "Czy dach można zdjąć?",
+    "a": "Można, bo to dach typu targa."
    },
    {
     "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Technic w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/technic/\">zobacz wszystkie zestawy LEGO Technic</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 42204?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 42204 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Technic Fast & Furious. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/technic/\">zobacz wszystkie zestawy LEGO Technic</a>."
+    "a": "Za tę samą kwotę są Aston Martin Valkyrie (42208, 707 elementów) i Rakieta SLS NASA Artemis (42221, 632 elementy); Supra ma z nich najwięcej elementów. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
    }
   ]
  },
@@ -33790,50 +33724,44 @@
   "nazwa": "Aston Martin Valkyrie",
   "elementy": 707,
   "akapity": [
-   "LEGO Technic 42208 Aston Martin Valkyrie to licencjonowany hipersamochód z 2025 roku. Turkusowy Valkyrie wyróżnia się niską kabiną, szerokimi kanałami aerodynamicznymi i limonkowymi akcentami.",
-   "Pokrętło na dachu steruje kołami, drzwi unoszą się do góry, a silnik V12 porusza tłokami podczas obracania koła. Wbudowano też mechanizm różnicowy.",
-   "Nietypowa kolorystyka i radykalna sylwetka dają mocny efekt ekspozycyjny. Funkcje są mechaniczne i obsługiwane ręcznie, bez silnika elektrycznego. Budowa stopniowo odsłania układ konstrukcyjny, dlatego warto obserwować, jak funkcje łączą się z nadwoziem. Przy ekspozycji lub użytkowaniu należy zostawić miejsce na pełny zakres ruchu mechanizmów. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Technic – samochody sportowe”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
+   "Turkusowy Aston Martin Valkyrie z serii LEGO Technic jest na rynku od 2025 roku i ma mnóstwo ruchomych elementów. Pod maską i podnoszoną pokrywą silnika kryje się V12 z ruchomymi tłokami, które pracują, gdy obraca się koło po stronie kierowcy. Model ma też mechanizm różnicowy, który można obejrzeć z bliska. Projekt zainspirowało prawdziwe auto marki Aston Martin, co widać po aerodynamicznym kształcie nadwozia, przyciągającym uwagę fanów samochodów sportowych.",
+   "Drzwi otwierają się w górę, w stylu „skrzydeł mewy”, jak w prawdziwym samochodzie, a koła skręca się pokrętłem na górze nadwozia. Złożone auto o długości 29 cm, szerokości 13 cm i wysokości 7 cm przyciąga wzrok turkusowym kolorem, dzięki czemu dobrze wygląda także jako ozdoba.",
+   "Realistycznie poruszające się mechanizmy serii Technic mają być dla młodych konstruktorów przystępnym wprowadzeniem do świata inżynierii, a w tym modelu pokazują to tłoki silnika V12 pod pokrywą i mechanizm różnicowy. Cały zestaw 42208 składa się z 707 elementów.",
    "Gdyby stanął obok 30 zestawów LEGO Technic z 2026 roku, byłby 17. co do wielkości. Za element płaci się tu katalogowo 0,35 zł, przy typowych dla serii 0,40 zł."
   ],
   "metryka": {
    "Numer": "42208",
    "Nazwa": "Aston Martin Valkyrie",
-   "Seria": "LEGO Technic",
-   "Premiera": "1 czerwca 2025",
+   "Seria": "Technic",
+   "Premiera": "2025",
    "Liczba elementów": "707",
    "Wiek": "9+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "249,99 zł",
-   "Cena katalogowa za element": "około 0,35 zł",
-   "Typ zestawu": "licencjonowany hipersamochód",
-   "Kolekcja / system": "LEGO Technic – samochody sportowe",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "249,99 zł",
+   "Cena katalogowa za element": "0,35 zł",
+   "Typ zestawu": "mechaniczny",
+   "Kolekcja / system": "LEGO Technic, samochody",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 42208?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaką cenę katalogową ma Aston Martin Valkyrie?",
+    "a": "249,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jaki silnik ma model?",
+    "a": "V12 z ruchomymi tłokami."
+   },
+   {
+    "q": "Kiedy poruszają się tłoki?",
+    "a": "Gdy obraca się koło po stronie kierowcy."
    },
    {
     "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,35 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "a": "Wychodzi mniej więcej 0,35 zł przy cenie katalogowej 249,99 zł. Ta liczba pomaga porównać zestawy, ale nic nie mówi o funkcjach modelu."
    },
    {
-    "q": "Jakie są podobne zestawy LEGO Technic?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/technic/\">zobacz wszystkie zestawy LEGO Technic</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 42208?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 42208 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Technic – samochody sportowe. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/technic/\">zobacz wszystkie zestawy LEGO Technic</a>."
+    "q": "Jaki zestaw LEGO Technic warto kupić zamiast tego modelu?",
+    "a": "Fast and Furious Toyota Supra MK4 (42204) za 249,99 zł ma 810 elementów, sześciocylindrowy silnik i zdejmowany dach. <a href=\"/serie/technic/\">Zobacz wszystkie zestawy LEGO Technic</a>"
    }
   ]
  },
@@ -35694,49 +35622,43 @@
   "nazwa": "Lis",
   "elementy": 497,
   "akapity": [
-   "LEGO Minecraft 21588 Lis to ruchoma postać do ekspozycji z 2026 roku. Duży lis zachowuje sześcienną stylistykę Minecrafta, pomarańczowe futro i biały koniec ogona. Może stać, siedzieć albo leżeć na półce.",
-   "Ruchome nogi, szyja, głowa i ogon ułatwiają zmianę pozy, a wymienne oczy pozwalają pokazać odpoczynek. Drobne akcesoria nawiązują do gry.",
-   "To kolekcjonerska postać bez klasycznego playsetu. Największą zaletą jest możliwość ustawienia kilku charakterystycznych póz bez przebudowy całego korpusu. Model można potraktować jako samodzielną konstrukcję lub część większej kolekcji. O jego wartości decydują przede wszystkim funkcje, temat i jakość wykonania. Zawartość związana z postaciami została określona jako: lis zbudowany z klocków; brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie."
+   "Lis z gry Minecraft w imponującej skali ma ruchome nogi, obrotową szyję, ruchomą głowę i oczy, które można otworzyć albo zamknąć. Zestaw LEGO Minecraft Lis (21588) pozwala ustawić zwierzę w pozycji stojącej, siedzącej z pochyloną głową, leżącej lub śpiącej.",
+   "Do kompletu dołączono ulubione przekąski lisa z gry: jagody i jajko. Figurka ma 12 cm wysokości, 6 cm szerokości i 24 cm głębokości, a zbudowano ją z 497 elementów. LEGO zwraca uwagę na autentyczne detale postaci znanej graczom.",
+   "Lis pojawił się w 2026 roku. Po złożeniu może służyć do zabawy albo stanąć na półce jako ozdoba dla fanów gry. Należy do zestawów LEGO Minecraft, które przenoszą znane sceny, moby i postacie z gry do świata klocków."
   ],
   "metryka": {
    "Numer": "21588",
    "Nazwa": "Lis",
-   "Seria": "LEGO Minecraft",
-   "Premiera": "1 stycznia 2026",
+   "Seria": "Minecraft",
+   "Premiera": "2026",
    "Liczba elementów": "497",
    "Wiek": "10+",
-   "Minifigurki / postacie": "lis zbudowany z klocków; brak minifigurek",
-   "Polska cena katalogowa RRP": "189,99 zł",
-   "Cena katalogowa za element": "około 0,38 zł",
-   "Typ zestawu": "ruchoma postać do ekspozycji",
-   "Kolekcja / system": "LEGO Minecraft – ruchoma postać do ekspozycji",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "189,99 zł",
+   "Cena katalogowa za element": "0,38 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Minecraft, figurki mobów",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 21588?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 189,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Za jaką kwotę LEGO sprzedaje zestaw 21588?",
+    "a": "LEGO sprzedaje go za 189,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,38 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "W jakich pozach można ustawić lisa?",
+    "a": "Stojącej, siedzącej z pochyloną głową, leżącej i śpiącej."
    },
    {
-    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Minecraft w podobnej cenie?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/minecraft/\">zobacz wszystkie zestawy LEGO Minecraft</a>."
+    "q": "Czy lis może zamknąć oczy?",
+    "a": "Tak, oczy można otworzyć albo zamknąć."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Co je lis z zestawu?",
+    "a": "W komplecie są jagody i jajko."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 21588?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 21588 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Minecraft – ruchoma postać do ekspozycji. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/minecraft/\">zobacz wszystkie zestawy LEGO Minecraft</a>."
+    "q": "Jaki zestaw LEGO Minecraft warto kupić zamiast tego modelu?",
+    "a": "Minibiomy (21589) za 249,99 zł to zamiast jednego zwierzęcia pięć biomów z mikrofigurkami i dwustronnym tłem. <a href=\"/serie/minecraft/\">Zobacz wszystkie zestawy LEGO Minecraft</a>"
    }
   ]
  },
@@ -35797,50 +35719,44 @@
   "nazwa": "Zwierzęta morskie: piękny delfin",
   "elementy": 542,
   "akapity": [
-   "LEGO Creator 31385 Zwierzęta morskie: piękny delfin to zestaw Creator 3 w 1 z 2026 roku. Główny wariant przedstawia delfina wyskakującego nad falą z fragmentem morskiej roślinności. Ruchome ciało i płetwy pozwalają skorygować dynamiczną pozę.",
-   "Z tej samej puli części można zbudować konika morskiego albo kraba na podwodnej podstawie. Każdy wariant wykorzystuje inny układ brył i wymaga rozłożenia poprzedniego modelu.",
-   "Trzy odmienne zwierzęta wydłużają doświadczenie budowania i dobrze działają jako niewielka dekoracja. Brak minifigurek jest naturalny dla ekspozycyjnego charakteru zestawu. Alternatywne instrukcje wydłużają życie zestawu, ale wymagają rozłożenia poprzedniego wariantu. To dobry punkt wyjścia do własnych modyfikacji, ponieważ większość elementów pozostaje uniwersalna. Zawartość związana z postaciami została określona jako: brak minifigurek; budowany delfin, konik morski lub krab. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Creator 3 w 1 – zwierzęta morskie”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Wśród 28 zestawów LEGO Creator z 2026 roku to 6. największy. Za element płaci się tu katalogowo 0,39 zł, przy typowych dla serii 0,35 zł."
+   "Dorosły delfin i jego młode płyną na fali nad rafą koralową: tak wygląda pierwszy z trzech modeli w zestawie Zwierzęta morskie: piękny delfin (31385), nowości 2026 roku z 542 elementów, z serii LEGO Creator 3 w 1. Model z delfinami ma 25 cm wysokości, 20 cm długości i 7 cm szerokości, a oba zwierzęta mają ruchome płetwy i ogony.",
+   "Przebudowa daje konika morskiego na kolorowej podstawce z wodorostami i ruchomą małżą albo kraba z roślinami morskimi i meduzą. Konik porusza głową i ogonem, krab oczami i szczypcami. Każdy model ma więc własne tło z morskiego dna, a nie tylko samo zwierzę. Modeli nie można zbudować jednocześnie, ale można je przebudowywać po kolei, z tego samego zestawu klocków.",
+   "LEGO adresuje zestaw do dziewczynek i chłopców, którzy lubią morskie zwierzęta i szczegółowe, kreatywne zabawki oraz wymyślanie ciekawych historii. Każdą z trzech figurek można z dumą ustawić jako dekorację na półce lub biurku.",
+   "Wśród 29 zestawów LEGO Creator z 2026 roku to 6. największy. Za element płaci się tu katalogowo 0,39 zł, przy typowych dla serii 0,35 zł."
   ],
   "metryka": {
    "Numer": "31385",
    "Nazwa": "Zwierzęta morskie: piękny delfin",
-   "Seria": "LEGO Creator",
-   "Premiera": "1 stycznia 2026",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "2026",
    "Liczba elementów": "542",
    "Wiek": "9+",
-   "Minifigurki / postacie": "brak minifigurek; budowany delfin, konik morski lub krab",
-   "Polska cena katalogowa RRP": "209,99 zł",
-   "Cena katalogowa za element": "około 0,39 zł",
-   "Typ zestawu": "zestaw Creator 3 w 1",
-   "Kolekcja / system": "LEGO Creator 3 w 1 – zwierzęta morskie",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "209,99 zł",
+   "Cena katalogowa za element": "0,39 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1, Zwierzęta morskie",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 31385?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Ile LEGO życzy sobie za zestaw 31385?",
+    "a": "209,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,39 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jakie zwierzęta morskie można zbudować?",
+    "a": "Dwa delfiny na fali, konika morskiego albo kraba."
    },
    {
-    "q": "Jakie są podobne zestawy LEGO Creator?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/creator/\">zobacz wszystkie zestawy LEGO Creator</a>."
+    "q": "Co towarzyszy krabowi?",
+    "a": "Meduza i rośliny morskie."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
+    "q": "Które części delfinów są ruchome?",
+    "a": "Płetwy i ogony obu zwierząt."
    },
    {
-    "q": "Gdzie najlepiej kupić LEGO 31385?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 31385 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Creator 3 w 1 – zwierzęta morskie. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/creator/\">zobacz wszystkie zestawy LEGO Creator</a>."
+    "q": "Jaki zestaw LEGO Creator 3 w 1 warto kupić zamiast tego modelu?",
+    "a": "Dzikie zwierzęta: rodzina pand (31165) daje 626 elementów za 169,99 zł, a Psotny kot (31163) kosztuje 104,99 zł. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
    }
   ]
  },
@@ -35952,49 +35868,43 @@
   "nazwa": "Świąteczna dekoracja stołu",
   "elementy": 433,
   "akapity": [
-   "LEGO Seasonal 40743 Świąteczna dekoracja stołu to dekoracja bożonarodzeniowa z 2024 roku. Podłużna kompozycja łączy czerwone świece, zielone gałązki, szyszki i czerwone jagody. Niska forma została zaprojektowana do ustawienia na stole.",
-   "Elementy roślinne można lekko obracać i poprawiać rytm dekoracji. Świece są zbudowane z klocków i nie wymagają prawdziwego płomienia.",
-   "To bezpieczna, wielosezonowa ozdoba bez funkcji zabawowych. Przy przechowywaniu warto chronić wystające gałązki i drobne owoce. Sezonowy charakter modelu wynika z kolorystyki i symbolicznych detali. Po złożeniu może wracać jako dekoracja w kolejnych latach, dlatego ważna jest łatwość przechowywania. Zawartość związana z postaciami została określona jako: brak minifigurek. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie."
+   "Czerwona świeca otoczona czerwonymi jagodami, złotymi gwiazdami i zielonymi liśćmi tworzy stroik w zestawie Świąteczna dekoracja stołu (40743) z 2024 roku. Model ma 433 elementy, a LEGO oznacza go jako 12+.",
+   "Złożony stroik ma 18 cm wysokości, 21 cm szerokości i 24 cm głębokości, a jego miejsce to środek stołu podczas świątecznych posiłków i spotkań. Po świętach można go schować i wyjąć w kolejnym roku. Zestaw można złożyć samodzielnie albo w większym gronie, wspólnie z rodziną lub przyjaciółmi.",
+   "LEGO oferuje go jako produkt ekskluzywny i zalicza do świątecznej kolekcji, w której są też inne zestawy na Boże Narodzenie, poszerzające możliwości świątecznej zabawy."
   ],
   "metryka": {
    "Numer": "40743",
    "Nazwa": "Świąteczna dekoracja stołu",
-   "Seria": "LEGO Seasonal",
-   "Premiera": "1 stycznia 2024",
+   "Premiera": "2024",
    "Liczba elementów": "433",
    "Wiek": "12+",
-   "Minifigurki / postacie": "brak minifigurek",
-   "Polska cena katalogowa RRP": "169,99 zł",
-   "Cena katalogowa za element": "około 0,39 zł",
-   "Typ zestawu": "dekoracja bożonarodzeniowa",
-   "Kolekcja / system": "LEGO Seasonal – dekoracja bożonarodzeniowa",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "wycofany z regularnej oferty LEGO"
+   "Cena katalogowa w Polsce": "169,99 zł",
+   "Cena katalogowa za element": "0,39 zł",
+   "Typ zestawu": "dekoracyjny",
+   "Kolekcja / system": "świąteczna kolekcja LEGO",
+   "Dystrybucja": "ekskluzywny produkt LEGO",
+   "Seria": "LEGO Seasonal"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 40743?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosiła 169,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaka jest cena katalogowa Świątecznej dekoracji stołu?",
+    "a": "169,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,39 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Co przedstawia dekoracja?",
+    "a": "Czerwoną świecę wśród jagód, złotych gwiazd i zielonych liści."
+   },
+   {
+    "q": "Gdzie kupić ten zestaw?",
+    "a": "LEGO oznacza go jako produkt ekskluzywny, więc punktem wyjścia jest oficjalny sklep LEGO."
+   },
+   {
+    "q": "Jak duży jest stroik?",
+    "a": "Ma 18 cm wysokości, 21 cm szerokości i 24 cm głębokości."
    },
    {
     "q": "Jakie są podobne zestawy LEGO Seasonal?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/seasonal/\">zobacz wszystkie zestawy LEGO Seasonal</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Po wycofaniu RRP jest tylko punktem odniesienia. Warto porównywać kompletne egzemplarze i nie dopłacać automatycznie wyłącznie za archiwalny status: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 40743?",
-    "a": "Sprawdź końcówki zapasów wiarygodnych sklepów oraz rynek wtórny. Przy używanym zestawie zweryfikuj kompletność figurek, naklejek, elektroniki i elementów charakterystycznych: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 40743 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Seasonal – dekoracja bożonarodzeniowa. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/seasonal/\">zobacz wszystkie zestawy LEGO Seasonal</a>."
+    "a": "Pokrewne są pozostałe świąteczne dekoracje i modele bożonarodzeniowe LEGO. <a href=\"/serie/seasonal/\">Zobacz wszystkie zestawy LEGO Seasonal</a>"
    }
   ]
  },
@@ -38553,53 +38463,47 @@
  },
  "31165": {
   "seria": "Creator",
-  "nazwa": "Dzikie zwierzęta rodzina pand",
+  "nazwa": "Dzikie zwierzęta: rodzina pand",
   "elementy": 626,
   "akapity": [
-   "LEGO Creator 31165 Dzikie zwierzęta rodzina pand to zestaw Creator 3 w 1 z 2025 roku. Główny wariant przedstawia dużą pandę i młodego osobnika na fragmencie bambusowego lasu. Zwierzęta mają ruchome głowy, łapy i ciała.",
-   "Z tych samych części można zbudować orkę z młodym albo rodzinę pingwinów. Jednocześnie powstaje tylko jedna para, a przebudowa jest częścią doświadczenia.",
-   "Trzy wyraźnie odmienne warianty dobrze wykorzystują paletę czerni i bieli. Zestaw sprawdza się jako ruchoma dekoracja oraz źródło uniwersalnych części. Alternatywne instrukcje wydłużają życie zestawu, ale wymagają rozłożenia poprzedniego wariantu. To dobry punkt wyjścia do własnych modyfikacji, ponieważ większość elementów pozostaje uniwersalna. Zawartość związana z postaciami została określona jako: budowane pandy, orki lub pingwiny. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie. Model należy do grupy „LEGO Creator – zestaw Creator 3 w 1”. Wspólny temat ułatwia zestawienie go z innymi konstrukcjami, ale gotowy projekt nie wymaga posiadania całej serii. Kanał sprzedaży to szeroka dystrybucja detaliczna, a bieżący status określono jako: dostępny. Te dwie informacje warto uwzględnić przy ocenie ceny i dostępności, zwłaszcza gdy od premiery minęło kilka lat. Podczas budowy zmieniają się zarówno techniki, jak i skala powstających modułów, dlatego dłuższy montaż nie sprowadza się do jednego powtarzalnego etapu. Po złożeniu warto zachować instrukcję oraz części zapasowe razem z pudełkiem.",
-   "Gdyby stanął obok 28 zestawów LEGO Creator z 2026 roku, byłby 6. co do wielkości. Za element płaci się tu katalogowo 0,27 zł, przy typowych dla serii 0,35 zł."
+   "Trzy zwierzęce rodziny z jednego kompletu klocków to pomysł na zestaw Dzikie zwierzęta: rodzina pand (31165) z serii LEGO Creator 3 w 1, dostępny od 2025 roku z oznaczeniem 8+. W pierwszym wariancie dorosła panda o wysokości 14 cm porusza pyszczkiem, głową, szyją i łapami, a towarzyszy jej młode z pędem bambusa.",
+   "Z tych samych 626 elementów można zamiast tego zbudować orkę z młodym, ustawione na dwóch przezroczystych podstawkach, albo pingwina z pisklęciem na kawałku lodu i wody. Orka porusza tułowiem i płetwami, a pingwin głową, płetwami i stopami. Każdy wariant to więc para: dorosłe zwierzę i jego potomstwo, z którymi można odgrywać własne historie o zwierzęcych rodzinach. Trzech modeli nie da się złożyć jednocześnie, więc za każdym razem wybiera się jedną z par.",
+   "Seria Creator 3 w 1 opiera się na pomyśle trzech modeli z jednego pudełka, które można budować i przebudowywać do woli; tutaj wszystkie trzy są poświęcone zwierzętom.",
+   "Gdyby stanął obok 29 zestawów LEGO Creator z 2026 roku, byłby 6. co do wielkości. Za element płaci się tu katalogowo 0,27 zł, przy typowych dla serii 0,35 zł."
   ],
   "metryka": {
    "Numer": "31165",
-   "Nazwa": "Dzikie zwierzęta rodzina pand",
-   "Seria": "LEGO Creator",
-   "Premiera": "1 stycznia 2025",
+   "Nazwa": "Dzikie zwierzęta: rodzina pand",
+   "Seria": "Creator 3 w 1",
+   "Premiera": "2025",
    "Liczba elementów": "626",
    "Wiek": "8+",
-   "Minifigurki / postacie": "budowane pandy, orki lub pingwiny",
-   "Polska cena katalogowa RRP": "169,99 zł",
-   "Cena katalogowa za element": "około 0,27 zł",
-   "Typ zestawu": "zestaw Creator 3 w 1",
-   "Kolekcja / system": "LEGO Creator – zestaw Creator 3 w 1",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Cena katalogowa w Polsce": "169,99 zł",
+   "Cena katalogowa za element": "0,27 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Creator 3 w 1, Dzikie zwierzęta",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
     "q": "Ile kosztuje LEGO 31165?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 169,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "a": "W cenniku LEGO 169,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie zwierzęta można zbudować?",
+    "a": "Pandę z młodym, orkę z młodym albo pingwina z pisklęciem."
    },
    {
     "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,27 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "a": "Około 0,27 zł. To wskaźnik pomocniczy, który przy trzech modelach z jednego zestawu mówi niewiele o liczbie możliwych budowli."
    },
    {
-    "q": "Jaki zestaw LEGO Creator warto kupić zamiast tego modelu?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/creator/\">zobacz wszystkie zestawy LEGO Creator</a>."
+    "q": "Czym są przezroczyste podstawki?",
+    "a": "Stojakami, na których ustawia się orkę i jej młode."
    },
    {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 31165?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 31165 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Creator – zestaw Creator 3 w 1. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/creator/\">zobacz wszystkie zestawy LEGO Creator</a>."
+    "q": "Jakie są podobne zestawy LEGO Creator 3 w 1?",
+    "a": "Inne zwierzęta z tej serii to Zwierzęta morskie: piękny delfin (31385, 542 elementy) i Średniowieczny smok (31161, 715 elementów). <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
    }
   ]
  },
@@ -39120,49 +39024,44 @@
   "nazwa": "Sklep z akcesoriami dla zwierząt",
   "elementy": 375,
   "akapity": [
-   "LEGO Friends 42650 Sklep z akcesoriami dla zwierząt to sklep zoologiczny z 2025 roku. Kolorowy sklep ma strefę sprzedaży, pielęgnacji i przymierzania akcesoriów. Otwarta konstrukcja zapewnia dostęp do półek i stanowisk.",
-   "Czapki, kokardy, smycze, karmy i przyrządy do pielęgnacji można przypisywać różnym zwierzętom. Trzy minilaleczki pełnią role klientów oraz pracownika.",
-   "Zestaw koncentruje się na opiece i personalizacji pupili. Duża liczba drobiazgów zwiększa zabawę, ale wymaga dokładnej kontroli kompletności. Duża liczba drobnych akcesoriów wspiera opowieści o relacjach i codziennych aktywnościach. Moduły można przestawiać tak, aby poprawić dostęp lub dopasować scenerię do innych budynków Friends. Zawartość związana z postaciami została określona jako: Nova, Matilde i Sage oraz zwierzęta. Ma to znaczenie przy ocenie kompletności używanego egzemplarza i porównywaniu zestawu z innymi propozycjami w podobnej cenie."
+   "Wydany w 2025 roku Sklep z akcesoriami dla zwierząt (42650) z serii LEGO Friends mieści się w dwupiętrowym budynku w kształcie szczeniaczka, który ma ruchome brwi i obrotową kokardkę. Na dole jest sklep, a winda zabiera zwierzęta do gabinetu piękności, gdzie taśmociąg przesuwa je przez stanowiska mycia, spłukiwania i suszenia.",
+   "Nova, Leo i Matilde, czyli trzy figurki w postaci minilaleczek, wybierają czapki i akcesoria dla swoich pupili Churro, Pickle'a i Amosa. W zestawie są figurki kota, psa i króliczka, a wśród dodatków czapka szefa kuchni, czapka z daszkiem, kłębek włóczki, zabawkowe pieniądze i kasa do scenek z klientami, a także łopatka do sprzątania psich niespodzianek.",
+   "Zbudowany z 375 elementów sklep ma 14 cm wysokości, 20 cm szerokości i 12 cm głębokości. Na stojakach czekają gadżety, które zwierzaki mogą przymierzać, a w zabawie można im też podrzucić smakołyk."
   ],
   "metryka": {
    "Numer": "42650",
    "Nazwa": "Sklep z akcesoriami dla zwierząt",
-   "Seria": "LEGO Friends",
-   "Premiera": "1 stycznia 2025",
+   "Seria": "Friends",
+   "Premiera": "2025",
    "Liczba elementów": "375",
    "Wiek": "6+",
-   "Minifigurki / postacie": "Nova, Matilde i Sage oraz zwierzęta",
-   "Polska cena katalogowa RRP": "169,99 zł",
-   "Cena katalogowa za element": "około 0,45 zł",
-   "Typ zestawu": "sklep zoologiczny",
-   "Kolekcja / system": "LEGO Friends – sklep zoologiczny",
-   "Dystrybucja": "szeroka dystrybucja detaliczna",
-   "Status": "dostępny"
+   "Minifigurki / postacie": "Nova, Leo, Matilde",
+   "Cena katalogowa w Polsce": "169,99 zł",
+   "Cena katalogowa za element": "0,45 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Friends, zwierzęta",
+   "Dystrybucja": "sprzedaż detaliczna"
   },
   "faq": [
    {
-    "q": "Ile kosztuje LEGO 42650?",
-    "a": "Oficjalna polska cena katalogowa zestawu wynosi 169,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>."
+    "q": "Jaką kwotę podaje cennik LEGO dla zestawu 42650?",
+    "a": "LEGO podaje 169,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
    },
    {
-    "q": "Ile kosztuje jeden element?",
-    "a": "Cena katalogowa odpowiada około 0,45 zł za element. To wskaźnik pomocniczy; licencja, elektronika, minifigurki i duże formowane części mogą mieć większe znaczenie niż sam przelicznik."
+    "q": "Jak działa gabinet piękności?",
+    "a": "Taśmociąg przesuwa zwierzęta przez stanowiska mycia, spłukiwania i suszenia."
+   },
+   {
+    "q": "Jakie zwierzęta są w zestawie?",
+    "a": "Kot, pies i króliczek."
+   },
+   {
+    "q": "Czy w sklepie można płacić?",
+    "a": "Tak, w zestawie są kasa i zabawkowe pieniądze."
    },
    {
     "q": "Jakie są podobne zestawy LEGO Friends?",
-    "a": "Najlepiej porównać ten model z zestawami o podobnym formacie, funkcjach i przeznaczeniu. Znaczenie mają także obsada, dostępność oraz miejsce potrzebne na gotową konstrukcję: <a href=\"/serie/friends/\">zobacz wszystkie zestawy LEGO Friends</a>."
-   },
-   {
-    "q": "Czy warto kupić zestaw w cenie katalogowej?",
-    "a": "Przy szerokiej dystrybucji zwykle warto porównać sklepy i poczekać na rabat. Zakup w RRP ma sens, gdy liczą się natychmiastowa dostępność, punkty Insiders albo prezent do zamówienia: <a href=\"#ceny\">sprawdź bieżące ceny na tle katalogowej w sekcji nad opisem</a>."
-   },
-   {
-    "q": "Gdzie najlepiej kupić LEGO 42650?",
-    "a": "Porównaj LEGO.com z dużymi, wiarygodnymi sklepami i uwzględnij cenę końcową oraz dostawę: <a href=\"#ceny\">zobacz tabelę cen nad tym opisem</a>."
-   },
-   {
-    "q": "Czy LEGO 42650 jest częścią większej kolekcji?",
-    "a": "Tak. Zestaw należy do grupy: LEGO Friends – sklep zoologiczny. Może działać samodzielnie, a wspólny temat lub system ułatwia włączenie go do większej kolekcji: <a href=\"/serie/friends/\">zobacz wszystkie zestawy LEGO Friends</a>."
+    "a": "Większa jest Niezwykła sala zabaw (42686, 668 elementów), a mniejszy Frajda w parku wodnym (42676, 278 elementów, 124,99 zł). <a href=\"/serie/friends/\">Zobacz wszystkie zestawy LEGO Friends</a>"
    }
   ]
  },
@@ -125521,6 +125420,325 @@
    {
     "q": "Jakie są podobne zestawy LEGO Harry Potter?",
     "a": "Mniejsze sceny z Hogwartu to np. Zamek Hogwart: Ceremonia przydziału (76460, 124 elementy), a skrzata Zgredka przedstawia zestaw Wolny skrzat Zgredek (76469, 379 elementów, 8+). <a href=\"/serie/harry-potter/\">Zobacz wszystkie zestawy LEGO Harry Potter</a>"
+   }
+  ]
+ },
+ "40904": {
+  "seria": "Creator",
+  "nazwa": "Świąteczny piernikowy lampion",
+  "elementy": 126,
+  "akapity": [
+   "Piernikowy lampion 40904 z serii LEGO Creator zdobią lukier, guziki z żelków i uchwyt w kształcie ciastka, a jego drzwiczki można otworzyć. Po naciśnięciu czerwonego pokrętła na górze „zapala się” płomień świecy, który daje delikatny, ciepły blask.",
+   "Zestaw był upominkiem przy zakupie, a nie produktem ze zwykłej sprzedaży. LEGO dołączało go do zamówień o wartości co najmniej 330 zł złożonych od 9 do 16 grudnia 2026 roku na LEGO.com, w sklepach LEGO Store i telefonicznie. Obowiązywał limit jednego egzemplarza na gospodarstwo domowe, a upominek wydawano do wyczerpania zapasów. Ta akcja już się zakończyła.",
+   "Gotowa ozdoba mierzy 11 cm wysokości oraz po 7 cm długości i szerokości, a do jej zbudowania potrzeba 126 elementów. Zestaw ma oznaczenie 8+, a w pudełku jest też płaska okrągła bateria. Lampion można postawić na kominku, biurku albo stoliku nocnym jako świąteczną dekorację domu."
+  ],
+  "metryka": {
+   "Numer": "40904",
+   "Nazwa": "Świąteczny piernikowy lampion",
+   "Seria": "Creator",
+   "Premiera": "grudzień 2026",
+   "Liczba elementów": "126",
+   "Wiek": "8+",
+   "Sposób uzyskania": "upominek do zamówienia o wartości co najmniej 330 zł złożonego od 9 do 16 grudnia 2026 na LEGO.com, w LEGO Store lub telefonicznie, do wyczerpania zapasów; akcja zakończona",
+   "Typ zestawu": "GWP",
+   "Kolekcja / system": "LEGO Creator",
+   "Dystrybucja": "upominek przy zakupie w sklepach LEGO; akcja 9–16 grudnia 2026"
+  },
+  "faq": [
+   {
+    "q": "Jak można było otrzymać Świąteczny piernikowy lampion?",
+    "a": "Jako upominek do zamówienia za co najmniej 330 zł złożonego od 9 do 16 grudnia 2026 roku na LEGO.com, w LEGO Store albo telefonicznie. Akcja już się zakończyła. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jak działa płomień w lampionie?",
+    "a": "Zapala się po naciśnięciu czerwonego pokrętła na górze lampionu."
+   },
+   {
+    "q": "Jakie świąteczne detale ma model?",
+    "a": "Otwierane drzwiczki, lukier, uchwyt w kształcie ciastka i guziki z żelków."
+   },
+   {
+    "q": "Jakie wymiary ma gotowy lampion?",
+    "a": "Wysokość wynosi 11 cm, a długość i szerokość po 7 cm."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Creator?",
+    "a": "Świąteczną ozdobą do zbudowania jest też Świąteczna dekoracja stołu (40743), stroik z czerwoną świecą z 433 elementów. <a href=\"/serie/creator/\">Zobacz wszystkie zestawy LEGO Creator</a>"
+   }
+  ]
+ },
+ "43036": {
+  "seria": "Editions",
+  "nazwa": "Lamine Yamal – piłkarskie momenty",
+  "elementy": 430,
+  "akapity": [
+   "Podstawa w kształcie inicjałów „LY” niesie boisko i dwie mikromakiety miasta, a nad murawą unosi się numer 19 z koszulki piłkarza. Tak wygląda Lamine Yamal – piłkarskie momenty z serii LEGO Editions, dekoracyjny model poświęcony hiszpańskiej gwieździe futbolu.",
+   "Minifigurkę Lamine'a Yamala w barwach hiszpańskiej drużyny ustawia się w pozycji do strzału, z piłką skierowaną ku bramce. Na murawie, pod unoszącym się numerem, umieszczono detal z liczbą 304, nawiązujący do jego cieszynki, a obok stoi kolekcjonerska tabliczka ze statystykami. Model ma też ukryte niespodzianki, które pokazują drogę zawodnika od młodego talentu do ikony.",
+   "Gotowy zestaw 43036 ma ponad 13 cm wysokości, 23 cm szerokości i 15 cm głębokości, a do sprzedaży trafi 1 stycznia 2027. Należy do serii modeli Editions o gwiazdach sportu z całego świata."
+  ],
+  "metryka": {
+   "Numer": "43036",
+   "Nazwa": "Lamine Yamal – piłkarskie momenty",
+   "Seria": "Editions",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "430",
+   "Wiek": "10+",
+   "Minifigurki / postacie": "minifigurka Lamine'a Yamala",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,30 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Editions, gwiazdy sportu",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaką cenę katalogową ma Lamine Yamal - piłkarskie momenty?",
+    "a": "126,99 zł; sprzedaż ma się zacząć 1 stycznia 2027. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Co oznacza liczba 304 na boisku?",
+    "a": "To nawiązanie do cieszynki Lamine'a Yamala."
+   },
+   {
+    "q": "Ile elementów ma zestaw?",
+    "a": "Zestaw liczy 430 elementów."
+   },
+   {
+    "q": "W jakich barwach jest minifigurka?",
+    "a": "W barwach hiszpańskiej drużyny."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Editions?",
+    "a": "W tej samej linii jest Kalendarz tygodnia wyścigowego F1 2027 (43057): 1006 elementów za 389,99 zł, także z premierą 1 stycznia 2027. <a href=\"/serie/editions/\">Zobacz wszystkie zestawy LEGO Editions</a>"
+   }
+  ]
+ },
+ "67001": {
+  "seria": "Marvel",
+  "nazwa": "Spider-Man kontra Demogoblin",
+  "elementy": 82,
+  "akapity": [
+   "Pojedynek przenosi się w powietrze: w zestawie LEGO Marvel Spider-Man kontra Demogoblin złoczyńca leci na płonącym szybowcu z regulowanymi skrzydłami i dwoma miotaczami klocków. To pierwsza w historii minifigurka Demogoblina, wyposażona w pelerynę, kaptur i płonącą pięść.",
+   "Spider-Man może przyczepić do szybowca linkę pajęczyny, dzięki czemu da się odtworzyć jego charakterystyczne bujanie się na sieci i ściganie przeciwnika. Gotowy szybowiec ma ponad 14 cm długości i 13 cm szerokości, a ustawienie skrzydeł zmienia kierunek lotu. Miotacze pozwalają ostrzelać bohatera w trakcie pościgu.",
+   "Niewielki zestaw 67001 liczy 82 elementy i nosi oznaczenie 6+, a premierę zaplanowano na 1 stycznia 2027, razem z innymi nowościami LEGO Marvel."
+  ],
+  "metryka": {
+   "Numer": "67001",
+   "Nazwa": "Spider-Man kontra Demogoblin",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "82",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "Spider-Man, Demogoblin",
+   "Cena katalogowa w Polsce": "41,99 zł",
+   "Cena katalogowa za element": "0,51 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Marvel, Spider-Man",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Za ile LEGO sprzeda zestaw 67001?",
+    "a": "Za 41,99 zł; to cena katalogowa w Polsce. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Czym lata Demogoblin?",
+    "a": "Płonącym szybowcem z regulowanymi skrzydłami i dwoma miotaczami klocków."
+   },
+   {
+    "q": "Do czego służy linka pajęczyny?",
+    "a": "Spider-Man przyczepia ją do szybowca, co pozwala odtworzyć bujanie się na sieci."
+   },
+   {
+    "q": "Czy Demogoblin był już wcześniej w zestawach LEGO?",
+    "a": "Nie, to pierwsza minifigurka tej postaci."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Marvel?",
+    "a": "Z tej samej fali większe są Mech Scarlet Spidera kontra Lasher (67002, 146 elementów) oraz Bitwa mechów: Doktor Doom kontra Thor (67003, 237 elementów), oba z oznaczeniem 6+. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "67002": {
+  "seria": "Marvel",
+  "nazwa": "Mech Scarlet Spidera kontra Lasher",
+  "elementy": 146,
+  "akapity": [
+   "Scarlet Spider może ruszyć do walki na dwa sposoby, w kokpicie mecha albo pieszo, w stroju z kapturem, patrolując ulice. Zestaw LEGO Marvel Mech Scarlet Spidera kontra Lasher (67002) zestawia go z Lasherem, złoczyńcą z mackami, który czai się w ciemności, a cała scena mieści się w przenośnym komplecie.",
+   "Mech ma ruchome ramiona, palce, nogi i biodra, dlatego przyjmuje bojowe pozy albo rusza na misję. Jedna ręka trzyma miotacz klocków, druga strzela pajęczyną, którą można zaplątać macki przeciwnika i doprowadzić go przed oblicze sprawiedliwości.",
+   "Komplet ze 146 elementów, z modelem o wysokości 11 cm, będzie dostępny od 1 stycznia 2027. Należy do nowej fali zestawów Marvela, z którymi można łączyć postacie w dalszej zabawie."
+  ],
+  "metryka": {
+   "Numer": "67002",
+   "Nazwa": "Mech Scarlet Spidera kontra Lasher",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "146",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "Scarlet Spider, Lasher",
+   "Cena katalogowa w Polsce": "62,99 zł",
+   "Cena katalogowa za element": "0,43 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Marvel, Spider-Man",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Jaka jest cena zestawu Mech Scarlet Spidera kontra Lasher?",
+    "a": "Zestaw ma kosztować 62,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Gdzie siada Scarlet Spider?",
+    "a": "W kokpicie mecha, choć minifigurka może też walczyć poza nim."
+   },
+   {
+    "q": "Jak pokonać Lashera?",
+    "a": "Strzelić z miotacza klocków albo zaplątać jego macki w pajęczynę."
+   },
+   {
+    "q": "Od kiedy zestaw będzie w sprzedaży?",
+    "a": "Od 1 stycznia 2027."
+   },
+   {
+    "q": "Jaki zestaw LEGO Marvel warto kupić zamiast tego modelu?",
+    "a": "Bitwa mechów: Doktor Doom kontra Thor (67003) ma dwa mechy zamiast jednego i trzy minifigurki, ale kosztuje 126,99 zł. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "67003": {
+  "seria": "Marvel",
+  "nazwa": "Bitwa mechów: Doktor Doom kontra Thor",
+  "elementy": 237,
+  "akapity": [
+   "Czerwony mech Thora i zielona maszyna Doktora Dooma stają naprzeciw siebie w zestawie LEGO Marvel Bitwa mechów: Doktor Doom kontra Thor, inspirowanym filmem Marvel Studios Avengers: Doomsday. Oba roboty mają ruchome ramiona, palce, nogi i stopy, więc da się je ustawiać w bojowych pozach, a minifigurki bohaterów zajmują miejsca w swoich mechach.",
+   "Thor z toporem Stormbreaker mierzy się sam z dwójką przeciwników: Doktorem Doomem, przez fanów nazywanym też Dr. Doomem, który ma miotacz klocków, oraz Doom Witch atakującą zieloną energią. Obie maszyny dostają też miecze. Scenę można rozegrać jako starcie z filmu albo jako samodzielną misję jednego z bohaterów. Mech Dooma ma 13 cm wysokości, a mech Thora jest o 2 cm niższy. Zestaw 67003 obejmuje 237 elementów i trzy minifigurki, a do sprzedaży wejdzie 1 stycznia 2027 roku."
+  ],
+  "metryka": {
+   "Numer": "67003",
+   "Nazwa": "Bitwa mechów: Doktor Doom kontra Thor",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "237",
+   "Wiek": "6+",
+   "Minifigurki / postacie": "Thor, Doktor Doom, Doom Witch",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,54 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Marvel, Avengers: Doomsday",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Ile będzie kosztować Bitwa mechów: Doktor Doom kontra Thor?",
+    "a": "Według cennika LEGO 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Kto stoi po stronie Doktora Dooma?",
+    "a": "Doom Witch, która w tym starciu używa zielonej energii."
+   },
+   {
+    "q": "Którą broń dostaje Thor?",
+    "a": "Topór Stormbreaker, a w mechu także miecz."
+   },
+   {
+    "q": "Czy mechy można ustawiać w różnych pozach?",
+    "a": "Tak, mają ruchome ramiona, palce, nogi i stopy."
+   },
+   {
+    "q": "Jak ten zestaw wypada na tle innych zestawów LEGO Marvel w podobnej cenie?",
+    "a": "Epicka bitwa: Spider-Man kontra Zielony Goblin (67004) za 126,99 zł ma 240 elementów i oznaczenie 9+, a zamiast mechów odtwarza scenę ratunku z filmu. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "67004": {
+  "seria": "Marvel",
+  "nazwa": "Epicka bitwa: Spider-Man kontra Zielony Goblin",
+  "elementy": 240,
+  "akapity": [
+   "Epicka bitwa: Spider-Man kontra Zielony Goblin z serii LEGO Marvel odtwarza dramatyczny ratunek na moście z filmu Spider-Man z 2002 roku. Z mostu spada gondola z Mary Jane i uczniem, a Spider-Man łapie ją pajęczyną, zanim runie do wody.",
+   "Odłączana gondola, zdejmowana lotnia Zielonego Goblina i zbudowane z klocków dyniowe bomby pozwalają rozegrać pościg, a elementy imitujące wodę dopełniają scenerię. Jedna z bomb jest już przedstawiona w chwili wybuchu, druga czeka w ręku złoczyńcy. Model 67004 z 240 elementów ma 19 cm wysokości, 22 cm szerokości i 10 cm głębokości, a premierę zaplanowano na 1 stycznia 2027.",
+   "Zestaw należy do kolekcji epickich scen filmowych LEGO, która upamiętnia znane momenty z uniwersum Marvela. Po zabawie scena może zostać w pokoju jako dekoracja."
+  ],
+  "metryka": {
+   "Numer": "67004",
+   "Nazwa": "Epicka bitwa: Spider-Man kontra Zielony Goblin",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "240",
+   "Wiek": "9+",
+   "Minifigurki / postacie": "Spider-Man, Zielony Goblin, Mary Jane, uczeń",
+   "Cena katalogowa w Polsce": "126,99 zł",
+   "Cena katalogowa za element": "0,53 zł",
+   "Typ zestawu": "zabawowy",
+   "Kolekcja / system": "LEGO Marvel, epickie sceny filmowe",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "W jakiej cenie wejdzie Epicka bitwa: Spider-Man kontra Zielony Goblin?",
+    "a": "Cennik LEGO podaje 126,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Z którego filmu pochodzi scena?",
+    "a": "Z filmu Marvel Studios Spider-Man z 2002 roku."
+   },
+   {
+    "q": "Kogo ratuje Spider-Man?",
+    "a": "Mary Jane i ucznia, którzy siedzą w spadającej z mostu gondoli."
+   },
+   {
+    "q": "Dla jakiego wieku jest zestaw?",
+    "a": "LEGO oznacza go jako 9+."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Marvel?",
+    "a": "Pokrewne są inne zestawy z kolekcji epickich scen filmowych, które odtwarzają znane momenty z filmów Marvela. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
+   }
+  ]
+ },
+ "67022": {
+  "seria": "Marvel",
+  "nazwa": "Logo Spider-Man 3: 2 w 1",
+  "elementy": 480,
+  "akapity": [
+   "Film Spider-Man 3 z 2007 roku pokazał przemianę Petera Parkera z bohatera w antybohatera i ten motyw stoi za zestawem Logo Spider-Man 3: 2 w 1 (67022) z serii LEGO Marvel. Z tych samych klocków powstaje klasyczne czerwone logo Spider-Mana albo czarny symbiont; instrukcja wersji czarnej jest dostępna wyłącznie online.",
+   "Czerwona wersja ma 31 cm wysokości i 22 cm szerokości, czarna przy tej samej wysokości jest szersza, ma 30 cm. Nogi pająka można ustawiać, a gotowe logo mocuje się do podstawki albo wiesza na ścianie. Minifigurka Spider-Mana, małe pająki, pajęczyny i macki Venoma służą jako dodatki na logo i podstawce, a w modelu ukryto też detale nawiązujące do filmu.",
+   "Premiera zestawu zaplanowana jest na 1 stycznia 2027, a komplet liczy 480 elementów."
+  ],
+  "metryka": {
+   "Numer": "67022",
+   "Nazwa": "Logo Spider-Man 3: 2 w 1",
+   "Seria": "Marvel",
+   "Premiera": "1 stycznia 2027",
+   "Liczba elementów": "480",
+   "Wiek": "12+",
+   "Minifigurki / postacie": "minifigurka Spider-Mana",
+   "Cena katalogowa w Polsce": "239,99 zł",
+   "Cena katalogowa za element": "0,50 zł",
+   "Typ zestawu": "ekspozycyjny",
+   "Kolekcja / system": "LEGO Marvel, Spider-Man 3",
+   "Dystrybucja": "sprzedaż detaliczna od 1 stycznia 2027"
+  },
+  "faq": [
+   {
+    "q": "Po ile LEGO wyceniło zestaw 67022?",
+    "a": "Na 239,99 zł. <a href=\"#ceny\">Zobacz tabelę cen nad tym opisem</a>"
+   },
+   {
+    "q": "Jakie dwa modele można zbudować?",
+    "a": "Czerwone logo Spider-Mana albo czarną wersję z symbiontem."
+   },
+   {
+    "q": "Skąd wziąć instrukcję czarnego logo?",
+    "a": "LEGO udostępnia ją tylko online."
+   },
+   {
+    "q": "Czy logo da się powiesić na ścianie?",
+    "a": "Poza ustawieniem na podstawce logo można zawiesić na ścianie."
+   },
+   {
+    "q": "Jakie są podobne zestawy LEGO Marvel?",
+    "a": "Do ekspozycji dla starszych fanów jest też Doctor Doom – edycja kolekcjonerska (67021), ruchoma figura z 1421 elementów za 669,99 zł z oznaczeniem 18+. <a href=\"/serie/marvel/\">Zobacz wszystkie zestawy LEGO Marvel</a>"
    }
   ]
  }
