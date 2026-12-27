@@ -169,6 +169,27 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-12-27 06:20 · RADAR · Do zrobienia
+
+**fanklockow.pl · 26.12** — w dopisku do tekstu o wyprzedaży: „Gratis, punkty i kilka nowych przecen".
+**Mamy?** — punkty tak (opisane 26.12 z regulaminu), **gratisu nie mieliśmy wcale**. Sprawdzone u źródła 27.12 rano: na stronie promocji LEGO.pl stoi kafelek upominku **40776 Stoisko z gorącą czekoladą** (256 elementów, 10+, wycena 109,99 zł), próg **ponad 705 zł**, koniec **31.12.2026**.
+**Zrobić:** — zrobione: kalendarz dostał sekcję `#grudzien-gratis-705` z dwiema rzeczami, których nie napisał nikt — 40776 to **rocznik 2025** i był upominkiem już rok temu (drugi z rzędu grudniowy gratis z zeszłorocznego zapasu, po 40778), a sekcja „Zasady i warunki" **nie zawiera dziś warunków tego gratisu w ogóle**, więc nie wiadomo, od kiedy trwa, czy jest limit na gospodarstwo i czy liczą się zakupy w LEGO Store.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Błąd u nas, znaleziony przy okazji.** Karta 40776 w `karty_setow.json` mówiła czytelnikom „promocja zakończona" i odsyłała do sprzedawców — w trakcie trwającej akcji. Hub `/zestaw/40776/` buduje się właśnie z tej karty, więc czytelnik, który trafił tam z wyszukiwarki w dniu, w którym zestaw jest gratisem, dostawał informację odwrotną. Poprawione trzy miejsca: dwa FAQ, metryka „Sposób uzyskania" i akapit opisu. **Wniosek:** gdy LEGO wraca do zestawu-gratisu z poprzedniego sezonu, jego karta ma już w sobie zdanie, które się dezaktualizuje — przy kolejnym powrocie sprawdzać kartę od razu, nie tylko kalendarz.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**fanklockow.pl · 26.12** — „Premiery LEGO na 01.2027 (z dystrybucją)", ponad 150 zestawów; to **drugi serwis w trzy dni** z kolumną dystrybucji (po faniklockow z 23.12).
+**Mamy?** — nie dla zestawów jeszcze niesprzedawanych; zadanie stoi w dzienniku od 24.12.
+**Zrobić:** — zrobić to zaraz po 1 stycznia: wtedy etykiety „Ekskluzywne" pojawią się na listingu LEGO.pl i kolumnę dystrybucji wypełnimy **z własnego zaciągu**, a nie z cudzej tabeli. Teraz jest pilniej niż 24.12, bo premiera jest za cztery dni.
+**Kto:** — Code (dane, strona)
+
+**LEGO.pl · 27.12** — czwarty odczyt wyprzedaży: **127 pozycji i 80 zestawów, 16 po −50%**; licznik na stronie LEGO.pl („Wyświetla 20 z 127") potwierdza liczbę pozycji co do jednej.
+**Mamy?** — tak: tabela odczytów w `#grudzien-wyprzedaz`.
+**Zrobić:** — zrobione: czwarty wiersz dopisany; ubytki zestawów po kolei to −20, −6, −8, więc tempo pierwszej doby się nie powtórzyło, ale najgłębszy próg stopniał z 34 pozycji do 16 w trzy dni.
+**Kto:** — Code (dane, strona) — wykonane.
+
 ## 2026-12-27 05:10 · SCOUT · Do zrobienia
 
 **Gratis do modularnej Wieży zegarowej ma numer i dane: 50029 Kasa biletowa, 237 elementów, 18+, dodawana wyłącznie do zakupu 11391 w sklepie LEGO od 1 stycznia 2027 — na ścianach pawilonu plakaty odsyłające do wcześniejszych modularów.**

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-26",
-  "przebieg": "scheduled 2026-12-26 05:53",
+  "ostatnia_aktualizacja": "2026-12-27",
+  "przebieg": "scheduled 2026-12-27 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 536,
+  "liczba_wpisow": 542,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-26 (Radar): jedna czysta wygrana i jedna lekcja o wlasnych danych. WYGRANA: fanklockow dopisal 25.12 o 23:41, ze weszly podwojne punkty Insiders, 'ale nie do konca wiadomo, za co'. Przeczytalismy regulamin u zrodla i wiemy dokladnie: 26-31.12.2026, osiemnascie zestawow wyliczonych imiennie (od 11387 za 469,99 zl do 21065 za 3199,99 zl), online plus LEGO Store plus telefon, do wyczerpania zapasow, wymagany Insiders, bez laczenia z inna oferta Insiders, znizka ani kuponem. Kalendarz ma juz sekcje #grudzien-punkty-2 z pelna tabela. Dwa smaczki z naszych danych, ktorych nie ma nikt: 72154 i 42228 sa jednoczesnie w wyprzedazy po -20%, wiec zakaz laczenia ofert robi z nich wybor, a nie sume; 10356 Star Trek Enterprise to jedyny zestaw z tej osiemnastki na potwierdzonej liscie wycofan grudniowych. LEKCJA: zabralem sie za dopisanie przeciekow LOTR 2027 jako 'luki', bo moj grep po rejestrze nic nie znalazl - a nie znalazl, bo szukalem ciagu 'ierscien' bez znakow diakrytycznych, wiec 'Pierscieni' z kreska nad s przepadlo. Rejestr ma te zestawy od wrzesnia i pazdziernika, i to BOGATSZE: 11395 Olifant z premiera 1 lutego 2027 (oni trzymaja go w styczniu) i 11399 Helmowy Jar z data potwierdzona wpisem w katalogu Brickset. Na przyszlosc: szukanie po polskich danych normalizuje diakrytyki, inaczej sam sobie produkuje falszywe luki. Przy okazji sprawdzony domniemany duplikat wpisu o Helmowym Jarze (jeden bez numeru, drugi z 11399) - stary wpis juz w opisie odsyla do nowszego, wiec nic nie ruszam. ROZBIEZNOSC DO ZAPAMIETANIA: oni pisza o Brykajacym Kucyku jako 'wstepnie potwierdzonym na listopad' 2027, a StoneWars pisze wprost, ze nie wiadomo, czy zestaw wyjdzie w 2027, 2028, czy w ogole. U nas go nie ma i to jest decyzja, nie luka. Wyprzedaz LEGO.pl trzeci odczyt: 136 pozycji, 88 zestawow, 18 po -50% (24.12 bylo 170/114/34). Tempo kurczenia sie spada: -20 zestawow pierwszej doby, -6 drugiej. zklockow bez nowosci od 23.12, faniklockow nic nowego od 24.12."
+  "obserwacje_biezace": "2026-12-27 (Radar): jeden dopisek konkurencji wystarczyl, zeby wykryc akcje, ktorej nie mielismy. fanklockow dopisali 26.12 'Gratis, punkty i kilka nowych przecen' - punkty opisalismy dzien wczesniej z regulaminu, ale GRATISU nie mielismy wcale. Sprawdzone u zrodla 27.12: na stronie promocji LEGO.pl stoi kafelek upominku 40776 Stoisko z goraca czekolada (256 elementow, 10+, wycena 109,99 zl), prog PONAD 705 zl, koniec 31.12.2026. Dwie rzeczy z naszych danych, ktorych nie napisal nikt: 40776 to ROCZNIK 2025 i byl juz swiatecznym upominkiem rok temu, czyli drugi z rzedu grudniowy gratis z zeszlorocznego zapasu sezonowego po 40778; oraz sekcja 'Zasady i warunki' nie zawiera dzis warunkow tego gratisu w ogole (sa tam tylko podwojne punkty i stala darmowa dostawa), wiec nie wiadomo, od kiedy trwa, czy jest limit na gospodarstwo i czy licza sie zakupy w LEGO Store - piszemy to wprost, zamiast domniemywac. Drabina progow grudnia zamyka sie najwyzej: 330 zl (9-16.12), 625 zl (17-24.12), ponad 705 zl (do 31.12), przy upominku wartym 109,99 zl, czyli okolo 16% progu. PRZY OKAZJI ZNALEZIONY BLAD U NAS: karta 40776 w karty_setow.json mowila czytelnikom 'promocja zakonczona' i odsylala do sprzedawcow - w trakcie trwajacej akcji. Poprawione trzy miejsca karty (FAQ razy dwa, metryka, akapit), bo hub /zestaw/40776/ buduje sie wlasnie z niej. Wniosek na przyszlosc: gdy LEGO wraca do zestawu-gratisu z poprzedniego sezonu, jego karta ma juz w sobie zdanie, ktore sie dezaktualizuje - przy kolejnym powrocie sprawdzac karte od razu. Wyprzedaz LEGO.pl, czwarty odczyt: 127 pozycji i 80 zestawow (16 po -50%), a licznik na stronie LEGO.pl potwierdza liczbe pozycji co do jednej. Ubytki zestawow po kolei: -20, -6, -8, wiec tempo pierwszej doby sie nie powtorzylo. Drugi serwis w trzy dni publikuje styczniowe premiery z kolumna dystrybucji - zadanie z 24.12 robi sie pilne, bo po 1 stycznia wypelnimy ta kolumne z wlasnego zaciagu. zklockow czwarty dzien bez nowosci."
  },
  "publikacje": [
   {
@@ -6329,6 +6329,76 @@
    "ocena": "POMIJAMY",
    "sklepy_linkowane": [],
    "notatki": "Te same 14 kategorii, nadal zero linkow /tag/ po wczorajszym zniknieciu kalendarza adwentowego, nadal brak /black-friday-lego."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Swiateczne przeceny na LEGO.pl - podbicie akcji 26.12 (gratis, punkty i nowe przeceny)",
+   "url": "https://fanklockow.pl/swiateczne-przeceny-lego-pl-2026/",
+   "data_publikacji": "2026-12-26",
+   "data_wykrycia": "2026-12-27",
+   "typ": "promocja",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Ich dopisek 'Gratis, punkty i kilka nowych przecen' byl jedynym sygnalem, ze 26.12 doszedl NOWY GRATIS - punkty opisalismy wczoraj z regulaminu, ale gratisu nie mielismy. Sprawdzone u zrodla 27.12 rano: na stronie promocji LEGO.pl stoi kafelek upominku 40776 Stoisko z goraca czekolada (256 elementow, 10+, wycena 109,99 zl) z progiem PONAD 705 zl i data konca 31.12.2026. Dwie rzeczy, ktorych oni nie pisza, a ktore wynikaja z naszych danych: (1) 40776 to zestaw ROCZNIK 2025, ktory byl juz swiatecznym upominkiem rok temu - czyli drugi z rzedu grudniowy gratis z zeszlorocznego zapasu sezonowego, po 40778; (2) sekcja 'Zasady i warunki' na tej stronie zawiera dzis wylacznie warunki podwojnych punktow i stalej darmowej dostawy, a warunkow tego gratisu nie ma tam wcale - nie wiadomo wiec, od kiedy dokladnie trwa, czy jest limit na gospodarstwo domowe i czy licza sie zakupy w LEGO Store, choc te zastrzezenia staly przy kazdej poprzedniej akcji tego roku. Kalendarz dostal sekcje #grudzien-gratis-705; przy okazji poprawiona karta 40776, ktora mowila czytelnikom 'promocja zakonczona' w trakcie trwajacej akcji."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Premiery LEGO na 01.2027 (z dystrybucja) - ponad 150 nowych zestawow",
+   "url": "https://fanklockow.pl/premiery-lego-01-2027-z-dystrybucja/",
+   "data_publikacji": "2026-12-26",
+   "data_wykrycia": "2026-12-27",
+   "typ": "zapowiedz",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Drugi serwis w ciagu trzech dni publikuje styczniowe premiery Z KOLUMNA DYSTRYBUCJI (po faniklockow z 23.12) - to przestaje byc pomysl jednej redakcji, a staje sie standardem w tym sezonie. U nas tego wymiaru dla zestawow jeszcze niesprzedawanych nadal nie ma; zadanie stoi w dzienniku od 24.12. Teraz jest pilniejsze: premiera to 1 stycznia, czyli za cztery dni, a wtedy etykiety 'Ekskluzywne' pojawia sie na listingu LEGO.pl i bedziemy mogli wypelnic kolumne z wlasnego zaciagu zamiast z cudzej tabeli."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Wycofania LEGO (EOL) 2026 - aktualizacja 26.12: lacznie piec wyprzedan na LEGO.pl",
+   "url": "https://fanklockow.pl/wycofania-lego-eol-2026-informacje-biezace/",
+   "data_publikacji": "2026-12-26",
+   "data_wykrycia": "2026-12-27",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zgadza sie z naszym czwartym odczytem listingu: 127 pozycji i 80 zestawow wobec 136 i 88 dzien wczesniej. Licznik na stronie LEGO.pl ('Wyswietla 20 z 127') potwierdza nasza liczbe pozycji co do jednej."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Wyprzedaz koncoworoczna LEGO - odswiezenie 26.12",
+   "url": "https://faniklockow.pl/2026/12/26/wyprzedaz-koncoworoczna-lego-rabaty-na-zestawy-eol-nawet-do-50/",
+   "data_publikacji": "2026-12-26",
+   "data_wykrycia": "2026-12-27",
+   "typ": "promocja",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Odswiezenie wpisu z 24.12 o tej samej wyprzedazy; nic nowego wobec tego, co mamy."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Jakie gratisy pojawia sie w sklepach LEGO w 2026 roku - odswiezenie 26.12",
+   "url": "https://faniklockow.pl/2026/12/26/jakie-gratisy-pojawia-sie-w-sklepach-lego-w-2026-roku-oto-aktualizowana-lista-promocji/",
+   "data_publikacji": "2026-12-26",
+   "data_wykrycia": "2026-12-27",
+   "typ": "promocja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Stala lista gratisow, odswiezana przez caly rok. U nas te role pelni kalendarz promocji z sekcjami per okno i warunkami z regulaminow."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 27.12 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-27",
+   "data_wykrycia": "2026-12-27",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego."
   }
  ],
  "obserwacje_strategiczne": {
