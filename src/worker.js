@@ -179,9 +179,21 @@ export default {
       // kraju spoza PL = bot. Koszt: Polak za granicą klikający ze strony
       // głównej — ląduje na hubie i klika drugi raz, już z hubu. Przeglądarki
       // tnące referer (droga Sec-Fetch-Site) nie są tym objęte.
+      // 21.12.2026 (raport Kontrolera, decyzja Marka 27.12): ta sama sonda z list.
+      // 19.12 w sześć godzin przeszło 930 kliknięć spoza Polski z refererem
+      // `https://tylkoklocki.pl/wycofania/` (BR, ID, TR, MY, PH, VN…) — 432 różne
+      // zestawy, po 1–5 kliknięć na numer, Allegro 377, Empik 363 — scraper
+      // przeszedł listę wycofań link po linku, a referer listy był „realną stroną",
+      // więc reguła z 02.11 go nie łapała. Prawdziwe kliknięcia spoza PL idą
+      // z hubów przez ChatGPT (105 w tym samym tygodniu); z list i artykułów
+      // w 28 dniach: 930 z /wycofania/ w jeden dzień, 11 z jednej strony dealowej,
+      // 1 z ChatGPT. Reguła: referer inny niż hub z tym samym numerem (strona
+      // główna, listy, artykuły, deale) przy kraju spoza PL = bot. Huby zostają.
+      // Koszt: cudzoziemiec klikający z artykułu albo listy — ląduje na hubie
+      // i klika drugi raz, już z hubu.
       const kraj = request.cf?.country ?? '';
-      const sondaZeStronyGlownej = refererOk && sciezkaReferera === '/' && kraj !== 'PL';
-      const zNaszejStrony = (refererOk && !sondaZeStronyGlownej) || (!refererNasz && (secFetch === 'same-origin' || secFetch === 'same-site'));
+      const sondaSpozaHubu = refererOk && !zHubu && kraj !== 'PL';
+      const zNaszejStrony = (refererOk && !sondaSpozaHubu) || (!refererNasz && (secFetch === 'same-origin' || secFetch === 'same-site'));
       // Nasze własne sprawdzenia (scripts/diagnoza.mjs) wysyłają x-tk-test —
       // w statystyce idą jako „test", nie „human". Na samo przekierowanie
       // nagłówek nie wpływa, więc nie otwiera filtra.
