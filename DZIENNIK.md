@@ -337,6 +337,7 @@ Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — częściowo: filtr odrzuca referer spoza serwisu i stronę główną przy kraju spoza PL (02.11); listy, artykuły i deale przy kraju spoza PL przepuszcza. Prawdziwe kliknięcia spoza PL idą z hubów przez ChatGPT (105 w tygodniu).
 **Zrobić:** — zgoda na rozszerzenie reguły z 02.11 w `src/worker.js`: referer inny niż hub `/zestaw/<ten sam numer>/` przy kraju spoza PL = bot; po zgodzie Code wdraża, testuje lokalnie i na produkcji jak 02.11 (`222b6a3`), dopisuje do RUNBOOK.
 **Kto:** — Marek (decyzja, worker)
+→ zamknięte 27.12.2026 (decyzja Marka 27.12 „zgoda na regułę"): wdrożone w `src/worker.js` (`be74a63`, na produkcji od 27.12 ok. 09:20 UTC) — referer inny niż hub z tym samym numerem przy kraju spoza PL = bot; test na podglądzie gałęzi i produkcji (7 przypadków, `x-tk-test`); opis w RUNBOOK „Filtr botów na /idz/".
 
 **Zrzutu Empiku i x-komu nie było 14.12 ani 21.12 (ostatni 07.12, `0076b8b`) — ceny Empiku w hubach mają 14 dni, a Empik zebrał w tygodniu 386 z 717 polskich kliknięć (54%) i 6 transakcji TD; x-kom 41 kliknięć przy cenach z 07.12.**
 **Mamy?** — nie: zrzut idzie z przeglądarki Marka (skill `klocki-zrzuty-tygodniowe`); Przypomnienie 08:15 odpaliło oba poniedziałki.

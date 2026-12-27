@@ -298,6 +298,19 @@ działa bez zmian; `noreferrer` jest zakazany.
 
 ---
 
+**Sonda spoza hubu *(21.12.2026, decyzja Marka 27.12, commit `be74a63`)*.** 19.12 w sześć
+godzin przez filtr przeszło 930 kliknięć spoza Polski z refererem
+`https://tylkoklocki.pl/wycofania/` — 432 różne zestawy, po 1–5 kliknięć na numer, BR/ID/TR/
+MY/PH/VN, Allegro 377, Empik 363 — scraper przeszedł listę wycofań link po linku, a referer
+listy był „realną stroną", więc reguła z 02.11 (tylko strona główna) go nie łapała.
+Od 27.12 **referer inny niż hub `/zestaw/<ten sam numer>/` przy kraju spoza PL = bot**: strona
+główna, listy, artykuły, deale, serie, cudzy hub. Huby z tym samym numerem zostają, bo tam jest
+prawdziwy ruch spoza Polski (ChatGPT: 105 kliknięć w tygodniu 14–20.12). Koszt: cudzoziemiec
+klikający z artykułu albo listy ląduje na hubie (`?idz=odrzucony`) i klika drugi raz. Sprawdzone
+na podglądzie gałęzi i na produkcji z egressu US (nagłówek `x-tk-test`, 7 przypadków): listy,
+artykuł, deal, strona główna, cudzy hub i brak referera → hub; hub z tym samym numerem → tracker.
+W statystyce AE: `blob6='bot'`, więc `kliki-raport.mjs` i Performers/TD ich nie zobaczą.
+
 ## Media Expert *(ustalone 18.08.2026, godzina Łowcy poprawiona 31.08.2026)*
 
 **Feed aktualizuje się 2× na dobę, ale z opóźnieniem uploadu.** Stemple
