@@ -1,7 +1,7 @@
 # Prompty Routines LEGO — kopia z konta
 
 *Plik w całości generuje `scripts/harmonogram-z-konta.mjs` z odpowiedzi `list_triggers`;
-odczyt z konta: 21.12.2026, 07:46 (CET). Nie edytuj ręcznie — źródłem prawdy
+odczyt z konta: 28.12.2026, 07:46 (CET). Nie edytuj ręcznie — źródłem prawdy
 jest panel claude.ai, a ten plik odświeża sesja Code (Routine „Harmonogram z konta", pon 07:45) co poniedziałek. Diff w git
 pokazuje, co i kiedy zmieniło się w promptach. Zmiana promptu: Routine ze stałą sesją
 wymaga delete + create (sesja Code), Routine ze świeżą sesją edytuje się w panelu.*
@@ -170,7 +170,7 @@ Codzienna weryfikacja ofert do slajderów (decyzja Marka 26.10.2026; opis: scrip
 
 ## Kolejka GSC — zgłoszenia
 
-- ID: `trig_01NNqijkQrcpLpD89bVW8ST6` · cron `CRON_TZ=Europe/Warsaw 24 10 * * *` · WYŁĄCZONY · świeża sesja na każdy przebieg
+- ID: `trig_01NNqijkQrcpLpD89bVW8ST6` · cron `CRON_TZ=Europe/Warsaw 24 10 * * *` · włączony · świeża sesja na każdy przebieg
 
 ```
 Codzienne zgłoszenia do indeksu Google dla tylkoklocki.pl (zadanie ustawione przez Marka 14.10.2026). Pracujesz w Chrome Marka przez rozszerzenie Claude in Chrome — najpierw przeczytaj skill chrome-browser i załaduj narzędzia mcp__claude-in-chrome__* jednym wywołaniem ToolSearch. Pracuj w nowej karcie.
@@ -393,7 +393,7 @@ Nie rób niczego poza tym: żadnych zmian w repo, żadnych innych skryptów, ża
 
 ## Kontrola linków w przeglądarce
 
-- ID: `trig_01NRYdRPRMVTYZTGDf5C8iH6` · cron `CRON_TZ=Europe/Warsaw 45 11 20 * *` · WYŁĄCZONY · świeża sesja na każdy przebieg
+- ID: `trig_01NRYdRPRMVTYZTGDf5C8iH6` · cron `CRON_TZ=Europe/Warsaw 45 11 20 * *` · włączony · świeża sesja na każdy przebieg
 
 ```
 Miesięczna kontrola linków sklepowych, których nie da się sprawdzić z serwera (decyzja Marka 19.10.2026, wariant A). Allegro, Empik, Media Expert, LEGO.com i x-kom odrzucają ruch serwerowy, więc cotygodniowa kontrola w repo pisze o nich „blokada sklepu” i nie wie nic — a to one zbierają większość kliknięć czytelników. Dlatego raz w miesiącu te linki otwiera przeglądarka.
