@@ -169,6 +169,27 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-12-28 06:15 · RADAR · Do zrobienia
+
+**faniklockow.pl · 27.12** — założyli **dwie nowe strony rocznikowe naraz**: kalendarz gratisów LEGO na 2027 i kalendarz klockowych eventów w Polsce na 2027.
+**Mamy?** — częściowo i z terminem: nasz kalendarz to **jedna strona** `/kalendarz-promocji-lego/` z tytułem „Kalendarz promocji LEGO 2026: wrzesień–grudzień" i jedenastoma sekcjami od sierpnia do grudnia. **Za cztery dni staje się opisem miesiąca, który minął.**
+**Zrobić:** — **decyzja: rozszerzyć ten adres na 2027 (tytuł, lead, nowe sekcje, zachowana historia linków) albo założyć `/kalendarz-promocji-lego-2027/` i zlinkować oba.** Adres ma za sobą pięć miesięcy zbieranej pozycji w wyszukiwarce, więc to wybór SEO-wy, nie redakcyjny — dlatego nie rozstrzygam go sam. Termin: 1 stycznia.
+**Kto:** — Marek (decyzja), potem Code (wykonanie)
+
+**Zrobione dziś, bez ryzyka przy każdym wariancie.** Sekcja `#grudzien-styczen` przestała się nazywać „Czego o styczniu nie wiemy" i dostała tabelę trzech styczniowych upominków, które mamy już w danych: **50029 Kasa biletowa** do Wieży zegarowej 11391 bez progu kwotowego, **50038 Papużki** od 160 euro i **50028 Rok Kozy** 21–31.01 od 70 euro. Wszystkie trzy jako **doniesienie**, bo polskiego regulaminu nie ma dla żadnego — z uzasadnieniem z grudnia: próg zmieniał się dwa razy (330 → 625 → ponad 705 zł), a Rok Kozy przesunął się o cztery tygodnie, bo LEGO pomyliło się we własnym komunikacie. Dopisane też, że progi w euro nie przeliczają się wprost: grudniowe 705 zł to wynik kursu, nie okrągła kwota.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**faniklockow.pl · 27.12** — kalendarz eventów 2027 to pozycja, której u nas nie ma wcale.
+**Mamy?** — nie: jest tylko sekcja `#wydarzenia` z jednym terminem na przyszły rok (13–14.01, „Zbuduj i Zabierz" z Ferrari F80, przewidywane, jedno źródło) i przyznaniem wprost, że `lego.com/pl-pl/stores/events` oddaje nam samą stronę zgód.
+**Zrobić:** — wrzucić do istniejącej decyzji Marka o osobnej stronie wydarzeń jako punkt odniesienia. **Ważenie z mojej strony: wydarzenia nie generują ruchu afiliacyjnego, więc to nie jest temat na pierwsze miejsce** — ale jest to temat, w którym konkurencja ma stronę, a my zdanie w cudzej sekcji.
+**Kto:** — Marek (decyzja)
+
+**LEGO.pl · 28.12** — piąty odczyt wyprzedaży: **125 pozycji, 78 zestawów, 15 po −50%**; licznik na stronie potwierdza liczbę pozycji.
+**Mamy?** — tak: tabela odczytów w `#grudzien-wyprzedaz`.
+**Zrobić:** — zrobione: piąty wiersz. Ubytki zestawów po kolei to −20, −6, −8, −2, więc **po świętach akcja niemal stanęła**, ale najgłębszy próg topniał przez cały czas, z 34 pozycji do 15. Do końca zostały trzy dni i to, co widać dziś, jest już w dużej mierze tym, co zostanie.
+**Kto:** — Code (dane, strona) — wykonane.
+
 ## 2026-12-28 05:10 · SCOUT · Do zrobienia
 
 **Nasz wczorajszy tekst o 50029 wyszedł pod tytułem „Nieoficjalnie…", a zestaw jest oficjalny od 27 grudnia — tego dnia Brickset opublikował zapowiedź z numerem, karta katalogowa podaje 237 elementów i 18+, a StoneWars zatytułował swój wpis „offiziell vorgestellt".**

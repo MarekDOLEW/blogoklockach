@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-27",
-  "przebieg": "scheduled 2026-12-27 05:53",
+  "ostatnia_aktualizacja": "2026-12-28",
+  "przebieg": "scheduled 2026-12-28 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 542,
+  "liczba_wpisow": 548,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-27 (Radar): jeden dopisek konkurencji wystarczyl, zeby wykryc akcje, ktorej nie mielismy. fanklockow dopisali 26.12 'Gratis, punkty i kilka nowych przecen' - punkty opisalismy dzien wczesniej z regulaminu, ale GRATISU nie mielismy wcale. Sprawdzone u zrodla 27.12: na stronie promocji LEGO.pl stoi kafelek upominku 40776 Stoisko z goraca czekolada (256 elementow, 10+, wycena 109,99 zl), prog PONAD 705 zl, koniec 31.12.2026. Dwie rzeczy z naszych danych, ktorych nie napisal nikt: 40776 to ROCZNIK 2025 i byl juz swiatecznym upominkiem rok temu, czyli drugi z rzedu grudniowy gratis z zeszlorocznego zapasu sezonowego po 40778; oraz sekcja 'Zasady i warunki' nie zawiera dzis warunkow tego gratisu w ogole (sa tam tylko podwojne punkty i stala darmowa dostawa), wiec nie wiadomo, od kiedy trwa, czy jest limit na gospodarstwo i czy licza sie zakupy w LEGO Store - piszemy to wprost, zamiast domniemywac. Drabina progow grudnia zamyka sie najwyzej: 330 zl (9-16.12), 625 zl (17-24.12), ponad 705 zl (do 31.12), przy upominku wartym 109,99 zl, czyli okolo 16% progu. PRZY OKAZJI ZNALEZIONY BLAD U NAS: karta 40776 w karty_setow.json mowila czytelnikom 'promocja zakonczona' i odsylala do sprzedawcow - w trakcie trwajacej akcji. Poprawione trzy miejsca karty (FAQ razy dwa, metryka, akapit), bo hub /zestaw/40776/ buduje sie wlasnie z niej. Wniosek na przyszlosc: gdy LEGO wraca do zestawu-gratisu z poprzedniego sezonu, jego karta ma juz w sobie zdanie, ktore sie dezaktualizuje - przy kolejnym powrocie sprawdzac karte od razu. Wyprzedaz LEGO.pl, czwarty odczyt: 127 pozycji i 80 zestawow (16 po -50%), a licznik na stronie LEGO.pl potwierdza liczbe pozycji co do jednej. Ubytki zestawow po kolei: -20, -6, -8, wiec tempo pierwszej doby sie nie powtorzylo. Drugi serwis w trzy dni publikuje styczniowe premiery z kolumna dystrybucji - zadanie z 24.12 robi sie pilne, bo po 1 stycznia wypelnimy ta kolumne z wlasnego zaciagu. zklockow czwarty dzien bez nowosci."
+  "obserwacje_biezace": "2026-12-28 (Radar): konkurencja przelacza sie na 2027, a nasz kalendarz zostaje w 2026. faniklockow zalozyl 27.12 dwie nowe strony rocznikowe naraz: kalendarz gratisow LEGO na 2027 i kalendarz klockowych eventow w Polsce na 2027. U nich kalendarz jest rozliczany rocznikami - osobny wpis na kazdy rok. U nas to JEDNA strona /kalendarz-promocji-lego/ z tytulem 'Kalendarz promocji LEGO 2026: wrzesien-grudzien' i jedenastoma sekcjami od sierpnia do grudnia; za cztery dni staje sie ona opisem miesiaca, ktory minal. Adres ma za soba piec miesiecy zbieranej pozycji w wyszukiwarce, wiec wybor miedzy rozszerzeniem tego adresu a zalozeniem /kalendarz-promocji-lego-2027/ jest decyzja SEO-wa Marka, nie moja - zglaszam ja z terminem 1 stycznia. Zrobilem dzis tylko czesc bez ryzyka przy kazdym wariancie: sekcja #grudzien-styczen przestala sie nazywac 'Czego o styczniu nie wiemy' i dostala tabele trzech styczniowych upominkow, ktore mamy juz w danych - 50029 Kasa biletowa do Wiezy zegarowej 11391 bez progu kwotowego, 50038 Papuzki od 160 euro i 50028 Rok Kozy 21-31.01 od 70 euro. Wszystkie trzy oznaczone jako DONIESIENIE, bo polskiego regulaminu nie ma dla zadnego, a grudzien pokazal, ile warte sa zapowiedzi: prog zmienil sie dwa razy (330 -> 625 -> ponad 705 zl), a Rok Kozy przesunal sie o cztery tygodnie. Dopisana tez uwaga, ze progi w euro nie przeliczaja sie wprost - grudniowe 705 zl to wynik kursu, nie okragla kwota. Wyprzedaz LEGO.pl, piaty odczyt: 125 pozycji, 78 zestawow, 15 po -50% (licznik na stronie potwierdza). Ubytki zestawow po kolei: -20, -6, -8, -2, wiec po swietach akcja niemal stanela, ale najglebszy prog topnial przez caly czas, z 34 pozycji do 15. Do konca zostaly trzy dni. Wydarzenia: ich kalendarz eventow 2027 to pozycja, ktorej u nas nie ma wcale - u nas jest sekcja #wydarzenia z jednym terminem na przyszly rok i przyznaniem, ze lego.com/pl-pl/stores/events oddaje sama strone zgod. Osobna strona wydarzen stoi na liscie otwartych decyzji Marka od pazdziernika. Wazenie: wydarzenia nie generuja ruchu afiliacyjnego, wiec to nie jest temat na pierwsze miejsce. zklockow piaty dzien bez nowosci; promoklocki bez zmian strukturalnych."
  },
  "publikacje": [
   {
@@ -6395,6 +6395,72 @@
    "url": "https://promoklocki.pl/",
    "data_publikacji": "2026-12-27",
    "data_wykrycia": "2026-12-27",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Jakie gratisy pojawia sie w sklepach LEGO w 2027 roku - nowy kalendarz promocji",
+   "url": "https://faniklockow.pl/2026/12/27/jakie-gratisy-pojawia-sie-w-sklepach-lego-w-2027-roku-oto-aktualizowana-lista-promocji/",
+   "data_publikacji": "2026-12-27",
+   "data_wykrycia": "2026-12-28",
+   "typ": "promocja",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [],
+   "notatki": "Zalozyli ODDZIELNY wpis na rok 2027, rownolegle do istniejacego wpisu o 2026 - czyli u nich kalendarz gratisow jest rozliczany rocznikami. U nas kalendarz to JEDNA strona /kalendarz-promocji-lego/ z tytulem 'Kalendarz promocji LEGO 2026: wrzesien-grudzien' i jedenastoma sekcjami H2 od sierpnia do grudnia. Za cztery dni ta strona staje sie opisem miesiaca, ktory minal, a adres ma za soba piec miesiecy zbieranej pozycji w wyszukiwarce. To jest decyzja Marka, nie moja: rozszerzyc ten adres na 2027 (tytul, lead, nowe sekcje, zachowana historia linkow) albo zalozyc /kalendarz-promocji-lego-2027/ i zlinkowac oba. Dzis zrobilem tylko czesc bez ryzyka: sekcja #grudzien-styczen przestala sie nazywac 'Czego o styczniu nie wiemy' i dostala tabele trzech styczniowych upominkow, ktore mamy juz w danych (50029 do Wiezy zegarowej bez progu, 50038 Papuzki od 160 euro, 50028 Rok Kozy 21-31.01 od 70 euro) - wszystkie trzy jako doniesienia, bo polskiego regulaminu nie ma dla zadnego."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Kalendarz klockowych eventow w Polsce - 2027 rok",
+   "url": "https://faniklockow.pl/2026/12/27/kalendarz-klockowych-eventow-w-polsce-2027-rok/",
+   "data_publikacji": "2026-12-27",
+   "data_wykrycia": "2026-12-28",
+   "typ": "zapowiedz",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [],
+   "notatki": "Druga rocznikowa strona tego samego dnia, tym razem o wydarzeniach klockowych w Polsce. U nas jest tylko sekcja #wydarzenia w kalendarzu promocji, z jednym terminem na przyszly rok (13-14.01 'Zbuduj i Zabierz' z mikromodelem Ferrari F80, status przewidywane, jedno zrodlo branzowe) - i z przyznaniem wprost, ze lego.com/pl-pl/stores/events oddaje nam sama strone zgod bez listy wydarzen. Osobna strona wydarzen stoi na liscie otwartych decyzji Marka od pazdziernika; teraz ma konkretny punkt odniesienia. Uwaga do wagi tematu: wydarzenia nie generuja ruchu zakupowego przez linki afiliacyjne, wiec to nie jest pozycja na pierwsze miejsce - ale jest to pozycja, ktorej u nas nie ma wcale."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Recenzja LEGO 67003 Doktor Doom kontra Thor",
+   "url": "https://faniklockow.pl/2026/12/27/lego-67003-doktor-doom-kontra-thor-recenzja-bitwy-ktorej-nie-bylo/",
+   "data_publikacji": "2026-12-27",
+   "data_wykrycia": "2026-12-28",
+   "typ": "recenzja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zestaw mamy w sety.json; recenzje u nas pisze Piotr i o kolejce decyduje on. zklockow dodal karte tego samego numeru 23.12."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Popkulturowy skrot 27.12, Zapowiedzi Pantasy 2027, Zapowiedzi Lumibricks 2027, COBI Historical Collection",
+   "url": "https://fanklockow.pl/popkulturowy-skrot-27-grudnia-2026/",
+   "data_publikacji": "2026-12-27",
+   "data_wykrycia": "2026-12-28",
+   "typ": "inne",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Cztery wpisy jednego dnia poza naszym zakresem: skrot popkulturowy (filmy i seriale, nie klocki) oraz zapowiedzi marek alternatywnych Pantasy, Lumibricks i COBI. Decyzja o markach obcych jest w ustaleniach projektowych."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Wycofania LEGO (EOL) 2026 - aktualizacja 27.12: urodzinowe cyferki wyprzedane",
+   "url": "https://fanklockow.pl/wycofania-lego-eol-2026-informacje-biezace/",
+   "data_publikacji": "2026-12-27",
+   "data_wykrycia": "2026-12-28",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zgadza sie z piatym odczytem listingu: 125 pozycji i 78 zestawow wobec 127 i 80 dzien wczesniej, licznik na stronie LEGO.pl potwierdza."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 28.12 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-28",
+   "data_wykrycia": "2026-12-28",
    "typ": "produkt",
    "ocena": "POMIJAMY",
    "sklepy_linkowane": [],

@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-27"
+zaktualizowano: "2026-12-28"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -729,12 +729,13 @@ Grudzień potwierdza wzorzec z tej tabeli: LEGO ogłasza takie akcje **z dnia na
 Pierwsza i jedyna przecena LEGO.pl w tym miesiącu. Z regulaminu: trwa **od 24 do 31 grudnia
 2026 albo do wyczerpania zapasów** — i to drugie zastrzeżenie jest tu ważniejsze od daty.
 
-**Co się zmieniło przez trzy doby.** 24 grudnia rano wyprzedaż obejmowała 170 produktów,
-w tym 114 zestawów (34 po −50%). 27 grudnia rano zostało **127 pozycji i 80 zestawów, a próg
-−50% skurczył się z 34 do 16** — wszystkie odczyty są nasze, z listingu LEGO.pl, a liczbę
+**Co się zmieniło przez cztery doby.** 24 grudnia rano wyprzedaż obejmowała 170 produktów,
+w tym 114 zestawów (34 po −50%). 28 grudnia rano zostało **125 pozycji i 78 zestawów, a próg
+−50% skurczył się z 34 do 15** — wszystkie odczyty są nasze, z listingu LEGO.pl, a liczbę
 pozycji potwierdza licznik na samej stronie. Tempo pierwszej doby się nie powtórzyło: ubyło
-kolejno 20, 6 i 8 zestawów, więc akcja nie wyprzedaje się tak szybko, jak zapowiadał jej
-pierwszy dzień — ale najgłębszy próg topnieje równo, z 34 pozycji do 16 w trzy dni. Z wigilijnej czołówki zeszły już między innymi [72039 Mario Kart — Bowser i jego zamek](/zestaw/72039/)
+kolejno 20, 6, 8 i 2 zestawy, więc po świętach akcja niemal stanęła — ale najgłębszy próg
+topniał przez cały ten czas, z 34 pozycji do 15. Do końca akcji zostały trzy dni i to, co
+widać dziś, jest już w dużej mierze tym, co zostanie. Z wigilijnej czołówki zeszły już między innymi [72039 Mario Kart — Bowser i jego zamek](/zestaw/72039/)
 i [75684 Powitanie w Emerald City](/zestaw/75684/): ich karty produktowe nadal pokazują cenę
 po −50%, ale obok stoi **„Chwilowo niedostępne"** (sprawdzone 25 grudnia). Przecena nie zniknęła —
 zniknął towar.
@@ -745,6 +746,7 @@ zniknął towar.
 | 25.12 rano | 142 | 94 | 20 |
 | 26.12 rano | 136 | 88 | 18 |
 | 27.12 rano | 127 | 80 | 16 |
+| 28.12 rano | 125 | 78 | 15 |
 
 **Co z tego wynika przy zakupie.** Przy wyprzedaży „do wyczerpania zapasów" czekanie na ostatni
 dzień akcji działa odwrotnie niż w Black Friday: 31 grudnia zostanie sama końcówka, w dodatku
@@ -873,9 +875,32 @@ je LEGO — progi gratisów poszły 625 → 330 → 625 zł, a termin Roku Kozy 
 tygodnie. Przy takiej zmienności zasada jest prosta: **regulamin sprawdzasz w dniu zakupu, nie
 tydzień wcześniej.**
 
-<h3 id="grudzien-styczen">Czego o styczniu nie wiemy</h3>
+<h3 id="grudzien-styczen">Styczeń 2027: trzy upominki już w danych, polskich progów jeszcze nie ma</h3>
 
-Krąży opinia, że najgłębsze przeceny wycofywanych zestawów przychodzą dopiero po świętach. Możliwe, ale **nie mamy na to własnych danych** – notowania cen zbieramy od sierpnia 2026, więc nie widzieliśmy jeszcze ani jednego stycznia. Zamiast powtarzać cudzą obserwację, sprawdzimy to na własnych notowaniach i dopiszemy tu wynik. Do tego czasu zasada zostaje ostrożna: jeśli zestaw jest Ci potrzebny na święta, nie odkładaj zakupu w nadziei na styczniową przecenę.
+Styczeń zaczyna się od największej fali premier w roku – LEGO wprowadza zwykle ponad sto pięćdziesiąt
+zestawów naraz – i od razu z trzema upominkami progowymi. Wszystkie trzy mamy już w danych, ale
+**żaden nie ma jeszcze polskiego regulaminu**, więc podajemy to, co wiadomo, i oznaczamy, skąd:
+
+| Upominek | Warunek wg źródła | Termin | Status |
+|---|---|---|---|
+| [50029 Kasa biletowa](/zestaw/50029/) (237 elementów, 18+) | zakup [11391 Wieży zegarowej](/zestaw/11391/), **bez progu kwotowego** | od 1.01 | <span class="status status--maybe">doniesienie</span> |
+| [50038 Papużki na kwitnącej gałązce](/zestaw/50038/) | próg zamówienia **160 euro** w strefie euro, polskiej kwoty brak | od 1.01 | <span class="status status--maybe">doniesienie</span> |
+| [50028 Rok Kozy](/zestaw/50028/) (168 elementów, 8+) | próg zamówienia **70 euro** w strefie euro, polskiej kwoty brak | **21–31.01** | <span class="status status--maybe">doniesienie</span> |
+
+**Dlaczego wszystkie trzy są doniesieniem, a nie potwierdzeniem.** Dane pochodzą z katalogów i serwisów
+branżowych, a nie z regulaminu LEGO.pl – a grudzień pokazał, ile to warte: próg upominku zmieniał się
+w tym miesiącu dwa razy (330 → 625 → ponad 705 zł), a Rok Kozy, o którym serwisy pisały jako o akcji
+„tuż po świętach", przesunął się ostatecznie **o cztery tygodnie**, bo LEGO pomyliło się we własnym
+komunikacie. Progi w euro nie przeliczają się też wprost na złote: grudniowe 705 zł to nie jest żadna
+okrągła kwota, tylko wynik kursu. Wpiszemy tu konkretne warunki, gdy staną w sekcji „Zasady i warunki"
+na stronie promocji LEGO.pl – tak samo jak robiliśmy to przez cały ten kalendarz.
+
+**A co z poświąteczną przeceną?** Krąży opinia, że najgłębsze rabaty na wycofywane zestawy przychodzą
+dopiero po świętach. Możliwe, ale **nie mamy na to własnych danych** – notowania cen zbieramy od
+sierpnia 2026, więc nie widzieliśmy jeszcze ani jednego stycznia. Pierwszy sygnał jest raczej
+przeciwny: [grudniowa wyprzedaż](#grudzien-wyprzedaz) nie pogłębia rabatów, tylko traci pozycje –
+najgłębszy próg stopniał z 34 zestawów do 16 w trzy dni. Zamiast powtarzać cudzą obserwację,
+sprawdzimy styczeń na własnych notowaniach i dopiszemy tu wynik.
 
 Jeśli szukasz konkretnych pomysłów na prezent, zajrzyj do naszych [prezentowników](/prezentowniki/).
 
