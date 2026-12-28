@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-28 09:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0106 Aktualności — nieoficjalnie 50038 Papużki na kwitnącej gałązce jako upominek od 1 stycznia 2027: https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/ ; Recenzje 040 — 21064 Paryż, miasto miłości (10 zdjęć w paczce): https://tylkoklocki.pl/artykuly/lego-21064-paryz-miasto-milosci-recenzja/ . Commit `bd2f792`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-28 10:05 · KONTROLER · Do zrobienia
 
 Raport: `materialy/kontroler-2026-12-28.md` (PDF u Marka). Mail „Zadania bez właściciela — 28.12.2026" (id `01a2bbd8`): 117 pozycji — Piotr 24, Marek 30, Code 61, Cowork 2 (tydzień temu 108; zamknięte 6: reguła workera 27.12, zrzut Empiku i x-komu 22.12, runner Wycofań, alarm parsera LEGO.pl, Firecrawl 60, Smyk 144). Archiwum: 13 wpisów (12 → `2026-12`, 1 → `2026-11`). Kamienie: 1 = 2 z 3 (Performers 8 zatw. 267,45 zł, 0 nowych; **Adtraction 0, bo Smyk bez trackera — decyzja 28.08**), 2 = 2 sklepy, 3 = **8,4/dzień** (7 dni; 14 dni 55,4; 28 dni **49,8**) — koniec sezonu: 14–17.12 po 112–179, od 21.12 po 3–18; ChatGPT 35 z 59, Empik 4 (tydzień temu 386), TD 0 transakcji w 7 dniach, 4 = 903 (odczyt z 06.11, 52 dni). **Fala 22.12 19–20 UTC: 472 kliknięcia spoza PL z `/nowosci/` i `/wycofania/` przeszły jako human** (ME 214 → Performers pokazuje 211 kliknięć w tygodniu przy 9 prawdziwych) — przed regułą; **od 27.12 reguła odrzuciła 162** (95 + 67). Boty 14 417 (38 367). Google 6 / 332 (6 / 494). Build 10 197 hubów, sitemapa 2 593; kolejka 773 zaindeksowane z 850. Inspekcja: 11391 i 43036 „unknown to Google", 10374 i `/zapowiedzi-lego-2027/` zeskanowane bez indeksu — ↻ pod pozycją 21.12 (10374), bez drugiego wpisu. Kontrola linków: 1 martwy (Lidl 10954 — Łowca sam skasował wpis, `fee7f99a`), Smyk 6/18 w blokadzie. Firecrawl: 13 636 z 15 029. Pozycje poniżej są nowe.
