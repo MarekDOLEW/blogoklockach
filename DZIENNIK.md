@@ -283,6 +283,13 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 **Sprawdzić po tym zaciągu (nie moja decyzja):** `lego-ceny.mjs` oznaczył **147 zestawów jako EOL** z reguły „nieobecne na listingu ponad 14 dni". Okno 14 dni wypada w okresie, w którym **przez 16 dni w ogóle nie zaglądaliśmy na listing**, więc część tej nieobecności jest naszą ślepotą, nie faktem. Próbka wypisana przez skrypt (20 numerów) jest w 20 na 20 już w `wycofania.json` jako wycofania potwierdzone, więc partia wygląda na trafioną — ale całość należy do audytu runnera Wycofań.
 **Kto:** — Code (runner Wycofania) / Marek (decyzja, jeśli audyt pokaże fałszywe EOL-e)
+→ Wycofania 2026-12-28: audyt partii 147 EOL zrobiony. Fałszywe EOL-e BYŁY — trzy zestawy
+(76451, 10443, 77117) wróciły na listing 24.12, a 10443 i 77117 nawet do działu Ostatnie
+zestawy; ich wpisy „wycofany" przywrócone do terminu grudzień 2026. Reszta partii podzielona
+wg pewności: 76 zestawów nieobecnych w DWÓCH kolejnych zaciągach (08.12 i 24.12) przestawione
+na „wycofany"; 68 widzianych jeszcze 08.12, czyli nieobecnych tylko w jednym zrzucie,
+wstrzymane do zaciągu 30.12 — jeśli potwierdzi nieobecność, przejdą w przebiegu 04.01.
+Decyzji Marka nie trzeba: audyt rozstrzygnął sam, a mechanizm sekcji A audytu wyłapał błędy.
 
 **faniklockow.pl · 23.12** — zestawienie styczniowych premier z kolumną **dystrybucji** (szeroka / ekskluzywna dla LEGO); dzień wcześniej ten sam wymiar dołożył fanklockow w rozpisce rocznicowej.
 **Mamy?** — nie dla zestawów jeszcze niesprzedawanych: pole `ekskluzyw` bierze się z etykiety „Ekskluzywne" na listingu, a styczniowe zestawy mają dziś „Nowość" albo „Wkrótce dostępne" (sprawdzone na zaciągu z 24.12).
