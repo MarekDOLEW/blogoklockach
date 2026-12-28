@@ -139,3 +139,73 @@ Marek 01.12 do raportu z 30.11: „zgoda na decyzję 1 i 2, trzecią olej". **De
 **Kto:** — Marek (panel)
 ↻ 2026-12-07 (Kontroler): mniej pilne — blokada bota Smyka puściła (Łowca 04.12: 470 ofert ze świeżą datą; Kontroler 07.12: próbka 12 kart curl-em bez blokad), więc 08.12 krok 6a znów kosztuje 0 kredytów; zdanie w prompcie jest dziś prawdziwe, nieaktualny jest tylko opis zachowania skryptu przy nawrocie blokady.
 ↻ 2026-12-14 (Kontroler): znów aktualne — blokada Smyka wróciła 08.12; od 14.12 skrypt przełącza się na Firecrawl także w trakcie przebiegu (nie tylko po próbce), ale do 23.12 nie przełączy się wcale, bo na koncie zostały 402 kredyty (zapas 800).
+
+## 2026-12-13 21:55 · SKRZYNKA · Tekst 0090 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit e7520c2, powiadomienie wysłane, źródło z 3 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/lego-botanicals-11518-zakochane-roslinki-dwie-doniczki-z-buzkami/ — bez problemów i uwag importera.
+
+## 2026-12-12 14:55 · SKRZYNKA · 0088, 0089 i recenzja 033 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit c452da8, powiadomienie wysłane, źródła (z 7 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
+- 0088 Aktualności: https://tylkoklocki.pl/artykuly/wlasciciele-lego-przejma-calosc-merlin-entertainments-parki-legoland/
+- 0089 Premiery: https://tylkoklocki.pl/artykuly/lego-spidey-11222-i-11223-monster-truck-kontra-zielony-goblin/
+- Recenzja 033: https://tylkoklocki.pl/artykuly/lego-21272-ring-w-lesnym-dworze-recenzja/
+
+## 2026-12-11 14:55 · SKRZYNKA · 0087 nowy, 0052 zaktualizowany (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit 4c1507e, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
+- Nowy: 0087 https://tylkoklocki.pl/artykuly/nieoficjalnie-bricklink-ma-sie-przeniesc-z-kalifornii-do-danii/
+- Zaktualizowany: 0052 https://tylkoklocki.pl/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/ — z przecieku na oficjalną zapowiedź (LEGO.pl: 16,79 zł, od 1 stycznia 2027). Adres zostaje stary (ze słowem „nieoficjalnie”), żeby nie gubić zaindeksowanej strony; strona nie miała poprawek sesji.
+
+**71054 w danych nie nadąża za tekstem**
+**Mamy?** — częściowo: tekst mówi „oficjalnie, 16,79 zł”, a `przecieki.json` ma wpis 71054 z pewnością „niska” bez rozstrzygnięcia, w `sety.json` brak ceny katalogowej
+**Zrobić:** — rozstrzygnąć przeciek 71054 (potwierdzony) i dopisać cenę katalogową 16,79 zł w `sety.json` po sprawdzeniu karty LEGO.pl
+**Kto:** — Scout (następny przebieg)
+→ zamknięte 2026-12-20: `sety.json` ma 16,79 zł, 9 elementów i wiek 6+, przeciek 71054 rozstrzygnięty jako potwierdzony (pewność bez zmian), opisy przepisane na dwanaście postaci i premierę 1 stycznia 2027.
+
+## 2026-12-11 08:55 · SKRZYNKA · 0086 nowy, 0085 zaktualizowany (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit 3896c18, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
+- Nowy: 0086 Historyczne https://tylkoklocki.pl/artykuly/lego-6285-black-seas-barracuda-piracki-statek-z-1989-roku-do-ktorego/ (5 zdjęć)
+- Zaktualizowany: 0085 https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/ — polska nazwa „edycja kolekcjonerska”, cena 669,99 zł, 3 zdjęcia, nowy opis i tytuł SEO; adres bez zmian, strona nie miała poprawek sesji.
+
+## 2026-12-10 08:55 · SKRZYNKA · 0080 i 0084–0085 nowe; 0081–0083 i 032 zaktualizowane (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commity e37c2de i 9f08000, dwa powiadomienia wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
+- Nowe: 0080 Porównania https://tylkoklocki.pl/artykuly/zwierzeta-lego-zabawka-3-w-1-czy-model-na-polke-lew-koale-wydry/ · 0084 https://tylkoklocki.pl/artykuly/lego-editions-43057-kalendarz-tygodnia-wyscigowego-f1-2027-oficjalnie/ · 0085 https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/
+- Zaktualizowane (adresy bez zmian, `zaktualizowano` 10.12; strony nie miały poprawek sesji): 0081 — termin akcji 40904 z 17 na 16 grudnia; 0082 — polska nazwa „Szczeniak buldoga francuskiego” i cena 579,99 zł, 3 zdjęcia; 0083 — cena 979,99 zł, 3 zdjęcia; recenzja 032 — 3 zdjęcia.
+- Push przenosin w repo tekstów odrzucony raz (Piotr w tym czasie wrzucił 0084/0085) — rebase i ponowny push bez konfliktu, potem 0084/0085 opublikowane w tym samym przebiegu.
+
+## 2026-12-09 14:55 · SKRZYNKA · Teksty 0081–0083 i recenzja 032 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit bc0cefc, powiadomienie wysłane, źródła przeniesione do opublikowane/ (bez zdjęć).** Bez problemów i uwag importera.
+- 0081 Aktualności: https://tylkoklocki.pl/artykuly/swiateczny-piernikowy-lampion-40904-gratis-na-lego-pl-od-330-zl/
+- 0082 Premiery: https://tylkoklocki.pl/artykuly/lego-icons-11394-mlody-buldog-francuski-oficjalnie-1417-elementow/
+- 0083 Premiery: https://tylkoklocki.pl/artykuly/lego-art-31222-vincent-van-gogh-kwitnacy-migdalowiec-oficjalnie/
+- Recenzja 032: https://tylkoklocki.pl/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/
+
+## 2026-12-09 · CODE · Raporty runnerów także na Gmail Piotra (+piotr)
+
+**Piotr „nie dostał żadnych maili”. Log Resend: wszystkie raporty (Radar, Scout, Łowca, Kontroler, Opublikowane) mają status delivered, w tym dzisiejszy Radar o 06:58 — ale raporty runnerów szły tylko na `piotrmaculewicz@interia.pl`.** Monitoring Piotra (jego Claude) czyta Gmail `tylkoklockiblog+piotr@gmail.com`, a tam trafiały wyłącznie maile skrzynki tekstów (klucz `teksty`). Od dziś `+piotr` jest też w kluczach promocje, nowosci, wycofania, konkurencja i kontroler w `src/data/raporty_mail.json` — działa od następnego przebiegu każdego runnera. Jeśli Piotr nie widzi też maili na Interii, mimo statusu delivered leżą najpewniej w jego spamie (nadawca `raporty@tylkoklocki.pl`).
+
+## 2026-12-08 14:55 · SKRZYNKA · Tekst 0078 — aktualizacja ze zdjęciami (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit 122c568, powiadomienie wysłane.** Piotr dosłał 0078 z trzema zdjęciami (grafika programu, karta w aplikacji, 40914 Szafa grająca) i podpisem „Zdjęcia: © The LEGO Group”; treść bez innych zmian, artykuł nie miał poprawek sesji od publikacji. Data 08.12 zostaje, `zaktualizowano` 08.12, okładka z pierwszego zdjęcia. https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/
+
+## 2026-12-08 · CODE · Radar konkurencji przeniesiony na 06:53
+
+**Prośba Piotra (przez Marka): raport Radaru ma być w skrzynce przed jego porannym monitoringiem, żeby szkice aktualności zdążyły na pierwszą rundę publikacji.** Cron `CRON_TZ=Europe/Warsaw 53 6 * * *` (było `0 8 * * *`), nazwa „LEGO 06:53 — Radar konkurencji”. Okno 06:45–07:30 jest wolne od innych runnerów LEGO (Wycofania pon 06:10 i Dane wt 05:30 kończą się przed 06:00; Harmonogram pon 07:45 to osobna sesja); Radar trwa 5–15 min, więc mail przyjdzie ok. 07:00–07:10. Pierwszy przebieg w nowej godzinie: 09.12. Blok HARMONOGRAM w `materialy/zadania-cykliczne.md` przepisze poniedziałkowy odczyt z konta. Również dziś: tytuł SEO tekstu 0079 skrócony do 59 znaków (83be19b).
+
+## 2026-12-08 08:55 · SKRZYNKA · Teksty 0078 i 0079 (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit a164618, powiadomienie wysłane, źródła (0079 z 5 zdjęciami) przeniesione do opublikowane/.**
+- 0078 Poradniki: https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/
+- 0079 Premiery: https://tylkoklocki.pl/artykuly/lego-icons-11391-wieza-zegarowa-oficjalnie-modular-na-20-lecie-serii/ (uwaga importera: tytuł SEO 61 znaków przy limicie 60)
+
+## 2026-12-07 14:55 · SKRZYNKA · Recenzja 031 — LEGO 11509 Kwitnący kaktus (GitHub)
+
+**Źródło: repo tylkoklocki-teksty, commit d9ddedf, powiadomienie wysłane, źródło z 4 zdjęciami przeniesione do opublikowane/.** https://tylkoklocki.pl/artykuly/lego-11509-kwitnacy-kaktus-recenzja/ — bez problemów i uwag importera.
+
+## 2026-12-07 · CODE · Statystyki Google per strona /zestaw/ dla Piotra
+
+**Prośba Piotra (list do Marka 07.12, punkt b): wyświetlenia, kliknięcia i pozycja dla każdej strony `/zestaw/`, żeby w lutym porównać strony z nowymi opisami P07 ze starymi kartami.** Nowy `scripts/gsc-zestawy.mjs` (28 dni) — codziennie w zadaniu 09:17 (krok 3b). Panel: Statystyki → „Strony zestawów w Google” z CSV do pobrania; repo tekstów: `listy/gsc-zestawy-28dni.csv` + kopia co poniedziałek w `listy/gsc-zestawy/`. Pierwszy odczyt (08.11–05.12): 92 strony z wyświetleniami, 538 wyświetleń, 1 kliknięcie; 89 z nich ma kartę P07. Przy okazji z listu, punkt a: importer z repo tekstów wgrywa karty z `--nadpisz`, więc przepisana karta z tym samym numerem zastępuje starą — bez zmian w obiegu.

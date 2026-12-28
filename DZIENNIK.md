@@ -160,8 +160,8 @@ tylko to, co ma przetrwać miesiąc — jednorazowe ustalenia zostają we wpisac
 Wpisy starsze niż 14 dni żyją w plikach miesięcznych. Nic nie zostało
 skasowane — jeśli szukasz czegoś starszego, jest tam:
 
-- [`2026-12`](materialy/dziennik-archiwum-2026-12.md) — 12 wpisów
-- [`2026-11`](materialy/dziennik-archiwum-2026-11.md) — 60 wpisów
+- [`2026-12`](materialy/dziennik-archiwum-2026-12.md) — 24 wpisy
+- [`2026-11`](materialy/dziennik-archiwum-2026-11.md) — 61 wpisów
 - [`2026-10`](materialy/dziennik-archiwum-2026-10.md) — 97 wpisów
 - [`2026-09`](materialy/dziennik-archiwum-2026-09.md) — 105 wpisów
 - [`2026-08`](materialy/dziennik-archiwum-2026-08.md) — 36 wpisów
@@ -169,6 +169,25 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2026-12-28 10:05 · KONTROLER · Do zrobienia
+
+Raport: `materialy/kontroler-2026-12-28.md` (PDF u Marka). Mail „Zadania bez właściciela — 28.12.2026" (id `01a2bbd8`): 117 pozycji — Piotr 24, Marek 30, Code 61, Cowork 2 (tydzień temu 108; zamknięte 6: reguła workera 27.12, zrzut Empiku i x-komu 22.12, runner Wycofań, alarm parsera LEGO.pl, Firecrawl 60, Smyk 144). Archiwum: 13 wpisów (12 → `2026-12`, 1 → `2026-11`). Kamienie: 1 = 2 z 3 (Performers 8 zatw. 267,45 zł, 0 nowych; **Adtraction 0, bo Smyk bez trackera — decyzja 28.08**), 2 = 2 sklepy, 3 = **8,4/dzień** (7 dni; 14 dni 55,4; 28 dni **49,8**) — koniec sezonu: 14–17.12 po 112–179, od 21.12 po 3–18; ChatGPT 35 z 59, Empik 4 (tydzień temu 386), TD 0 transakcji w 7 dniach, 4 = 903 (odczyt z 06.11, 52 dni). **Fala 22.12 19–20 UTC: 472 kliknięcia spoza PL z `/nowosci/` i `/wycofania/` przeszły jako human** (ME 214 → Performers pokazuje 211 kliknięć w tygodniu przy 9 prawdziwych) — przed regułą; **od 27.12 reguła odrzuciła 162** (95 + 67). Boty 14 417 (38 367). Google 6 / 332 (6 / 494). Build 10 197 hubów, sitemapa 2 593; kolejka 773 zaindeksowane z 850. Inspekcja: 11391 i 43036 „unknown to Google", 10374 i `/zapowiedzi-lego-2027/` zeskanowane bez indeksu — ↻ pod pozycją 21.12 (10374), bez drugiego wpisu. Kontrola linków: 1 martwy (Lidl 10954 — Łowca sam skasował wpis, `fee7f99a`), Smyk 6/18 w blokadzie. Firecrawl: 13 636 z 15 029. Pozycje poniżej są nowe.
+
+**133 polskie kliknięcia do Smyka w 30 dniach (704 karty w `redirects.smyk`) idą wprost na `smyk.com/pl/pl/p/…` bez trackera Adtraction — sprawdzone 28.12 na produkcji (`/idz/smyk/10311` z refererem hubu, `x-tk-test`); Adtraction od początku pomiaru 0 transakcji, więc kamień 1 („trzy sieci") jest bez tego nieosiągalny.**
+**Mamy?** — tak, świadomie: decyzja Marka z 28.08.2026 w `afiliacje_rejestr.json` („LINKUJEMY BEZ PROWIZJI" — deeplink Adtraction gubił `trg=` w handoffie do netSalesMedia, klient lądował na stronie głównej Smyka); od tamtej pory bez ponownego testu.
+**Zrobić:** — w panelu Adtraction (generator linków, Smyk PL) wygenerować deeplink do karty `https://www.smyk.com/pl/pl/p/lego-botanicals-orchidea-kwiaty-10311-i7089503` i kliknąć raz we własnej przeglądarce: ląduje na karcie → „tak", Code owija cele z `redirects.smyk` w `src/worker.js` (po zgodzie, test jak 27.12); strona główna → „nie", Smyk dostaje w rejestrze i tabeli EPC stały status „bez prowizji", kamień 1 liczymy dla dwóch sieci.
+**Kto:** — Marek (panel Adtraction, decyzja)
+
+**Firecrawl ma 13 636 z 15 029 kredytów (odnowienie 23.12), ale automat `smyk-odswiez.mjs` (`DO_KIEDY_AUTO = '2026-12-31'`) wygasa za trzy dni, piątkowy odczyt Smyka (`trig_01SLg8WTqDmV7GW29RJKpgpG`) jest wyłączony od 14.12, a blokada Smyka trwa (kontrola linków 28.12: 6 z 18 kart w blokadzie) — od 05.01 wtorkowy Smyk przy blokadzie skończy się na 0 cen.**
+**Mamy?** — częściowo: Dane wt 29.12 przejdzie jeszcze z automatem; koszt jednego odczytu Smyka przez Firecrawl ok. 700 kredytów.
+**Zrobić:** — zgoda na `DO_KIEDY_AUTO = '2027-01-31'` (Code, jedna stała w `scripts/smyk-odswiez.mjs`) i włączenie piątkowego triggera od 02.01 (Kontroler) — ok. 5 600 kredytów miesięcznie; albo „tylko wtorek" (ok. 2 800), piątek zostaje wyłączony.
+**Kto:** — Marek (decyzja), potem Code (stała) i Kontroler (trigger)
+
+**SPRZECZNOŚĆ: `/zapowiedzi-lego-2027/` (zaktualizowano 10.12) nazywa 11392 Diuna: Szej-Hulud przeciekiem, a `sety.json` ma go jako potwierdzony — premiera 2027-01, polska cena katalogowa 669,99 zł (`swiezosc-tekstow.mjs` 28.12).**
+**Mamy?** — częściowo: dane i hub `/zestaw/11392/` poprawne, błąd tylko w tekście strony; 77094 i 30748 z plakietką „przeciek" są w `sety.json`, ale LEGO ich nie wystawiło — do rozstrzygnięcia przy okazji.
+**Zrobić:** — w `src/pages/zapowiedzi-lego-2027.md` przenieść 11392 z przecieków do potwierdzonych (669,99 zł, styczeń), sprawdzić 77094 i 30748 wobec `przecieki.json`, podnieść `zaktualizowano`.
+**Kto:** — Code (dane, strona)
 
 ## 2026-12-28 06:15 · RADAR · Do zrobienia
 
@@ -202,7 +221,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — jedna krótka forma o tym, co LEGO rozdaje w styczniu: 50038 przy progu kwotowym i 50029 przy konkretnym zestawie (Wieża zegarowa 11391) — dwa różne mechanizmy w tym samym tygodniu, więc czytelnik musi wiedzieć, że progu 160 euro nie zbiera się na kasę biletową.
 **Kto:** — Piotr (tekst)
 
-
 ## 2026-12-27 14:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0103 Aktualności — Stoisko z gorącą czekoladą 40776 gratis i podwójne punkty Insiders: https://tylkoklocki.pl/artykuly/stoisko-z-goraca-czekolada-40776-gratis-na-lego-pl-i-podwojne-punkty/ ; 0104 Aktualności — nieoficjalnie 50029 Kasa biletowa jako upominek do 11391: https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-50029-kasa-biletowa-ma-byc-upominkiem-do-wiezy/ ; oraz 25 kart P07 (18 nadpisanych nowszą wersją, 7 nowych; 40743 — seria z katalogu: Seasonal). Commit `dce5026`, repo tekstów `29b9c96` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
@@ -234,7 +252,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — dopisać do tekstu o 11391 (albo zrobić krótką formę) informację, co dokładnie dostaje kupujący 1 stycznia: 237-elementowy pawilon z kasą biletową, tylko przy zakupie modularu w sklepie LEGO, bez progu kwotowego. Przy zestawie za 1119,99 zł to realny argument „kup u LEGO, nie w markecie".
 **Kto:** — Piotr (tekst)
 
-
 ## 2026-12-26 21:52 · CODE · Skrzynka tekstów Piotra — 9 recenzji ze zdjęciami
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Piotr wrzucił 9 recenzji (014, 016–023) z 5 zdjęciami każda (45 zdjęć). **Nowa:** Recenzje 014 — 11506 Bujające się roślinki: https://tylkoklocki.pl/artykuly/lego-11506-bujajace-sie-roslinki-recenzja/. **Aktualizacje** (ten sam adres, data publikacji zachowana, `zaktualizowano: 2026-12-26`): 016 Creeper 21276, 017 Pokój Autumn 42646, 018 Wehikuł czasu 77256, 019 Domek na kempingu 42682, 020 Darth Vader 75461, 021 Maszyna do pisania 31169, 022 Bolid F1 Alpine 77248, 023 Hogwart skrzydło szpitalne 76463. Commit `f5232fa`, repo tekstów `a350800`. Przed publikacją sprawdzone, że w tych 8 tekstach jedyną zmianą z sesji była galeria producenta w 77256 (`d863dc2`) — nadpisanie ją usunęło, przywrócona w `9702520`. Powiadomienie wysłane (same linki).
@@ -263,7 +280,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Lekcja o własnych danych (do RUNBOOK-a, jeśli Kontroler uzna).** Zabrałem się dziś za dopisanie przecieków LOTR 2027 jako „luki", bo grep po rejestrze nic nie znalazł. Nie znalazł, bo szukałem ciągu `ierscien` bez znaków diakrytycznych, a w danych stoi „Pierścieni". Rejestr ma te zestawy od września i października. **Zasada: szukanie po polskich danych normalizuje diakrytyki — inaczej samo produkuje fałszywe luki.** Sprawdziłem przy okazji domniemany duplikat wpisu o Helmowym Jarze (jeden bez numeru, drugi z 11399) — stary wpis już w opisie odsyła do nowszego, więc niczego nie ruszam.
 **Kto:** — Code — wykonane (zapisane w bazie konkurencji).
 
-
 ## 2026-12-25 21:52 · CODE · Skrzynka tekstów Piotra — 0102 do poprawki
 
 Źródło: GitHub. 0102 Historyczne (LEGO Castle 1978–1992, 8 zdjęć) **nie opublikowany**: importer odrzucił znacznik `[zobacz artykuł o LEGO 375 – link wewnętrzny]` (akapit 13) — artykułu o żółtym zamku 375 jeszcze nie ma, a importer nie zna takiego znacznika. Pliki w `do-poprawki/` z uwagami (repo tekstów `1f33a01`), powiadomienie o błędzie wysłane do Piotra i Marka. Do wyboru: Piotr usuwa znacznik (albo zostawia samo zdanie bez nawiasu) i wrzuca ponownie, albo sesja Code publikuje bez znacznika po zgodzie Marka.
@@ -281,7 +297,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Do decyzji: tytuł tekstu Piotra.** Nagłówek obiecuje „zamek Bowsera i Emerald City za pół ceny", a obu zestawów nie da się dziś kupić. W treści jest już aktualizacja, ale tytuł idzie do wyszukiwarki i do kolejki indeksacji. Nie zmieniam go sam, bo przepisanie tytułu opublikowanego tekstu to decyzja redakcyjna i SEO-wa, nie poprawka cenowa.
 **Kto:** — Marek (decyzja) / Piotr (tekst)
 
-
 ## 2026-12-24 14:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano 0101 Aktualności — wyprzedaż na LEGO.pl do 31 grudnia (5 zdjęć): https://tylkoklocki.pl/artykuly/wyprzedaz-na-lego-pl-do-31-grudnia-114-zestawow-taniej-o-20-50-zamek/ — commit `c2eef6d`, repo tekstów `f5a9441` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
@@ -293,7 +308,6 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 **Zrobić:** — potwierdzić deal w panelu (`deale_potwierdzone.json`), żeby oferta pokazała się na stronie — albo skorygować RRP 779,99, jeśli uznajemy go za nierynkowy; przy −74% w regularnym sklepie decyzja jest pilna, bo zapas może zejść w dni
 **Kto:** — Marek (decyzja, panel)
 ↻ 2026-12-25: okno 199 zł w ME zamknęło się po jednym dniu — karta wróciła na 309 zł; w zamian Allegro zeszło na 278 zł (−64%, nadal na sicie). Minimum 199 zł z 24.12 zostaje w ceny_baza.
-
 
 ## 2026-12-24 06:20 · RADAR · Do zrobienia
 
@@ -324,7 +338,6 @@ Decyzji Marka nie trzeba: audyt rozstrzygnął sam, a mechanizm sekcji A audytu 
 
 **Drobne:** `sety.json` mówił przy 43036, że „polskiej ceny katalogowej LEGO jeszcze nie podało", a listing z 24.12 pokazuje przedsprzedaż po **126,99 zł** — tyle samo, co tekst Piotra opublikowany dziś rano. Zdanie poprawione; do rejestru write-once cena wejdzie normalną ścieżką po 1 stycznia, bo `--rrp` pomija pozycje „Wkrótce dostępne". Drugie drobne: `oferty_feed.json._meta.zaktualizowano` nadal pokazuje 2026-12-11, bo `lego-ceny.mjs` tego pola nie rusza.
 
-
 ## 2026-12-23 14:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0100 Premiery — LEGO Editions 43036 Lamine Yamal (5 zdjęć): https://tylkoklocki.pl/artykuly/lego-editions-43036-lamine-yamal-pilkarskie-momenty-oficjalnie-diorama/ oraz Recenzje 038 — LEGO Technic 42232 Koenigsegg Sadair's Spear (5 zdjęć): https://tylkoklocki.pl/artykuly/lego-42232-koenigsegg-sadairs-spear-megacar-recenzja/ — commit `3ee5c6b`, repo tekstów `b847b14` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
@@ -353,7 +366,6 @@ Decyzji Marka nie trzeba: audyt rozstrzygnął sam, a mechanizm sekcji A audytu 
 **Kto:** — Piotr (tekst)
 → zamknięte 2026-12-24: tekst jest — `src/pages/artykuly/lego-editions-43036-lamine-yamal-pilkarskie-momenty-oficjalnie-diorama.md` wszedł do repo dziś rano.
 
-
 ## 2026-12-22 14:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano 0098 Historyczne — 10 lat LEGO BrickHeadz (6 zdjęć): https://tylkoklocki.pl/artykuly/10-lat-lego-brickheadz-od-batmana-za-9-99-dolara-do-jubileuszowej/ — commit `7d76be6`, repo tekstów `007a0cb` (pliki w opublikowane/). Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
@@ -361,13 +373,13 @@ Decyzji Marka nie trzeba: audyt rozstrzygnął sam, a mechanizm sekcji A audytu 
 ## 2026-12-22 · CODE · Zrzuty Empiku i x-komu z 22.12
 
 Zrzuty od Marka (przeglądarka) zaimportowane. **Empik:** 5602 pozycji → 4833 cen; w feedzie 190 nowych ofert, 2994 zmiany cen, 483 oferty zdjęte (brak w zrzucie); `sety.json` 1229 ofert; 1 nowe minimum (40896, 398 zł). `redirects.empik` 5267 → 5025 (187 nowych adresów, 117 zaktualizowanych, 429 kart zniknęło z oferty → wyszukiwarka). **x-kom:** 496 pozycji, z czego 204 niedostępne (przedświąteczne braki) → 285 cen; 95 zmian, 193 oferty zdjęte. `redirects.xkom` 562 → 496 (67 kart zniknęło z listingu; niedostępne zostają z linkiem). Historia cen +3958 wpisów. `kontrola-rrp`: bez nowych rozbieżności (44 puste wpisy katalogu i podejrzane ceny były przed importem). Zamyka pozycję Kontrolera z 21.12 „zrzut Empiku i x-komu dziś albo jutro".
+
 ## 2026-12-22 05:15 · SCOUT · Do zrobienia
 
 **Styczniowa fala Spider-Mana jest kompletna: cztery nowe zestawy na 1 stycznia 2027 — 67022 Logo Spider-Mana 3 (480 elementów, 54,99 euro, 12+), 67004 Epicki pojedynek: Spider-Man kontra Zielony Goblin (240, 29,99 euro, 9+), 67002 Mech Szkarłatnego Pająka kontra Lasher (146, 14,99 euro, 6+) i 67001 Spider-Man kontra Demogoblin (82, 9,99 euro, 6+).**
 **Mamy?** — tak po stronie danych: wszystkie cztery w `sety.json` z hubami, liczbami elementów, cenami euro i wiekiem; polskich cen katalogowych LEGO jeszcze nie podało. Tekstu o tej fali nie ma — jest tylko wcześniejszy 0089 o parze 11222/11223 dla najmłodszych.
 **Zrobić:** — tekst o powrocie trylogii Raimiego w klockach: 67004 odtwarza walkę na moście Queensboro z filmu z 2002 roku, 67022 to godło ze „Spider-Mana 3”, a Zielony Goblin dostał nowy element maski bliższy filmowej masce Willema Dafoe. Dwa pozostałe numery (67001, 67002) sięgają po postacie komiksowe i wchodzą do tekstu jako tańsze alternatywy.
 **Kto:** — Piotr (tekst)
-
 
 ## 2026-12-21 09:52 · CODE · Skrzynka tekstów Piotra
 
@@ -387,21 +399,25 @@ Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — nie: zrzut idzie z przeglądarki Marka (skill `klocki-zrzuty-tygodniowe`); Przypomnienie 08:15 odpaliło oba poniedziałki.
 **Zrobić:** — zrzut Empiku i x-komu dziś albo jutro, zanim Empik zdejmie świąteczne przeceny; w styczniu wrócić do poniedziałków.
 **Kto:** — Marek (przeglądarka)
+→ zamknięte 28.12.2026 (Kontroler): zrzut zrobiony 22.12 (`b7baaec`): Empik 4 833 cen, x-kom 285; `redirects.empik` 5 267 → 5 025, `redirects.xkom` 562 → 496 (wyjątki od append-only). Wpis CODE z 22.12 wyżej.
 
 **Runner Wycofań 21.12 odpalił o 06:10 (SUCCEEDED), ale po raz pierwszy od 30.11 nie zostawił commita (30.11, 07.12, 14.12 — po jednym); `wycofania.json` ma stan z 14.12.**
 **Mamy?** — częściowo: nie wiadomo, czy przebieg nie znalazł zmian, czy padł — prompt nie każe zostawiać śladu przy pustym dniu.
 **Zrobić:** — zajrzeć do rozmowy sesji Wycofań z 21.12; jeśli pusty przebieg — dopisać do promptu linię „przy zerze zmian wpis `## <data> · WYCOFANIA · Bez zmian` w dzienniku".
 **Kto:** — Marek (panel)
+→ zamknięte 28.12.2026 (Kontroler): przebieg 28.12 06:10 zostawił commit `3169953` (263 zmiany w `wycofania.json`) — runner działa; pojedynczy pusty przebieg bez powtórki nie jest pozycją (jak 23.11 przy Dane wt). Linia o pustym dniu w prompcie zostaje jako pomysł, nie zadanie.
 
 **Hub `/zestaw/10374/` — najczęściej klikany w tygodniu (32 kliknięcia do Empiku, 42 wejścia z ChatGPT) — ma w Google status „zeskanowany, niezindeksowany" od 04.12; `kolejka-indeksacji.mjs` go nie zgłasza, bo bierze tylko adresy ze swojej listy.**
 **Mamy?** — częściowo: ruch z ChatGPT nie zależy od indeksu, ale na frazę „lego 10374" nie ma nas w Google.
 **Zrobić:** — w `scripts/kolejka-indeksacji.mjs` dopisać regułę: huby z ≥10 polskimi kliknięciami w 7 dniach (`kliki-raport.mjs`, `top_sety`) sprawdzać API i zgłaszać, gdy nie są zindeksowane; dziś 10374 ręcznie do kolejki.
 **Kto:** — Code (skrypt)
+↻ 2026-12-28 (Kontroler): nadal aktualne — reguła w `kolejka-indeksacji.mjs` nie weszła, 10374 nie było w zgłoszeniach 21–28.12 (API 28.12: nadal „Crawled – currently not indexed”, crawl 04.12). Do tego hub 11391 Wieża zegarowa i 43036 Yamal — „URL is unknown to Google” 4 dni przed premierą, a `/zapowiedzi-lego-2027/` niezaindeksowany od 29.11. Decyzja 2 w raporcie 28.12.
 
 **Smyk: 144 polskie kliknięcia w 30 dni (85 w tygodniu — drugi sklep po Empiku) i zero transakcji Adtraction od początku pomiaru; rejestr afiliacji mówi „linkujemy wprost na kartę produktu, bo deeplink Adtraction nie dowozi" — czyli kliknięcia do Smyka mogą iść bez trackingu afiliacyjnego.**
 **Mamy?** — częściowo: Adtraction API odpowiada (0 transakcji), linki Smyka w `redirects.smyk` to adresy kart z `?utm_source=…`? — do sprawdzenia, czy przechodzą przez tracker Adtraction.
 **Zrobić:** — sprawdzić w `src/data/redirects.json` i w `afiliacje_rejestr.json` (`smyk`), czy link `/idz/smyk/<nr>` prowadzi przez tracker Adtraction, czy prosto na smyk.com; jeśli prosto — 144 kliknięcia miesięcznie idą bez prowizji i trzeba to naprawić albo opisać w rejestrze jako świadomą decyzję.
 **Kto:** — Code (dane, rejestr)
+→ zamknięte 28.12.2026 (Kontroler): sprawdzone na produkcji 28.12 (`x-tk-test`, referer hubu): `/idz/smyk/10311` → wprost `smyk.com/pl/pl/p/…`, bez trackera; to świadoma decyzja Marka z 28.08.2026 zapisana w `afiliacje_rejestr.json` („LINKUJEMY BEZ PROWIZJI” — deeplink Adtraction gubił produkt w handoffie do netSalesMedia). Smyk w tabeli EPC = bez prowizji z definicji, jak LEGO.com; ponowny test deeplinku to decyzja 1 w raporcie 28.12.
 
 ## 2026-12-21 07:05 · RADAR · Do zrobienia
 
@@ -409,6 +425,7 @@ Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — tak, liczba jest sprawdzona dziś; czego nie mam, to rozbicia zużycia na zadania — API podaje tylko saldo.
 **Zrobić:** — przez dwa dni **nie uruchamiać pełnego listingu LEGO.pl**: przy 60 kredytach przerwie się w połowie i zostawi dane w gorszym stanie niż teraz. Test regresji parsera robi się bez kredytów (RUNBOOK „Czwarta pułapka": zapisany markdown działu wyprzedaży + `node scripts/parser-legopl.mjs`), więc poprawkę da się domknąć przed odnowieniem i puścić zaciąg 23.12.
 **Kto:** — Code (Dane wt), Marek (jeśli jednak dokupujemy kredyty)
+→ zamknięte 28.12.2026 (Kontroler): pula odnowiona 23.12 10:49 UTC — 28.12 08:40 UTC `/v2/team/credit-usage` pokazuje 13 636 z 15 029 kredytów (plan większy niż dotychczasowe 5 000); listing LEGO.pl puszczony przez Radar 24.12 po naprawie parsera (`fb5dae7`).
 
 ## 2026-12-20 22:05 · SKRZYNKA · 50 kart P07 + poprawka 0095 (GitHub)
 
@@ -423,6 +440,7 @@ Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez w
 **Zrobić:** — decyzja o opisie wiersza Allegro w tabelach cen: czy nie oznaczyć go jako „oferta z programu partnerskiego", tak jak Ceneo jest oznaczone jako porównywarka i wyłączone z „najniższej ceny". Skala tych trzech przypadków (290 zł na Rivendellu, blisko tysiąc na Wieży) jest za duża, żeby czytelnik, który porówna naszą tabelę z Allegro, uznał ją za wiarygodną.
 **Kto:** — Marek (decyzja), potem Code (komponent)
 ↻ 2026-12-21 (Kontroler): decyzja 3 w raporcie 21.12 — propozycja: dopisek przy wierszu Allegro w `TabelaCen` „oferta z programu partnerskiego — na Allegro bywa taniej", bez wyłączania z najniższej ceny.
+↻ 2026-12-28 (Kontroler): nadal aktualne — decyzja 3 z raportu 21.12 (dopisek „oferta z programu partnerskiego” przy wierszu Allegro w `TabelaCen`) bez odpowiedzi.
 
 ## 2026-12-20 05:15 · SCOUT · Do zrobienia
 
@@ -531,6 +549,7 @@ Raport: `materialy/kontroler-2026-12-21.md` (PDF u Marka). Mail „Zadania bez w
 **Zrobić:** — poprawić `scripts/parser-legopl.mjs` według RUNBOOK „Czwarta pułapka" (prawdopodobnie LEGO.pl znów zmieniło format sklejonej ceny/etykiety na kafelku przecenionym) i puścić zaciąg ręcznie; test regresji bez kredytów opisany w tej samej sekcji RUNBOOK (zapisany markdown działu wyprzedaży + `node scripts/parser-legopl.mjs`).
 **Kto:** — Code
 ↻ 2026-12-22 (Dane wt): nadal aktualne, drugi tydzień z rzędu — ten sam objaw (dział wyprzedaży 0 z 44 kafelków na obu stronach, zero pozycji w promocji, rozrzucone braki 12–21 z 24 na zwykłych stronach katalogu). Nic nie wczytane drugi raz pod rząd; katalog i RRP u nas stoją na danych z 08.12.2026.
+→ zamknięte 28.12.2026 (Kontroler): Radar 24.12 naprawił parser (piąta pułapka: etykiety `Price`/`Sale Price` sklejone z kwotami, `fb5dae7`) i puścił pełny zaciąg — 1 510/1 510 kafelków, 66 stron, bez alarmu; oferty LEGO.com w feedzie z 24.12 (1 149). Następny Dane wt 29.12 powinien przejść bez alarmu.
 
 ## 2026-12-15 05:20 · SCOUT · Do zrobienia
 
@@ -565,6 +584,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Zrobić:** — w `scripts/diagnoza.mjs` (ok. linii 462) czytać `data.remainingCredits ?? data.remaining_credits`; `smyk-odswiez.mjs` dostał tę poprawkę dziś.
 **Kto:** — Code (skrypt)
 ↻ 2026-12-21 (Kontroler): nadal aktualne — diagnoza 21.12 znów „firecrawl: ok" bez liczby (ręcznie: 29 kredytów).
+↻ 2026-12-28 (Kontroler): nadal aktualne — `diagnoza.mjs` 28.12 dalej „firecrawl: ok” bez liczby; ręcznie `/v2`: 13 636 z 15 029.
 
 **`swiezosc-tekstow.mjs` liczy datę przedsprzedaży (71054: „11 grudnia 2026" — start przedsprzedaży, premiera 1.01.2027) i datę cen (77259: „ceny z grudnia 2026") jako datę wejścia do sprzedaży — dwa z siedmiu tygodniowych alarmów o datach premier to fałszywe trafienia parsera.**
 **Mamy?** — częściowo: pięć pozostałych (80122/80123, 11381, 43332, 75467) to prawdziwe rozjazdy między plikami.
@@ -580,6 +600,7 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Kto:** — Marek
 ↻ 2026-12-21: nadal aktualne — trzecia martwa karta MediaMarkt (410): 10473 Wóz strażacki z wężem i strażakiem (`materialy/kontrola-linkow-2026-12-21.md`); po zgodzie do skasowania będą już trzy wpisy.
 ↻ 2026-12-21 (Kontroler): drugi tydzień bez decyzji — trzy martwe karty (21034, 60373, 10473) wiszą w hubach; decyzja 2 w raporcie 14.12, dziś powtórzona jako pozycja.
+↻ 2026-12-28 (Kontroler): nadal aktualne — bez decyzji trzeci tydzień; w próbie 28.12 (150 linków) MediaMarkt 4/4 żywe — trzy martwe (21034, 60373, 10473) nie wylosowane, wpisy stoją.
 
 ## 2026-12-14 07:05 · RADAR · Do zrobienia
 
@@ -608,10 +629,6 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Kto:** — Code (dane), ewentualnie Cowork (przeglądarka), jeśli Firecrawl nie wejdzie na karty „Wkrótce dostępne”
 ↻ 2026-12-17 (Scout): nadal aktualne, ale zadanie jest mniejsze, niż wyglądało — **większość tych cen już mamy w repo**. Sprawdzenie dzisiaj: 120 wpisów z premierą w 2027 roku ma w `sety.json` ofertę ze sklepu LEGO (zaciąg z 08.12, np. 11391 za 1119,99 zł, 21604 za 174,99 zł, 31404 za 174,99 zł), a mimo to `cena_katalogowa` zostaje pusta, bo `rrp_potwierdzone.json` (1180 wpisów) nie ma ani jednego numeru z tej fali — sprawdzone na 11391, 11046, 21604, 31404, 42248, 43057, 11394, 31222, 67021, 11518 i 11392. Sam tych cen nie przepisuję: RUNBOOK ma regułę „RRP = priceBefore, gdy trwa promocja” i pamięć po 119 błędnych cenach, więc promowanie oferty na cenę katalogową jest dokładnie tym, co wtedy zawiodło. **Zrobić zamiast tego:** przepuścić styczniową falę przez `wczytaj-rrp.mjs` (ścieżka Dane wt) albo potwierdzić te 120 cen u źródła i wpisać do `rrp_potwierdzone.json` — wtedy huby dostaną ceny bez ruszania `sety.json`.
 
-## 2026-12-13 21:55 · SKRZYNKA · Tekst 0090 (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit e7520c2, powiadomienie wysłane, źródło z 3 zdjęciami w opublikowane/.** https://tylkoklocki.pl/artykuly/lego-botanicals-11518-zakochane-roslinki-dwie-doniczki-z-buzkami/ — bez problemów i uwag importera.
-
 ## 2026-12-13 07:05 · RADAR · Do zrobienia
 
 **faniklockow.pl · 12.12** — trzy „Okazje cenowe" w jeden dzień, wszystkie o Media Expercie: 11370 za 829 zł (−30%), 77073 za 279 zł (−33%), 77093 za 368 zł (−29%); przy dwóch piszą „historycznie najtańsza oferta" i podają to jako „promocja pojawiła się właśnie".
@@ -628,13 +645,6 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — od dziś tak: odcisk struktury promoklocki (czternaście kategorii menu plus tag kalendarzy adwentowych, bez sekcji Black Friday) siedzi **w bazie konkurencji**, nie w plikach tymczasowych.
 **Zrobić:** — zrobione; kolejne przebiegi porównują z tą listą w `obserwacje_strategiczne`, a nie z plikiem w `/tmp`.
 **Kto:** — Code (zrobione)
-
-## 2026-12-12 14:55 · SKRZYNKA · 0088, 0089 i recenzja 033 (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit c452da8, powiadomienie wysłane, źródła (z 7 zdjęciami) w opublikowane/.** Bez problemów i uwag importera.
-- 0088 Aktualności: https://tylkoklocki.pl/artykuly/wlasciciele-lego-przejma-calosc-merlin-entertainments-parki-legoland/
-- 0089 Premiery: https://tylkoklocki.pl/artykuly/lego-spidey-11222-i-11223-monster-truck-kontra-zielony-goblin/
-- Recenzja 033: https://tylkoklocki.pl/artykuly/lego-21272-ring-w-lesnym-dworze-recenzja/
 
 ## 2026-12-12 08:00 · ŁOWCA · Do zrobienia
 
@@ -656,24 +666,6 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — tak, i to sprawdziłem liczbowo: osiem numerów, które wymienili (10300, 10357, 11370, 11379, 11386, 21066, 21594, 31215), ma u nas **dokładnie te same ceny ME z datą 11.12** — 619, 469, 829, 369, 639, 348, 115 i 579 zł. Tabele na hubach pokazują to samo co ich tekst, bez opóźnienia.
 **Zrobić:** — zrobione: z ich zestawienia wziąłem jedną rzecz, której nie mieliśmy — gratis [43018 Lionel Messi](/zestaw/43018/) przy zakupach od 2000 zł — i **potwierdziłem go na stronie akcji Media Expert**, nie z ich wpisu: próg 2000 zł na zestawy LEGO, do 31.12 godz. 23:59 albo do wyczerpania zapasów, z wyłączeniem OUTLETU i ofert innych sprzedawców niż ME. Dopisane do [kalendarza](/kalendarz-promocji-lego/#grudzien-me-gratis) z porównaniem do progu 330 zł na LEGO.com.
 **Kto:** — Code (zrobione)
-
-## 2026-12-11 14:55 · SKRZYNKA · 0087 nowy, 0052 zaktualizowany (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit 4c1507e, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
-- Nowy: 0087 https://tylkoklocki.pl/artykuly/nieoficjalnie-bricklink-ma-sie-przeniesc-z-kalifornii-do-danii/
-- Zaktualizowany: 0052 https://tylkoklocki.pl/artykuly/nieoficjalnie-30-seria-minifigurek-lego-71054-w-styczniu-2027-rycerz/ — z przecieku na oficjalną zapowiedź (LEGO.pl: 16,79 zł, od 1 stycznia 2027). Adres zostaje stary (ze słowem „nieoficjalnie”), żeby nie gubić zaindeksowanej strony; strona nie miała poprawek sesji.
-
-**71054 w danych nie nadąża za tekstem**
-**Mamy?** — częściowo: tekst mówi „oficjalnie, 16,79 zł”, a `przecieki.json` ma wpis 71054 z pewnością „niska” bez rozstrzygnięcia, w `sety.json` brak ceny katalogowej
-**Zrobić:** — rozstrzygnąć przeciek 71054 (potwierdzony) i dopisać cenę katalogową 16,79 zł w `sety.json` po sprawdzeniu karty LEGO.pl
-**Kto:** — Scout (następny przebieg)
-→ zamknięte 2026-12-20: `sety.json` ma 16,79 zł, 9 elementów i wiek 6+, przeciek 71054 rozstrzygnięty jako potwierdzony (pewność bez zmian), opisy przepisane na dwanaście postaci i premierę 1 stycznia 2027.
-
-## 2026-12-11 08:55 · SKRZYNKA · 0086 nowy, 0085 zaktualizowany (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit 3896c18, powiadomienie wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
-- Nowy: 0086 Historyczne https://tylkoklocki.pl/artykuly/lego-6285-black-seas-barracuda-piracki-statek-z-1989-roku-do-ktorego/ (5 zdjęć)
-- Zaktualizowany: 0085 https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/ — polska nazwa „edycja kolekcjonerska”, cena 669,99 zł, 3 zdjęcia, nowy opis i tytuł SEO; adres bez zmian, strona nie miała poprawek sesji.
 
 ## 2026-12-11 07:05 · RADAR · Do zrobienia
 
@@ -706,13 +698,6 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Kto:** — Piotr (tekst)
 ↻ 2026-12-20: nadal aktualne — dla 71054 dane są już komplet (16,79 zł, 9 elementów, 6+, dwanaście postaci, premiera 1 stycznia 2027), więc tekst o tej serii można pisać od ręki; 71055 dalej bez ceny, wieku i składu.
 
-## 2026-12-10 08:55 · SKRZYNKA · 0080 i 0084–0085 nowe; 0081–0083 i 032 zaktualizowane (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commity e37c2de i 9f08000, dwa powiadomienia wysłane, źródła w opublikowane/.** Bez problemów i uwag importera.
-- Nowe: 0080 Porównania https://tylkoklocki.pl/artykuly/zwierzeta-lego-zabawka-3-w-1-czy-model-na-polke-lew-koale-wydry/ · 0084 https://tylkoklocki.pl/artykuly/lego-editions-43057-kalendarz-tygodnia-wyscigowego-f1-2027-oficjalnie/ · 0085 https://tylkoklocki.pl/artykuly/lego-marvel-67021-doctor-doom-collectors-edition-oficjalnie-figura/
-- Zaktualizowane (adresy bez zmian, `zaktualizowano` 10.12; strony nie miały poprawek sesji): 0081 — termin akcji 40904 z 17 na 16 grudnia; 0082 — polska nazwa „Szczeniak buldoga francuskiego” i cena 579,99 zł, 3 zdjęcia; 0083 — cena 979,99 zł, 3 zdjęcia; recenzja 032 — 3 zdjęcia.
-- Push przenosin w repo tekstów odrzucony raz (Piotr w tym czasie wrzucił 0084/0085) — rebase i ponowny push bez konfliktu, potem 0084/0085 opublikowane w tym samym przebiegu.
-
 ## 2026-12-10 07:05 · RADAR · Do zrobienia
 
 **Nawyk z 08.12 zadziałał po raz drugi: Harry Potter wyszedł z przecieków.** Scout wziął dziś tę falę — [76483 Pierwszy rok w zamku Hogwart](/zestaw/76483/) (773 elementy) i [76479 Harry poznaje Zgredka](/zestaw/76479/) (102) są w `sety.json` z oficjalnymi nazwami.
@@ -736,18 +721,6 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — tak po stronie danych: `sety.json` i hub `/zestaw/43057/`, bez polskiej ceny; tekstu nie ma.
 **Zrobić:** — krótka forma o kalendarzu; konkret do środka: to czwarty format F1 w naszych danych (kalendarz, bolidy Editions 43058 i 43059, kolekcjonerskie bolidy 71055, Speed Champions) i jedyny zestaw ze styczniowej fali z zapowiedzianym końcem sprzedaży już po roku.
 **Kto:** — Piotr (tekst)
-
-## 2026-12-09 14:55 · SKRZYNKA · Teksty 0081–0083 i recenzja 032 (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit bc0cefc, powiadomienie wysłane, źródła przeniesione do opublikowane/ (bez zdjęć).** Bez problemów i uwag importera.
-- 0081 Aktualności: https://tylkoklocki.pl/artykuly/swiateczny-piernikowy-lampion-40904-gratis-na-lego-pl-od-330-zl/
-- 0082 Premiery: https://tylkoklocki.pl/artykuly/lego-icons-11394-mlody-buldog-francuski-oficjalnie-1417-elementow/
-- 0083 Premiery: https://tylkoklocki.pl/artykuly/lego-art-31222-vincent-van-gogh-kwitnacy-migdalowiec-oficjalnie/
-- Recenzja 032: https://tylkoklocki.pl/artykuly/lego-42704-grand-hotel-w-miescie-heartlake-recenzja/
-
-## 2026-12-09 · CODE · Raporty runnerów także na Gmail Piotra (+piotr)
-
-**Piotr „nie dostał żadnych maili”. Log Resend: wszystkie raporty (Radar, Scout, Łowca, Kontroler, Opublikowane) mają status delivered, w tym dzisiejszy Radar o 06:58 — ale raporty runnerów szły tylko na `piotrmaculewicz@interia.pl`.** Monitoring Piotra (jego Claude) czyta Gmail `tylkoklockiblog+piotr@gmail.com`, a tam trafiały wyłącznie maile skrzynki tekstów (klucz `teksty`). Od dziś `+piotr` jest też w kluczach promocje, nowosci, wycofania, konkurencja i kontroler w `src/data/raporty_mail.json` — działa od następnego przebiegu każdego runnera. Jeśli Piotr nie widzi też maili na Interii, mimo statusu delivered leżą najpewniej w jego spamie (nadawca `raporty@tylkoklocki.pl`).
 
 ## 2026-12-09 07:10 · RADAR · Do zrobienia
 
@@ -778,20 +751,6 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Zrobić:** — sprawdzić w aplikacji Insiders na telefonie, co dokładnie pokazuje nowa lista EOL (czy są numery i daty, czy można ją wyeksportować) i zrzucić to tutaj albo do panelu; jeśli lista jest pełna, staje się najlepszym źródłem dla poniedziałkowego runnera Wycofań.
 **Kto:** — Marek (telefon), potem runner Wycofania
 
-## 2026-12-08 14:55 · SKRZYNKA · Tekst 0078 — aktualizacja ze zdjęciami (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit 122c568, powiadomienie wysłane.** Piotr dosłał 0078 z trzema zdjęciami (grafika programu, karta w aplikacji, 40914 Szafa grająca) i podpisem „Zdjęcia: © The LEGO Group”; treść bez innych zmian, artykuł nie miał poprawek sesji od publikacji. Data 08.12 zostaje, `zaktualizowano` 08.12, okładka z pierwszego zdjęcia. https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/
-
-## 2026-12-08 · CODE · Radar konkurencji przeniesiony na 06:53
-
-**Prośba Piotra (przez Marka): raport Radaru ma być w skrzynce przed jego porannym monitoringiem, żeby szkice aktualności zdążyły na pierwszą rundę publikacji.** Cron `CRON_TZ=Europe/Warsaw 53 6 * * *` (było `0 8 * * *`), nazwa „LEGO 06:53 — Radar konkurencji”. Okno 06:45–07:30 jest wolne od innych runnerów LEGO (Wycofania pon 06:10 i Dane wt 05:30 kończą się przed 06:00; Harmonogram pon 07:45 to osobna sesja); Radar trwa 5–15 min, więc mail przyjdzie ok. 07:00–07:10. Pierwszy przebieg w nowej godzinie: 09.12. Blok HARMONOGRAM w `materialy/zadania-cykliczne.md` przepisze poniedziałkowy odczyt z konta. Również dziś: tytuł SEO tekstu 0079 skrócony do 59 znaków (83be19b).
-
-## 2026-12-08 08:55 · SKRZYNKA · Teksty 0078 i 0079 (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit a164618, powiadomienie wysłane, źródła (0079 z 5 zdjęciami) przeniesione do opublikowane/.**
-- 0078 Poradniki: https://tylkoklocki.pl/artykuly/lego-insiders-jak-dziala-program-i-kiedy-punkty-naprawde-sie-oplacaja/
-- 0079 Premiery: https://tylkoklocki.pl/artykuly/lego-icons-11391-wieza-zegarowa-oficjalnie-modular-na-20-lecie-serii/ (uwaga importera: tytuł SEO 61 znaków przy limicie 60)
-
 ## 2026-12-08 08:10 · RADAR · Do zrobienia
 
 **faniklockow.pl · 07.12** — oficjalna zapowiedź 11391 Wieża Zegarowa, kolejnego budynku modularnego.
@@ -815,10 +774,6 @@ Raport: `materialy/kontroler-2026-12-14.md` (PDF u Marka). Mail „Zadania bez w
 **Mamy?** — tak po stronie danych: wszystkie dziesięć w `sety.json` z hubami, wiekiem (trzy zestawy 1+, siedem 2+) i ceną w euro; tekstu nie ma. Lista do opisania czeka w panelu (panel.tylkoklocki.pl/opisy#nowosci).
 **Zrobić:** — tekst o fali DUPLO 2027 pod rodziców najmłodszych dzieci; wątek, który sam się prosi: trzy zestawy mają oznaczenie **1+** (11098 wieża do liczenia, 11100 zabawka do kąpieli, 30737 kaczuszka), czyli półka dla rocznych dzieci urosła, a 11093 wprowadza do DUPLO kierowczynię z F1 ACADEMY obok kierowcy F1.
 **Kto:** — Piotr (tekst)
-
-## 2026-12-07 14:55 · SKRZYNKA · Recenzja 031 — LEGO 11509 Kwitnący kaktus (GitHub)
-
-**Źródło: repo tylkoklocki-teksty, commit d9ddedf, powiadomienie wysłane, źródło z 4 zdjęciami przeniesione do opublikowane/.** https://tylkoklocki.pl/artykuly/lego-11509-kwitnacy-kaktus-recenzja/ — bez problemów i uwag importera.
 
 ## 2026-12-07 10:05 · KONTROLER · Do zrobienia
 
@@ -851,10 +806,7 @@ Raport: `materialy/kontroler-2026-12-07.md` (PDF u Marka). Mail „Zadania bez w
 **Kto:** — Code (dane)
 ↻ 2026-12-14 (Kontroler): nadal aktualne — 43332, 75467, 77259 bez zmian; doszło 71054 (przedsprzedaż 11.12 wobec premiery 1.01 — ta sama klasa co 77259: parser nie odróżnia przedsprzedaży i cen od premiery).
 ↻ 2026-12-21 (Kontroler): nadal aktualne — doszły dwie z kart P07 z 20.12: 11391 (karta „4 stycznia 2027" wobec FAQ „1 stycznia") i 42248 (karta „4 stycznia" wobec `opis` „1 stycznia"); 4 stycznia to poniedziałek po premierze — karty Piotra podają najpewniej datę dostępności w sklepach, `opis` datę premiery LEGO. Razem 9 sprzeczności.
-
-## 2026-12-07 · CODE · Statystyki Google per strona /zestaw/ dla Piotra
-
-**Prośba Piotra (list do Marka 07.12, punkt b): wyświetlenia, kliknięcia i pozycja dla każdej strony `/zestaw/`, żeby w lutym porównać strony z nowymi opisami P07 ze starymi kartami.** Nowy `scripts/gsc-zestawy.mjs` (28 dni) — codziennie w zadaniu 09:17 (krok 3b). Panel: Statystyki → „Strony zestawów w Google” z CSV do pobrania; repo tekstów: `listy/gsc-zestawy-28dni.csv` + kopia co poniedziałek w `listy/gsc-zestawy/`. Pierwszy odczyt (08.11–05.12): 92 strony z wyświetleniami, 538 wyświetleń, 1 kliknięcie; 89 z nich ma kartę P07. Przy okazji z listu, punkt a: importer z repo tekstów wgrywa karty z `--nadpisz`, więc przepisana karta z tym samym numerem zastępuje starą — bez zmian w obiegu.
+↻ 2026-12-28 (Kontroler): nadal aktualne — 28.12 bez zmian; 11391 i 42248 (karty P07 „4 stycznia” wobec `opis` „1 stycznia”) dalej w zestawieniu.
 
 ## 2026-12-07 08:10 · RADAR · Do zrobienia
 
@@ -1045,31 +997,6 @@ półka co 71888, więc jest z czym porównać w akapicie analitycznym).
 **Kto:** — Marek (decyzja)
 ↻ 2026-12-01 (Kontroler): Marek 01.12 zaakceptował decyzję 1 z raportu 30.11 (logowanie konektora); sesja Kontrolera nadal widzi konektor Firecrawl jako „wymaga logowania" — pozycję zamknie Radar albo Łowca po pierwszym działającym odczycie przez MCP.
 
-## 2026-11-30 10:05 · KONTROLER · Do zrobienia
-
-Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez właściciela — 30.11.2026" (id `01a22b9e`): 65 pozycji — Piotr 5, Marek 20, Code 39, Cowork 1 (tydzień temu 48; żadna z trzech decyzji z 23.11 bez odpowiedzi). Archiwum: 9 wpisów → `materialy/dziennik-archiwum-2026-11.md`. Kamienie: 1 = 2 z 3 (bez zmian; Performers 24 pending za 359,93 zł), 2 = 2 sklepy, 3 = **28,9/dzień** (7 dni, Black Friday; okno 28 dni **12,8**), 4 = 903 (odczyt z 06.11, 24 dni). Kliknięcia z Polski 202: huby 160, strona główna 35, artykuły 1, prezentowniki 0; ChatGPT 64%. Boty 4 509 → 5 453; reguła z 02.11 czwarty tydzień bez wyjątku. Zamknięte dziś przez Kontrolera 4 pozycje (5011174 — tekst 0058; INSIDERS10 i kupon Allegro — okna minęły; progi Cyber Monday — Radar rozstrzygnął; zrzuty 25.11). ↻ dopisane przy: Smyk (Radar 17.11), Messi (Łowca 17.11), panel GSC, kontrola w przeglądarce, 80122/80123, 11381, konwencja zamknięć Radaru. Pozycje poniżej są nowe.
-
-**Scout 30.11 odpalił się 05:05 (SUCCEEDED), ale do 09:33 nie zostawił commita — trzeci taki przebieg w listopadzie (15.11, 22.11, 30.11); w pozostałe dni commit „Scout: nowości" wchodzi 04:08–04:15 UTC.**
-**Mamy?** — częściowo: nie wiadomo, czy Scout nic nie znalazł (wtedy brak commita jest w porządku), czy przebieg padł po SUCCEEDED; prompt Scouta nie każe zostawiać śladu przy pustym dniu.
-**Zrobić:** — sprawdzić w sesji Scouta przebieg z 30.11; jeśli pusty dzień — dopisać do promptu jedną linię: przy zerze nowości wpis „## <data> · SCOUT · Bez nowości" w dzienniku, żeby Kontroler odróżniał pusty dzień od awarii.
-**Kto:** — Marek (panel)
-↻ 2026-12-07 (Kontroler): w tygodniu 01–07.12 Scout zostawił commit każdego dnia (7/7, fala 2027), więc 30.11 był najpewniej pustym dniem; zostaje tylko prośba o linię „Bez nowości" w prompcie — niska pilność.
-→ zamknięte 14.12.2026 (Kontroler): Scout zostawił commit każdego dnia od 01.12 (14/14); 30.11 był pustym dniem, linia „Bez nowości" w prompcie nie jest warta osobnej pozycji.
-
-**Hub `/zestaw/10698/` — najczęściej klikany hub tygodnia (10 kliknięć, 9 do Smyka przez ChatGPT) — ma ostatni crawl Google z 10.09 (81 dni); `/zestaw/42179/` (4 kliknięcia) z 27.10; kolejka indeksacji oznacza ODŚWIEŻENIE tylko dla hubów działów (`/serie/` 16 dni, `/prezentowniki/` 17 dni).**
-**Mamy?** — częściowo: huby zaindeksowane, ale Google trzyma wersję sprzed Black Friday; `kolejka-indeksacji.mjs` nie bierze hubów już zaindeksowanych.
-**Zrobić:** — w `scripts/kolejka-indeksacji.mjs` dopisać regułę ODŚWIEŻENIE także dla hubów `/zestaw/` z ≥3 polskimi kliknięciami w 7 dniach (lista z `kliki-raport.mjs`, `top_sety`) i crawlem starszym niż 30 dni; maks. 3 takie adresy dziennie, żeby nie wypychać nowych tekstów.
-**Kto:** — Code (skrypt)
-→ zamknięte 07.12.2026 (Kontroler): Google sam odwiedził 10698 03.12 (crawl po 84 dniach) i 21368 03.12; reguła ODŚWIEŻENIE dla klikanych hubów zostaje jako pomysł bez pozycji — kolejka ma dziś 15 adresów dziennie i limit GSC, nowe teksty mają pierwszeństwo.
-
-**Tekst `/artykuly/lego-botanicals-na-poczatek-2027-roku-piwonie-storczyk-galazki-wisni/`: 83 wyświetlenia w Google na pozycji 2,3 (fraza „lego piwonie" — 77 wyświetleń, pozycja 2,2) i 0 kliknięć w tygodniu 21–28.11.**
-**Mamy?** — częściowo: stoimy na podium, snippet nie zachęca — tytuł i opis nie mówią nic o piwoniach wprost (numer, cena, data), czego szuka ta fraza.
-**Zrobić:** — przejrzeć `title` i `description` tego tekstu pod frazę „lego piwonie" (numer zestawu 11532/11533, cena katalogowa, data premiery w opisie); bez zmiany treści.
-**Kto:** — Code (strona)
-↻ 2026-12-07 (Kontroler): nadal aktualne — tydzień 28.11–05.12: 28 wyświetleń na pozycji 2,9 (fraza „lego piwonie" 25, pozycja 2,8), nadal 0 kliknięć; wyświetlenia spadają, więc okno na poprawkę snippetu się zamyka.
-↻ 2026-12-14 (Kontroler): 14 dni 28.11–12.12: 31 wyświetleń na pozycji 3,6, 0 kliknięć — wyświetlenia spadły z 83 do 31, okno się zamknęło; pozycja do zamknięcia przy następnym przebiegu, jeśli nic się nie zmieni.
-→ zamknięte 21.12.2026 (Kontroler): okno się zamknęło — wyświetlenia spadły z 83 (21–28.11) do 31 (28.11–12.12), 0 kliknięć; bez poprawki snippetu, jak zapowiedziano 14.12.
-
 ## 2026-11-30 08:35 · RADAR · Do zrobienia
 
 **faniklockow.pl i fanklockow.pl · 29.11** — Oba serwisy piszą, że na sam **Cyber Monday** LEGO dokłada nowe upominki do wyboru: od **625 zł** jeden z dwóch zestawów (40778 albo 40788), od **165 zł** jeden z dwóch polybagów (30718 albo 30719), tylko online, plus 4× punkty.
@@ -1223,6 +1150,7 @@ Raport: `materialy/kontroler-2026-11-23.md` (PDF u Marka). Mail „Zadania bez w
 ↻ 2026-12-07 (Kontroler): nadal aktualne — 31 dni; sitemapa hubów 2 547; `historia.json` zna 596 zaindeksowanych adresów z kolejki (tydzień temu 524).
 ↻ 2026-12-14 (Kontroler): nadal aktualne — 38 dni; sitemapa hubów 2 584, kolejka zna 673 zaindeksowane adresy.
 ↻ 2026-12-21 (Kontroler): nadal aktualne — 45 dni; kolejka zna 724 zaindeksowane adresy (14.12: 673), sitemapa hubów 2 586.
+↻ 2026-12-28 (Kontroler): nadal aktualne — 52 dni bez odczytu (dane panelu z 23.10); sitemapa hubów 2 593, kolejka zna 850 adresów, z czego 773 zaindeksowane wg API.
 
 **Kontrola linków w przeglądarce 20.11 odpaliła się (Routine `trig_01NRYdRPRMVTYZTGDf5C8iH6`, 11:45, SUCCEEDED), ale w repo nie ma `materialy/kontrola-przegladarkowa/wyniki-2026-11-20.md` i w dzienniku nie ma wyniku — nie wiadomo, czy 20 linków z listy było żywych.**
 **Mamy?** — nie: lista z 20.11 (`lista.md`, 4 × 5 sklepów, `4da8fe0`) jest, wyniku nie ma; 20.10 wynik wkleił Marek do sesji Kontrolera.
@@ -1232,6 +1160,7 @@ Raport: `materialy/kontroler-2026-11-23.md` (PDF u Marka). Mail „Zadania bez w
 ↻ 2026-12-07 (Kontroler): nadal aktualne — wyniku z 20.11 nie ma; następny przebieg Routine 20.12.
 ↻ 2026-12-14 (Kontroler): nadal aktualne — następny przebieg Routine 20.12 (sobota); lista z 20.11 jest, wyniku nie ma.
 ↻ 2026-12-21 (Kontroler): nadal aktualne i powtórzone — Routine odpalił też 20.12 11:45 (lista `9a50b6b` czekała od 06:50), a w repo znów nie ma `wyniki-2026-12-20.md`: drugi miesiąc z rzędu bez wyniku; do sprawdzenia w rozmowie Coworka, czy zadanie w ogóle czyta listę.
+↻ 2026-12-28 (Kontroler): nadal aktualne — 20.12 też bez `wyniki-*.md` (pozycja Kontrolera 21.12); następny przebieg 20.01.
 
 **80122 Pixiu i 80123 Noworoczny rejs: pole `opis` w `sety.json` podaje dla każdego dwie daty wejścia do sprzedaży („23 grudnia 2026" i „1 stycznia 2027") — `swiezosc-tekstow.mjs` liczy to jako sprzeczność (razem z 11381 są trzy), a `opis` idzie do JSON-LD huba.**
 **Mamy?** — częściowo: najpewniej to wcześniejszy dostęp Insiders (23.12) i sprzedaż ogólna (1.01), czyli obie daty prawdziwe, ale skrypt tego nie rozróżnia i czytelnik JSON-LD też nie.
@@ -1241,6 +1170,7 @@ Raport: `materialy/kontroler-2026-11-23.md` (PDF u Marka). Mail „Zadania bez w
 ↻ 2026-12-07 (Kontroler): nadal aktualne, trzeci tydzień — i doszły trzy nowe sprzeczności dat w kartach P07 (43332, 75467, 77259), osobna pozycja we wpisie KONTROLER 07.12.
 ↻ 2026-12-14 (Kontroler): czwarty tydzień — bez zmian; doszło 71054 (tekst: przedsprzedaż „11 grudnia 2026" wobec premiery 1.01.2027 — parser liczy datę przedsprzedaży jako datę wejścia do sprzedaży).
 ↻ 2026-12-21 (Kontroler): piąty tydzień — bez zmian.
+↻ 2026-12-28 (Kontroler): nadal aktualne — 28.12 bez zmian.
 
 **Zrzuty Empiku i x-komu weszły w piątek 20.11 (`2e7b3fe`, 08:54), nie w poniedziałek; dziś do 09:33 dzisiejszych nie ma — ceny Empiku w hubach mają 3 dni, w tygodniu Black Friday.**
 **Mamy?** — częściowo: piątkowy zrzut jest świeży jak na zwykły tydzień (4 579 Empik, 656 x-kom), ale skill `klocki-zrzuty-tygodniowe` zakłada poniedziałek.
@@ -1770,6 +1700,7 @@ Raport: `materialy/kontroler-2026-11-02.md`. Mail „Zadania bez właściciela �
 ↻ 2026-12-07 (Kontroler): szósty tydzień — bez zmian.
 ↻ 2026-12-14 (Kontroler): siódmy tydzień — bez zmian.
 ↻ 2026-12-21 (Kontroler): ósmy tydzień — bez zmian.
+↻ 2026-12-28 (Kontroler): nadal aktualne — 28.12 bez zmian (9 zestawów z dwiema datami: 71054, 77259, 80122, 80123, 11381, 11391, 42248, 43332, 75467).
 
 Poza listą dla ludzi: Scout nie zostawił commita 27.10 (jedyna luka runnera w tygodniu; 28.10–02.11 codziennie) — sprawdzę za tydzień, czy to jednorazowe. `/zestaw/10280/` nadal z crawlem 11.09 (52 dni), `/serie/marvel/` odwiedzony 01.11 sam. Nowy kanał GitHub skrzynki (`tylkoklocki-teksty`) i panel — kontrola za tydzień, czy zostawiają wpisy w dzienniku.
 

@@ -449,3 +449,28 @@ Uwagi bez blokady:
 **Mamy?** — nie dotyczy: to błąd w moim procesie, nie w danych.
 **Zrobić:** — reguła na przyszłość, do RUNBOOKA przy najbliższej okazji: **gdy konektor Firecrawl odmawia, czytam strony `node scripts/firecrawl.mjs scrape <url> --format markdown`** i dopiero gdy i to zawiedzie, piszę „nie sprawdzono".
 **Kto:** — Code (dane, strona)
+
+## 2026-11-30 10:05 · KONTROLER · Do zrobienia
+
+Raport: `materialy/kontroler-2026-11-30.md` (PDF u Marka). Mail „Zadania bez właściciela — 30.11.2026" (id `01a22b9e`): 65 pozycji — Piotr 5, Marek 20, Code 39, Cowork 1 (tydzień temu 48; żadna z trzech decyzji z 23.11 bez odpowiedzi). Archiwum: 9 wpisów → `materialy/dziennik-archiwum-2026-11.md`. Kamienie: 1 = 2 z 3 (bez zmian; Performers 24 pending za 359,93 zł), 2 = 2 sklepy, 3 = **28,9/dzień** (7 dni, Black Friday; okno 28 dni **12,8**), 4 = 903 (odczyt z 06.11, 24 dni). Kliknięcia z Polski 202: huby 160, strona główna 35, artykuły 1, prezentowniki 0; ChatGPT 64%. Boty 4 509 → 5 453; reguła z 02.11 czwarty tydzień bez wyjątku. Zamknięte dziś przez Kontrolera 4 pozycje (5011174 — tekst 0058; INSIDERS10 i kupon Allegro — okna minęły; progi Cyber Monday — Radar rozstrzygnął; zrzuty 25.11). ↻ dopisane przy: Smyk (Radar 17.11), Messi (Łowca 17.11), panel GSC, kontrola w przeglądarce, 80122/80123, 11381, konwencja zamknięć Radaru. Pozycje poniżej są nowe.
+
+**Scout 30.11 odpalił się 05:05 (SUCCEEDED), ale do 09:33 nie zostawił commita — trzeci taki przebieg w listopadzie (15.11, 22.11, 30.11); w pozostałe dni commit „Scout: nowości" wchodzi 04:08–04:15 UTC.**
+**Mamy?** — częściowo: nie wiadomo, czy Scout nic nie znalazł (wtedy brak commita jest w porządku), czy przebieg padł po SUCCEEDED; prompt Scouta nie każe zostawiać śladu przy pustym dniu.
+**Zrobić:** — sprawdzić w sesji Scouta przebieg z 30.11; jeśli pusty dzień — dopisać do promptu jedną linię: przy zerze nowości wpis „## <data> · SCOUT · Bez nowości" w dzienniku, żeby Kontroler odróżniał pusty dzień od awarii.
+**Kto:** — Marek (panel)
+↻ 2026-12-07 (Kontroler): w tygodniu 01–07.12 Scout zostawił commit każdego dnia (7/7, fala 2027), więc 30.11 był najpewniej pustym dniem; zostaje tylko prośba o linię „Bez nowości" w prompcie — niska pilność.
+→ zamknięte 14.12.2026 (Kontroler): Scout zostawił commit każdego dnia od 01.12 (14/14); 30.11 był pustym dniem, linia „Bez nowości" w prompcie nie jest warta osobnej pozycji.
+
+**Hub `/zestaw/10698/` — najczęściej klikany hub tygodnia (10 kliknięć, 9 do Smyka przez ChatGPT) — ma ostatni crawl Google z 10.09 (81 dni); `/zestaw/42179/` (4 kliknięcia) z 27.10; kolejka indeksacji oznacza ODŚWIEŻENIE tylko dla hubów działów (`/serie/` 16 dni, `/prezentowniki/` 17 dni).**
+**Mamy?** — częściowo: huby zaindeksowane, ale Google trzyma wersję sprzed Black Friday; `kolejka-indeksacji.mjs` nie bierze hubów już zaindeksowanych.
+**Zrobić:** — w `scripts/kolejka-indeksacji.mjs` dopisać regułę ODŚWIEŻENIE także dla hubów `/zestaw/` z ≥3 polskimi kliknięciami w 7 dniach (lista z `kliki-raport.mjs`, `top_sety`) i crawlem starszym niż 30 dni; maks. 3 takie adresy dziennie, żeby nie wypychać nowych tekstów.
+**Kto:** — Code (skrypt)
+→ zamknięte 07.12.2026 (Kontroler): Google sam odwiedził 10698 03.12 (crawl po 84 dniach) i 21368 03.12; reguła ODŚWIEŻENIE dla klikanych hubów zostaje jako pomysł bez pozycji — kolejka ma dziś 15 adresów dziennie i limit GSC, nowe teksty mają pierwszeństwo.
+
+**Tekst `/artykuly/lego-botanicals-na-poczatek-2027-roku-piwonie-storczyk-galazki-wisni/`: 83 wyświetlenia w Google na pozycji 2,3 (fraza „lego piwonie" — 77 wyświetleń, pozycja 2,2) i 0 kliknięć w tygodniu 21–28.11.**
+**Mamy?** — częściowo: stoimy na podium, snippet nie zachęca — tytuł i opis nie mówią nic o piwoniach wprost (numer, cena, data), czego szuka ta fraza.
+**Zrobić:** — przejrzeć `title` i `description` tego tekstu pod frazę „lego piwonie" (numer zestawu 11532/11533, cena katalogowa, data premiery w opisie); bez zmiany treści.
+**Kto:** — Code (strona)
+↻ 2026-12-07 (Kontroler): nadal aktualne — tydzień 28.11–05.12: 28 wyświetleń na pozycji 2,9 (fraza „lego piwonie" 25, pozycja 2,8), nadal 0 kliknięć; wyświetlenia spadają, więc okno na poprawkę snippetu się zamyka.
+↻ 2026-12-14 (Kontroler): 14 dni 28.11–12.12: 31 wyświetleń na pozycji 3,6, 0 kliknięć — wyświetlenia spadły z 83 do 31, okno się zamknęło; pozycja do zamknięcia przy następnym przebiegu, jeśli nic się nie zmieni.
+→ zamknięte 21.12.2026 (Kontroler): okno się zamknęło — wyświetlenia spadły z 83 (21–28.11) do 31 (28.11–12.12), 0 kliknięć; bez poprawki snippetu, jak zapowiedziano 14.12.
