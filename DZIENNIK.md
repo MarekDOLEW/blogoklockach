@@ -169,6 +169,18 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2026-12-28 05:10 · SCOUT · Do zrobienia
+
+**Nasz wczorajszy tekst o 50029 wyszedł pod tytułem „Nieoficjalnie…", a zestaw jest oficjalny od 27 grudnia — tego dnia Brickset opublikował zapowiedź z numerem, karta katalogowa podaje 237 elementów i 18+, a StoneWars zatytułował swój wpis „offiziell vorgestellt".**
+**Mamy?** — częściowo: dane w `sety.json` są jako potwierdzone (przeciek rozstrzygnięty 27.12), ale [tekst](https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-50029-kasa-biletowa-ma-byc-upominkiem-do-wiezy/) mówi „według nieoficjalnych informacji". Nieznany pozostaje wyłącznie polski regulamin akcji, nie sam zestaw.
+**Zrobić:** — poprawić tytuł, lead i `seo_tytul` na stan oficjalny (zostawiając zdanie, że polskiego regulaminu LEGO jeszcze nie opublikowało), adres bez zmian — tak jak przy 0052 z 11.12.
+**Kto:** — Piotr (tekst)
+
+**Drugi styczniowy upominek: 50038 Papużki na kwitnącej gałązce — 409 elementów, 8+, bez minifigurek, gratis do zamówień w sklepie LEGO od 1 stycznia 2027 (w Niemczech próg 160 euro).**
+**Mamy?** — tak po stronie danych: [50038](/zestaw/50038/) w `sety.json` z `bez_rrp`; tekstu nie ma, a kalendarz promocji nie zna jeszcze żadnego ze styczniowych okien.
+**Zrobić:** — jedna krótka forma o tym, co LEGO rozdaje w styczniu: 50038 przy progu kwotowym i 50029 przy konkretnym zestawie (Wieża zegarowa 11391) — dwa różne mechanizmy w tym samym tygodniu, więc czytelnik musi wiedzieć, że progu 160 euro nie zbiera się na kasę biletową.
+**Kto:** — Piotr (tekst)
+
 
 ## 2026-12-27 14:52 · CODE · Skrzynka tekstów Piotra
 
