@@ -3,13 +3,12 @@
   "opis": "Wyniki sprawdzenia kart produktów (scripts/weryfikacja-ofert.mjs, Firecrawl 1 kredyt na kartę) dla ofert sklepów z cenami tygodniowymi (Empik, x-kom, Ceneo, LEGO.com, Smyk, Lidl, MediaMarkt). Klucz „<numer>|<sklep>”, wpis nadpisywany przy każdym sprawdzeniu — klucze się nie kasują. Czyta src/lib/weryfikacja.js: do slajderów i „Dziś w dobrej cenie” wchodzi oferta takiego sklepu tylko ze statusem ok/zmiana, sprawdzona dziś albo wczoraj, z tą samą ceną. Decyzja Marka 26.10.2026.",
   "statusy": "ok = cena na karcie jak w danych (±1%); zmiana = inna cena na karcie, dane poprawione na nią; niedostepne = karta mówi, że brak w magazynie; nieodczytane = karta bez ceny albo błąd pobrania; brak_linku = nie znamy adresu karty",
   "ostatni_przebieg": {
-   "czas": "2026-12-28 08:22",
+   "czas": "2026-12-29 08:22",
    "sprawdzono": 20,
-   "kredyty": 22,
+   "kredyty": 20,
    "wyniki": {
-    "ok": 16,
-    "zmiana": 2,
-    "nieodczytane": 1,
+    "zmiana": 6,
+    "ok": 13,
     "niedostepne": 1
    }
   }
@@ -53,8 +52,8 @@
   },
   "75384|empik": {
    "cena": 135.99,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 135.99
   },
@@ -180,8 +179,8 @@
   },
   "10470|smyk": {
    "cena": 229,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 229
   },
@@ -242,8 +241,8 @@
   },
   "71858|smyk": {
    "cena": 284.99,
-   "sprawdzono": "2026-12-25",
-   "czas": "2026-12-25 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 284.99
   },
@@ -1447,17 +1446,17 @@
    "cena_strony": 263.97
   },
   "31384|mediamarkt": {
-   "cena": 111,
-   "sprawdzono": "2026-11-18",
-   "czas": "2026-11-18 08:18",
+   "cena": 80.62,
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "zmiana",
-   "cena_danych": 79.99,
-   "cena_strony": 111
+   "cena_danych": 72.97,
+   "cena_strony": 80.62
   },
   "42240|smyk": {
    "cena": 675,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 675
   },
@@ -2372,8 +2371,8 @@
   },
   "11505|smyk": {
    "cena": 235,
-   "sprawdzono": "2026-12-27",
-   "czas": "2026-12-27 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 235
   },
@@ -2394,9 +2393,10 @@
   },
   "42692|mediamarkt": {
    "cena": 27,
-   "sprawdzono": "2026-12-23",
-   "czas": "2026-12-23 08:22",
-   "status": "ok",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
+   "status": "zmiana",
+   "cena_danych": 23.97,
    "cena_strony": 27
   },
   "10480|smyk": {
@@ -2429,43 +2429,43 @@
   },
   "40824|lego": {
    "cena": 72.49,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
-   "status": "ok",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
+   "status": "niedostepne",
    "cena_strony": 72.49
   },
   "10353|lego": {
    "cena": 203.99,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 203.99
   },
   "76470|lego": {
    "cena": 203.99,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 203.99
   },
   "31171|lego": {
    "cena": 149.99,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 149.99
   },
   "40725|lego": {
    "cena": 37.19,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 37.19
   },
   "40802|lego": {
    "cena": 62.99,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 62.99
   },
@@ -2485,8 +2485,8 @@
   },
   "11376|smyk": {
    "cena": 389,
-   "sprawdzono": "2026-12-25",
-   "czas": "2026-12-25 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 389
   },
@@ -2521,17 +2521,18 @@
   },
   "75405|empik": {
    "cena": 208.4,
-   "sprawdzono": "2026-12-27",
-   "czas": "2026-12-27 08:22",
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
    "status": "ok",
    "cena_strony": 208.4
   },
   "76473|empik": {
-   "cena": 939,
-   "sprawdzono": "2026-12-28",
-   "czas": "2026-12-28 08:22",
-   "status": "ok",
-   "cena_strony": 936.58
+   "cena": 970.99,
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
+   "status": "zmiana",
+   "cena_danych": 939,
+   "cena_strony": 970.99
   },
   "10359|empik": {
    "cena": 279.88,
@@ -2539,6 +2540,37 @@
    "czas": "2026-12-28 08:22",
    "status": "ok",
    "cena_strony": 279.85
+  },
+  "75443|mediamarkt": {
+   "cena": 54.99,
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
+   "status": "zmiana",
+   "cena_danych": 44.97,
+   "cena_strony": 54.99
+  },
+  "71834|lidl": {
+   "cena": 319.99,
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
+   "status": "zmiana",
+   "cena_danych": 287,
+   "cena_strony": 319.99
+  },
+  "71850|mediamarkt": {
+   "cena": 27.97,
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
+   "status": "zmiana",
+   "cena_danych": 24.97,
+   "cena_strony": 27.97
+  },
+  "60423|lego": {
+   "cena": 265.99,
+   "sprawdzono": "2026-12-29",
+   "czas": "2026-12-29 08:22",
+   "status": "ok",
+   "cena_strony": 265.99
   }
  }
 }
