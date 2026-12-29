@@ -4,6 +4,7 @@ title: "LEGO Editions 43058 Ferrari SF-26 i 43059 Cadillac MAC-26 – bolidy F1 
 opis: "LEGO Editions 43058 Ferrari SF-26 i 43059 Cadillac MAC-26 trafią do sprzedaży 1 marca 2027 po 389,99 zł. Sprawdź, co wiemy o obu bolidach F1."
 seo_tytul: "LEGO Editions 43058 Ferrari SF-26 i 43059 Cadillac MAC-26"
 data: "2026-12-29"
+zaktualizowano: "2026-12-29"
 kategoria: "Premiery"
 okladka: "43058"
 zestawy: ["43058", "43059", "43057"]
@@ -31,6 +32,8 @@ Cadillac ma niemal te same wymiary i tę samą cenę. Tu do wyboru są numery 11
 
 Tego samego dnia, 1 marca, ukażą się mniejsze bolidy obu zespołów z serii Speed Champions, po 126,99 zł. Różnica jest wyraźna: Ferrari w wersji Speed Champions ma 230 elementów, a Cadillac 212, czyli ponad trzy razy mniej niż modele Editions. Większe bolidy są pomyślane przede wszystkim jako ozdoba półki lub biurka. W kokpicie widać kask kierowcy, a karty LEGO.pl nie wspominają o minifigurkach. O mniejszych modelach piszemy w [artykule o bolidach Speed Champions 2027](/artykuly/lego-speed-champions-f1-2027-jedenascie-bolidow-z-dwoma-kierowcami/).
 
+Skalą nowe bolidy są zbliżone do historycznych modeli z serii Icons, takich jak 10330 McLaren MP4/4 i Ayrton Senna. Ferrari jest od niego o 5 cm dłuższe głównie dlatego, że współczesne samochody Formuły 1 są po prostu większe.
+
 W serii Editions fani Formuły 1 dostaną wcześniej, bo 1 stycznia, [kalendarz tygodnia wyścigowego 43057](/artykuly/lego-editions-43057-kalendarz-tygodnia-wyscigowego-f1-2027-oficjalnie/), również za 389,99 zł.
 
 ## Kiedy będzie można je kupić
@@ -38,4 +41,6 @@ W serii Editions fani Formuły 1 dostaną wcześniej, bo 1 stycznia, [kalendarz 
 Na LEGO.pl oba zestawy mają status „Wkrótce dostępne (1 marca 2027)”. Zamówień przedpremierowych na razie nie ma, choć mniejsze bolidy Speed Champions można już zamawiać w przedsprzedaży.
 
 ![LEGO Editions 43059 Cadillac MAC-26 – pudełko i gotowy model](/zdjecia/artykuly/lego-editions-43058-ferrari-sf-26-i-43059-cadillac-mac-26-bolidy-f1/5.webp)
+Aktualizacja (29 grudnia 2026): dopisaliśmy porównanie skali z bolidami z serii Icons.
+
 Zdjęcia: © The LEGO Group.
