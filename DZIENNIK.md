@@ -9,6 +9,16 @@ to, żeby druga strona wiedziała, co się działo.
 **Gdzie pisać:** nowy wpis wstawiaj **bezpośrednio pod linią znacznika**
 `<!-- WPISY PONIŻEJ … -->`, na początku listy wpisów. Wszystko NAD znacznikiem
 
+**29.12.2026 (Code, prototyp 1320) — do zrobienia PRZY WDROŻENIU gałęzi `prototyp-1320` na main:**
+galerie z września (88 zestawów, m.in. 42218–42236, 60478–60494) mają na poz. 1 zdjęcie
+główne z `obrazy.json` (to samo `productGfx`); szablon huba na prototypie je pomija, w danych
+zostały, bo klucze R2 są pozycyjne, a main pokazuje te galerie bez osobnego pudełka. Po wdrożeniu:
+`node scripts/galerie-planeta.mjs --przejrzyj` z usuwaniem wpisów o id zdjęcia głównego (dziś
+skrypt je celowo zostawia – komentarz przy `glowne++`), potem `r2-obrazy.mjs --klucze` dla
+zmienionych zestawów i czyszczenie cache brzegu dla `/img/<nr>-<i>.jpg` (max-age 30 dni).
+Odłożony też 1 duplikat wizualny na zestawie żywym na main: 75461 poz. 4.
+Decyzja Marka 29.12: strony serwisu w tej samej karcie (cofnięte 13.09), nowa karta tylko `/idz/`.
+
 ## 8.10.2026 — Warianty zdjęć bez Cloudflare Image Transformations (Claude Code)
 
 **Zrobione:**
