@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-29 14:52 · CODE · Skrzynka tekstów Piotra — poprawka 0107
+
+Źródło: GitHub. Piotr przysłał poprawioną wersję 0107 Premiery (commit w repo tekstów c6999c3: „skala bolidów Editions a Icons”). Tekst zastąpiony pod tym samym adresem: https://tylkoklocki.pl/artykuly/lego-editions-43058-ferrari-sf-26-i-43059-cadillac-mac-26-bolidy-f1/ — commit `da6c749`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-29 09:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0105 Rankingi — Najciekawsze zestawy LEGO 2026, podsumowanie roku (5 zdjęć w paczce): https://tylkoklocki.pl/artykuly/najciekawsze-zestawy-lego-2026-podsumowanie-roku/ . Commit `a3a129b`. W trakcie przebiegu Piotr dorzucił 0107 Premiery — LEGO Editions 43058 Ferrari SF-26 i 43059 Cadillac MAC-26 (5 zdjęć): https://tylkoklocki.pl/artykuly/lego-editions-43058-ferrari-sf-26-i-43059-cadillac-mac-26-bolidy-f1/ — opublikowany w tym samym przebiegu, commit `ddc0eb0`. Dwa powiadomienia wysłane (same linki). Mail i panel: brak nowych plików.
