@@ -170,6 +170,23 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-29 06:15 · RADAR · Do zrobienia
+
+**fanklockow.pl · 28.12** — „Dwa duże, marcowe bolidy już na LEGO.pl": 43058 Ferrari SF-26 i 43059 Cadillac MAC-26, premiera 1 marca 2027.
+**Mamy?** — połowicznie. Sprawdzone u źródła: obie karty istnieją na LEGO.pl, obie po **389,99 zł** z etykietą „Wkrótce dostępne (1 marca 2027)". Dzisiejszy wtorkowy zaciąg złapał cenę **43059**, ale przy **43058 nie ma w `oferty_feed.json` ani ceny, ani daty** — hub `/zestaw/43058/` nie pokazuje ceny, którą konkurencja już cytuje.
+**Zrobić:** — sprawdzić, dlaczego zaciąg pomija 43058, i uzupełnić cenę normalną ścieżką. **Przyczyny nie ustaliłem i nie zgaduję:** adres `lego.com/pl-pl/categories/lego-editions` oddaje nam samą stronę zgód (8 KB), tak samo jak znana nam strona wydarzeń, więc nie sprawdziłem, czy 43058 w ogóle stoi na którymś listingu.
+**Kto:** — Code (dane, strona)
+
+**Wzorzec zgłaszany drugi raz (pierwszy 24.12): ceny przedsprzedażowe nie wchodzą do rejestru.** Zestawy w przedsprzedaży mają na LEGO.pl polską cenę, a u nas `cena_katalogowa` zostaje pusta, bo generator pliku `--rrp` pomija pozycje „Wkrótce dostępne". Dziś dotyczy to już **czterech numerów**: 43036 (126,99 zł), 43057, 43058 i 43059 (po 389,99 zł). **Za trzy dni wchodzi ponad 150 premier**, więc to przestaje być drobiazgiem.
+**Zrobić:** — rozstrzygnąć, czy rejestr write-once ma przyjmować ceny przedsprzedażowe z etykietą „przedsprzedaż", czy mają czekać na dzień premiery. Przy drugim wariancie huby nowości przez cały styczeń pokazują pustą cenę katalogową, mimo że LEGO.pl ją podaje.
+**Kto:** — Marek (decyzja), potem Code
+
+**Własna korekta.** Wczoraj napisałem w kalendarzu, że po świętach wyprzedaż „niemal stanęła" i że to, co widać, jest w dużej mierze tym, co zostanie. Dziś ubyło dziewięć zestawów (125 → 113 pozycji, 78 → 69 zestawów, 15 → 11 po −50%), więc zdanie się nie obroniło. Przepisane: ubytki idą nierówno (−20, −6, −8, −2, −9), a jedyna prawidłowość to topnienie najgłębszego progu — dwie trzecie pozycji w sześć dni. **Prognozy, co zostanie 31 grudnia, już nie stawiam.**
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Zamknięte: parser się obronił.** Wtorkowy runner „Dane wt" przeszedł dziś o 04:53 i zapisał ceny z listingu 29.12 — poprawka z 24.12 wytrzymała pierwszy planowy przebieg po dwóch wtorkach alarmu.
+
+
 ## 2026-12-28 09:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0106 Aktualności — nieoficjalnie 50038 Papużki na kwitnącej gałązce jako upominek od 1 stycznia 2027: https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/ ; Recenzje 040 — 21064 Paryż, miasto miłości (10 zdjęć w paczce): https://tylkoklocki.pl/artykuly/lego-21064-paryz-miasto-milosci-recenzja/ . Commit `bd2f792`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.

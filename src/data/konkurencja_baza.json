@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-28",
-  "przebieg": "scheduled 2026-12-28 05:53",
+  "ostatnia_aktualizacja": "2026-12-29",
+  "przebieg": "scheduled 2026-12-29 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 548,
+  "liczba_wpisow": 553,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-28 (Radar): konkurencja przelacza sie na 2027, a nasz kalendarz zostaje w 2026. faniklockow zalozyl 27.12 dwie nowe strony rocznikowe naraz: kalendarz gratisow LEGO na 2027 i kalendarz klockowych eventow w Polsce na 2027. U nich kalendarz jest rozliczany rocznikami - osobny wpis na kazdy rok. U nas to JEDNA strona /kalendarz-promocji-lego/ z tytulem 'Kalendarz promocji LEGO 2026: wrzesien-grudzien' i jedenastoma sekcjami od sierpnia do grudnia; za cztery dni staje sie ona opisem miesiaca, ktory minal. Adres ma za soba piec miesiecy zbieranej pozycji w wyszukiwarce, wiec wybor miedzy rozszerzeniem tego adresu a zalozeniem /kalendarz-promocji-lego-2027/ jest decyzja SEO-wa Marka, nie moja - zglaszam ja z terminem 1 stycznia. Zrobilem dzis tylko czesc bez ryzyka przy kazdym wariancie: sekcja #grudzien-styczen przestala sie nazywac 'Czego o styczniu nie wiemy' i dostala tabele trzech styczniowych upominkow, ktore mamy juz w danych - 50029 Kasa biletowa do Wiezy zegarowej 11391 bez progu kwotowego, 50038 Papuzki od 160 euro i 50028 Rok Kozy 21-31.01 od 70 euro. Wszystkie trzy oznaczone jako DONIESIENIE, bo polskiego regulaminu nie ma dla zadnego, a grudzien pokazal, ile warte sa zapowiedzi: prog zmienil sie dwa razy (330 -> 625 -> ponad 705 zl), a Rok Kozy przesunal sie o cztery tygodnie. Dopisana tez uwaga, ze progi w euro nie przeliczaja sie wprost - grudniowe 705 zl to wynik kursu, nie okragla kwota. Wyprzedaz LEGO.pl, piaty odczyt: 125 pozycji, 78 zestawow, 15 po -50% (licznik na stronie potwierdza). Ubytki zestawow po kolei: -20, -6, -8, -2, wiec po swietach akcja niemal stanela, ale najglebszy prog topnial przez caly czas, z 34 pozycji do 15. Do konca zostaly trzy dni. Wydarzenia: ich kalendarz eventow 2027 to pozycja, ktorej u nas nie ma wcale - u nas jest sekcja #wydarzenia z jednym terminem na przyszly rok i przyznaniem, ze lego.com/pl-pl/stores/events oddaje sama strone zgod. Osobna strona wydarzen stoi na liscie otwartych decyzji Marka od pazdziernika. Wazenie: wydarzenia nie generuja ruchu afiliacyjnego, wiec to nie jest temat na pierwsze miejsce. zklockow piaty dzien bez nowosci; promoklocki bez zmian strukturalnych."
+  "obserwacje_biezace": "2026-12-29 (Radar): PARSER SIE OBRONIL. Wtorkowy runner Dane wt przeszedl dzis o 04:53 i zapisal 'LEGO.pl + Ceneo + Smyk: ceny, dostepnosc i ekskluzywy z listingu 29.12.2026' - czyli poprawka z 24.12 (piata pulapka: etykiety Price/Sale Price sklejone z kwotami) wytrzymala pierwszy planowy przebieg po dwoch wtorkach alarmu. NOWA LUKA, znaleziona z doniesienia konkurencji: fanklockow napisali 28.12, ze dwa duze marcowe bolidy Editions sa juz na LEGO.pl. Sprawdzone u zrodla - karty 43058 Ferrari SF-26 i 43059 Cadillac MAC-26 istnieja, obie po 389,99 zl, z etykieta 'Wkrotce dostepne (1 marca 2027)'. Dzisiejszy zaciag zlapal tylko 43059; przy 43058 nie ma ani ceny, ani daty, wiec hub /zestaw/43058/ nie pokazuje ceny, ktora konkurencja juz cytuje. Przyczyny NIE USTALILEM i tego nie zgaduje: adres lego.com/pl-pl/categories/lego-editions oddaje nam sama strone zgod (8 KB), tak samo jak strona wydarzen, wiec nie sprawdzilem, czy 43058 w ogole stoi na ktoryms listingu. SZERSZY WZOREC, zglaszany drugi raz po 24.12: zestawy w PRZEDSPRZEDAZY maja na LEGO.pl polska cene, a u nas cena_katalogowa zostaje pusta, bo generator pliku --rrp pomija pozycje 'Wkrotce dostepne'. Dzis dotyczy to juz czterech numerow: 43036 (126,99 zl), 43057 (389,99 zl), 43058 (389,99 zl) i 43059 (389,99 zl). Do 1 stycznia, kiedy wchodzi ponad 150 premier, to przestanie byc drobiazgiem - stad pytanie do decyzji, czy rejestr write-once ma przyjmowac ceny przedsprzedazowe, czy maja czekac na dzien premiery. WLASNA KOREKTA: wczoraj napisalem w kalendarzu, ze po swietach wyprzedaz 'niemal stanela' i ze to, co widac, jest w duzej mierze tym, co zostanie. Dzis ubylo 9 zestawow (125 -> 113 pozycji, 78 -> 69 zestawow, 15 -> 11 po -50%), wiec zdanie sie nie obronilo i zostalo przepisane: ubytki ida nierowno (-20, -6, -8, -2, -9), a jedyna prawidlowosc to topnienie najglebszego progu - dwie trzecie pozycji w szesc dni. Nie prognozuje juz, co zostanie 31 grudnia. zklockow szosty dzien bez nowosci; promoklocki bez zmian strukturalnych."
  },
  "publikacje": [
   {
@@ -6461,6 +6461,65 @@
    "url": "https://promoklocki.pl/",
    "data_publikacji": "2026-12-28",
    "data_wykrycia": "2026-12-28",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi LEGO 2027: Editions - aktualizacja 28.12 (dwa duze, marcowe bolidy juz na LEGO.pl)",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-editions/",
+   "data_publikacji": "2026-12-28",
+   "data_wykrycia": "2026-12-29",
+   "typ": "zapowiedz",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Chodzi o 43058 Ferrari SF-26 i 43059 Cadillac MAC-26, premiera 1 marca 2027. Sprawdzone u zrodla: obie karty istnieja na LEGO.pl i obie stoja po 389,99 zl z etykieta 'Wkrotce dostepne (1 marca 2027)'. NASZA LUKA: dzisiejszy wtorkowy zaciag zlapal cene 43059 (389,99 zl, data 29.12), ale przy 43058 nie ma w oferty_feed.json ani ceny, ani daty - czyli hub /zestaw/43058/ nie pokazuje ceny LEGO.pl, ktora konkurencja juz cytuje. Przyczyny NIE USTALILEM: probowalem sprawdzic, na ktorym listingu siedzi 43058, ale adres lego.com/pl-pl/categories/lego-editions oddaje nam sama strone zgod (8 KB), tak samo jak znana nam strona wydarzen. Nie zgaduje wiec, czy to brak na listingu, czy przeoczenie zaciagu. Przy okazji na karcie 43058 widnieje 'Upominki przy zakupie (1)'."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Najlepsze oferty na LEGO - aktualizacja 28.12 (przedsprzedaze stycznia na Allegro)",
+   "url": "https://fanklockow.pl/najlepsze-oferty-na-lego-12-2026/",
+   "data_publikacji": "2026-12-28",
+   "data_wykrycia": "2026-12-29",
+   "typ": "promocja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [
+    "Allegro"
+   ],
+   "notatki": "Zwracaja uwage na przedsprzedaze styczniowych nowosci na Allegro. U nas ceny Allegro ida z feedu programu partnerskiego i widac je w tabelach hubow; przypominam jednak wlasne ustalenie z 20.12, ze feed pokrywa tylko czesc marketplace'u - przy przedsprzedazach roznica wobec otwartego Allegro moze byc wieksza niz zwykle. To argument za otwarta pozycja Marka o oznaczeniu wiersza Allegro w tabelach."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Wycofania LEGO (EOL) 2026 - aktualizacja 28.12 (Goldie i Wahadlowiec Kylo Rena)",
+   "url": "https://fanklockow.pl/wycofania-lego-eol-2026-informacje-biezace/",
+   "data_publikacji": "2026-12-28",
+   "data_wykrycia": "2026-12-29",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zgadza sie z szostym odczytem listingu wyprzedazy: 113 pozycji i 69 zestawow wobec 125 i 78 dzien wczesniej, czyli po dwudniowym zastoju znowu wiekszy ubytek. Licznik na stronie LEGO.pl potwierdza liczbe pozycji."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "KLOCkast 2.0: klockowe podsumowanie roku 2026 oraz aktualizacja premier COBI",
+   "url": "https://fanklockow.pl/klockast-podsumowanie-roku-2026/",
+   "data_publikacji": "2026-12-28",
+   "data_wykrycia": "2026-12-29",
+   "typ": "inne",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Podcast podsumowujacy rok (format, ktorego u nas nie ma) plus aktualizacja premier COBI - marka poza naszym zakresem."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 29.12 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-29",
+   "data_wykrycia": "2026-12-29",
    "typ": "produkt",
    "ocena": "POMIJAMY",
    "sklepy_linkowane": [],
