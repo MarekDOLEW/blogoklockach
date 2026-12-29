@@ -64,7 +64,7 @@ const jsonld = [
               <li><span>Termin</span>{terminPl(p.premiera_wg_zrodla)}</li>
               <li><span>Cena wg źródła</span>{p.cena_wg_zrodla ? `ok. ${fmt(p.cena_wg_zrodla)}` : '–'}</li>
               <li><span>Elementy</span>{p.elementy ? `~${p.elementy.toLocaleString('pl-PL')}` : '–'}</li>
-              {p.hub && <li class="przeciek__hub"><a href={p.hub} target="_blank" rel="noopener">strona zestawu →</a></li>}
+              {p.hub && <li class="przeciek__hub"><a href={p.hub}>strona zestawu →</a></li>}
             </ul>
             {p.opis && (
               <>
@@ -99,7 +99,7 @@ const jsonld = [
                 <li><span>Przeciek: cena</span>{p.cena_wg_zrodla ? `ok. ${fmt(p.cena_wg_zrodla)}` : '–'}</li>
                 <li><span>Pewność</span>{PEWNOSC[p.pewnosc].etykieta.replace(/^pewność /, '')}</li>
                 <li><span>Rozstrzygnięto</span>{dataPl(p.rozstrzygniecie.kiedy)}</li>
-                {p.hub && <li class="przeciek__hub"><a href={p.hub} target="_blank" rel="noopener">strona zestawu →</a></li>}
+                {p.hub && <li class="przeciek__hub"><a href={p.hub}>strona zestawu →</a></li>}
               </ul>
               {p.rozstrzygniecie.co_sie_zmienilo && (
                 <>

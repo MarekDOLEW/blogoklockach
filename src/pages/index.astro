@@ -342,7 +342,7 @@ const prezentowniki = WYBRANE_PREZENTOWNIKI.map((u) => kartyPrezentownikow.get(u
         {dealeDnia.map(({ set: deal, oferta }, i) => {
           return (
             <article class="deal-dnia slajd" aria-roledescription="slajd" aria-label={`${i + 1} z ${dealeDnia.length}`}>
-              <a class="foto-okno deal-foto" href={`/zestaw/${deal.nr}/`} target="_blank" rel="noopener">
+              <a class="foto-okno deal-foto" href={`/zestaw/${deal.nr}/`}>
                 <img
                   {...obrazPlynny(deal.foto, [440, 880], '(max-width: 600px) 60vw, 540px')}
                   alt={`LEGO ${deal.nr} ${deal.nazwa}`}
@@ -380,7 +380,7 @@ const prezentowniki = WYBRANE_PREZENTOWNIKI.map((u) => kartyPrezentownikow.get(u
                       Sprawdź w {nazwaSklepu(oferta.sklep)} →
                     </a>
                   )}
-                  <a class="deal-wiecej" href={`/zestaw/${deal.nr}/`} target="_blank" rel="noopener">Pełna karta zestawu i porównanie cen →</a>
+                  <a class="deal-wiecej" href={`/zestaw/${deal.nr}/`}>Pełna karta zestawu i porównanie cen →</a>
                 </div>
                 <span class="eyebrow">
                   <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
@@ -460,11 +460,11 @@ const prezentowniki = WYBRANE_PREZENTOWNIKI.map((u) => kartyPrezentownikow.get(u
                 <tr>
                   <td class="kol-foto">
                     {s.foto
-                      ? <a class="set-mini set-mini--duza" href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img {...obrazPlynny(s.foto, [260, 440, 600, 1200], '(max-width: 720px) 100px, 600px')} alt={`LEGO ${s.nr} ${s.nazwa}`} loading="lazy" width="130" height="130" /></a>
+                      ? <a class="set-mini set-mini--duza" href={`/zestaw/${s.nr}/`} tabindex="-1" aria-hidden="true"><img {...obrazPlynny(s.foto, [260, 440, 600, 1200], '(max-width: 720px) 100px, 600px')} alt={`LEGO ${s.nr} ${s.nazwa}`} loading="lazy" width="130" height="130" /></a>
                       : <span class="set-mini-placeholder" aria-hidden="true"><span class="studs studs--granat"><i></i><i></i><i></i><i></i></span></span>}
                   </td>
                   <td class="kol-opis">
-                    <span class="set-nazwa"><a href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener">LEGO {s.nr} {s.nazwa}</a></span>
+                    <span class="set-nazwa"><a href={`/zestaw/${s.nr}/`}>LEGO {s.nr} {s.nazwa}</a></span>
                     {krotkiOpis(s.nr) && <span class="set-opis">{krotkiOpis(s.nr)}</span>}
                     <span class="set-meta">{[s.seria, s.elementy ? `${fmtElementy(s.elementy)} el.` : null].filter(Boolean).join(' · ')}</span>
                     <span class="promo-znaczki">
@@ -481,7 +481,7 @@ const prezentowniki = WYBRANE_PREZENTOWNIKI.map((u) => kartyPrezentownikow.get(u
                   <td class="kol-cta">
                     {aff
                       ? <a class="cta" href={aff} target="_blank" rel={relSklepu(oferta.sklep, s.nr)}>Sprawdź w {nazwaSklepu(oferta.sklep)}</a>
-                      : <a class="cta" href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener">Porównaj ceny</a>}
+                      : <a class="cta" href={`/zestaw/${s.nr}/`}>Porównaj ceny</a>}
                   </td>
                 </tr>
               );

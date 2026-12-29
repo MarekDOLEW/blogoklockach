@@ -162,8 +162,8 @@
         const fraza = $input.value.trim();
         if (trafienia[aktywna]) {
           e.preventDefault();
-          // szczegóły zestawu zawsze w nowej karcie (jak linki – patrz Base.astro)
-          window.open(`/zestaw/${trafienia[aktywna].nr}/`, '_blank', 'noopener');
+          // szczegóły zestawu w tej samej karcie (Marek 29.12.2026)
+          location.href = `/zestaw/${trafienia[aktywna].nr}/`;
         } else if (fraza) {
           e.preventDefault();
           location.href = `/szukaj/?q=${encodeURIComponent(fraza)}`;

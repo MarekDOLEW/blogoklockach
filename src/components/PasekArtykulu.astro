@@ -59,12 +59,12 @@ const najnowsze = teksty().filter((t) => t.url !== url && t.sekcja !== 'deale').
       <div class="karta pasek-zestaw">
         <p class="pasek-tytul" style="margin:0">Zestaw z tekstu</p>
         {glowna.foto && (
-          <a href={`/zestaw/${glowna.nr}/`} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <a href={`/zestaw/${glowna.nr}/`} tabindex="-1" aria-hidden="true">
             <img class="pasek-zestaw__foto" {...obrazStaly(glowna.foto, 440, 880)} alt="" loading="lazy" width="400" height="300" />
           </a>
         )}
         <span class="pasek-zestaw__nr">LEGO {glowna.nr}{glowna.seria && <> · {glowna.seria}</>}</span>
-        <h3><a href={`/zestaw/${glowna.nr}/`} target="_blank" rel="noopener">{glowna.nazwa}</a></h3>
+        <h3><a href={`/zestaw/${glowna.nr}/`}>{glowna.nazwa}</a></h3>
         {glowna.elementy && <span class="pasek-zestaw__meta">{fmtElementy(glowna.elementy)} el.{glowna.rrp && <> · katalogowo {fmtCena(glowna.rrp)}</>}</span>}
         {glowna.najlepsza ? (
           <>
@@ -78,12 +78,12 @@ const najnowsze = teksty().filter((t) => t.url !== url && t.sekcja !== 'deale').
         ) : (
           <span class="pasek-zestaw__sklepy">dziś bez oferty w śledzonych sklepach</span>
         )}
-        <a class="pasek-zestaw__hub" href={`/zestaw/${glowna.nr}/`} target="_blank" rel="noopener">Wszystkie ceny i historia →</a>
+        <a class="pasek-zestaw__hub" href={`/zestaw/${glowna.nr}/`}>Wszystkie ceny i historia →</a>
         {inne.length > 0 && (
           <ul class="pasek-zestaw__inne">
             {inne.map((z) => (
               <li>
-                <a href={`/zestaw/${z.nr}/`} target="_blank" rel="noopener">LEGO {z.nr} {z.nazwa}</a>
+                <a href={`/zestaw/${z.nr}/`}>LEGO {z.nr} {z.nazwa}</a>
                 {z.najlepsza && <span class="cena">od {fmtCena(z.najlepsza.cena)}</span>}
               </li>
             ))}

@@ -60,7 +60,7 @@ const plakietkaWycofania = !wycofanie
 const zlKlocek = elementy && wybrana ? (wybrana.cena / elementy).toFixed(2).replace('.', ',') : null;
 ---
 <div class="oferta-karta">
-  <a class="oferta-karta__foto" href={`/zestaw/${klucz}/`} target="_blank" rel="noopener" aria-label={`LEGO ${klucz} ${nazwa} – strona zestawu z pełną tabelą cen`}>
+  <a class="oferta-karta__foto" href={`/zestaw/${klucz}/`} aria-label={`LEGO ${klucz} ${nazwa} – strona zestawu z pełną tabelą cen`}>
     {foto ? (
       <img {...obrazStaly(foto, 440, 880)} alt={`LEGO ${klucz} ${nazwa}`} loading="lazy" width="400" height="300" />
     ) : (
@@ -79,7 +79,7 @@ const zlKlocek = elementy && wybrana ? (wybrana.cena / elementy).toFixed(2).repl
     </p>
 
     <h3 class="oferta-karta__tytul">
-      <a href={`/zestaw/${klucz}/`} target="_blank" rel="noopener">LEGO {klucz} {nazwa}</a>
+      <a href={`/zestaw/${klucz}/`}>LEGO {klucz} {nazwa}</a>
     </h3>
 
     <p class="oferta-karta__dane">
@@ -104,7 +104,7 @@ const zlKlocek = elementy && wybrana ? (wybrana.cena / elementy).toFixed(2).repl
 
     <p class="oferta-karta__akcje">
       {link && <a class="cta" href={link} target="_blank" rel={relLinku(wybrana.sklep, klucz)}>Sprawdź w {nazwaSklepu(wybrana.sklep)} →</a>}
-      <a class="oferta-karta__hub" href={`/zestaw/${klucz}/`} target="_blank" rel="noopener">Porównaj {wszystkie.length > 1 ? `${wszystkie.length} ${odmien(wszystkie.length, 'ofertę', 'oferty', 'ofert')}` : 'oferty'} i najniższą notowaną cenę</a>
+      <a class="oferta-karta__hub" href={`/zestaw/${klucz}/`}>Porównaj {wszystkie.length > 1 ? `${wszystkie.length} ${odmien(wszystkie.length, 'ofertę', 'oferty', 'ofert')}` : 'oferty'} i najniższą notowaną cenę</a>
     </p>
   </div>
 </div>

@@ -87,7 +87,7 @@ const meta = (w) =>
             <td class="kol-foto">
               {w.zdjecie ? (
                 w.hub ? (
-                  <a class="set-mini" href={`/zestaw/${w.numer}/`} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <a class="set-mini" href={`/zestaw/${w.numer}/`} tabindex="-1" aria-hidden="true">
                     <img {...obrazPlynny(w.zdjecie, [260, 440, 880], '(max-width: 720px) 160px, 440px')} alt={`LEGO ${w.numer} ${w.nazwa}`} loading="lazy" width="64" height="64" />
                   </a>
                 ) : (
@@ -106,7 +106,7 @@ const meta = (w) =>
 
             <td class="kol-opis">
               <span class="set-nazwa">
-                {w.hub ? <a href={`/zestaw/${w.numer}/`} target="_blank" rel="noopener">{w.nazwa}</a> : w.nazwa}
+                {w.hub ? <a href={`/zestaw/${w.numer}/`}>{w.nazwa}</a> : w.nazwa}
               </span>
               {w.opis && <span class="set-opis">{w.opis}</span>}
               <span class="set-meta">{meta(w)}</span>

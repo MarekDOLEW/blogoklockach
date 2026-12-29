@@ -10,6 +10,7 @@ import ofertyFeed from '../../data/oferty_feed.json';
 import { zdjecieSetu, opisSetu, obrazStaly, obrazPlynny, zdjecieModelu } from '../../lib/media.js';
 import karty from '../../data/karty_setow.json';
 import galerie from '../../data/galerie.json';
+import obrazy from '../../data/obrazy.json';
 import { wpisKatalogu } from '../../lib/katalog.js';
 import { numeryHubow, wycofanieSetu } from '../../lib/huby.js';
 import { artykulyZestawu } from '../../lib/artykuly-setow.js';
@@ -71,12 +72,17 @@ const karta = karty[nr] ?? null;
 // nad tabelą cen, bo to informacja potrzebna PRZED decyzją zakupową.
 const naszeArtykuly = artykulyZestawu(nr);
 // Zdjęcia slajdera: /img/<nr>-N.jpg serwuje worker z galerie.json
-const galeriaSlajder = galerie[nr] ?? [];
+// Galerie z września 2026 (88 zestawów) mają na pozycji 1 to samo zdjęcie pudełka, które taśma
+// bierze z obrazy.json – pomijamy wpisy o tym samym productGfx, żeby pudełko nie szło dwa razy
+// (Marek 29.12.2026). Z danych ich nie usuwamy: klucze R2 są pozycyjne, a strona na main
+// pokazuje te galerie bez osobnego pudełka. Numer klucza (i + 1) zostaje ten sam.
+const idGrafiki = (u) => /productGfx_([0-9a-f]+)_/.exec(u ?? '')?.[1] ?? null;
+const galeriaSlajder = (galerie[nr] ?? []).map((u, i) => ({ u, i })).filter(({ u }) => !idGrafiki(u) || idGrafiki(u) !== idGrafiki(obrazy[nr]));
 // Taśma zdjęć hero (06.12.2026): pudełko, złożony model (zdjecia_modeli.json), galeria ze sklepu.
 const tasma = [
   ...(foto?.url ? [{ url: foto.url, alt: 'pudełko' }] : []),
   ...(zdjecieModelu(nr) ? [{ url: zdjecieModelu(nr), alt: 'złożony model' }] : []),
-  ...galeriaSlajder.map((_, i) => ({ url: `/img/${nr}-${i + 1}.jpg`, alt: `zdjęcie ${i + 1} z galerii` })),
+  ...galeriaSlajder.map(({ i }, k) => ({ url: `/img/${nr}-${i + 1}.jpg`, alt: `zdjęcie ${k + 1} z galerii` })),
 ];
 // Gdy jest karta, generowany opis ustępuje – inaczej te same fakty pojawiłyby
 // się dwa razy, a generator bywa nieaktualny.
@@ -431,7 +437,8 @@ const opisMeta = najlepsza
 
     {karta && (
       <section class="sekcja karta-setu" id="opis" style="margin-top:24px">
-        <h2>LEGO {nr} {bezPlaceholdera(karta.nazwa) ?? nazwa}</h2>
+        {/* tytuł widać raz, nad zdjęciem (Marek 29.12.2026); nagłówek zostaje dla czytników ekranu i spisu treści */}
+        <h2 class="tylko-czytnik">LEGO {nr} {bezPlaceholdera(karta.nazwa) ?? nazwa}</h2>
         {/* Tekst na całą szerokość; gdy mamy zdjęcie złożonego modelu (zdjecia_modeli.json),
             stoi po prawej obok tekstu (Marek 20.11.2026). */}
         <div class={`karta-tekst${zdjecieModelu(nr) ? ' karta-tekst--z-modelem' : ''}`}>
@@ -572,7 +579,7 @@ const opisMeta = najlepsza
             <ul>
               {podobne.map((z) => (
                 <li>
-                  <a href={`/zestaw/${z.nr}/`} target="_blank" rel="noopener">
+                  <a href={`/zestaw/${z.nr}/`}>
                     {z.zdjecie
                       ? <img {...obrazStaly(z.zdjecie, 260, 600)} alt="" loading="lazy" width="264" height="198" />
                       : <span class="pasek-podobne__brak" aria-hidden="true"><span class="studs studs--granat"><i></i><i></i><i></i><i></i></span></span>}

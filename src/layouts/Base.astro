@@ -206,16 +206,12 @@ const stanPozycji = (href) => {
     </main>
 
     <script is:inline>
-      // Szczegóły zestawu (/zestaw/<nr>/) otwierają się w nowej karcie – z każdego
-      // miejsca serwisu: tabel, kafelków, artykułów, wyników wyszukiwania i z innych
-      // hubów (decyzja Marka 13.09.2026). Jedna delegacja zamiast target="_blank"
-      // w kilkunastu szablonach i w markdownie: atrybut ustawiamy w chwili
-      // kliknięcia, więc łapie też linki dorysowane skryptem (wyszukiwarka).
-      // Bez JS link działa normalnie, w tej samej karcie. Klawisz Enter w
-      // wyszukiwarkach robi to samo przez window.open (patrz SzukajGlobalne).
+      // Linki do sklepów i Ceneo (/idz/…) otwierają się w nowej karcie – także te
+      // ręczne w markdownie i dorysowane skryptem; atrybut ustawiamy w chwili
+      // kliknięcia. Strony serwisu (w tym /zestaw/) otwierają się w tej samej karcie
+      // (Marek 29.12.2026 – cofnięta decyzja z 13.09.2026). Bez JS link działa normalnie.
       document.addEventListener('click', function (e) {
-        // /zestaw/ (szczegóły zestawu) i /idz/ (sklepy, Ceneo) — decyzje Marka 13.09 i 16.09.2026
-        var a = e.target && e.target.closest ? e.target.closest('a[href^="/zestaw/"], a[href^="/idz/"]') : null;
+        var a = e.target && e.target.closest ? e.target.closest('a[href^="/idz/"]') : null;
         if (!a || a.target || e.defaultPrevented) return;
         a.target = '_blank';
         a.rel = ((a.rel || '') + ' noopener').trim();

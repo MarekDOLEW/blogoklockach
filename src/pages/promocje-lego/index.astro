@@ -168,7 +168,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Promocje LEGO', sciezk
             const aff = linkAfiliacyjny(oferta.sklep, s.nr);
             return (
               <div class="karta akt-karta promo-slajd">
-                <a class="akt-foto" href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener" aria-label={s.foto ? undefined : `LEGO ${s.nr} ${s.nazwa}`}>
+                <a class="akt-foto" href={`/zestaw/${s.nr}/`} aria-label={s.foto ? undefined : `LEGO ${s.nr} ${s.nazwa}`}>
                   {s.foto
                     ? <img {...obrazPlynny(s.foto, [440, 880], '(max-width: 600px) calc(100vw - 40px), 440px')} alt={`LEGO ${s.nr} ${s.nazwa}`} width="800" height="450" loading={i < 2 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} />
                     : <span class="studs studs--granat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>}
@@ -180,7 +180,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Promocje LEGO', sciezk
                     {s.ekskluzyw && <span class="badge-ex">ekskluzyw</span>}
                     {noweMinimum(s) && oferta.cena === najlepszaCena(s) && <span class="badge-najnizsza">nowe minimum</span>}
                   </span>
-                  <h2 class="akt-tytul"><a href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener">{s.nazwa}</a></h2>
+                  <h2 class="akt-tytul"><a href={`/zestaw/${s.nr}/`}>{s.nazwa}</a></h2>
                   {krotkiOpis(s.nr) && <span class="akt-opis">{krotkiOpis(s.nr)}</span>}
                   <span class="promo-slajd__ceny">
                     <span class="cena">{fmtCena(oferta.cena)}</span>
@@ -190,7 +190,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Promocje LEGO', sciezk
                   </span>
                   {aff
                     ? <a class="cta promo-cta" href={aff} target="_blank" rel={relLinku(oferta.sklep, s.nr)}>Sprawdź w {nazwaSklepu(oferta.sklep)} →</a>
-                    : <a class="cta promo-cta" href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener">Porównaj ceny →</a>}
+                    : <a class="cta promo-cta" href={`/zestaw/${s.nr}/`}>Porównaj ceny →</a>}
                 </span>
               </div>
             );
@@ -249,11 +249,11 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Promocje LEGO', sciezk
               <tr data-poz={i} data-cena={oferta.cena} data-rabat={r} data-seria={s.seria} hidden={i >= NA_STRONE}>
                 <td class="kol-foto">
                   {s.foto
-                    ? <a class="set-mini set-mini--duza" href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img {...obrazPlynny(s.foto, [260, 440, 600, 1200], '(max-width: 720px) 100px, 600px')} alt={`LEGO ${s.nr} ${s.nazwa}`} loading="lazy" width="130" height="130" /></a>
+                    ? <a class="set-mini set-mini--duza" href={`/zestaw/${s.nr}/`} tabindex="-1" aria-hidden="true"><img {...obrazPlynny(s.foto, [260, 440, 600, 1200], '(max-width: 720px) 100px, 600px')} alt={`LEGO ${s.nr} ${s.nazwa}`} loading="lazy" width="130" height="130" /></a>
                     : <span class="set-mini-placeholder" aria-hidden="true"><span class="studs studs--granat"><i></i><i></i><i></i><i></i></span></span>}
                 </td>
                 <td class="kol-opis">
-                  <span class="set-nazwa"><a href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener">LEGO {s.nr} {s.nazwa}</a></span>
+                  <span class="set-nazwa"><a href={`/zestaw/${s.nr}/`}>LEGO {s.nr} {s.nazwa}</a></span>
                   {krotkiOpis(s.nr) && <span class="set-opis">{krotkiOpis(s.nr)}</span>}
                   <span class="set-meta">{[s.seria, s.elementy ? `${fmtElementy(s.elementy)} el.` : null].filter(Boolean).join(' · ')}</span>
                   <span class="promo-znaczki">
@@ -271,7 +271,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Promocje LEGO', sciezk
                 <td class="kol-cta">
                   {aff
                     ? <a class="cta" href={aff} target="_blank" rel={relLinku(oferta.sklep, s.nr)}>Sprawdź w {nazwaSklepu(oferta.sklep)}</a>
-                    : <a class="cta" href={`/zestaw/${s.nr}/`} target="_blank" rel="noopener">Porównaj ceny</a>}
+                    : <a class="cta" href={`/zestaw/${s.nr}/`}>Porównaj ceny</a>}
                 </td>
               </tr>
             );

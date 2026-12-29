@@ -2103,10 +2103,10 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 }
 .hub-naglowek .set-plakietki { margin: 0 0 10px; }
 .hub-naglowek h1 { margin: 0 0 18px; }
-.hub-foto .foto-okno { aspect-ratio: 16 / 9; background: #fff; border: 1px solid var(--linia); border-radius: var(--radius); box-shadow: var(--shadow); }
+.hub-foto .foto-okno { aspect-ratio: 4 / 3; background: #fff; border: 1px solid var(--linia); border-radius: var(--radius); box-shadow: var(--shadow); }
 .hub-foto .foto-okno img { mix-blend-mode: normal; }
 .hub-foto .foto-przelacz .fp-obraz--pudelko { transform: none; }
-.hub-foto .foto-okno.slajder { aspect-ratio: 16 / 9; }
+.hub-foto .foto-okno.slajder { aspect-ratio: 4 / 3; } /* 4:3 zamiast 16:9 – wysokie kartony (Marek 29.12.2026) */
 @media (max-width: 600px) { .hub-foto .foto-okno { aspect-ratio: 1 / 1; } }
 .hub-meta { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 16px 0 0; padding: 14px 0; border-top: 1px solid var(--linia); border-bottom: 1px solid var(--linia); font-size: 0.95rem; }
 .hub-glowna .pasek-ceny--gora { margin-top: 16px; }

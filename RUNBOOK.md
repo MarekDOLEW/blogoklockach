@@ -282,6 +282,8 @@ buildzie (`scripts/remark-linki-sklepow.mjs`), a delegacja kliknięcia w `Base.a
 jest siatką bezpieczeństwa dla reszty. Sprawdzone po buildzie 16.09: 0 anchorów
 `/idz/` bez `target="_blank"`. `noopener` NIE wycina referera, więc filtr botów
 działa bez zmian; `noreferrer` jest zakazany.
+Od 29.12.2026 to **jedyne** linki w nowej karcie — strony serwisu (huby, serie,
+artykuły) otwierają się w tej samej karcie (patrz „Pozostałe ustalenia z 13.09”).
 
 **Dwa zaostrzenia po 14.09** (oba w `src/worker.js`, komentarze przy kodzie):
 - *15.09.2026 (fb082a1):* klik z naszej strony jest rozpoznawany także po
@@ -1034,13 +1036,13 @@ zawiera statusy także polecanych produktów, trzeba czytać obiekt z właściwy
 
 ### Pozostałe ustalenia z 13.09.2026
 
-- **Szczegóły zestawu otwierają się w nowej karcie** z każdego miejsca serwisu
-  — dwa poziomy: szablony i pluginy remark (`remark-nazwy-setow`,
-  `remark-galeria`) dopisują `target="_blank" rel="noopener"` wprost (działa
-  bez JS, widzą to też roboty), a delegacja kliknięcia w `Base.astro`
-  (`a[href^="/zestaw/"]`) łapie resztę: ręczne linki w markdownie i wyniki
-  wyszukiwarki dorysowane skryptem (tam Enter robi `window.open`). Nowy link
-  do huba w szablonie ma dostawać atrybuty jawnie.
+- ~~**Szczegóły zestawu otwierają się w nowej karcie** z każdego miejsca serwisu~~
+  — **cofnięte 29.12.2026 (Marek, przegląd prototypu 1320):** strony serwisu,
+  w tym `/zestaw/`, otwierają się w tej samej karcie. Z szablonów zniknęło
+  `target="_blank" rel="noopener"` przy linkach wewnętrznych, delegacja w
+  `Base.astro` łapie już tylko `/idz/`, wyszukiwarki (`SzukajGlobalne`,
+  `SzukajZestawuInline`) robią `location.href` zamiast `window.open`. Nowa
+  karta zostaje wyłącznie dla sklepów i Ceneo (sekcja wyżej, decyzja 16.09).
 - **Podobne zestawy pod hubem**: 4–6 kafelków losowanych z hubów tej samej serii
   (ziarno = dzień + numer, `src/lib/seria-huby.js` → `podobneZSerii`), pod nimi
   „Zobacz całą serię". Pula: najpierw zestawy z ceną i zdjęciem.
