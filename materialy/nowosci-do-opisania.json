@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2026-12-28",
-    "liczba_pozycji": 268
+    "aktualizacja": "2026-12-29",
+    "liczba_pozycji": 269
   },
   "baza": [
     "10280",
@@ -3175,6 +3175,13 @@
       "seria": "Creator",
       "premiera": "2027-01",
       "dodano": "2026-12-28"
+    },
+    {
+      "nr": "40785",
+      "nazwa": "Diorama: zorza polarna",
+      "seria": "Ekskluzywne i promocyjne",
+      "premiera": "2025-10",
+      "dodano": "2026-12-29"
     }
   ]
 }
