@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-29 09:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0105 Rankingi — Najciekawsze zestawy LEGO 2026, podsumowanie roku (5 zdjęć w paczce): https://tylkoklocki.pl/artykuly/najciekawsze-zestawy-lego-2026-podsumowanie-roku/ . Commit `a3a129b`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-29 06:15 · RADAR · Do zrobienia
 
 **fanklockow.pl · 28.12** — „Dwa duże, marcowe bolidy już na LEGO.pl": 43058 Ferrari SF-26 i 43059 Cadillac MAC-26, premiera 1 marca 2027.
