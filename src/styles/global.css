@@ -2200,3 +2200,7 @@ a.set-sklepy { margin-top: 6px; text-decoration: underline; text-underline-offse
   .strona-glowna .deale-slajder .slajd-licznik { top: 42px; }
   .strona-glowna .deale-slajder .slajd-polka { top: 42px; }
 }
+
+/* Nagłówki działów z wypustkami (Marek 30.12.2026): grubszy krój – sekcje strony
+   głównej i innych list (.sekcja-head) oraz śródtytuły w tekstach (.prose h2). */
+.sekcja-head h2, .prose h2 { font-weight: 900; }
