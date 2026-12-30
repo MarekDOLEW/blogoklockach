@@ -118,8 +118,8 @@ a { color: inherit; }
   background: #fff; opacity: 0.9; box-shadow: 14px 0 0 0 rgba(255,255,255,0.9);
   margin-right: 14px;
 }
-.badge-najnizsza { display: inline-block; background: var(--zielen); color: #fff; font-weight: 700; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
-.badge-seria { display: inline-block; background: var(--papier); border: 1px solid var(--linia); font-weight: 600; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; color: var(--granat-60); }
+.badge-najnizsza { display: inline-block; background: rgba(22,138,76,0.12); color: var(--zielen); border: 1px solid rgba(22,138,76,0.30); font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.badge-seria { display: inline-block; background: rgba(23,35,63,0.06); border: 1px solid var(--linia); font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; color: var(--granat); white-space: nowrap; }
 /* Tag odbiorcy („Dla rodziców") — stoi obok plakietki kategorii w nagłówku
    artykułu i na karcie zajawki. Odróżnia się od kategorii kolorem, bo mówi
    co innego: kategoria to rodzaj tekstu, tag to grupa, dla której go piszemy. */
@@ -136,17 +136,16 @@ a.badge-seria:hover { border-color: var(--zolty); background: #fff8e1; }
 
 .badge-tag {
   display: inline-block; background: rgba(23,35,63,0.06); color: var(--granat);
-  border: 1px solid var(--linia); font-weight: 700; font-size: 0.72rem;
-  letter-spacing: 0.06em; text-transform: uppercase;
-  padding: 3px 10px; border-radius: 999px;
+  border: 1px solid var(--linia); font-weight: 700; font-size: 0.75rem;
+  padding: 3px 10px; border-radius: 999px; white-space: nowrap;
 }
 .badge-artykul {
   display: inline-block; margin-left: 8px; vertical-align: 2px;
-  background: var(--zolty); color: var(--granat); text-decoration: none;
-  font-weight: 700; font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase;
-  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+  background: #fff8e1; color: #8a6100; border: 1px solid rgba(230,174,0,0.45); text-decoration: none;
+  font-weight: 700; font-size: 0.75rem;
+  padding: 3px 10px; border-radius: 999px; white-space: nowrap;
 }
-.badge-artykul:hover { background: var(--granat); color: var(--zolty); }
+.badge-artykul:hover { background: var(--zolty); color: var(--granat); border-color: var(--zolty); }
 
 /* Odsyłacz do naszego tekstu o zestawie – nad tabelą cen na hubie /zestaw/. */
 .odsylacz-artykul { padding: 12px 16px; margin: 18px 0; border-left: 4px solid var(--zolty); }
@@ -154,8 +153,8 @@ a.badge-seria:hover { border-color: var(--zolty); background: #fff8e1; }
 .odsylacz-artykul a:hover .odsylacz-artykul__tytul { border-bottom-color: var(--granat); }
 .odsylacz-artykul__tytul { border-bottom: 2px solid var(--zolty); }
 .odsylacz-artykul .badge-seria { margin-right: 8px; font-weight: 700; }
-.badge-ex { display: inline-block; background: var(--granat); color: var(--zolty); font-weight: 700; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
-.badge-wkrotce { display: inline-block; background: var(--zolty); color: var(--granat); font-weight: 700; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
+.badge-ex { display: inline-block; background: rgba(23,35,63,0.06); color: var(--granat); border: 1px solid var(--linia); font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.badge-wkrotce { display: inline-block; background: #fff8e1; color: #8a6100; border: 1px solid rgba(230,174,0,0.45); font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
 
 /* ---------- Deal dnia (hero) ---------- */
 .deal-dnia { margin: 28px 0; padding: 26px; display: grid; gap: 24px; grid-template-columns: minmax(240px, 380px) 1fr; align-items: center; border-top: 6px solid var(--zolty); }
@@ -195,7 +194,7 @@ a.badge-seria:hover { border-color: var(--zolty); background: #fff8e1; }
 .tabela-cen { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .tabela-cen caption { text-align: left; font-weight: 700; padding-bottom: 8px; }
 .tabela-cen th, .tabela-cen td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linia); }
-.tabela-cen th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--granat-60); }
+.tabela-cen th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--granat-60); white-space: nowrap; border-bottom: 2px solid var(--linia); }
 .tabela-cen tr.najtanszy { background: #fff8e1; }
 .tabela-cen tr.najtanszy td:first-child { border-left: 4px solid var(--zolty); }
 .tabela-cen .cena { font-family: var(--font-display); font-size: 1.05rem; white-space: nowrap; }
@@ -288,7 +287,7 @@ html { overflow-x: clip; }
 
 /* ---------- Strona główna ---------- */
 .glowna-h1 { font-size: clamp(1.15rem, 2.4vw, 1.5rem); color: var(--granat-60); font-weight: 700; margin: 26px 0 10px; }
-.deal-tytul { font-size: clamp(1.6rem, 4vw, 2.6rem); margin: 0 0 0.4em; }
+.deal-tytul { font-size: clamp(1.6rem, 4vw, 2.6rem); margin: 0 0 0.4em; font-weight: 900; }
 .deal-akcje { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .deal-akcje .cta { display: inline-block; background: var(--granat); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 8px; }
 .deal-akcje .cta:hover { background: #0f1830; }
@@ -310,7 +309,7 @@ html { overflow-x: clip; }
 .set-karta--mini h3 { font-size: 0.92rem; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; min-height: 2.6em; }
 .set-karta--mini .cena-linia { padding-top: 6px; gap: 8px; }
 .set-karta--mini .cena-linia .cena { font-size: 1.02rem; }
-.badge-rabat-mini { background: var(--czerwien); color: #fff; font-weight: 700; font-size: 0.78rem; padding: 2px 8px; border-radius: 6px; margin-left: auto; }
+.badge-rabat-mini { background: var(--czerwien); color: #fff; font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; margin-left: auto; }
 
 .paginacja { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 6px 0 4px; }
 .pg-przycisk { font: inherit; font-size: 0.88rem; font-weight: 600; padding: 8px 16px; border: 1.5px solid var(--linia); border-radius: 8px; background: var(--karta); color: var(--granat); cursor: pointer; }
@@ -1141,7 +1140,7 @@ main a:not([class]):has(img) { background: none; text-decoration: none; }
    granatu celowo odróżnia ją od tabel cenowych, które stoją na białych kartach. */
 .metryka-wrap { background: #eef1f7; border: 1px solid var(--linia); border-radius: var(--radius); padding: 6px 18px; margin: 12px 0 4px; overflow-x: auto; }
 .metryka-setu { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-.metryka-setu th, .metryka-setu td { text-align: left; padding: 9px 14px 9px 0; border-bottom: 1px solid #dfe4ee; vertical-align: top; }
+.metryka-setu th, .metryka-setu td { text-align: left; padding: 12px 14px 12px 0; border-bottom: 1px solid var(--linia); vertical-align: top; }
 .metryka-setu tr:last-child th, .metryka-setu tr:last-child td { border-bottom: 0; }
 .metryka-setu th { font-weight: 600; color: var(--granat-60); width: 42%; }
 .faq-setu { margin: 10px 0 0; }
@@ -1222,8 +1221,8 @@ main a:not([class]):has(img) { background: none; text-decoration: none; }
    stoi POD plakietką „w sprzedaży" na listingu i przy cenie LEGO w tabeli cen */
 .tag-eol,
 .tag-wyprzedane {
-  display: inline-block; font-weight: 800; font-size: 0.66rem; letter-spacing: 0.08em;
-  padding: 1px 7px; border-radius: 4px; vertical-align: middle; line-height: 1.5;
+  display: inline-block; font-weight: 700; font-size: 0.75rem;
+  padding: 3px 10px; border-radius: 999px; vertical-align: middle; white-space: nowrap;
   background: rgba(224,49,47,0.10); color: #b3201f; border: 1px solid rgba(224,49,47,0.28);
 }
 .tabela-setow .kol-status .tag-eol { display: block; width: max-content; margin-top: 5px; }
@@ -1235,7 +1234,7 @@ main a:not([class]):has(img) { background: none; text-decoration: none; }
 /* nowości: zapowiedź nieoficjalna – kreskowana ramka jak .status--maybe w artykułach */
 .badge-przeciek {
   display: inline-block; background: var(--papier); color: var(--granat-60);
-  border: 1px dashed #b9c0cd; font-weight: 700; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px;
+  border: 1px dashed #b9c0cd; font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; white-space: nowrap;
 }
 .nowosci-legenda { font-size: 0.9rem; color: var(--granat-60); }
 .nowosci-legenda .badge-wkrotce, .nowosci-legenda .badge-przeciek { font-size: 0.74rem; padding: 2px 8px; vertical-align: 1px; }
@@ -1520,7 +1519,7 @@ main a:not([class]):has(img) { background: none; text-decoration: none; }
 .promo-wstep { margin: 6px 0 26px; }
 .promo-znaczki { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .promo-znaczki:empty { display: none; }
-.badge-okazja { display: inline-block; background: var(--zolty); color: var(--granat); font-weight: 800; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 2px 8px; border-radius: 999px; }
+.badge-okazja { display: inline-block; background: #fff8e1; color: #8a6100; border: 1px solid rgba(230,174,0,0.45); font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
 @media (max-width: 720px) {
 }
 /* podgląd: równe odstępy nagłówek → treść i slajder bez ramki zdjęcia (Marek 27.09) */
@@ -1541,7 +1540,8 @@ a.cta:hover, a.cta:focus-visible,
 a.set-sprawdz:hover, a.set-sprawdz:focus-visible,
 a.set-kup:hover, a.set-kup:focus-visible,
 a.promo-cta:hover, a.promo-cta:focus-visible,
-a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
+a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible,
+.tabela-cen a.cta:hover, .set-boks a.cta:hover, .pasek-ceny a.cta:hover {
   background: #c8102e !important; color: #fff !important; border-color: #c8102e !important;
 }
 @media (max-width: 720px) { .tabela-promocje tr { grid-template-areas: "foto nazwa" "foto meta" "foto znaczki" "opis opis" "rabat cena" "cta cta"; } .tabela-promocje .set-opis { grid-area: opis; } }
@@ -1639,9 +1639,9 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .przelacznik__pstryk[aria-checked="true"] span { transform: translateX(24px); }
 .przelacznik__etyk:focus-visible, .przelacznik__pstryk:focus-visible { outline: 3px solid var(--zolty-ciemny); outline-offset: 3px; }
 .widok__wstep { margin-top: 0; }
-.badge-przedsprzedaz { display: inline-block; background: var(--granat); color: #fff; font-weight: 700; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
-.tabela-setow .badge-przedsprzedaz { font-size: 0.74rem; letter-spacing: .02em; text-transform: uppercase; }
-.badge-premiera { display: inline-block; background: var(--czerwien); color: #fff; font-weight: 700; font-size: 0.74rem; letter-spacing: .02em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; }
+.badge-przedsprzedaz { display: inline-block; background: rgba(23,35,63,0.06); color: var(--granat); border: 1px solid var(--linia); font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.tabela-setow .badge-przedsprzedaz { font-size: 0.75rem; }
+.badge-premiera { display: inline-block; background: rgba(224,49,47,0.10); color: #b3201f; border: 1px solid rgba(224,49,47,0.28); font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
 @media (max-width: 600px) {
   .przelacznik { gap: 10px; padding: 8px 12px; width: 100%; }
   .przelacznik__etyk { font-size: 0.95rem; }
@@ -1979,10 +1979,9 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 
 /* --- Hub zestawu, czwarta runda (Marek 20.11.2026): persony w pełnym kolorze
    (rodzic żółty, kolekcjoner granatowy, bez ikon) i przełączane zdjęcie w hero. */
-.persony--hub .persona { background: var(--zolty); border-color: var(--zolty); border-left: 0; }
-.persony--hub .persona.afol { background: var(--granat); border-color: var(--granat); color: #fff; }
-.persony--hub .persona h3 { display: block; }
-.persony--hub .persona.afol h3 { color: var(--zolty); }
+.persony--hub .persona { background: var(--karta); border-color: var(--linia); border-left: 0; } /* białe karty, kolor w tytule (Marek 30.12.2026) */
+.persony--hub .persona h3 { display: block; color: var(--zielen); }
+.persony--hub .persona.afol h3 { color: var(--czerwien); }
 .foto-przelacz { position: relative; }
 .foto-przelacz .fp-obraz { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 0.7s ease; }
 .foto-przelacz .fp-obraz--aktywny { opacity: 1; }
@@ -2039,7 +2038,7 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 }
 .hub-naglowek .set-plakietki { margin: 0 0 10px; }
 .hub-naglowek h1 { margin: 0 0 18px; }
-.hub-foto .foto-okno { aspect-ratio: 4 / 3; background: #fff; border: 1px solid var(--linia); border-radius: var(--radius); box-shadow: var(--shadow); }
+.hub-foto .foto-okno { aspect-ratio: 4 / 3; background: #fff; border: 0; border-radius: var(--radius); box-shadow: none; } /* bez ramki jak zajawki (Marek 30.12.2026) */
 .hub-foto .foto-okno img { mix-blend-mode: normal; }
 .hub-foto .foto-przelacz .fp-obraz--pudelko { transform: none; }
 .hub-foto .foto-okno.slajder { aspect-ratio: 4 / 3; } /* 4:3 zamiast 16:9 – wysokie kartony (Marek 29.12.2026) */
@@ -2066,7 +2065,7 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .pasek-podobne__tresc { display: grid; gap: 1px; min-width: 0; }
 .pasek-podobne__nr { font-size: 0.72rem; font-weight: 700; color: var(--granat-60); }
 .pasek-podobne__nazwa { font-weight: 600; font-size: 0.88rem; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
-.pasek-podobne__cena { font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; color: var(--czerwien); }
+.pasek-podobne__cena { font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; color: var(--granat); }
 .pasek-podobne__seria { margin: 10px 0 0; font-size: 0.88rem; }
 /* poniżej 1100 px pasek jest ukryty – podobne zestawy wracają pod treść jako zwykła sekcja */
 @media (max-width: 1099px) {
@@ -2095,9 +2094,9 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .hub-foto .slajder-tasma > img { object-fit: contain; }
 .hub-foto .miniatury { display: flex; gap: 8px; position: absolute; left: 16px; right: 16px; bottom: 14px; margin: 0; overflow-x: auto; scrollbar-width: none; justify-content: center; }
 .hub-foto .miniatury::-webkit-scrollbar { display: none; }
-.hub-foto .miniatura-btn { flex: 0 0 64px; width: 64px; height: 64px; border: 2px solid var(--linia); border-radius: 8px; background: #fff; overflow: hidden; padding: 2px; display: block; }
+.hub-foto .miniatura-btn { flex: 0 0 64px; width: 64px; height: 64px; border: 2px solid transparent; border-radius: 8px; background: #fff; overflow: hidden; padding: 2px; display: block; }
 .hub-foto .miniatura-btn img { width: 100%; height: 100%; object-fit: contain; }
-.hub-foto .miniatura-btn.aktywna { border-color: var(--granat); box-shadow: 0 0 0 2px var(--zolty); }
+.hub-foto .miniatura-btn.aktywna { border-color: var(--granat); }
 .hub-foto .foto-okno.slajder .fp-obraz { display: none; }
 @media (max-width: 600px) { .hub-foto .foto-okno.slajder { padding-bottom: 76px; aspect-ratio: 4 / 3; } .hub-foto .miniatura-btn { flex-basis: 52px; width: 52px; height: 52px; } .hub-foto .miniatury { justify-content: flex-start; } }
 
@@ -2178,3 +2177,26 @@ a.set-sklepy { margin-top: 6px; text-decoration: underline; text-underline-offse
 .deal-dnia--tekst .deal-opis { font-size: 1.05rem; color: var(--granat); }
 .deal-dnia--tekst .deal-foto img { object-fit: contain; }
 .strona-glowna .deal-dnia--tekst .deal-foto img { mix-blend-mode: normal; border-radius: 8px; }
+
+/* Plakietki (Marek 30.12.2026): jeden typ w całym serwisie – pigułka jak „w sprzedaży":
+   jasne tło w kolorze, obwódka 1 px, pogrubiony tekst 0.75 rem bez wersalików. Kolory:
+   zieleń (w sprzedaży, nowe minimum), czerwień (EOL, brak w lego.pl, wyprzedane, premiera),
+   żółć (nasz tekst, okazja, wkrótce, prognoza), granat (ekskluzyw, przedsprzedaż, tag, seria),
+   szarość (wycofany). Pełny rabat −X% zostaje czerwony, ale też w pigułce. */
+
+/* Karta zestawu (Marek 30.12.2026): dolny pasek „Najtaniej dziś" tylko na wąskich ekranach –
+   na szerokich boks z ceną w prawej kolumnie jest przyklejony i jedzie ze stroną. */
+@media (min-width: 1100px) { .hub-tresc .pasek-ceny--dol, .pasek-ceny--dol { display: none; } }
+
+/* Header na głównej (Marek 30.12.2026): pasek 24 px u góry slajdu – żółty przy ofercie,
+   granatowy przy zapowiedzi tekstu; tytuł slajdu grubszy. */
+.strona-glowna .deale-slajder { border-top: 0; }
+.strona-glowna .deale-slajder .slajd { position: relative; }
+.strona-glowna .deale-slajder .slajd::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 24px; background: var(--zolty); }
+.strona-glowna .deale-slajder .slajd--pasek-granat::before { background: var(--granat); }
+.strona-glowna .deal-dnia--tekst .deal-tytul { font-weight: 900; }
+@media (min-width: 761px) {
+  .strona-glowna .deale-slajder .deal-dnia { padding-top: 40px; }
+  .strona-glowna .deale-slajder .slajd-licznik { top: 42px; }
+  .strona-glowna .deale-slajder .slajd-polka { top: 42px; }
+}

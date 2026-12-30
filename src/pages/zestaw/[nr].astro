@@ -78,10 +78,11 @@ const naszeArtykuly = artykulyZestawu(nr);
 // pokazuje te galerie bez osobnego pudełka. Numer klucza (i + 1) zostaje ten sam.
 const idGrafiki = (u) => /productGfx_([0-9a-f]+)_/.exec(u ?? '')?.[1] ?? null;
 const galeriaSlajder = (galerie[nr] ?? []).map((u, i) => ({ u, i })).filter(({ u }) => !idGrafiki(u) || idGrafiki(u) !== idGrafiki(obrazy[nr]));
-// Taśma zdjęć hero (06.12.2026): pudełko, złożony model (zdjecia_modeli.json), galeria ze sklepu.
+// Taśma zdjęć hero (06.12.2026; kolejność zmieniona 30.12.2026, Marek): złożony model
+// (zdjecia_modeli.json, gdy jest) → pudełko → galeria ze sklepu.
 const tasma = [
-  ...(foto?.url ? [{ url: foto.url, alt: 'pudełko' }] : []),
   ...(zdjecieModelu(nr) ? [{ url: zdjecieModelu(nr), alt: 'złożony model' }] : []),
+  ...(foto?.url ? [{ url: foto.url, alt: 'pudełko' }] : []),
   ...galeriaSlajder.map(({ i }, k) => ({ url: `/img/${nr}-${i + 1}.jpg`, alt: `zdjęcie ${k + 1} z galerii` })),
 ];
 // Gdy jest karta, generowany opis ustępuje – inaczej te same fakty pojawiłyby
@@ -340,7 +341,7 @@ const opisMeta = najlepsza
         {galeriaSlajder.length > 0 ? (
           <figure class="foto-okno slajder" aria-label={`Zdjęcia zestawu LEGO ${nr}`}>
             <div class="slajder-tasma" id={`tasma-${nr}`}>
-              {/* kolejność taśmy (06.12.2026): pudełko → złożony model (Rebrickable, gdy jest) → galeria ze sklepu */}
+              {/* kolejność taśmy (30.12.2026): złożony model (Rebrickable, gdy jest) → pudełko → galeria ze sklepu */}
               {tasma.map((z, i) => (
                 <img id={`kl-${nr}-${i}`} {...obrazPlynny(z.url, [440, 880], '(max-width: 760px) calc(100vw - 40px), 880px')} alt={`LEGO ${nr} ${nazwa} – ${z.alt}`} width="800" height="800" fetchpriority={i === 0 ? 'high' : undefined} loading={i === 0 ? undefined : 'lazy'} />
               ))}
