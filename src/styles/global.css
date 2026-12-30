@@ -1925,8 +1925,11 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible,
 .set-hero .foto-okno { background: transparent; border: 0; box-shadow: none; }
 .set-hero .foto-okno img { mix-blend-mode: multiply; }
 @media (min-width: 721px) {
-  .tabela-cen .kc-cta, .tabela-cen .kc-cta-naglowek { text-align: center; }
-  .tabela-cen .kc-cta .cta { width: 176px; text-align: center; box-sizing: border-box; }
+  /* przyciski sklepów przy prawej krawędzi tabeli, rabat tuż obok nich (Marek 30.12.2026) */
+  .tabela-cen .kc-cta, .tabela-cen .kc-cta-naglowek { text-align: right; width: 1%; white-space: nowrap; }
+  .tabela-cen .kc-cta .cta { width: 176px; text-align: center; box-sizing: border-box; display: inline-block; }
+  .tabela-cen .kc-rabat, .tabela-cen thead th:nth-last-child(2) { width: 1%; white-space: nowrap; text-align: right; padding-right: 28px; }
+  .tabela-cen td.kc-cena, .tabela-cen thead th:nth-last-child(3) { width: 1%; white-space: nowrap; text-align: right; padding-right: 28px; }
 }
 .karta-tekst__tresc p { margin: 0 0 1em; text-align: justify; hyphens: auto; }
 .karta-tekst__tresc p:last-child { margin-bottom: 0; }
