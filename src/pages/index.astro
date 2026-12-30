@@ -15,6 +15,7 @@ import { aktualnosci, jestAktualnoscia } from '../lib/aktualnosci.js';
 import { linkAfiliacyjny, fmtCena, fmtElementy, odmien, nazwaSklepu, relLinku as relSklepu, filtrujOferty, kodRabatowy, terminKodu } from '../lib/oferty.js';
 import { wierszWycofania } from '../lib/wiersze.js';
 import { limitAllegro } from '../lib/deale.js';
+import { maHub } from '../lib/huby.js';
 import { tylkoPewne } from '../lib/weryfikacja.js';
 
 const najlepszaCena = (s) => Math.min(...s.oferty.map((o) => o.cena));
@@ -315,6 +316,31 @@ const kartyPrezentownikow = new Map(
 );
 const prezentowniki = WYBRANE_PREZENTOWNIKI.map((u) => kartyPrezentownikow.get(u)).filter(Boolean);
 
+// Wiersze wspólnej tabeli „Dziś w dobrej cenie" (TabelaSetow, wariant promocji)
+const wierszeDobre = listingDobre.map((s) => {
+  const oferta = najtanszaOferta(s);
+  const kod = kodRabatowy(oferta.sklep, s.nr, oferta.cena);
+  return {
+    numer: s.nr,
+    nazwa: s.nazwa,
+    opis: krotkiOpis(s.nr),
+    seria: s.seria,
+    elementy: s.elementy,
+    zdjecie: s.foto,
+    hub: maHub(s.nr),
+    status: 'sprzedaz',
+    dodatkowe: [
+      noweMinimumDzis(s) ? { klasa: 'badge-najnizsza', tekst: 'nowe minimum' } : null,
+      ekskluzywny(s) ? { klasa: 'badge-ex', tekst: 'ekskluzyw' } : null,
+    ].filter(Boolean),
+    oferta,
+    link: linkAfiliacyjny(oferta.sklep, s.nr),
+    cenaKatalogowa: s.cena_katalogowa,
+    rabat: rabat(s),
+    kod: kod ? { kod: kod.kod, termin: terminKodu(kod) } : null,
+    sklepow: s.oferty?.length,
+  };
+});
 ---
 <Base
   preloadObrazu={dealeDnia[0]?.foto ? obrazPlynny(dealeDnia[0].foto, [440, 880], '(max-width: 600px) 60vw, 540px') : null}
@@ -442,53 +468,8 @@ const prezentowniki = WYBRANE_PREZENTOWNIKI.map((u) => kartyPrezentownikow.get(u
         <span class="studs studs--granat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         <h2>Dziś w dobrej cenie</h2>
       </div>
-      <div class="tabela-setow-wrap">
-        <table class="tabela-setow tabela-promocje">
-          <thead>
-            <tr>
-              <th class="kol-foto"><span class="tylko-czytnik">Zdjęcie</span></th>
-              <th class="kol-opis">Zestaw</th>
-              <th class="kol-cena">Cena</th>
-              <th class="kol-cta"><span class="tylko-czytnik">Sklep</span></th>
-            </tr>
-          </thead>
-          <tbody>
-            {listingDobre.map((s) => {
-              const oferta = najtanszaOferta(s);
-              const aff = linkAfiliacyjny(oferta.sklep, s.nr);
-              return (
-                <tr>
-                  <td class="kol-foto">
-                    {s.foto
-                      ? <a class="set-mini set-mini--duza" href={`/zestaw/${s.nr}/`} tabindex="-1" aria-hidden="true"><img {...obrazPlynny(s.foto, [260, 440, 600, 1200], '(max-width: 720px) 100px, 600px')} alt={`LEGO ${s.nr} ${s.nazwa}`} loading="lazy" width="130" height="130" /></a>
-                      : <span class="set-mini-placeholder" aria-hidden="true"><span class="studs studs--granat"><i></i><i></i><i></i><i></i></span></span>}
-                  </td>
-                  <td class="kol-opis">
-                    <span class="set-nazwa"><a href={`/zestaw/${s.nr}/`}>LEGO {s.nr} {s.nazwa}</a></span>
-                    {krotkiOpis(s.nr) && <span class="set-opis">{krotkiOpis(s.nr)}</span>}
-                    <span class="set-meta">{[s.seria, s.elementy ? `${fmtElementy(s.elementy)} el.` : null].filter(Boolean).join(' · ')}</span>
-                    <span class="promo-znaczki">
-                      {noweMinimumDzis(s) && <span class="badge-najnizsza">nowe minimum</span>}
-                      {ekskluzywny(s) && <span class="badge-ex">ekskluzyw</span>}
-                    </span>
-                  </td>
-                  <td class="kol-cena">
-                    <span class="promo-cena-gora"><span class="set-cena-kat" title="cena katalogowa LEGO">{fmtCena(s.cena_katalogowa)}</span> <span class="badge-rabat-mini">−{rabat(s)}%</span></span>
-                    <span class="set-cena">{fmtCena(oferta.cena)}</span>
-                    {kodRabatowy(oferta.sklep, s.nr, oferta.cena) && <span class="kod-rabatowy">z kodem <strong>{kodRabatowy(oferta.sklep, s.nr, oferta.cena).kod}</strong> {terminKodu(kodRabatowy(oferta.sklep, s.nr, oferta.cena))}</span>}
-                    {!aff && <span class="set-sklep">{nazwaSklepu(oferta.sklep)}</span>}
-                  </td>
-                  <td class="kol-cta">
-                    {aff
-                      ? <a class="cta" href={aff} target="_blank" rel={relSklepu(oferta.sklep, s.nr)}>Sprawdź w {nazwaSklepu(oferta.sklep)}</a>
-                      : <a class="cta" href={`/zestaw/${s.nr}/`}>Porównaj ceny</a>}
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
+      {/* wspólna tabela zestawów, jak na /promocje-lego/ (Marek 30.12.2026) */}
+      <TabelaSetow wiersze={wierszeDobre} wariant="promocje" filtrowalne={false} />
       <p class="sekcja-stopka">
         <a class="przycisk przycisk--duzy" href="/promocje-lego/">Zobacz wszystkie promocje LEGO →</a>
       </p>

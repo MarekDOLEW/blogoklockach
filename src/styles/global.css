@@ -1842,34 +1842,14 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 /* plakietka rabatu w nowych blokach stoi przy cenie, nie na prawym skraju (globalnie ma margin-left: auto) */
 .set-boks__ceny .badge-rabat-mini, .pasek-zestaw__ceny .badge-rabat-mini { margin-left: 0; }
 
-/* --- Wariant „ostry" strony głównej (Marek 19.11.2026): karty, ramki zdjęć
-   i tabel bez zaokrągleń, boksy bez kolorowego paska na górze. Przyciski,
-   plakietki, wypustki klocka i kropki slajdera zostają jak były. Na razie
-   tylko główna (klasa .strona-glowna na wrapperze w index.astro); po decyzji
-   przenieść na resztę serwisu albo skasować. */
-.strona-glowna .karta,
-.strona-glowna .foto-okno,
-.strona-glowna .foto-placeholder,
-.strona-glowna .tabela-setow-wrap,
-.strona-glowna .zajawka-foto,
-.strona-glowna .akt-foto,
-.strona-glowna .akt-foto img,
-.strona-glowna .set-mini img,
-.strona-glowna .set-mini-placeholder,
-.strona-glowna .set-karta .miniatura,
-.strona-glowna .set-karta .foto-brak,
-.strona-glowna .kod-rabatowy,
-.strona-glowna .disclosure { border-radius: 0; }
-.strona-glowna .deale-slajder,
-.strona-glowna .deal-dnia,
-.strona-glowna .akt-karta,
-.strona-glowna .wejscie { border-top: 1px solid var(--linia); }
+/* Wariant „ostry" strony głównej (19.11.2026, karty i ramki bez zaokrągleń) wycofany
+   30.12.2026 (Marek): główna ma te same zaokrąglone karty co reszta serwisu. */
 
-/* --- Slajder deali bez białej karty (wariant C, Marek 19.11.2026): treść leży
-   wprost na tle strony, zdjęcie bez ramki (białe tło pakshotu wygasza tryb
-   mieszania), kolumna zdjęcia szersza kosztem tekstu, strzałki w marginesach
+/* --- Slajder deali (wariant C, Marek 19.11.2026; 30.12.2026 z powrotem na białej
+   karcie z zaokrąglonymi rogami): zdjęcie bez ramki (białe tło pakshotu wygasza
+   tryb mieszania), kolumna zdjęcia szersza kosztem tekstu, strzałki w marginesach
    slajdu, żeby nie nachodziły na grafikę. Telefon (≤760 px) bez zmian układu. */
-.strona-glowna .deale-slajder { background: transparent; border: 0; box-shadow: none; }
+.strona-glowna .deale-slajder { background: var(--karta); border: 1px solid var(--linia); border-radius: var(--radius); box-shadow: var(--shadow); }
 .strona-glowna .deale-slajder .deal-dnia { border-top: 0; }
 .strona-glowna .deal-foto { background: transparent; border: 0; box-shadow: none; }
 .strona-glowna .deal-foto img { mix-blend-mode: multiply; }
