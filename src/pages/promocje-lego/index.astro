@@ -246,6 +246,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Promocje LEGO', sciezk
     </div>
     {/* Jedna tabela dla całego serwisu + wypracowany panel filtrów (Marek 30.12.2026);
         cała lista w HTML, filtr i sortowanie w przeglądarce, bez stronicowania */}
+    <div class="katalog">
     <FiltrSetow
       serie={serieListingu.map(([s]) => s)}
       liczbaWSerii={(x) => serieListingu.find(([s]) => s === x)?.[1] ?? 0}
@@ -256,6 +257,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Promocje LEGO', sciezk
       zakres="#lista-promocji"
     />
     <TabelaSetow wiersze={wierszeListingu} wariant="promocje" />
+    </div>
   </section>
 
   {posty.length > 0 && (

@@ -54,7 +54,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Prezentowniki', sciezk
   <h1 style="margin-top:28px">Prezentowniki</h1>
   <p>Przewodniki prezentowe według wieku, budżetu i okazji. Ceny przy zestawach są bieżące, a rabat liczymy od ceny katalogowej LEGO.</p>
 
-  <div class="zajawki">
+  <div class="zajawki prezentowniki-indeks">
     {przewodniki.map((z) => <ZajawkaArtykulu zajawka={z} poziom={2} />)}
   </div>
 </Base>

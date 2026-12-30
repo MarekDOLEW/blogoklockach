@@ -160,37 +160,42 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Nowości i zapowiedzi 
   <section class="widok" id="widok-nowosci" aria-label="Nowości LEGO w sprzedaży">
     <p class="widok__wstep">Premiery z ostatnich trzech miesięcy, które już kupisz – w sklepie LEGO albo u innych sprzedawców – oraz zestawy, które LEGO.com sprzedaje w przedsprzedaży przed premierą. W tabeli najnowsze na górze, z najniższą ceną, jaką dziś widzimy.</p>
     <KaruzelaPropozycji pozycje={karuzela} tytul={pulaKaruzeli.length >= 3 ? `Nowości – ${mBiezacy.mianownik}` : 'Nasze propozycje'} etykieta="Wybrane nowości" />
-    <FiltrSetow
-      serie={serie}
-      liczbaWSerii={wSerii}
-      rzeczownik="nowości"
-      lata={miesiaceNowosci}
-      etykietaLat="Miesiąc premiery"
-      sortowanie
-      kolor="czerwony"
-      zakres="#widok-nowosci"
-    />
-    <TabelaSetow wiersze={wierszeNowosci} />
+    {/* układ jak w katalogu serii – pasek przyklejony do tabeli, w czerwieni (Marek 30.12.2026) */}
+    <div class="katalog">
+      <FiltrSetow
+        serie={serie}
+        liczbaWSerii={wSerii}
+        rzeczownik="nowości"
+        lata={miesiaceNowosci}
+        etykietaLat="Miesiąc premiery"
+        sortowanie
+        kolor="czerwony"
+        zakres="#widok-nowosci"
+      />
+      <TabelaSetow wiersze={wierszeNowosci} />
+    </div>
   </section>
 
   <section class="widok" id="widok-zapowiedzi" aria-label="Zapowiedzi LEGO" hidden>
     <p class="widok__wstep">Zestawy, które jeszcze nie weszły do sprzedaży. Najbliższe premiery na górze; cena i liczba elementów często pojawiają się dopiero tuż przed startem.</p>
     <p class="nowosci-legenda">Dwa statusy: <span class="badge-wkrotce">wkrótce · potwierdzone przez LEGO</span> to zestawy z oficjalną kartą produktu na lego.com albo z komunikatu Grupy LEGO; <span class="badge-przeciek">przeciek z rynku</span> to informacje od dystrybutorów, ze sklepowych katalogów i od społeczności, których LEGO jeszcze nie potwierdziło – numer, nazwa, cena i liczba elementów mogą się zmienić. Gdy LEGO potwierdzi przeciek, zestaw zmienia status. Źródła i ocenę pewności każdego przecieku znajdziesz w dziale <a href="/przecieki/">Przecieki</a>.{zapowiedzi.length > 0 && <> Obecnie: {`${potwierdzone} ${odmien(potwierdzone, 'zapowiedź potwierdzona', 'zapowiedzi potwierdzone', 'zapowiedzi potwierdzonych')} i ${przecieki} ${odmien(przecieki, 'przeciek', 'przecieki', 'przecieków')}`}.</>} Zapowiedzi na cały kolejny rok: <a href="/zapowiedzi-lego-2027/">LEGO w 2027 roku</a>.</p>
     {/* ten sam panel filtrów co nad nowościami (Marek 30.12.2026); własny prefiks id i zakres, żeby nie mieszał się z panelem wyżej */}
-    {zapowiedzi.length > 0 && (
-      <FiltrSetow
-        serie={serieZapowiedzi}
-        liczbaWSerii={wSeriiZapowiedzi}
-        rzeczownik="zapowiedzi"
-        lata={miesiaceZapowiedzi}
-        etykietaLat="Miesiąc premiery"
-        sortowanie
-        prefiks="pz"
-        kolor="czerwony"
-        zakres="#widok-zapowiedzi"
-      />
+    {zapowiedzi.length === 0 ? <p>Na razie nie ma zapowiedzi.</p> : (
+      <div class="katalog">
+        <FiltrSetow
+          serie={serieZapowiedzi}
+          liczbaWSerii={wSeriiZapowiedzi}
+          rzeczownik="zapowiedzi"
+          lata={miesiaceZapowiedzi}
+          etykietaLat="Miesiąc premiery"
+          sortowanie
+          prefiks="pz"
+          kolor="czerwony"
+          zakres="#widok-zapowiedzi"
+        />
+        <TabelaSetow wiersze={wierszeZapowiedzi} naglowekCeny="Cena katalogowa" />
+      </div>
     )}
-    {zapowiedzi.length === 0 ? <p>Na razie nie ma zapowiedzi.</p> : <TabelaSetow wiersze={wierszeZapowiedzi} naglowekCeny="Cena katalogowa" />}
   </section>
 
   <nav class="mies-lista" aria-label="Premiery miesiąc po miesiącu">

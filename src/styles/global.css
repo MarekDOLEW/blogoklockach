@@ -1533,14 +1533,16 @@ main a:not([class]):has(img) { background: none; text-decoration: none; }
 .promo-slajd .akt-foto img { width: 80%; height: 80%; padding: 0; }
 .podglad-widok .zajawki { margin-bottom: 0; }
 
-/* ---------- Najazd na przycisk sklepu: żółty wszędzie (Marek 27.09.2026) ----------
+/* ---------- Najazd na przycisk sklepu: czerwony wszędzie (Marek 30.12.2026; do 29.12 żółty, ustalenie z 27.09.2026) ----------
    Jedna reguła dla wszystkich przycisków prowadzących do sklepu (tabele cen, pasek
-   ceny, prezentowniki, slajder, przyciski w postach). !important, bo poszczególne
-   komponenty mają własne :hover o wyższej swoistości. */
+   ceny, prezentowniki, slajder, przyciski w postach, przycisk w spisach zestawów).
+   !important, bo poszczególne komponenty mają własne :hover o wyższej swoistości. */
 a.cta:hover, a.cta:focus-visible,
 a.set-sprawdz:hover, a.set-sprawdz:focus-visible,
+a.set-kup:hover, a.set-kup:focus-visible,
+a.promo-cta:hover, a.promo-cta:focus-visible,
 a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
-  background: var(--zolty) !important; color: var(--granat) !important; border-color: var(--zolty) !important;
+  background: #c8102e !important; color: #fff !important; border-color: #c8102e !important;
 }
 @media (max-width: 720px) { .tabela-promocje tr { grid-template-areas: "foto nazwa" "foto meta" "foto znaczki" "opis opis" "rabat cena" "cta cta"; } .tabela-promocje .set-opis { grid-area: opis; } }
 .promo-znaczki { align-items: center; }
@@ -2148,15 +2150,16 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 }
 
 /* Panel filtrów na ciemnej czerwieni z białymi polami (Nowości, Zapowiedzi, Promocje; Marek 30.12.2026) –
-   odpowiednik granatowego paska w katalogu serii; włącza prop kolor="czerwony" w FiltrSetow. */
-.pasek-filtr--czerwony { background: #8a1c1c; border-color: #8a1c1c; box-shadow: none; }
-.pasek-filtr--czerwony::before { background: var(--papier); }
-.pasek-filtr--czerwony label, .pasek-filtr--czerwony .pf-check, .pasek-filtr--czerwony .pf-licznik { color: #f6dede; }
-.pasek-filtr--czerwony .pf-check input { accent-color: var(--zolty); }
-.pasek-filtr--czerwony select, .pasek-filtr--czerwony input[type="search"] { border-color: transparent; background: #fff; }
-.pasek-filtr--czerwony input[type="search"]:focus { border-color: var(--zolty); outline: none; }
-.pasek-filtr--czerwony .pf-wyczysc { border-color: rgba(255,255,255,0.45); background: transparent; color: #fff; }
-.pasek-filtr--czerwony .pf-wyczysc:hover { background: #a32626; }
+   odpowiednik granatowego paska w katalogu serii; włącza prop kolor="czerwony" w FiltrSetow.
+   Podwójna klasa, żeby wygrać z regułami .katalog .pasek-filtr (ten sam układ, inny kolor). */
+.pasek-filtr.pasek-filtr--czerwony { background: #8a1c1c; border-color: #8a1c1c; box-shadow: none; }
+.pasek-filtr.pasek-filtr--czerwony::before { background: var(--papier); }
+.pasek-filtr.pasek-filtr--czerwony label, .pasek-filtr.pasek-filtr--czerwony .pf-check, .pasek-filtr.pasek-filtr--czerwony .pf-licznik { color: #f6dede; }
+.pasek-filtr.pasek-filtr--czerwony .pf-check input { accent-color: var(--zolty); }
+.pasek-filtr.pasek-filtr--czerwony select, .pasek-filtr.pasek-filtr--czerwony input[type="search"] { border-color: transparent; background: #fff; }
+.pasek-filtr.pasek-filtr--czerwony input[type="search"]:focus { border-color: var(--zolty); outline: none; }
+.pasek-filtr.pasek-filtr--czerwony .pf-wyczysc { border-color: rgba(255,255,255,0.45); background: transparent; color: #fff; }
+.pasek-filtr.pasek-filtr--czerwony .pf-wyczysc:hover { background: #a32626; }
 
 /* Spisy zestawów (nowości, serie, wycofania, ekskluzywne): więcej miejsca między
    numerem a nazwą – kolumna numeru szersza, bo między opisem a statusem i tak zostaje zapas (Marek 30.12.2026). */
@@ -2172,7 +2175,7 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .set-cena-gora { display: flex; justify-content: flex-end; align-items: center; gap: 6px; }
 .set-cena-gora .set-cena-kat { display: inline; }
 .set-kup { display: inline-block; margin-top: 8px; background: var(--granat); color: #fff; text-decoration: none; font-weight: 700; font-size: 0.8rem; line-height: 1.2; padding: 8px 12px; border-radius: 6px; white-space: nowrap; }
-.set-kup:hover { background: #0f1830; }
+.set-kup:hover { background: #c8102e; }
 .tabela-setow .kol-cena .kod-rabatowy { display: block; width: max-content; margin: 6px 0 0 auto; }
 a.set-sklepy { margin-top: 6px; text-decoration: underline; text-underline-offset: 2px; }
 .tabela-setow--promocje .set-nazwa a { border-bottom-color: #c8102e; }
@@ -2182,3 +2185,6 @@ a.set-sklepy { margin-top: 6px; text-decoration: underline; text-underline-offse
   .set-cena-gora { justify-content: flex-start; }
   .tabela-setow .kol-cena .kod-rabatowy { margin-left: 0; }
 }
+
+/* Prezentowniki – indeks: tytuły zajawek na czerwono, na próbę (Marek 30.12.2026) */
+.prezentowniki-indeks .zajawka h2 { color: #c8102e; }

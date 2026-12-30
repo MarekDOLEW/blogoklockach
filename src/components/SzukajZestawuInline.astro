@@ -14,10 +14,11 @@
 const {
   etykieta = 'Szukaj zestawu',
   placeholder = 'numer lub nazwa, np. 10334 albo Sokół…',
+  kolor = null, // 'czerwony' – ten sam wariant co FiltrSetow (Marek 30.12.2026)
 } = Astro.props;
 ---
 
-<div class="pasek-filtr karta" role="search" aria-label="Wyszukiwanie zestawu">
+<div class:list={['pasek-filtr', 'karta', kolor && `pasek-filtr--${kolor}`]} role="search" aria-label="Wyszukiwanie zestawu">
   <div class="pf-pole pf-szukaj">
     <label for="szz-input">{etykieta}</label>
     <div class="pf-autocomplete">
