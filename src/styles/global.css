@@ -992,16 +992,18 @@ h1, h2, h3 { font-weight: 700; letter-spacing: -0.015em; }
 
 /* „Kup teraz" — zieleń jak przy progu zakupu: to jedyne miejsce w karcie,
    które mówi o cenie z dziś, więc musi się odcinać od trwałej drabiny */
-/* boks sklepów w prezentowniku = tabela „Porównanie cen" z karty zestawu (Marek 30.12.2026) */
+/* Tabele cen w treści (prezentowniki i artykuły, remark-ceny) = tabela „Porównanie cen"
+   z karty zestawu (Marek 30.12.2026); style tabel artykułowych (granatowy nagłówek, zebra,
+   ramka) ich nie dotyczą. */
 .prose .prezent__kup { margin: 16px 0 12px; }
 .prose .prezent__kup .tabela-cen caption { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--granat-60); padding-bottom: 10px; }
-.prose .prezent__kup .tabela-cen { border-collapse: collapse; margin: 0; background: transparent; border: 0; border-radius: 0; overflow: visible; box-shadow: none; font-size: 0.95rem; }
-.prose .prezent__kup .tabela-cen th { background: transparent; color: var(--granat-60); font-family: inherit; font-size: 0.75rem; letter-spacing: 0.08em; padding: 12px 14px; border-bottom: 2px solid var(--linia); white-space: nowrap; }
-.prose .prezent__kup .tabela-cen td { padding: 12px 14px; border-top: 0; border-bottom: 1px solid var(--linia); vertical-align: middle; }
-.prose .prezent__kup .tabela-cen tbody tr:nth-child(even) { background: transparent; }
-.prose .prezent__kup .tabela-cen tr.najtanszy { background: #fff8e1; }
-.prose .prezent__kup .tabela-cen td a.cta { text-decoration: none; color: #fff; font-weight: 700; }
-.prose .prezent__kup .tabela-cen .cta { display: block; text-align: center; padding: 10px 16px; border-radius: 8px; font-size: 0.9rem; }
+.prose .tabela-cen { border-collapse: collapse; margin: 0; background: transparent; border: 0; border-radius: 0; overflow: visible; box-shadow: none; font-size: 0.95rem; }
+.prose .tabela-cen th { background: transparent; color: var(--granat-60); font-family: inherit; font-size: 0.75rem; letter-spacing: 0.08em; padding: 12px 14px; border-bottom: 2px solid var(--linia); white-space: nowrap; }
+.prose .tabela-cen td { padding: 12px 14px; border-top: 0; border-bottom: 1px solid var(--linia); vertical-align: middle; }
+.prose .tabela-cen tbody tr:nth-child(even) { background: transparent; }
+.prose .tabela-cen tr.najtanszy { background: #fff8e1; }
+.prose .tabela-cen td a.cta { text-decoration: none; color: #fff; font-weight: 700; }
+.prose .tabela-cen .cta { display: block; text-align: center; padding: 10px 16px; border-radius: 8px; font-size: 0.9rem; }
 .prose .prezent__kup-poziom {
   display: inline-block; font-size: 0.75rem; font-weight: 700;
   padding: 3px 10px; border-radius: 999px; white-space: nowrap;

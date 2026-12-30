@@ -201,7 +201,7 @@ function tabela(nr) {
     `<div class="karta karta--ceny tabela-cen-wrap" id="ceny-${nr}">` +
     '<table class="tabela-cen">' +
     `<caption>Aktualne ceny – LEGO ${nr}</caption>` +
-    `<thead><tr><th>Sklep</th><th>Cena</th>${rrp ? '<th>Rabat*</th>' : ''}<th><span class="tylko-czytnik">Oferta</span></th></tr></thead>` +
+    `<thead><tr><th>Sklep</th><th>Cena</th>${rrp ? '<th>Rabat*</th>' : ''}<th class="kc-cta-naglowek">Przejdź do sklepu</th></tr></thead>` +
     `<tbody>${wiersze.join('')}${wierszEol}${wierszCeneo}</tbody>` +
     '</table>' +
     (posortowane.length
@@ -237,7 +237,7 @@ function tabelaZbiorcza(nry) {
     '<div class="karta karta--ceny tabela-cen-wrap">' +
     '<table class="tabela-cen tabela-cen--zbiorcza">' +
     `<caption>Aktualne ceny – ${nry.map((n) => `LEGO ${n}`).join(', ')}</caption>` +
-    '<thead><tr><th>Zestaw</th><th>Katalogowo</th><th>Najtaniej dziś</th><th>Rabat*</th><th><span class="tylko-czytnik">Ceny</span></th></tr></thead>' +
+    '<thead><tr><th>Zestaw</th><th>Katalogowo</th><th>Najtaniej dziś</th><th>Rabat*</th><th class="kc-cta-naglowek">Ceny</th></tr></thead>' +
     `<tbody>${wiersze.join('')}</tbody></table>` +
     '<p class="tabela-data">* Rabat liczony od ceny katalogowej LEGO. Najniższa cena w sklepach, które śledzimy; ' +
     'pełne zestawienie sklepów jest na karcie każdego zestawu. Tabela odświeża się razem z cenami w serwisie, ' +
