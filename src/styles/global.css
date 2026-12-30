@@ -2211,5 +2211,6 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 /* Spisy zestawów (nowości, serie, wycofania, ekskluzywne): więcej miejsca między
    numerem a nazwą – kolumna numeru szersza, bo między opisem a statusem i tak zostaje zapas (Marek 30.12.2026). */
 @media (min-width: 1100px) {
-  .tabela-setow .kol-nr { width: 116px; }
+  /* numer lekko w prawo, bliżej nazwy – odstęp po lewej zamiast samego poszerzania (Marek 30.12.2026) */
+  .tabela-setow .kol-nr { width: 116px; padding-left: 28px; }
 }
