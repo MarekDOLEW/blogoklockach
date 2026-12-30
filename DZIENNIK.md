@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-30 13:15 · CODE · Zrzuty Empiku i x-komu z 30.12 wczytane
+
+Pliki od Marka (Cowork, zrzut z 2026-12-30). **Empik:** 5736 pozycji → 5015 cen (odrzucone: gadżety 388, spoza katalogu 317, sanity 3, obca marka 2, konflikt numeru 1 — razem 12%); oferty_feed: 258 nowych, 1345 zmian cen, 76 ofert zniknęło ze zrzutu; sety.json 1378 ofert empik; nowe minimum 75388 123,99 zł. `redirects.empik` 5025 → 5215 (61 zaktualizowanych, 73 martwe usunięte, 155 adresów odrzuconych jako nie-karty). **x-kom:** 590 pozycji, 198 niedostępnych, 382 ceny; 122 nowe oferty, 60 zmian, 25 zniknęło; `redirects.xkom` 496 → 590 (106 nowych, 12 martwych usuniętych). historia-cen +1886 wpisów. kontrola-rrp: 0 rozbieżnych (kod 1 z powodu 144 pustych cen katalogowych, które źródło zna — stan katalogu, nie importu). Liczba wpisów feedu (9406) i sety.json (1560) bez zmian.
+
 ## 2026-12-30 09:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: Recenzje 041 — 60487 Żółta taksówka (5 zdjęć w paczce): https://tylkoklocki.pl/artykuly/lego-60487-zolta-taksowka-recenzja/ . Commit `81ea427`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
