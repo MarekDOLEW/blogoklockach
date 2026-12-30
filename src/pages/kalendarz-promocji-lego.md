@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-29"
+zaktualizowano: "2026-12-30"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -729,13 +729,15 @@ Grudzień potwierdza wzorzec z tej tabeli: LEGO ogłasza takie akcje **z dnia na
 Pierwsza i jedyna przecena LEGO.pl w tym miesiącu. Z regulaminu: trwa **od 24 do 31 grudnia
 2026 albo do wyczerpania zapasów** — i to drugie zastrzeżenie jest tu ważniejsze od daty.
 
-**Co się zmieniło przez pięć dób.** 24 grudnia rano wyprzedaż obejmowała 170 produktów,
-w tym 114 zestawów (34 po −50%). 29 grudnia rano zostało **113 pozycji i 69 zestawów, a próg
-−50% skurczył się z 34 do 11** — wszystkie odczyty są nasze, z listingu LEGO.pl, a liczbę
-pozycji potwierdza licznik na samej stronie. Ubytki zestawów szły nierówno: −20, −6, −8, −2,
-−9, więc dwa dni po świętach akcja wyglądała, jakby stanęła, a nazajutrz znowu ruszyła.
-**Nie zgadujemy więc, co zostanie na 31 grudnia** — przez sześć dni najgłębszy próg stracił
-dwie trzecie pozycji (z 34 na 11) i to jest jedyna prawidłowość, jaką widać w tych liczbach. Z wigilijnej czołówki zeszły już między innymi [72039 Mario Kart — Bowser i jego zamek](/zestaw/72039/)
+**Co się zmieniło przez sześć dób.** 24 grudnia rano wyprzedaż obejmowała 170 produktów,
+w tym 114 zestawów (34 po −50%). 30 grudnia rano, na dzień przed końcem akcji, zostało
+**110 pozycji i 65 zestawów, a próg −50% skurczył się z 34 do 10** — wszystkie odczyty są nasze, z listingu LEGO.pl, a liczbę
+pozycji potwierdza licznik na samej stronie. Ubytki zestawów szły nierówno: −20, −6, −8, −2, −9, −4.
+Dwa dni po świętach akcja wyglądała, jakby stanęła, a nazajutrz znowu ruszyła, więc nie
+prognozowaliśmy, co zostanie na ostatni dzień. **Dziś, na dzień przed końcem, bilans wygląda
+tak: akcja straciła 43% zestawów, ale aż 71% rabatów −50%** — najgłębszy próg schodził
+najszybciej i to jest jedyna prawidłowość, jaką widać w tych liczbach. Jeśli planujesz zakup
+z tej listy, ostatni dzień akcji jest najgorszym momentem, a nie najlepszym. Z wigilijnej czołówki zeszły już między innymi [72039 Mario Kart — Bowser i jego zamek](/zestaw/72039/)
 i [75684 Powitanie w Emerald City](/zestaw/75684/): ich karty produktowe nadal pokazują cenę
 po −50%, ale obok stoi **„Chwilowo niedostępne"** (sprawdzone 25 grudnia). Przecena nie zniknęła —
 zniknął towar.
@@ -748,6 +750,7 @@ zniknął towar.
 | 27.12 rano | 127 | 80 | 16 |
 | 28.12 rano | 125 | 78 | 15 |
 | 29.12 rano | 113 | 69 | 11 |
+| 30.12 rano | 110 | 65 | 10 |
 
 **Co z tego wynika przy zakupie.** Przy wyprzedaży „do wyczerpania zapasów" czekanie na ostatni
 dzień akcji działa odwrotnie niż w Black Friday: 31 grudnia zostanie sama końcówka, w dodatku

@@ -170,6 +170,26 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-30 06:20 · RADAR · Do zrobienia
+
+**fanklockow.pl · 29.12** — w aktualizacji ofert wskazali dobre ceny przedsprzedażowe styczniowych premier **w Smyku**.
+**Mamy?** — nie, i to szerzej niż jeden sklep: **za dwa dni wchodzi 152 zestawy, a nasze tabele nie pokażą przy nich ani Smyka, ani x-komu.** Policzone na zestawach z premierą 2027-01: linki Smyka **0/152**, x-kom **0/152**, Empik **5/152**, przy Allegro 138/152, Media Expert 115/152 i Planecie Klocków 40/152.
+**Zrobić:** — przed 1 stycznia wgrać świeży zrzut katalogu Smyka (`smyk-ceny.mjs`), bo `smyk-odswiez.mjs` czyta adresy z `redirects.smyk`, a ta mapa ma 704 wpisy z jednorazowego zrzutu i nowości same do niej nie wchodzą. Ceny Smyka są przy tym świeże (280 zestawów z datą 29.12), więc brakuje wyłącznie adresów. x-kom i Empik dociągnie poniedziałkowy zrzut, czyli **4 stycznia — trzy dni po premierze**.
+**Kto:** — Code (dane) + Marek (skąd zrzut katalogu Smyka)
+
+**43058 Ferrari SF-26 — diagnoza domknięta (wczoraj: „przyczyny nie ustaliłem").** Wyszukiwarka LEGO.pl na zapytanie „43058" **nie zwraca tego zestawu** (oddaje 20 niezwiązanych numerów), a `categories/lego-editions` oddaje samą stronę zgód. Karta istnieje wyłącznie pod bezpośrednim adresem, a nasz zaciąg chodzi po dwóch listingach (`all-sets`, `sales-and-deals`) — **to nie błąd parsera ani zaciągu, tylko granica metody opartej na listingach.**
+**Zrobić:** — rozszerzyć ścieżkę `lego-strony.mjs` (dziś sprawdza tylko istnienie karty) o odczyt ceny po numerze, dla zestawów, które mamy w katalogu, a listing ich nie pokazuje. Pilne, bo **Piotr opublikował dziś tekst o obu bolidach z ceną 389,99 zł w tytule**, a hub `/zestaw/43058/` tej ceny nie pokazuje.
+**Kto:** — Code (dane, strona)
+
+**LEGO.pl · 30.12** — siódmy i przedostatni odczyt wyprzedaży: **110 pozycji, 65 zestawów, 10 po −50%**.
+**Mamy?** — tak: tabela odczytów w `#grudzien-wyprzedaz`.
+**Zrobić:** — zrobione: siódmy wiersz plus bilans całej akcji na dzień przed końcem — **ubyło 43% zestawów, ale aż 71% rabatów −50%** (z 34 na 10). Dopisany wniosek zakupowy: przy akcji „do wyczerpania zapasów" ostatni dzień jest najgorszym momentem, nie najlepszym.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Luka na luty (nie pozycja na dziś):** rejestr przecieków ma **zero pozycji wielkanocnych na 2027** (sprawdzone z normalizacją diakrytyków), a fanklockow mają już pierwsze informacje o lutowych zestawach wielkanocnych. Luty jest następnym sezonowym momentem po styczniowej fali.
+**Kto:** — Code (Scout) — zweryfikować u źródła branżowego i dopisać z własnym źródłem, nie przepisywać ich tabeli.
+
+
 ## 2026-12-29 14:52 · CODE · Skrzynka tekstów Piotra — poprawka 0107
 
 Źródło: GitHub. Piotr przysłał poprawioną wersję 0107 Premiery (commit w repo tekstów c6999c3: „skala bolidów Editions a Icons”). Tekst zastąpiony pod tym samym adresem: https://tylkoklocki.pl/artykuly/lego-editions-43058-ferrari-sf-26-i-43059-cadillac-mac-26-bolidy-f1/ — commit `da6c749`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.

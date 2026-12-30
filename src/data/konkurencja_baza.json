@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-29",
-  "przebieg": "scheduled 2026-12-29 05:53",
+  "ostatnia_aktualizacja": "2026-12-30",
+  "przebieg": "scheduled 2026-12-30 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 553,
+  "liczba_wpisow": 559,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-29 (Radar): PARSER SIE OBRONIL. Wtorkowy runner Dane wt przeszedl dzis o 04:53 i zapisal 'LEGO.pl + Ceneo + Smyk: ceny, dostepnosc i ekskluzywy z listingu 29.12.2026' - czyli poprawka z 24.12 (piata pulapka: etykiety Price/Sale Price sklejone z kwotami) wytrzymala pierwszy planowy przebieg po dwoch wtorkach alarmu. NOWA LUKA, znaleziona z doniesienia konkurencji: fanklockow napisali 28.12, ze dwa duze marcowe bolidy Editions sa juz na LEGO.pl. Sprawdzone u zrodla - karty 43058 Ferrari SF-26 i 43059 Cadillac MAC-26 istnieja, obie po 389,99 zl, z etykieta 'Wkrotce dostepne (1 marca 2027)'. Dzisiejszy zaciag zlapal tylko 43059; przy 43058 nie ma ani ceny, ani daty, wiec hub /zestaw/43058/ nie pokazuje ceny, ktora konkurencja juz cytuje. Przyczyny NIE USTALILEM i tego nie zgaduje: adres lego.com/pl-pl/categories/lego-editions oddaje nam sama strone zgod (8 KB), tak samo jak strona wydarzen, wiec nie sprawdzilem, czy 43058 w ogole stoi na ktoryms listingu. SZERSZY WZOREC, zglaszany drugi raz po 24.12: zestawy w PRZEDSPRZEDAZY maja na LEGO.pl polska cene, a u nas cena_katalogowa zostaje pusta, bo generator pliku --rrp pomija pozycje 'Wkrotce dostepne'. Dzis dotyczy to juz czterech numerow: 43036 (126,99 zl), 43057 (389,99 zl), 43058 (389,99 zl) i 43059 (389,99 zl). Do 1 stycznia, kiedy wchodzi ponad 150 premier, to przestanie byc drobiazgiem - stad pytanie do decyzji, czy rejestr write-once ma przyjmowac ceny przedsprzedazowe, czy maja czekac na dzien premiery. WLASNA KOREKTA: wczoraj napisalem w kalendarzu, ze po swietach wyprzedaz 'niemal stanela' i ze to, co widac, jest w duzej mierze tym, co zostanie. Dzis ubylo 9 zestawow (125 -> 113 pozycji, 78 -> 69 zestawow, 15 -> 11 po -50%), wiec zdanie sie nie obronilo i zostalo przepisane: ubytki ida nierowno (-20, -6, -8, -2, -9), a jedyna prawidlowosc to topnienie najglebszego progu - dwie trzecie pozycji w szesc dni. Nie prognozuje juz, co zostanie 31 grudnia. zklockow szosty dzien bez nowosci; promoklocki bez zmian strukturalnych."
+  "obserwacje_biezace": "2026-12-30 (Radar): NAJWAZNIEJSZE - za dwa dni wchodzi 152 zestawy, a nasze tabele cen nie pokaza przy nich Smyka ani x-komu. Policzone na zestawach z premiera 2027-01 w sety.json: linki Smyka 0/152, x-kom 0/152, Empik 5/152, przy Allegro 138/152, Media Expert 115/152, Planeta Klockow 40/152. Same ceny Smyka sa swieze (280 zestawow z data 29.12), ale smyk-odswiez.mjs czyta adresy z redirects.smyk, a mapa Smyka ma 704 wpisy z jednorazowego zrzutu katalogu i nowosci same do niej nie wchodza; x-kom i Empik dociaga poniedzialkowy zrzut, czyli najwczesniej 4 stycznia, trzy dni po premierze. Sygnal przyszedl z aktualizacji fanklockow, ktorzy wskazali dobre ceny przedsprzedazowe stycznia wlasnie w Smyku. 43058 FERRARI - DIAGNOZA DOMKNIETA. Wczoraj zglosilem, ze zestaw ma na LEGO.pl cene 389,99 zl, a u nas zadnej, i ze przyczyny nie ustalilem. Dzis ustalona: wyszukiwarka LEGO.pl na zapytanie '43058' NIE ZWRACA tego zestawu (oddaje 20 niezwiazanych numerow), a adres categories/lego-editions oddaje sama strone zgod. Karta istnieje wylacznie pod bezposrednim adresem, a nasz zaciag chodzi po dwoch listingach (all-sets i sales-and-deals) - wiec to nie blad parsera ani zaciagu, tylko granica metody opartej na listingach. Sprawa pilna, bo Piotr opublikowal dzis tekst o obu bolidach z cena 389,99 zl w tytule, a hub /zestaw/43058/ tej ceny nie pokazuje. Potrzebny odczyt ceny z pojedynczej karty po numerze - czyli rozszerzenie sciezki lego-strony.mjs, ktora dzis sprawdza tylko istnienie karty. WYPRZEDAZ, siodmy i przedostatni odczyt: 110 pozycji, 65 zestawow, 10 po -50%. Bilans calej akcji na dzien przed koncem: ubylo 43% zestawow, ale az 71% rabatow -50% (z 34 na 10) - najglebszy prog schodzil najszybciej. Dopisane do kalendarza wraz z wnioskiem zakupowym: przy akcji 'do wyczerpania zapasow' ostatni dzien jest najgorszym momentem, nie najlepszym. Luka na luty: rejestr przeciekow ma ZERO pozycji wielkanocnych na 2027 (sprawdzone z normalizacja diakrytykow), a fanklockow maja juz pierwsze informacje o lutowych zestawach wielkanocnych. zklockow siodmy dzien bez nowosci."
  },
  "publikacje": [
   {
@@ -6520,6 +6520,76 @@
    "url": "https://promoklocki.pl/",
    "data_publikacji": "2026-12-29",
    "data_wykrycia": "2026-12-29",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Najlepsze oferty na LEGO - aktualizacja 29.12 (dobre ceny na premiery stycznia w Smyku)",
+   "url": "https://fanklockow.pl/najlepsze-oferty-na-lego-12-2026/",
+   "data_publikacji": "2026-12-29",
+   "data_wykrycia": "2026-12-30",
+   "typ": "promocja",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "Smyk"
+   ],
+   "notatki": "Wskazuja na dobre ceny przedsprzedazowe styczniowych premier w Smyku. Sprawdzone u nas i to jest LUKA, tylko inna niz sama cena: nasze tabele cen nie pokaza w styczniu Smyka ani x-komu w ogole. Policzone na 152 zestawach z premiera 2027-01 w sety.json: linki Smyka 0/152, x-kom 0/152, Empik 5/152, przy Allegro 138/152, Media Expert 115/152 i Planeta Klockow 40/152. Ceny Smyka same w sobie sa swieze (280 zestawow z data 29.12, wczorajszy przebieg), ale smyk-odswiez.mjs czyta adresy z redirects.smyk, a tam nowych numerow nie ma - mapa Smyka ma 704 wpisy i pochodzi z jednorazowego zrzutu katalogu (smyk-ceny.mjs), wiec nowosci same do niej nie wchodza. x-kom i Empik dociaga poniedzialkowy zrzut tygodniowy, czyli najwczesniej 4 stycznia - trzy dni po premierze."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi LEGO 2027: Okolicznosciowe i specjalne - aktualizacja 29.12 (lutowe zestawy wielkanocne)",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-okolicznosciowe-specjalne/",
+   "data_publikacji": "2026-12-29",
+   "data_wykrycia": "2026-12-30",
+   "typ": "zapowiedz",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Pierwsze informacje o lutowych zestawach wielkanocnych 2027. Nasz rejestr przeciekow ma ZERO pozycji wielkanocnych na 2027 (sprawdzone z normalizacja diakrytykow, po lekcji z 26.12) - mamy tylko zeszloroczne 40863, 30716, 40890 i 40463. Luty jest nastepnym sezonowym momentem po styczniowej fali, wiec to pozycja dla Scouta: zweryfikowac u zrodla branzowego i dopisac z wlasciwym zrodlem, nie przepisywac ich tabeli."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi LEGO 2027: City - aktualizacja 29.12 oraz recenzja wideo 67012 Joker",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-city/",
+   "data_publikacji": "2026-12-29",
+   "data_wykrycia": "2026-12-30",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Pierwsze szczegoly o jednym z zestawow City z F1 oraz przedpremierowa recenzja wideo 67012 Obraz z Jokerem. 67012 mamy w danych; recenzje u nas pisze Piotr z wlasnych egzemplarzy, a przedpremierowych nie dostajemy."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Najgorsze zestawy LEGO 2026 roku - najwieksze rozczarowania",
+   "url": "https://faniklockow.pl/2026/12/29/najgorsze-zestawy-lego-2026-roku-najwieksze-rozczarowania/",
+   "data_publikacji": "2026-12-29",
+   "data_wykrycia": "2026-12-30",
+   "typ": "inne",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Podsumowanie roku w formie listy rozczarowan. U nas odpowiednikiem jest tekst Piotra 'Najciekawsze zestawy LEGO 2026' opublikowany 30.12. Formy negatywnej nie dublujemy - ocena zestawu u nas siedzi w werdykcie przy kazdym tekscie, a nie w osobnym rankingu."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Wycofania LEGO (EOL) 2026 - aktualizacja 29.12 (cztery wycofania)",
+   "url": "https://fanklockow.pl/wycofania-lego-eol-2026-informacje-biezace/",
+   "data_publikacji": "2026-12-29",
+   "data_wykrycia": "2026-12-30",
+   "typ": "zapowiedz",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zgadza sie z siodmym odczytem listingu: 110 pozycji i 65 zestawow wobec 113 i 69 dzien wczesniej."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 30.12 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-30",
+   "data_wykrycia": "2026-12-30",
    "typ": "produkt",
    "ocena": "POMIJAMY",
    "sklepy_linkowane": [],
