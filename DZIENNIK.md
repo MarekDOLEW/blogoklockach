@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-30 09:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: Recenzje 041 — 60487 Żółta taksówka (5 zdjęć w paczce): https://tylkoklocki.pl/artykuly/lego-60487-zolta-taksowka-recenzja/ . Commit `81ea427`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-30 06:20 · RADAR · Do zrobienia
 
 **fanklockow.pl · 29.12** — w aktualizacji ofert wskazali dobre ceny przedsprzedażowe styczniowych premier **w Smyku**.
