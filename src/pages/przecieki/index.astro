@@ -21,6 +21,10 @@ const jsonld = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: okruszki.map((o, i) => ({ '@type': 'ListItem', position: i + 1, name: o.nazwa, ...(o.href ? { item: new URL(o.href, Astro.site).href } : {}) })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
+// Kolor boksu (próba, Marek 30.12.2026): jeden z czterech kolorów palety, wybierany
+// z id wpisu, więc stały między buildami, a dla oka losowy. Domyślnie koloruje tytuł;
+// ?wariant=obwodki daje kolorową obwódkę boksu zamiast tytułu, ?wariant=oba – jedno i drugie.
+const kolorBoksu = (id) => ([...String(id)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 9973, 7) % 4) + 1;
 ---
 <Base title="Przecieki LEGO – nieoficjalne zapowiedzi z oceną pewności" description={`${st.otwarte} nieoficjalnych zapowiedzi LEGO w obserwacji: numer, orientacyjna cena, termin, źródło i ocena pewności. Po premierze zapisujemy, czy przeciek się sprawdził.`} jsonld={jsonld}>
   <Okruszki sciezka={okruszki} />
@@ -52,9 +56,9 @@ const jsonld = [
           tekst jest w HTML – skrypt tylko go przycina i dokłada „Czytaj dalej". 
           Na stronę idzie wyłącznie pole `opis` (tekst dla czytelnika); `uwagi` to
           notatki robocze Scouta i zostają w danych. */}
-      <div class="przecieki-lista">
+      <div class="przecieki-lista przecieki-lista--tytuly">
         {otwarte.map((p) => (
-          <article class="karta przeciek" id={`p-${p.id}`}>
+          <article class="karta przeciek" id={`p-${p.id}`} data-kolor={kolorBoksu(p.id)}>
             <div class="przeciek__glowa">
               <h3>{p.numer ? `${p.numer} ` : ''}{p.nazwa}</h3>
               <span class={PEWNOSC[p.pewnosc].klasa}>{PEWNOSC[p.pewnosc].etykieta}</span>
@@ -86,9 +90,9 @@ const jsonld = [
       {rozstrzygniete.length === 0 ? (
         <p class="prose">Jeszcze nic – dział ruszył {st.odKiedyPl}. Gdy LEGO potwierdzi albo zaprzeczy któremuś z przecieków, wpis trafi tutaj z datą i wynikiem, a licznik na górze się zmieni.</p>
       ) : (
-        <div class="przecieki-lista">
+        <div class="przecieki-lista przecieki-lista--tytuly">
           {rozstrzygniete.map((p) => (
-            <article class="karta przeciek przeciek--rozstrzygniety" id={`p-${p.id}`}>
+            <article class="karta przeciek przeciek--rozstrzygniety" id={`p-${p.id}`} data-kolor={kolorBoksu(p.id)}>
               <div class="przeciek__glowa">
                 <h3>{p.numer ? `${p.numer} ` : ''}{p.nazwa}</h3>
                 <span class={WYNIK[p.rozstrzygniecie.wynik]?.klasa ?? 'badge-status'}>{WYNIK[p.rozstrzygniecie.wynik]?.etykieta ?? p.rozstrzygniecie.wynik}</span>
@@ -137,6 +141,14 @@ const jsonld = [
 <script>
   // Opis przecieku: 5 linii, reszta po „Czytaj dalej". Przycinamy tylko te,
   // które naprawdę są dłuższe – krótki opis nie dostaje zbędnego przycisku.
+  // próba kolorów: ?wariant=obwodki | oba (domyślnie kolorowe tytuły)
+  const wariant = new URLSearchParams(location.search).get('wariant');
+  if (wariant === 'obwodki' || wariant === 'oba') {
+    for (const l of document.querySelectorAll('.przecieki-lista')) {
+      l.classList.add('przecieki-lista--obwodki');
+      if (wariant === 'obwodki') l.classList.remove('przecieki-lista--tytuly');
+    }
+  }
   for (const opis of document.querySelectorAll('.przeciek__opis')) {
     const btn = opis.nextElementSibling;
     opis.classList.add('przeciek__opis--zwiniety');
@@ -156,6 +168,14 @@ const jsonld = [
 
 <style is:global>
   .przecieki-lista { display: grid; gap: 14px; }
+  /* próba kolorów (Marek 30.12.2026): cztery kolory palety po data-kolor, patrz kolorBoksu */
+  .przeciek { --kolor-boksu: var(--granat); }
+  .przeciek[data-kolor="1"] { --kolor-boksu: #c8102e; }
+  .przeciek[data-kolor="2"] { --kolor-boksu: #0f7a43; }
+  .przeciek[data-kolor="3"] { --kolor-boksu: #1d4ed8; }
+  .przeciek[data-kolor="4"] { --kolor-boksu: #c2410c; }
+  .przecieki-lista--tytuly .przeciek__glowa h3 { color: var(--kolor-boksu); }
+  .przecieki-lista--obwodki .przeciek { border: 2px solid var(--kolor-boksu); }
   /* Dwie szpalty od 900 px (Marek 30.12.2026): boksy na pół szerokości, układ schodkowy
      przez CSS columns – wysokości nie muszą się zgadzać, a rozwinięcie „Czytaj dalej"
      samo przestawia resztę. */
