@@ -157,7 +157,6 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Nowości i zapowiedzi 
       etykietaLat="Miesiąc premiery"
       sortowanie
     />
-    <p class="disclosure">Linki przy cenach to linki afiliacyjne: kupując przez nie, wspierasz serwis i nie płacisz więcej. Kwota przy zestawie to ostatnia cena, jaką zobaczyliśmy w cenniku sklepu – wiążąca jest cena w koszyku.</p>
     <TabelaSetow wiersze={wierszeNowosci} />
   </section>
 
@@ -173,6 +172,9 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Nowości i zapowiedzi 
       <a href={x.sciezka}>{x.mianownik} {x.rok} <span class="mies-lista__ile">{x.ile}</span></a>
     ))}
   </nav>
+
+  {/* nota o linkach na samym końcu strony (Marek 30.12.2026) */}
+      <p class="disclosure">Linki przy cenach to linki afiliacyjne: kupując przez nie, wspierasz serwis i nie płacisz więcej. Kwota przy zestawie to ostatnia cena, jaką zobaczyliśmy w cenniku sklepu – wiążąca jest cena w koszyku.</p>
 
 </Base>
 

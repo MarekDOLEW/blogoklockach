@@ -2205,3 +2205,9 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 #widok-nowosci .pasek-filtr input[type="search"]:focus { border-color: var(--zolty); outline: none; }
 #widok-nowosci #pf-wyczysc, #widok-nowosci .pf-wyczysc { border-color: rgba(255,255,255,0.45); background: transparent; color: #fff; }
 #widok-nowosci #pf-wyczysc:hover, #widok-nowosci .pf-wyczysc:hover { background: #a32626; }
+
+/* Spisy zestawów (nowości, serie, wycofania, ekskluzywne): więcej miejsca między
+   numerem a nazwą – kolumna numeru szersza, bo między opisem a statusem i tak zostaje zapas (Marek 30.12.2026). */
+@media (min-width: 1100px) {
+  .tabela-setow .kol-nr { width: 116px; }
+}
