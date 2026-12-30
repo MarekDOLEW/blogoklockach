@@ -118,20 +118,30 @@ const bardzoTanio = (cena) => Boolean(bardzoDobra && cena <= bardzoDobra);
 
     {dobra && (
       wProgu.length > 0 ? (
-        <div class="prezent__kup">
-          <p class="prezent__kup-tytul">Dziś w dobrej cenie w:</p>
-          <ul class="prezent__kup-lista">
-            {wProgu.map((o, i) => (
-              <li class={i === 0 ? 'prezent__kup-wiersz prezent__kup-wiersz--najtanszy' : 'prezent__kup-wiersz'}>
-                <span class="prezent__kup-sklep">{nazwaSklepu(o.sklep)}{i === 0 && <span class="prezent__kup-naj">najtaniej</span>}</span>
-                <b>{fmtCena(o.cena)}</b>
-                <span class={bardzoTanio(o.cena) ? 'prezent__kup-poziom prezent__kup-poziom--top' : 'prezent__kup-poziom'}>
-                  {bardzoTanio(o.cena) ? 'bardzo dobra cena' : 'dobra cena'}
-                </span>
-                <a class="cta" href={linkAfiliacyjny(o.sklep, nr)} target="_blank" rel={rel(o.sklep)} aria-label={`Przejdź do sklepu ${nazwaSklepu(o.sklep)}`}>Sprawdź w {nazwaSklepu(o.sklep)}</a>
-              </li>
-            ))}
-          </ul>
+        <div class="karta tabela-cen-wrap prezent__kup">
+          {/* ta sama tabela co „Porównanie cen" na karcie zestawu (Marek 30.12.2026) */}
+          <table class="tabela-cen">
+            <caption>Dziś w dobrej cenie</caption>
+            <thead>
+              <tr><th>Sklep</th><th>Cena</th><th>Ocena</th><th class="kc-cta-naglowek">Przejdź do sklepu</th></tr>
+            </thead>
+            <tbody>
+              {wProgu.map((o, i) => (
+                <tr class={i === 0 ? 'najtanszy' : ''}>
+                  <td class="kc-sklep"><strong>{nazwaSklepu(o.sklep)}</strong></td>
+                  <td class="cena kc-cena">{fmtCena(o.cena)}</td>
+                  <td class="kc-rabat">
+                    <span class={bardzoTanio(o.cena) ? 'prezent__kup-poziom prezent__kup-poziom--top' : 'prezent__kup-poziom'}>
+                      {bardzoTanio(o.cena) ? 'bardzo dobra cena' : 'dobra cena'}
+                    </span>
+                  </td>
+                  <td class="kc-cta">
+                    <a class="cta" href={linkAfiliacyjny(o.sklep, nr)} target="_blank" rel={rel(o.sklep)} aria-label={`Przejdź do sklepu ${nazwaSklepu(o.sklep)}`}>{nazwaSklepu(o.sklep)} →</a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       ) : (
         <p class="prezent__kup-brak">
@@ -149,7 +159,7 @@ const bardzoTanio = (cena) => Boolean(bardzoDobra && cena <= bardzoDobra);
         </>
       ))}
       {doPokazania.length > 0 && <span aria-hidden="true"> · </span>}
-      <a class="przycisk-drugi" href={`/zestaw/${nr}/`}>wszystkie ceny →</a>
+      <a class="set-kup prezent__wszystkie" href={`/zestaw/${nr}/`}>Wszystkie ceny →</a>
     </p>
   </div>
 </div>
