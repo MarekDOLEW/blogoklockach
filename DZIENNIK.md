@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-30 21:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0108 Premiery — Ponad 160 nowości LEGO w styczniu 2027, przewodnik dla dzieci i rodziców (11 zdjęć w paczce): https://tylkoklocki.pl/artykuly/ponad-160-nowosci-lego-w-styczniu-2027-przewodnik-dla-dzieci/ . Uwaga importera: brak artykułu o 60528 — link prowadzi do huba zestawu. Commit `87eca69`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 30.12.2026 — Redesign 1320 px na produkcji (Claude Code)
 
 **Zrobione:**
