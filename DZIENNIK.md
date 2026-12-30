@@ -170,6 +170,30 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 30.12.2026 — Redesign 1320 px na produkcji (Claude Code)
+
+**Zrobione:**
+- Gałąź `prototyp-1320` (60 commitów, przegląd podstron z Markiem 29–30.12) weszła
+  na `main` jako `1ed187bb` po akceptacji Marka. Produkcja serwuje nowy layout
+  od ok. 15:30; kopia stanu sprzed wdrożenia to commit `f3ccd3d8` (tag
+  `produkcja-przed-1320` istnieje tylko lokalnie — proxy GitHuba nie przyjmuje
+  tagów z sesji; Marek może go wypchnąć sam).
+- Audyt przed wdrożeniem: build `main` vs build prototypu, 10 681 stron w obu;
+  title, description, canonical, H1, JSON-LD, alty i liczba linków identyczne
+  na każdej stronie. Dane: żaden plik `src/data` nie zmalał, `galerie.json`
+  89 → 1011 kluczy, `zdjecia_modeli.json` nowy (zdjęcia złożonych modeli).
+- Jeden typ w całym serwisie: tabela zestawów (`TabelaSetow`), tabele cen
+  (`.tabela-cen`, także w treści artykułów z `remark-ceny`), plakietki-pigułki,
+  przyciski sklepów z promieniem 8 px i czerwonym hoverem, karty 10 px bez
+  ramek wokół zdjęć, nagłówki z wypustkami w wadze 900.
+
+**Do zrobienia / uwagi:**
+- Nieobejrzane w przeglądzie (drobne): O nas, polityka prywatności, strony
+  miesięcy w Nowościach.
+- Deal 75367 Venator ma dwa H1 (treść wpisu, było już przed redesignem).
+- Gałąź `prototyp-1320` można skasować; dalsze poprawki layoutu robimy
+  normalnie na gałęziach roboczych → `main`.
+
 **29.12.2026 (Code, prototyp 1320) — do zrobienia PRZY WDROŻENIU gałęzi `prototyp-1320` na main:**
 galerie z września (88 zestawów, m.in. 42218–42236, 60478–60494) mają na poz. 1 zdjęcie
 główne z `obrazy.json` (to samo `productGfx`); szablon huba na prototypie je pomija, w danych
