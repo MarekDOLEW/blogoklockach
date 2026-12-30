@@ -903,7 +903,7 @@ h1, h2, h3 { font-weight: 700; letter-spacing: -0.015em; }
   font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em;
   text-transform: uppercase; color: var(--granat-60);
 }
-.prose .galeria__nazwa { font-weight: 700; font-size: 0.92rem; line-height: 1.28; }
+.prose .galeria__nazwa { font-weight: 700; font-size: 0.92rem; line-height: 1.28; color: var(--zielen); } /* ciemna zieleń (Marek 30.12.2026) */
 .prose .galeria__cena { font-size: 0.82rem; color: var(--granat-60); margin-top: 3px; }
 .prose .galeria__cena b { color: var(--granat); }
 
