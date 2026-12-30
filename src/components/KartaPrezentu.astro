@@ -124,7 +124,7 @@ const bardzoTanio = (cena) => Boolean(bardzoDobra && cena <= bardzoDobra);
                 <span class={bardzoTanio(o.cena) ? 'prezent__kup-poziom prezent__kup-poziom--top' : 'prezent__kup-poziom'}>
                   {bardzoTanio(o.cena) ? 'bardzo dobra cena' : 'dobra cena'}
                 </span>
-                <a class="cta" href={linkAfiliacyjny(o.sklep, nr)} target="_blank" rel={rel(o.sklep)} aria-label={`Przejdź do sklepu ${nazwaSklepu(o.sklep)}`}>{nazwaSklepu(o.sklep)} →</a>
+                <a class="cta" href={linkAfiliacyjny(o.sklep, nr)} target="_blank" rel={rel(o.sklep)} aria-label={`Przejdź do sklepu ${nazwaSklepu(o.sklep)}`}>Sprawdź w {nazwaSklepu(o.sklep)}</a>
               </li>
             ))}
           </ul>
