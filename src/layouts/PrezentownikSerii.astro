@@ -2,6 +2,7 @@
 import Base from './Base.astro';
 import Faq from '../components/Faq.astro';
 import PowiazaneArtykuly from '../components/PowiazaneArtykuly.astro';
+import PasekArtykulu from '../components/PasekArtykulu.astro';
 import { ogStrony, slugZeSciezki } from '../lib/og.js';
 import { dataPl } from '../lib/daty.js';
 import { autorJsonld, AUTOR, WYDAWCA } from '../config.js';
@@ -68,9 +69,26 @@ const jsonld = [artykulJsonld, okruszkiJsonld, ...(listaJsonld ? [listaJsonld] :
 // Własny obraz OG artykułu/prezentownika; gdy go nie ma,
 // Base.astro schodzi na wspólny /og.png.
 const ogWlasny = ogStrony(slugZeSciezki(Astro.url.pathname));
+
+// Prawy pasek (prototyp 1320, 30.12.2026 – ten sam co w Artykul.astro): spis
+// z pozycji przewodnika (kotwice #zestaw-<nr> z KartaPrezentu) i FAQ, karta
+// zestawu okładkowego (`okladka` z eksportu `meta` strony – ten sam, który
+// pokazuje /prezentowniki/) z pozostałymi pozycjami pod spodem, najnowsze teksty.
+const urlTekstu = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const metaStrony = Object.values(import.meta.glob('../pages/prezentowniki/*.astro', { eager: true }))
+  .map((m) => m.meta).find((m) => m?.url === urlTekstu) ?? null;
+const spis = [
+  ...zestawy.map((z) => ({ depth: 2, slug: `zestaw-${z.nr}`, text: z.etykieta ? `${z.etykieta}: ${z.nazwa}` : z.nazwa })),
+  ...(faq.length ? [{ depth: 2, slug: 'faq-naglowek', text: 'Najczęstsze pytania' }] : []),
+];
+const numery = zestawy.map((z) => String(z.nr));
+const zestawyPaska = metaStrony?.okladka && numery.includes(String(metaStrony.okladka))
+  ? [String(metaStrony.okladka), ...numery.filter((n) => n !== String(metaStrony.okladka))]
+  : numery;
 ---
 <Base title={seoTytul ?? title} description={seoOpis ?? opis} jsonld={jsonld} ogImage={ogWlasny}>
-  <article class="prose" style="margin-top:28px">
+  <div class="artykul-uklad">
+  <article class="prose">
     <p>
       <span class="badge-seria">{kategoria}</span>
       <span style="font-size:0.85rem;color:var(--granat-60)">
@@ -91,4 +109,6 @@ const ogWlasny = ogStrony(slugZeSciezki(Astro.url.pathname));
     <!-- Nota afiliacyjna zamyka tekst – tak samo jak w Artykul.astro. -->
     <p class="disclosure disclosure--stopka">Artykuł zawiera linki afiliacyjne. Kupując przez nie, wspierasz serwis – nie płacisz ani grosza więcej.</p>
   </article>
+  <PasekArtykulu headings={spis} zestawy={zestawyPaska} url={urlTekstu} />
+  </div>
 </Base>

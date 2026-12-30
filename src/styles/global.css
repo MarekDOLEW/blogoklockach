@@ -2180,3 +2180,16 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .pasek-zestaw__foto { max-width: 100%; }
 .pasek-zestaw__inne { grid-template-columns: minmax(0, 1fr); }
 .pasek-zestaw__inne li { min-width: 0; }
+
+/* Zajawki: zdjęcie o 10% mniejsze w tym samym polu (Marek 30.12.2026) – pole 4:3,
+   więc 5% szerokości w poziomie i 3,75% szerokości (= 5% wysokości) w pionie. */
+.zajawka-foto { padding: 3.75% 5%; }
+.zajawka-foto--brak { padding: 0; }
+
+/* Prezentowniki serii w układzie artykułu (30.12.2026): treść + pasek 300 px.
+   Galeria-spis na górze w 4 kolumnach (7–8 pozycji = dwa pełne rzędy), zdjęcie
+   w karcie pozycji szersze, bo kolumna urosła z 720 do ~970 px. */
+@media (min-width: 1100px) {
+  .artykul-uklad .prose .galeria { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  .artykul-uklad .prose .prezent__gora { grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 26px; }
+}
