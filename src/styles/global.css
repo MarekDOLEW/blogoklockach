@@ -472,7 +472,7 @@ a.set-mini img { cursor: pointer; }
 .set-mini-placeholder .studs i { width: 9px; height: 9px; }
 
 .set-nr { font-family: var(--font-display); font-weight: 700; font-variant-numeric: tabular-nums; }
-.set-nazwa { display: block; font-weight: 600; line-height: 1.35; }
+.set-nazwa { display: block; font-weight: 600; font-size: 1.04rem; line-height: 1.35; } /* lekko większa (Marek 30.12.2026) */
 .set-nazwa a { text-decoration: none; border-bottom: 2px solid var(--zolty); }
 .set-nazwa a:hover { border-bottom-color: var(--granat); }
 .set-opis { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; font-size: 0.82rem; line-height: 1.45; color: var(--granat-60); margin-top: 3px; max-width: 58ch; }
@@ -1518,36 +1518,10 @@ main a:not([class]):has(img) { background: none; text-decoration: none; }
 .promo-cta { display: block; margin-top: 8px; text-align: center; background: var(--granat); color: #fff; text-decoration: none; font-weight: 700; padding: 11px 16px; border-radius: 8px; }
 .promo-cta:hover { background: #0f1830; }
 .promo-wstep { margin: 6px 0 26px; }
-.set-mini--duza { width: 130px; height: 130px; }
-.set-mini--duza img { width: 130px; height: 130px; }
-.tabela-promocje .kol-foto { width: 146px; }
-.tabela-promocje .kol-rabat { width: 80px; vertical-align: middle; }
-.tabela-promocje .kol-cena { width: 150px; text-align: right; vertical-align: middle; }
-.tabela-promocje .kol-cta { width: 190px; text-align: right; vertical-align: middle; }
-.tabela-promocje .kol-opis { vertical-align: middle; }
-.tabela-promocje .set-nazwa { display: block; font-weight: 700; font-size: 1.02rem; }
-.tabela-promocje .set-nazwa a { color: var(--granat); text-decoration: none; }
-.tabela-promocje .set-meta { display: block; margin-top: 4px; }
-.tabela-promocje .kol-cena .set-cena-kat { display: block; font-size: 0.8rem; color: var(--granat-60); text-decoration: line-through; }
-.tabela-promocje .kol-cena .set-cena { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; color: #c8102e; }
-.tabela-promocje .kol-cena .set-sklep { display: block; font-size: 0.8rem; color: var(--granat-60); }
-.tabela-promocje .cta { display: inline-block; background: var(--granat); color: #fff; text-decoration: none; font-weight: 700; font-size: 0.86rem; padding: 9px 14px; border-radius: 6px; white-space: normal; }
-.tabela-promocje .cta:hover { background: #0f1830; }
 .promo-znaczki { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .promo-znaczki:empty { display: none; }
 .badge-okazja { display: inline-block; background: var(--zolty); color: var(--granat); font-weight: 800; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 2px 8px; border-radius: 999px; }
 @media (max-width: 720px) {
-  .tabela-promocje tr { grid-template-columns: 100px 1fr; grid-template-areas: "foto nazwa" "foto meta" "foto znaczki" "rabat cena" "cta cta"; align-items: start; }
-  .tabela-promocje .kol-foto { grid-area: foto; width: auto; margin: 0; }
-  .tabela-promocje .set-mini--duza, .tabela-promocje .set-mini--duza img { width: 100px; height: 100px; }
-  .tabela-promocje .set-nazwa { grid-area: nazwa; }
-  .tabela-promocje .set-meta { grid-area: meta; margin: 0; }
-  .tabela-promocje .promo-znaczki { grid-area: znaczki; margin: 0; }
-  .tabela-promocje .kol-rabat { grid-area: rabat; width: auto; align-self: center; }
-  .tabela-promocje .kol-cena { grid-area: cena; width: auto; text-align: right; display: block; }
-  .tabela-promocje .kol-cena .set-cena-kat, .tabela-promocje .kol-cena .set-cena, .tabela-promocje .kol-cena .set-sklep { display: inline; margin-left: 8px; }
-  .tabela-promocje .kol-cta { grid-area: cta; width: auto; text-align: left; }
-  .tabela-promocje .cta { display: block; text-align: center; }
 }
 /* podgląd: równe odstępy nagłówek → treść i slajder bez ramki zdjęcia (Marek 27.09) */
 .podglad-widok .foto-okno { border: 0; box-shadow: none; }
@@ -1568,23 +1542,13 @@ a.set-sprawdz:hover, a.set-sprawdz:focus-visible,
 a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
   background: var(--zolty) !important; color: var(--granat) !important; border-color: var(--zolty) !important;
 }
-/* podgląd Promocji: krótki opis zestawu w listingu (jak na wycofaniach) */
-.tabela-promocje .set-opis { display: block; margin-top: 4px; font-size: 0.86rem; color: var(--granat-60); line-height: 1.4; }
 @media (max-width: 720px) { .tabela-promocje tr { grid-template-areas: "foto nazwa" "foto meta" "foto znaczki" "opis opis" "rabat cena" "cta cta"; } .tabela-promocje .set-opis { grid-area: opis; } }
-/* podgląd Promocji v3: cena i rabat w jednej kolumnie, równe znaczki, stała wysokość zdjęcia w slajdzie */
-.tabela-promocje .kol-cena { width: 170px; }
-.tabela-promocje .kol-cta { width: 210px; }
-.tabela-promocje .promo-cena-gora { display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
-.tabela-promocje .kol-cena .promo-cena-gora .set-cena-kat { display: inline; }
 .promo-znaczki { align-items: center; }
 .promo-znaczki > span { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; font-size: 0.74rem; line-height: 1; letter-spacing: 0.04em; font-weight: 800; border-radius: 999px; }
 .promo-slajd .akt-foto { position: relative; aspect-ratio: auto; height: 250px; overflow: hidden; }
 .promo-slajd .akt-foto img { position: absolute; inset: 10%; width: 80%; height: 80%; object-fit: contain; padding: 0; }
 @media (max-width: 700px) { .promo-slajd .akt-foto { height: 200px; } }
 @media (max-width: 720px) {
-  .tabela-promocje tr { grid-template-areas: "foto nazwa" "foto meta" "foto znaczki" "opis opis" "cena cena" "cta cta"; }
-  .tabela-promocje .promo-cena-gora { display: inline-flex; }
-  .tabela-promocje .kol-cena { text-align: left; }
 }
 .promo-slajd .akt-opis { font-size: 0.9rem; line-height: 1.4; }
 .podglad-widok [data-lupa-pag] { margin-top: 20px; }
@@ -1632,12 +1596,6 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .deal-dnia .deal-tresc > .eyebrow { font-size: 0.72rem; color: var(--granat-60); font-weight: 700; }
 .deale-slajder .slajd-licznik { position: absolute; top: 10px; left: 10px; z-index: 1; }
 @media (max-width: 720px) {
-  .tabela-promocje .kol-cena { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; width: auto; }
-  .tabela-promocje .kol-cena .set-cena { margin-left: 0; order: 2; }
-  .tabela-promocje .kol-cena .promo-cena-gora { order: 1; }
-  .tabela-promocje .kol-cena .set-sklep { order: 3; margin-left: 0; }
-  .tabela-promocje .kol-cta { width: auto; text-align: center; }
-  .tabela-promocje .cta { display: inline-block; min-width: 70%; }
 }
 @media (max-width: 760px) { .deal-kategoria { font-size: 0.9rem; gap: 4px 12px; } .deal-kategoria .deal-etyk { display: none; } }
 /* slajder okazji na telefonie: treść wyśrodkowana pod wyśrodkowanym zdjęciem (Marek 06.10) */
@@ -1653,7 +1611,6 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .kod-rabatowy { display: inline-block; font-size: 0.78rem; line-height: 1.3; color: var(--granat); background: #fff8e1; border: 1px dashed var(--zolty); border-radius: 4px; padding: 1px 6px; }
 .kod-rabatowy strong, .pasek-ceny__cena .kod-rabatowy strong { font-family: inherit; font-size: 1em; letter-spacing: 0.02em; }
 .kc-kod { color: var(--granat); }
-.tabela-promocje .kol-cena .kod-rabatowy { flex-basis: 100%; width: max-content; order: 4; }
 .deal-dnia .kod-rabatowy { justify-self: start; margin-top: -8px; }
 @media (max-width: 760px) { .deal-dnia .kod-rabatowy { justify-self: center; } }
 /* długie przyciski w tekstach („Lotniskowiec w Media Expert: 999 zł z kodem →") nie mogą rozpychać strony na telefonie */
@@ -1808,11 +1765,6 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
    trzy karty w oknie od 1100 px zamiast dwóch po 620 px. */
 @media (min-width: 1100px) { .akt-tor { grid-auto-columns: calc((100% - 36px) / 3); } }
 
-/* --- Tabele promocji: cena i przycisk mają stałe kolumny, cała nadwyżka idzie
-   do opisu — a opis może ją wypełnić (przy 1320 px kolumna ma ~75 znaków). */
-.tabela-promocje .kol-cena { width: 170px; }
-.tabela-promocje .kol-cta { width: 210px; }
-.tabela-promocje .set-opis { max-width: 78ch; }
 
 /* --- Hub zestawu: trzecia kolumna z ceną. Poniżej 1100 px boks znika, a pod
    tytułem zostaje dotychczasowy pasek ceny (PasekCeny, wariant „gora"). */
@@ -2195,22 +2147,38 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
   .artykul-uklad .prose .prezent__gora { grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 26px; }
 }
 
-/* Nowości: panel filtrów na ciemnej czerwieni z białymi polami (Marek 30.12.2026) –
-   odpowiednik granatowego paska w katalogu serii, ale panel stoi osobno nad notą i tabelą. */
-#widok-nowosci .pasek-filtr, #widok-zapowiedzi .pasek-filtr { background: #8a1c1c; border-color: #8a1c1c; box-shadow: none; }
-#widok-nowosci .pasek-filtr::before, #widok-zapowiedzi .pasek-filtr::before { background: var(--papier); }
-#widok-nowosci .pasek-filtr label, #widok-nowosci .pf-check, #widok-nowosci .pf-licznik,
-#widok-zapowiedzi .pasek-filtr label, #widok-zapowiedzi .pf-check, #widok-zapowiedzi .pf-licznik { color: #f6dede; }
-#widok-nowosci .pf-check input, #widok-zapowiedzi .pf-check input { accent-color: var(--zolty); }
-#widok-nowosci .pasek-filtr select, #widok-nowosci .pasek-filtr input[type="search"],
-#widok-zapowiedzi .pasek-filtr select, #widok-zapowiedzi .pasek-filtr input[type="search"] { border-color: transparent; background: #fff; }
-#widok-nowosci .pasek-filtr input[type="search"]:focus, #widok-zapowiedzi .pasek-filtr input[type="search"]:focus { border-color: var(--zolty); outline: none; }
-#widok-nowosci .pf-wyczysc, #widok-zapowiedzi .pf-wyczysc { border-color: rgba(255,255,255,0.45); background: transparent; color: #fff; }
-#widok-nowosci .pf-wyczysc:hover, #widok-zapowiedzi .pf-wyczysc:hover { background: #a32626; }
+/* Panel filtrów na ciemnej czerwieni z białymi polami (Nowości, Zapowiedzi, Promocje; Marek 30.12.2026) –
+   odpowiednik granatowego paska w katalogu serii; włącza prop kolor="czerwony" w FiltrSetow. */
+.pasek-filtr--czerwony { background: #8a1c1c; border-color: #8a1c1c; box-shadow: none; }
+.pasek-filtr--czerwony::before { background: var(--papier); }
+.pasek-filtr--czerwony label, .pasek-filtr--czerwony .pf-check, .pasek-filtr--czerwony .pf-licznik { color: #f6dede; }
+.pasek-filtr--czerwony .pf-check input { accent-color: var(--zolty); }
+.pasek-filtr--czerwony select, .pasek-filtr--czerwony input[type="search"] { border-color: transparent; background: #fff; }
+.pasek-filtr--czerwony input[type="search"]:focus { border-color: var(--zolty); outline: none; }
+.pasek-filtr--czerwony .pf-wyczysc { border-color: rgba(255,255,255,0.45); background: transparent; color: #fff; }
+.pasek-filtr--czerwony .pf-wyczysc:hover { background: #a32626; }
 
 /* Spisy zestawów (nowości, serie, wycofania, ekskluzywne): więcej miejsca między
    numerem a nazwą – kolumna numeru szersza, bo między opisem a statusem i tak zostaje zapas (Marek 30.12.2026). */
 @media (min-width: 1100px) {
   /* numer lekko w prawo, bliżej nazwy – odstęp po lewej zamiast samego poszerzania (Marek 30.12.2026) */
   .tabela-setow .kol-nr { width: 116px; padding-left: 28px; }
+}
+
+/* Jedna tabela zestawów dla całego serwisu (Marek 30.12.2026): pod ceną przycisk sklepu
+   i link do wszystkich cen w tej samej kolumnie; wariant promocji różni się tylko czerwonym
+   podkreśleniem nazwy. */
+.tabela-setow .kol-cena { width: 176px; }
+.set-cena-gora { display: flex; justify-content: flex-end; align-items: center; gap: 6px; }
+.set-cena-gora .set-cena-kat { display: inline; }
+.set-kup { display: inline-block; margin-top: 8px; background: var(--granat); color: #fff; text-decoration: none; font-weight: 700; font-size: 0.8rem; line-height: 1.2; padding: 8px 12px; border-radius: 6px; white-space: nowrap; }
+.set-kup:hover { background: #0f1830; }
+.tabela-setow .kol-cena .kod-rabatowy { display: block; width: max-content; margin: 6px 0 0 auto; }
+a.set-sklepy { margin-top: 6px; text-decoration: underline; text-underline-offset: 2px; }
+.tabela-setow--promocje .set-nazwa a { border-bottom-color: #c8102e; }
+.tabela-setow--promocje .set-nazwa a:hover { border-bottom-color: var(--granat); }
+@media (max-width: 720px) {
+  .tabela-setow .kol-cena { width: auto; }
+  .set-cena-gora { justify-content: flex-start; }
+  .tabela-setow .kol-cena .kod-rabatowy { margin-left: 0; }
 }

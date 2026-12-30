@@ -14,6 +14,12 @@ import { obrazPlynny } from '../lib/media.js';
 // statusu, rokEtykieta w wierszu meta zamiast `rok` (np. „październik 2026"),
 // brakCeny – tekst zamiast „brak w sprzedaży" (zapowiedź: „cena nieujawniona").
 // Prop `filtrowalne={false}` – wiersze bez data-wiersz, FiltrSetow ich nie widzi.
+// Jedna tabela dla całego serwisu, także Promocji (Marek 30.12.2026): w kolumnie ceny
+// pod kwotą stoi przycisk „Sprawdź w <sklep>" (gdy jest link) i „zobacz wszystkie ceny"
+// (gdy zestaw ma hub). Pola wiersza do promocji: rabat (liczba %, znaczek przy cenie
+// katalogowej i sortowanie data-rabat), kod ({ kod, termin }), dodatkowe – lista
+// znaczków { klasa, tekst } pod statusem. Prop `wariant="promocje"` zmienia tylko
+// kolor podkreślenia nazwy na czerwony.
 //
 // Kolumna statusu (jedno źródło znaczeń: src/lib/status.js):
 //   w sprzedaży            – ktoś sprzedaje; z dopiskiem „EOL", gdy LEGO już
@@ -43,7 +49,7 @@ const dataKrotka = (d) => {
   return m ? `${m[2]}.${m[1]}` : null;
 };
 
-const { wiersze = [], naglowekCeny = 'Najniższa cena', filtrowalne = true } = Astro.props;
+const { wiersze = [], naglowekCeny = 'Najniższa cena', filtrowalne = true, wariant = null } = Astro.props;
 
 const BADGE = {
   sprzedaz: { klasa: 'badge-status badge-status--sprzedaz', tekst: 'w sprzedaży' },
@@ -57,7 +63,7 @@ const meta = (w) =>
 ---
 
 <div class="tabela-setow-wrap">
-  <table class="tabela-setow">
+  <table class:list={['tabela-setow', wariant && `tabela-setow--${wariant}`]}>
     <thead>
       <tr>
         <th class="kol-foto"><span class="tylko-czytnik">Zdjęcie</span></th>
@@ -81,6 +87,7 @@ const meta = (w) =>
             data-seria={w.seria}
             data-rok={w.rok ?? undefined}
             data-cena={w.oferta?.cena ?? undefined}
+            data-rabat={typeof w.rabat === 'number' ? w.rabat : undefined}
             data-dostepny={w.oferta && w.status !== 'eol' ? '1' : undefined}
             data-sklepow={typeof w.sklepow === 'number' ? w.sklepow : undefined}
           >
@@ -114,6 +121,7 @@ const meta = (w) =>
 
             <td class="kol-status">
               <span class={badge.klasa}>{badge.tekst}</span>
+              {(w.dodatkowe ?? []).map((z) => <span class={z.klasa}>{z.tekst}</span>)}
               {/* plakietka naszego tekstu (Premiera / Recenzja / Artykuł) pod statusem – od 20.11.2026 (Marek), wcześniej pod nazwą */}
               {artykulZestawu(w.numer) && (
                 <a class="badge-artykul" href={artykulZestawu(w.numer).url} title={artykulZestawu(w.numer).tytul}>
@@ -132,7 +140,10 @@ const meta = (w) =>
               {w.oferta ? (
                 <>
                   {w.cenaKatalogowa > w.oferta.cena * 1.01 && (
-                    <span class="set-cena-kat" title="cena katalogowa LEGO">{fmtCena(w.cenaKatalogowa)}</span>
+                    <span class="set-cena-gora">
+                      <span class="set-cena-kat" title="cena katalogowa LEGO">{fmtCena(w.cenaKatalogowa)}</span>
+                      {w.rabat > 0 && <span class="badge-rabat-mini">−{w.rabat}%</span>}
+                    </span>
                   )}
                   {w.link ? (
                     <a class="set-cena" href={w.link} target="_blank" rel={relSklepu(w.oferta.sklep ?? sklepZLinku(w.link), w.numer)}>{fmtCena(w.oferta.cena)}</a>
@@ -147,11 +158,15 @@ const meta = (w) =>
                         : dataKrotka(w.oferta.data) ? ` · z ${dataKrotka(w.oferta.data)}` : ''}
                     </span>
                   )}
-                  {typeof w.sklepow === 'number' && w.sklepow > 1 && (
-                    w.hub
-                      ? <a class="set-sklepy" href={`/zestaw/${w.numer}/#ceny`}>{`w ${w.sklepow} sklepach`}</a>
-                      : <span class="set-sklepy">{`w ${w.sklepow} sklepach`}</span>
+                  {w.kod && <span class="kod-rabatowy">z kodem <strong>{w.kod.kod}</strong> {w.kod.termin}</span>}
+                  {w.link && w.oferta.sklep && (
+                    <a class="set-kup" href={w.link} target="_blank" rel={relSklepu(w.oferta.sklep, w.numer)}>Sprawdź w {nazwaSklepu(w.oferta.sklep)}</a>
                   )}
+                  {w.hub ? (
+                    <a class="set-sklepy" href={`/zestaw/${w.numer}/#ceny`} title={typeof w.sklepow === 'number' && w.sklepow > 1 ? `w ${w.sklepow} sklepach` : undefined}>zobacz wszystkie ceny</a>
+                  ) : typeof w.sklepow === 'number' && w.sklepow > 1 ? (
+                    <span class="set-sklepy">{`w ${w.sklepow} sklepach`}</span>
+                  ) : null}
                 </>
               ) : w.link ? (
                 <a class="set-sprawdz" href={w.link} rel={relSklepu(sklepZLinku(w.link), w.numer)}>Sprawdź cenę →</a>

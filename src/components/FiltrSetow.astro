@@ -37,11 +37,28 @@ const {
   // prefiks id (etykiety `for`) i zakres – selektor kontenera, w którym szuka [data-wiersz].
   prefiks = 'pf',
   zakres = null,
+  // kolor panelu: 'czerwony' (Nowości, Promocje) albo domyślny biały/granatowy w .katalog
+  kolor = null,
+  // sortowanie: true = pełna lista, albo tablica kluczy z PORZADKI w kolejności wyświetlania;
+  // sortDomyslny – podpis pierwszej opcji (pierwotna kolejność listy)
+  sortDomyslny = 'Najnowsze najpierw',
 } = Astro.props;
 const id = (n) => `${prefiks}-${n}`;
+const OPCJE_SORT = [
+  ['rok-rosnaco', 'Najstarsze najpierw'],
+  ['cena-rosnaco', 'Cena: od najniższej'],
+  ['cena-malejaco', 'Cena: od najwyższej'],
+  ['rabat', 'Największy rabat %'],
+  ['nazwa', 'Nazwa A–Z'],
+  ['numer', 'Numer zestawu'],
+];
+const DOMYSLNE_SORT = ['rok-rosnaco', 'cena-rosnaco', 'cena-malejaco', 'nazwa', 'numer'];
+const opcjeSort = sortowanie
+  ? (Array.isArray(sortowanie) ? sortowanie : DOMYSLNE_SORT).map((k) => OPCJE_SORT.find(([klucz]) => klucz === k)).filter(Boolean)
+  : [];
 ---
 
-<div class="pasek-filtr karta" role="search" aria-label="Wyszukiwanie zestawów" data-rzeczownik={rzeczownik} data-prefiks={prefiks} data-zakres={zakres ?? undefined}>
+<div class:list={['pasek-filtr', 'karta', kolor && `pasek-filtr--${kolor}`]} role="search" aria-label="Wyszukiwanie zestawów" data-rzeczownik={rzeczownik} data-prefiks={prefiks} data-zakres={zakres ?? undefined}>
   {serie && (
     <div class="pf-pole">
       <label for={id('seria')}>Seria</label>
@@ -68,12 +85,8 @@ const id = (n) => `${prefiks}-${n}`;
     <div class="pf-pole">
       <label for={id('sort')}>Sortuj</label>
       <select id={id('sort')} class="pf-sort">
-        <option value="">Najnowsze najpierw</option>
-        <option value="rok-rosnaco">Najstarsze najpierw</option>
-        <option value="cena-rosnaco">Cena: od najniższej</option>
-        <option value="cena-malejaco">Cena: od najwyższej</option>
-        <option value="nazwa">Nazwa A–Z</option>
-        <option value="numer">Numer zestawu</option>
+        <option value="">{sortDomyslny}</option>
+        {opcjeSort.map(([k, t]) => <option value={k}>{t}</option>)}
       </select>
     </div>
   )}
@@ -172,6 +185,7 @@ const id = (n) => `${prefiks}-${n}`;
       'rok-rosnaco': (a, b) => (liczba(a.el.dataset.rok) ?? 9999) - (liczba(b.el.dataset.rok) ?? 9999),
       'cena-rosnaco': (a, b) => (liczba(a.el.dataset.cena) ?? Infinity) - (liczba(b.el.dataset.cena) ?? Infinity),
       'cena-malejaco': (a, b) => (liczba(b.el.dataset.cena) ?? -Infinity) - (liczba(a.el.dataset.cena) ?? -Infinity),
+      rabat: (a, b) => (liczba(b.el.dataset.rabat) ?? -Infinity) - (liczba(a.el.dataset.rabat) ?? -Infinity),
       nazwa: (a, b) => a.nazwa.localeCompare(b.nazwa, 'pl'),
       numer: (a, b) => a.numer.localeCompare(b.numer, 'pl', { numeric: true }),
     };
