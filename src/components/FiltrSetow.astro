@@ -33,14 +33,19 @@ const {
   etykietaLat = 'Rok premiery',
   sortowanie = false,
   tylkoDostepne = false,
+  // Kilka paneli na jednej stronie (Nowości + Zapowiedzi, 30.12.2026): każdy ma własny
+  // prefiks id (etykiety `for`) i zakres – selektor kontenera, w którym szuka [data-wiersz].
+  prefiks = 'pf',
+  zakres = null,
 } = Astro.props;
+const id = (n) => `${prefiks}-${n}`;
 ---
 
-<div class="pasek-filtr karta" role="search" aria-label="Wyszukiwanie zestawów" data-rzeczownik={rzeczownik}>
+<div class="pasek-filtr karta" role="search" aria-label="Wyszukiwanie zestawów" data-rzeczownik={rzeczownik} data-prefiks={prefiks} data-zakres={zakres ?? undefined}>
   {serie && (
     <div class="pf-pole">
-      <label for="pf-seria">Seria</label>
-      <select id="pf-seria">
+      <label for={id('seria')}>Seria</label>
+      <select id={id('seria')} class="pf-seria">
         <option value="">Wszystkie serie</option>
         {serie.map((s) => (
           <option value={s}>{liczbaWSerii ? `${s} (${liczbaWSerii(s)})` : s}</option>
@@ -51,8 +56,8 @@ const {
 
   {lata && lata.length > 1 && (
     <div class="pf-pole">
-      <label for="pf-rok">{etykietaLat}</label>
-      <select id="pf-rok">
+      <label for={id('rok')}>{etykietaLat}</label>
+      <select id={id('rok')} class="pf-rok">
         <option value="">{etykietaLat === 'Rok premiery' ? 'Wszystkie lata' : 'Wszystkie'}</option>
         {lata.map((x) => <option value={String(x.rok)}>{x.etykieta ?? x.rok} ({x.ile})</option>)}
       </select>
@@ -61,8 +66,8 @@ const {
 
   {sortowanie && (
     <div class="pf-pole">
-      <label for="pf-sort">Sortuj</label>
-      <select id="pf-sort">
+      <label for={id('sort')}>Sortuj</label>
+      <select id={id('sort')} class="pf-sort">
         <option value="">Najnowsze najpierw</option>
         <option value="rok-rosnaco">Najstarsze najpierw</option>
         <option value="cena-rosnaco">Cena: od najniższej</option>
@@ -74,29 +79,30 @@ const {
   )}
 
   <div class="pf-pole pf-szukaj">
-    <label for="pf-szukaj">{etykieta}</label>
+    <label for={id('szukaj')}>{etykieta}</label>
     <div class="pf-autocomplete">
       <input
-        id="pf-szukaj"
+        id={id('szukaj')}
+        class="pf-szukaj-pole"
         type="search"
         placeholder={placeholder}
         autocomplete="off"
         role="combobox"
         aria-expanded="false"
-        aria-controls="pf-podpowiedzi"
+        aria-controls={id('podpowiedzi')}
         aria-autocomplete="list"
       />
-      <ul id="pf-podpowiedzi" role="listbox" hidden></ul>
+      <ul id={id('podpowiedzi')} class="pf-podpowiedzi" role="listbox" hidden></ul>
     </div>
   </div>
 
   {tylkoDostepne && (
-    <label class="pf-check"><input type="checkbox" id="pf-dostepne" /> tylko w sprzedaży</label>
+    <label class="pf-check"><input type="checkbox" id={id('dostepne')} class="pf-dostepne" /> tylko w sprzedaży</label>
   )}
 
   <div class="pf-pole pf-reset">
-    <button type="button" id="pf-wyczysc" hidden>Wyczyść ✕</button>
-    <span id="pf-licznik" aria-live="polite"></span>
+    <button type="button" id={id('wyczysc')} class="pf-wyczysc" hidden>Wyczyść ✕</button>
+    <span id={id('licznik')} class="pf-licznik" aria-live="polite"></span>
   </div>
 </div>
 
@@ -104,20 +110,26 @@ const {
   const MIN_ZNAKOW = 2; // od ilu znaków pokazujemy podpowiedzi
   const MAX_PODPOWIEDZI = 8;
 
-  const $pasek = document.querySelector('.pasek-filtr');
-  const $szukaj = document.getElementById('pf-szukaj');
-  if ($pasek && $szukaj) {
-    const $seria = document.getElementById('pf-seria'); // opcjonalny
-    const $rok = document.getElementById('pf-rok'); // opcjonalny
-    const $sort = document.getElementById('pf-sort'); // opcjonalny
-    const $dostepne = document.getElementById('pf-dostepne'); // opcjonalny
-    const $lista = document.getElementById('pf-podpowiedzi');
-    const $wyczysc = document.getElementById('pf-wyczysc');
-    const $licznik = document.getElementById('pf-licznik');
+  // Każdy panel na stronie działa osobno: elementy bierze z siebie, wiersze
+  // z data-zakres (albo z całego dokumentu), a parametry w adresie prefiksuje,
+  // gdy nie jest domyślnym panelem (?pz-seria=… dla zapowiedzi).
+  for (const $pasek of document.querySelectorAll('.pasek-filtr[data-rzeczownik]')) {
+    const $szukaj = $pasek.querySelector('.pf-szukaj-pole');
+    if (!$szukaj) continue;
+    const PREFIKS = $pasek.dataset.prefiks || 'pf';
+    const param = (n) => (PREFIKS === 'pf' ? n : `${PREFIKS}-${n}`);
+    const $zakres = ($pasek.dataset.zakres && document.querySelector($pasek.dataset.zakres)) || document;
+    const $seria = $pasek.querySelector('.pf-seria'); // opcjonalny
+    const $rok = $pasek.querySelector('.pf-rok'); // opcjonalny
+    const $sort = $pasek.querySelector('.pf-sort'); // opcjonalny
+    const $dostepne = $pasek.querySelector('.pf-dostepne'); // opcjonalny
+    const $lista = $pasek.querySelector('.pf-podpowiedzi');
+    const $wyczysc = $pasek.querySelector('.pf-wyczysc');
+    const $licznik = $pasek.querySelector('.pf-licznik');
     const RZECZOWNIK = $pasek.dataset.rzeczownik || 'zestawów';
 
-    const grupy = [...document.querySelectorAll('[data-grupa]')];
-    const wiersze = [...document.querySelectorAll('[data-wiersz]')];
+    const grupy = [...$zakres.querySelectorAll('[data-grupa]')];
+    const wiersze = [...$zakres.querySelectorAll('[data-wiersz]')];
 
     // bez polskich znaków i wielkości liter; długość znaków zachowana, żeby
     // pozycje dopasowania zgadzały się 1:1 z oryginalną nazwą przy podświetlaniu
@@ -206,18 +218,18 @@ const {
 
       // stan w adresie – łatwo podlinkować np. /wycofania/?seria=Icons&q=sokol
       const url = new URL(location.href);
-      if (s) url.searchParams.set('seria', s);
-      else url.searchParams.delete('seria');
-      if (surowe) url.searchParams.set('q', surowe);
-      else url.searchParams.delete('q');
+      if (s) url.searchParams.set(param('seria'), s);
+      else url.searchParams.delete(param('seria'));
+      if (surowe) url.searchParams.set(param('q'), surowe);
+      else url.searchParams.delete(param('q'));
       for (const [nazwa, el, wartosc] of [
         ['rok', $rok, $rok?.value],
         ['sort', $sort, $sort?.value],
         ['dostepne', $dostepne, $dostepne?.checked ? '1' : ''],
       ]) {
         if (!el) continue;
-        if (wartosc) url.searchParams.set(nazwa, wartosc);
-        else url.searchParams.delete(nazwa);
+        if (wartosc) url.searchParams.set(param(nazwa), wartosc);
+        else url.searchParams.delete(param(nazwa));
       }
       history.replaceState(null, '', url);
     }
@@ -240,7 +252,7 @@ const {
       wyniki.forEach((w, i) => {
         const li = document.createElement('li');
         li.setAttribute('role', 'option');
-        li.id = `pf-opt-${i}`;
+        li.id = `${PREFIKS}-opt-${i}`;
 
         const nrHTML = w.numer.startsWith(q)
           ? `<mark>${w.numer.slice(0, q.length)}</mark>${w.numer.slice(q.length)}`
@@ -339,13 +351,13 @@ const {
 
     // ── stan startowy z adresu (?seria=Icons&q=sokol) ──
     const params = new URLSearchParams(location.search);
-    const pSeria = params.get('seria');
-    const pQ = params.get('q');
+    const pSeria = params.get(param('seria'));
+    const pQ = params.get(param('q'));
     if (pSeria && $seria && [...$seria.options].some((o) => o.value === pSeria)) $seria.value = pSeria;
     if (pQ) $szukaj.value = pQ;
-    const pRok = params.get('rok');
-    const pSort = params.get('sort');
-    const pDost = params.get('dostepne') === '1';
+    const pRok = params.get(param('rok'));
+    const pSort = params.get(param('sort'));
+    const pDost = params.get(param('dostepne')) === '1';
     if (pRok && $rok && [...$rok.options].some((o) => o.value === pRok)) $rok.value = pRok;
     if (pDost && $dostepne) $dostepne.checked = true;
     if (pSort && $sort && [...$sort.options].some((o) => o.value === pSort)) {

@@ -99,7 +99,8 @@ const wierszeZapowiedzi = zapowiedzi.map((s) => ({
   nazwa: s.nazwa,
   opis: opisSetu(s.nr, { sety })?.tekst ?? null,
   seria: s.seria,
-  rok: null,
+  // miesiąc premiery do filtra (30.12.2026); sam rocznik („2027") zostaje rocznikiem
+  rok: ymNum(s.premiera),
   rokEtykieta: `premiera: ${etykietaMiesiaca(s.premiera)}`,
   elementy: s.elementy,
   zdjecie: s.foto,
@@ -135,6 +136,16 @@ const miesiace = [...ilePerMiesiac]
   .filter(([, n]) => n >= PROG_SETOW)
   .sort((a, b) => (a[0] < b[0] ? 1 : -1))
   .map(([k, n]) => ({ ...miesiac(k), ile: n }));
+const serieZapowiedzi = [...new Set(zapowiedzi.map((s) => s.seria).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pl'));
+const wSeriiZapowiedzi = (x) => zapowiedzi.filter((s) => s.seria === x).length;
+// sam rocznik („2027") za konkretnymi miesiącami tego roku – jak w tabeli
+const kluczMiesiaca = (r) => (r < 10000 ? r * 100 + 99 : r);
+const miesiaceZapowiedzi = [...wierszeZapowiedzi.filter((w) => w.rok).reduce((m, w) => m.set(w.rok, (m.get(w.rok) ?? 0) + 1), new Map())]
+  .sort((a, b) => kluczMiesiaca(a[0]) - kluczMiesiaca(b[0]))
+  .map(([rok, ile]) => {
+    const t = String(rok);
+    return { rok, ile, etykieta: t.length === 6 ? etykietaMiesiaca(`${t.slice(0, 4)}-${t.slice(4)}`) : t };
+  });
 const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Nowości i zapowiedzi LEGO', sciezka: '/nowosci/', pozycje: nowe.map((s) => ({ nazwa: `LEGO ${s.nr} ${s.nazwa}`, url: `/zestaw/${s.nr}/` })) });
 ---
 <Base title="Nowości LEGO – premiery i zapowiedzi" jsonld={jsonld} description={`Nowe zestawy LEGO: ${nowe.length} premier z ostatnich miesięcy w sprzedaży i ${zapowiedzi.length} zapowiedzi. Ceny, liczba elementów, zdjęcia.`}>
@@ -156,6 +167,7 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Nowości i zapowiedzi 
       lata={miesiaceNowosci}
       etykietaLat="Miesiąc premiery"
       sortowanie
+      zakres="#widok-nowosci"
     />
     <TabelaSetow wiersze={wierszeNowosci} />
   </section>
@@ -163,7 +175,20 @@ const jsonld = jsonldListingu({ site: Astro.site, nazwa: 'Nowości i zapowiedzi 
   <section class="widok" id="widok-zapowiedzi" aria-label="Zapowiedzi LEGO" hidden>
     <p class="widok__wstep">Zestawy, które jeszcze nie weszły do sprzedaży. Najbliższe premiery na górze; cena i liczba elementów często pojawiają się dopiero tuż przed startem.</p>
     <p class="nowosci-legenda">Dwa statusy: <span class="badge-wkrotce">wkrótce · potwierdzone przez LEGO</span> to zestawy z oficjalną kartą produktu na lego.com albo z komunikatu Grupy LEGO; <span class="badge-przeciek">przeciek z rynku</span> to informacje od dystrybutorów, ze sklepowych katalogów i od społeczności, których LEGO jeszcze nie potwierdziło – numer, nazwa, cena i liczba elementów mogą się zmienić. Gdy LEGO potwierdzi przeciek, zestaw zmienia status. Źródła i ocenę pewności każdego przecieku znajdziesz w dziale <a href="/przecieki/">Przecieki</a>.{zapowiedzi.length > 0 && <> Obecnie: {`${potwierdzone} ${odmien(potwierdzone, 'zapowiedź potwierdzona', 'zapowiedzi potwierdzone', 'zapowiedzi potwierdzonych')} i ${przecieki} ${odmien(przecieki, 'przeciek', 'przecieki', 'przecieków')}`}.</>} Zapowiedzi na cały kolejny rok: <a href="/zapowiedzi-lego-2027/">LEGO w 2027 roku</a>.</p>
-    {zapowiedzi.length === 0 ? <p>Na razie nie ma zapowiedzi.</p> : <TabelaSetow wiersze={wierszeZapowiedzi} naglowekCeny="Cena katalogowa" filtrowalne={false} />}
+    {/* ten sam panel filtrów co nad nowościami (Marek 30.12.2026); własny prefiks id i zakres, żeby nie mieszał się z panelem wyżej */}
+    {zapowiedzi.length > 0 && (
+      <FiltrSetow
+        serie={serieZapowiedzi}
+        liczbaWSerii={wSeriiZapowiedzi}
+        rzeczownik="zapowiedzi"
+        lata={miesiaceZapowiedzi}
+        etykietaLat="Miesiąc premiery"
+        sortowanie
+        prefiks="pz"
+        zakres="#widok-zapowiedzi"
+      />
+    )}
+    {zapowiedzi.length === 0 ? <p>Na razie nie ma zapowiedzi.</p> : <TabelaSetow wiersze={wierszeZapowiedzi} naglowekCeny="Cena katalogowa" />}
   </section>
 
   <nav class="mies-lista" aria-label="Premiery miesiąc po miesiącu">

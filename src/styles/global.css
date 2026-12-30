@@ -1951,8 +1951,8 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .katalog .pasek-filtr label, .katalog .pf-check, .katalog .pf-licznik { color: #dfe4ee; }
 .katalog .pf-check input { accent-color: var(--zolty); }
 .katalog .pasek-filtr select, .katalog .pasek-filtr input[type="search"] { border-color: transparent; }
-.katalog #pf-wyczysc { border-color: #4a5670; background: transparent; color: #fff; }
-.katalog #pf-wyczysc:hover { background: #26375f; }
+.katalog #pf-wyczysc, .katalog .pf-wyczysc { border-color: #4a5670; background: transparent; color: #fff; }
+.katalog #pf-wyczysc:hover, .katalog .pf-wyczysc:hover { background: #26375f; }
 .katalog .tabela-setow-wrap { border-radius: 0 0 var(--radius) var(--radius); border-top: 0; }
 .katalog + .lista-pusta { margin-top: 10px; }
 
@@ -1972,8 +1972,8 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
    zostaje ten sam (18 px). Kolumna Status wycentrowana; plakietka tekstu
    (Premiera/Artykuł) tej samej wielkości co status, zawsze pod nim. */
 @media (min-width: 721px) {
-  .katalog .pasek-filtr .pf-pole:has(> #pf-rok) { flex: 0 0 236px; }
-  .katalog .pasek-filtr .pf-pole:has(> #pf-rok) select { width: 100%; min-width: 0; }
+  .katalog .pasek-filtr .pf-pole:has(> .pf-rok) { flex: 0 0 236px; }
+  .katalog .pasek-filtr .pf-pole:has(> .pf-rok) select { width: 100%; min-width: 0; }
   .katalog .tabela-setow .kol-status { text-align: center; }
   .katalog .tabela-setow .kol-status > * { display: block; width: max-content; min-width: 116px; margin: 0 auto; box-sizing: border-box; text-align: center; }
   .katalog .tabela-setow .kol-status > * + * { margin-top: 6px; }
@@ -2197,14 +2197,16 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 
 /* Nowości: panel filtrów na ciemnej czerwieni z białymi polami (Marek 30.12.2026) –
    odpowiednik granatowego paska w katalogu serii, ale panel stoi osobno nad notą i tabelą. */
-#widok-nowosci .pasek-filtr { background: #8a1c1c; border-color: #8a1c1c; box-shadow: none; }
-#widok-nowosci .pasek-filtr::before { background: var(--papier); }
-#widok-nowosci .pasek-filtr label, #widok-nowosci .pf-check, #widok-nowosci .pf-licznik { color: #f6dede; }
-#widok-nowosci .pf-check input { accent-color: var(--zolty); }
-#widok-nowosci .pasek-filtr select, #widok-nowosci .pasek-filtr input[type="search"] { border-color: transparent; background: #fff; }
-#widok-nowosci .pasek-filtr input[type="search"]:focus { border-color: var(--zolty); outline: none; }
-#widok-nowosci #pf-wyczysc, #widok-nowosci .pf-wyczysc { border-color: rgba(255,255,255,0.45); background: transparent; color: #fff; }
-#widok-nowosci #pf-wyczysc:hover, #widok-nowosci .pf-wyczysc:hover { background: #a32626; }
+#widok-nowosci .pasek-filtr, #widok-zapowiedzi .pasek-filtr { background: #8a1c1c; border-color: #8a1c1c; box-shadow: none; }
+#widok-nowosci .pasek-filtr::before, #widok-zapowiedzi .pasek-filtr::before { background: var(--papier); }
+#widok-nowosci .pasek-filtr label, #widok-nowosci .pf-check, #widok-nowosci .pf-licznik,
+#widok-zapowiedzi .pasek-filtr label, #widok-zapowiedzi .pf-check, #widok-zapowiedzi .pf-licznik { color: #f6dede; }
+#widok-nowosci .pf-check input, #widok-zapowiedzi .pf-check input { accent-color: var(--zolty); }
+#widok-nowosci .pasek-filtr select, #widok-nowosci .pasek-filtr input[type="search"],
+#widok-zapowiedzi .pasek-filtr select, #widok-zapowiedzi .pasek-filtr input[type="search"] { border-color: transparent; background: #fff; }
+#widok-nowosci .pasek-filtr input[type="search"]:focus, #widok-zapowiedzi .pasek-filtr input[type="search"]:focus { border-color: var(--zolty); outline: none; }
+#widok-nowosci .pf-wyczysc, #widok-zapowiedzi .pf-wyczysc { border-color: rgba(255,255,255,0.45); background: transparent; color: #fff; }
+#widok-nowosci .pf-wyczysc:hover, #widok-zapowiedzi .pf-wyczysc:hover { background: #a32626; }
 
 /* Spisy zestawów (nowości, serie, wycofania, ekskluzywne): więcej miejsca między
    numerem a nazwą – kolumna numeru szersza, bo między opisem a statusem i tak zostaje zapas (Marek 30.12.2026). */
