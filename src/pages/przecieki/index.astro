@@ -156,6 +156,13 @@ const jsonld = [
 
 <style is:global>
   .przecieki-lista { display: grid; gap: 14px; }
+  /* Dwie szpalty od 900 px (Marek 30.12.2026): boksy na pół szerokości, układ schodkowy
+     przez CSS columns – wysokości nie muszą się zgadzać, a rozwinięcie „Czytaj dalej"
+     samo przestawia resztę. */
+  @media (min-width: 900px) {
+    .przecieki-lista { display: block; columns: 2; column-gap: 16px; }
+    .przecieki-lista .przeciek { break-inside: avoid; margin: 0 0 16px; }
+  }
   .przeciek { padding: 16px 20px; }
   .przeciek__glowa { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
   .przeciek__glowa h3 { margin: 0; font-size: 1.1rem; line-height: 1.3; }
