@@ -68,9 +68,13 @@ const bardzoTanio = (cena) => Boolean(bardzoDobra && cena <= bardzoDobra);
         height="640"
       />
       {dodatkowe.length > 0 && (
-        <span class="prezent__miniatury">
-          {dodatkowe.map((u, i) => (
-            <img {...obrazStaly(u, 130, 260)} alt={`LEGO ${nr} ${nazwa} – zdjęcie ${i + 2}`} loading="lazy" decoding="async" width="120" height="120" />
+        /* miniatury podmieniają duże zdjęcie – najazd podgląda, kliknięcie zostawia (Marek 30.12.2026);
+           pierwsza to pudełko, żeby dało się wrócić */
+        <span class="prezent__miniatury" data-miniatury role="group" aria-label="Wybierz zdjęcie">
+          {[`/img/${nr}.jpg`, ...dodatkowe].map((u, i) => (
+            <button type="button" class={`prezent__mini${i === 0 ? ' prezent__mini--aktywna' : ''}`} data-src={obrazStaly(u, 600, 1200).src} data-srcset={obrazStaly(u, 600, 1200).srcset} aria-label={i === 0 ? 'Pudełko' : `Zdjęcie ${i + 1}`}>
+              <img {...obrazStaly(u, 130, 260)} alt="" loading="lazy" decoding="async" width="120" height="120" />
+            </button>
           ))}
         </span>
       )}
@@ -149,3 +153,29 @@ const bardzoTanio = (cena) => Boolean(bardzoDobra && cena <= bardzoDobra);
     </p>
   </div>
 </div>
+
+<script>
+  // Miniatury pod zdjęciem prezentu: najazd pokazuje zdjęcie w dużym polu,
+  // kliknięcie (albo fokus) je zostawia; po zjechaniu myszą wraca wybrane.
+  for (const pasek of document.querySelectorAll('[data-miniatury]')) {
+    const foto = pasek.parentElement.querySelector('.prezent__foto');
+    const guziki = [...pasek.querySelectorAll('.prezent__mini')];
+    if (!foto || guziki.length < 2) continue;
+    let wybrany = guziki[0];
+    const pokaz = (g) => {
+      foto.src = g.dataset.src;
+      if (g.dataset.srcset) foto.srcset = g.dataset.srcset; else foto.removeAttribute('srcset');
+    };
+    const zostaw = (g) => {
+      wybrany = g;
+      guziki.forEach((x) => x.classList.toggle('prezent__mini--aktywna', x === g));
+      pokaz(g);
+    };
+    for (const g of guziki) {
+      g.addEventListener('mouseenter', () => pokaz(g));
+      g.addEventListener('focus', () => zostaw(g));
+      g.addEventListener('click', () => zostaw(g));
+    }
+    pasek.addEventListener('mouseleave', () => pokaz(wybrany));
+  }
+</script>
