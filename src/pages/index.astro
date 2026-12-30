@@ -5,7 +5,8 @@ import sety from '../data/sety.json';
 import wycofaniaDane from '../data/wycofania.json';
 import ofertyFeed from '../data/oferty_feed.json';
 import cenyBaza from '../data/ceny_baza.json';
-import { urlZdjecia, opisSetu, obrazStaly, obrazPlynny } from '../lib/media.js';
+import { urlZdjecia, opisSetu, obrazStaly, obrazPlynny, zdjecieModelu } from '../lib/media.js';
+import { dataPl } from '../lib/daty.js';
 import { wpisKatalogu } from '../lib/katalog.js';
 import { zajawkaArtykulu, zajawkaZMeta, najnowszePierwsze } from '../lib/artykuly.js';
 import { postyPodLupaNaGlowna } from '../lib/pod-lupa.js';
@@ -316,6 +317,22 @@ const kartyPrezentownikow = new Map(
 );
 const prezentowniki = WYBRANE_PREZENTOWNIKI.map((u) => kartyPrezentownikow.get(u)).filter(Boolean);
 
+// Jedno zdanie opisu do slajdu (Marek 30.12.2026) – pierwsze zdanie opisu zestawu
+const jednoZdanie = (nr) => {
+  const tx = (opisSetu(nr, { sety })?.tekst ?? '').replace(/\s+/g, ' ').trim();
+  if (!tx) return null;
+  const z = (tx.match(/[^.!?]+[.!?]+/) ?? [tx])[0].trim();
+  return z.length > 170 ? z.slice(0, 160).replace(/\s+\S*$/, '') + '…' : z;
+};
+// Slajder na górze (Marek 30.12.2026): okazje dnia ze zdjęciem złożonego modelu
+// (zdjecia_modeli.json; gdy brak – pudełko) i jednozdaniowym opisem, a na pozycjach
+// 3 i 5 zapowiedzi dwóch najnowszych tekstów (te same, co otwierają „Ostatnie artykuły").
+const slajdyTekstow = artykuly.slice(0, 2).map((z) => ({ typ: 'tekst', z }));
+const slajdy = dealeDnia.map((d) => ({ typ: 'deal', ...d, foto: zdjecieModelu(d.set.nr) ?? d.set.foto }));
+if (slajdyTekstow[0]) slajdy.splice(Math.min(2, slajdy.length), 0, slajdyTekstow[0]);
+if (slajdyTekstow[1]) slajdy.splice(Math.min(4, slajdy.length), 0, slajdyTekstow[1]);
+const fotoSlajdu = (sl) => (sl.typ === 'deal' ? sl.foto : sl.z.foto);
+
 // Wiersze wspólnej tabeli „Dziś w dobrej cenie" (TabelaSetow, wariant promocji)
 const wierszeDobre = listingDobre.map((s) => {
   const oferta = najtanszaOferta(s);
@@ -343,7 +360,7 @@ const wierszeDobre = listingDobre.map((s) => {
 });
 ---
 <Base
-  preloadObrazu={dealeDnia[0]?.foto ? obrazPlynny(dealeDnia[0].foto, [440, 880], '(max-width: 600px) 60vw, 540px') : null}
+  preloadObrazu={slajdy[0] && fotoSlajdu(slajdy[0]) ? obrazPlynny(fotoSlajdu(slajdy[0]), [440, 880], '(max-width: 600px) 60vw, 540px') : null}
   title="Promocje LEGO dziś – prawdziwe rabaty"
   description="Ceny zestawów LEGO w polskich sklepach z rabatem liczonym od ceny katalogowej. Nowe minima z naszych notowań, wycofania, nowości i recenzje."
   jsonld={{
@@ -362,15 +379,43 @@ const wierszeDobre = listingDobre.map((s) => {
   {/* H1 zdjęty z ekranu (Marek 19.11.2026) – zostaje dla czytników ekranu i Google, bo to jedyny H1 strony */}
   <h1 class="tylko-czytnik">Prawdziwe promocje na klocki LEGO – rabaty liczone od cen katalogowych</h1>
 
-  {dealeDnia.length > 0 && (
-    <section class="deale-slajder karta" aria-roledescription="karuzela" aria-label="Deale dnia">
+  {slajdy.length > 0 && (
+    <section class="deale-slajder karta" aria-roledescription="karuzela" aria-label="Deale dnia i nowe teksty">
       <div class="slajder-tor" data-slajder-tor tabindex="0">
-        {dealeDnia.map(({ set: deal, oferta }, i) => {
+        {slajdy.map((sl, i) => {
+          if (sl.typ === 'tekst') {
+            const z = sl.z;
+            return (
+              <article class="deal-dnia deal-dnia--tekst slajd" aria-roledescription="slajd" aria-label={`${i + 1} z ${slajdy.length}`}>
+                <a class="foto-okno deal-foto" href={z.url}>
+                  {z.foto
+                    ? <img {...obrazStaly(z.foto, 440, 880)} alt={z.fotoAlt} width="800" height="600" loading="lazy" />
+                    : <span class="studs studs--granat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>}
+                </a>
+                <span class="slajd-licznik">{i + 1}/{slajdy.length}</span>
+                <span class="slajd-polka">Nowy tekst</span>
+                <div class="deal-tresc">
+                  <span class="deal-kategoria"><span>{dataPl(z.data)}</span><span><strong>{z.kategoria}</strong></span></span>
+                  <h2 class="deal-tytul"><a href={z.url}>{z.tytul}</a></h2>
+                  {z.opis && <p class="deal-opis">{z.opis}</p>}
+                  <div class="deal-akcje">
+                    <a class="cta" href={z.url}>Czytaj →</a>
+                    <a class="deal-wiecej" href="/artykuly/">Wszystkie teksty →</a>
+                  </div>
+                  <span class="eyebrow">
+                    <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    Z redakcji
+                  </span>
+                </div>
+              </article>
+            );
+          }
+          const { set: deal, oferta } = sl;
           return (
-            <article class="deal-dnia slajd" aria-roledescription="slajd" aria-label={`${i + 1} z ${dealeDnia.length}`}>
+            <article class="deal-dnia slajd" aria-roledescription="slajd" aria-label={`${i + 1} z ${slajdy.length}`}>
               <a class="foto-okno deal-foto" href={`/zestaw/${deal.nr}/`}>
                 <img
-                  {...obrazPlynny(deal.foto, [440, 880], '(max-width: 600px) 60vw, 540px')}
+                  {...obrazPlynny(sl.foto, [440, 880], '(max-width: 600px) 60vw, 540px')}
                   alt={`LEGO ${deal.nr} ${deal.nazwa}`}
                   width="800"
                   height="800"
@@ -378,7 +423,7 @@ const wierszeDobre = listingDobre.map((s) => {
                   fetchpriority={i === 0 ? 'high' : undefined}
                 />
               </a>
-              {dealeDnia.length > 1 && <span class="slajd-licznik">{i + 1}/{dealeDnia.length}</span>}
+              {slajdy.length > 1 && <span class="slajd-licznik">{i + 1}/{slajdy.length}</span>}
               {POLKI.find((p) => p.pasuje(oferta.cena)) && (
                 <span class="slajd-polka">{POLKI.find((p) => p.pasuje(oferta.cena)).etykieta}</span>
               )}
@@ -389,6 +434,7 @@ const wierszeDobre = listingDobre.map((s) => {
                   <span>wiek <strong>{deal.wiek}</strong></span>
                   <span><strong>{fmtElementy(deal.elementy)}</strong> {odmien(deal.elementy, 'element', 'elementy', 'elementów')}</span>
                 </div>
+                {jednoZdanie(deal.nr) && <p class="deal-opis">{jednoZdanie(deal.nr)}</p>}
                 <div class="cena-duza">
                   {fmtCena(oferta.cena)}
                   <small>{fmtCena(deal.cena_katalogowa)}</small>
@@ -417,17 +463,17 @@ const wierszeDobre = listingDobre.map((s) => {
           );
         })}
       </div>
-      {dealeDnia.length > 1 && (
+      {slajdy.length > 1 && (
         <>
-          <button type="button" class="slajder-strzalka slajder-strzalka--wstecz" data-slajder="wstecz" aria-label="Poprzedni deal">‹</button>
-          <button type="button" class="slajder-strzalka slajder-strzalka--dalej" data-slajder="dalej" aria-label="Następny deal">›</button>
-          <div class="slajder-kropki" role="group" aria-label="Wybierz deal">
-            {dealeDnia.map(({ set: deal }, i) => (
+          <button type="button" class="slajder-strzalka slajder-strzalka--wstecz" data-slajder="wstecz" aria-label="Poprzedni slajd">‹</button>
+          <button type="button" class="slajder-strzalka slajder-strzalka--dalej" data-slajder="dalej" aria-label="Następny slajd">›</button>
+          <div class="slajder-kropki" role="group" aria-label="Wybierz slajd">
+            {slajdy.map((sl, i) => (
               <button
                 type="button"
                 class={`slajder-kropka${i === 0 ? ' slajder-kropka--aktywna' : ''}`}
                 data-kropka={i}
-                aria-label={`Deal ${i + 1}: LEGO ${deal.nr} ${deal.nazwa}`}
+                aria-label={sl.typ === 'tekst' ? `Slajd ${i + 1}: ${sl.z.tytul}` : `Slajd ${i + 1}: LEGO ${sl.set.nr} ${sl.set.nazwa}`}
               ></button>
             ))}
           </div>

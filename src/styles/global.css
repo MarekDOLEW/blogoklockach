@@ -1855,10 +1855,11 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible {
 .strona-glowna .deal-foto img { mix-blend-mode: multiply; }
 @media (min-width: 761px) {
   .strona-glowna .deale-slajder .deal-dnia { grid-template-columns: minmax(300px, 540px) minmax(0, 1fr); gap: 36px; padding: 16px 64px 54px; }
-  .strona-glowna .slajder-strzalka--wstecz { left: 4px; }
-  .strona-glowna .slajder-strzalka--dalej { right: 4px; }
-  .strona-glowna .deale-slajder .slajd-licznik { left: 64px; top: 0; }
-  .strona-glowna .deale-slajder .slajd-polka { right: 64px; }
+  /* strzałki bliżej środka, licznik i półka odsunięte od krawędzi karty (Marek 30.12.2026) */
+  .strona-glowna .slajder-strzalka--wstecz { left: 22px; }
+  .strona-glowna .slajder-strzalka--dalej { right: 22px; }
+  .strona-glowna .deale-slajder .slajd-licznik { left: 84px; top: 18px; }
+  .strona-glowna .deale-slajder .slajd-polka { right: 84px; top: 18px; border-radius: 999px; }
 }
 
 /* Karty aktualności na głównej: wyższe pole zdjęcia (Marek 19.11.2026). 16:9 dawało
@@ -2168,3 +2169,12 @@ a.set-sklepy { margin-top: 6px; text-decoration: underline; text-underline-offse
 
 /* Prezentowniki – indeks: tytuły zajawek na czerwono, na próbę (Marek 30.12.2026) */
 .prezentowniki-indeks .zajawka h2 { color: #c8102e; }
+
+/* Slajder na głównej (Marek 30.12.2026): jednozdaniowy opis zestawu i slajdy z zapowiedzią tekstu */
+.deal-opis { margin: -4px 0 0; font-size: 1rem; line-height: 1.5; color: var(--granat-60); max-width: 52ch; }
+.deal-dnia--tekst .deal-tytul { font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.2; }
+.deal-dnia--tekst .deal-tytul a { color: inherit; text-decoration: none; }
+.deal-dnia--tekst .deal-tytul a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.deal-dnia--tekst .deal-opis { font-size: 1.05rem; color: var(--granat); }
+.deal-dnia--tekst .deal-foto img { object-fit: contain; }
+.strona-glowna .deal-dnia--tekst .deal-foto img { mix-blend-mode: normal; border-radius: 8px; }
