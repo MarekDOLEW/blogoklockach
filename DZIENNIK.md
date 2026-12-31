@@ -170,6 +170,21 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-31 06:40 · RADAR · Decyzja Marka: kalendarz przełączamy na styczeń
+
+**Marek: „Tak, przełącz".** Zapisuję, bo przebieg Radaru 1 stycznia ma to wykonać, a kontener między przebiegami bywa odtwarzany.
+
+Co robi jutrzejszy przebieg, w tej kolejności:
+1. **Statusy grudniowych akcji na „zakończone"** — wyprzedaż LEGO.pl (24–31.12), podwójne punkty Insiders (26–31.12) i gratis 40776 (do 31.12). Dziś, 31 grudnia, wszystkie trzy jeszcze trwają, więc nie zamykam ich z wyprzedzeniem.
+2. **Nowa sekcja H2 „Styczeń 2027"**, do której przenosi się tabela trzech upominków z `#grudzien-styczen` (50029 do Wieży zegarowej bez progu, 50038 od 160 euro, 50028 Rok Kozy 21–31.01 od 70 euro) — wszystkie nadal jako **doniesienie**, dopóki nie staną w sekcji „Zasady i warunki" na LEGO.pl. Pierwsze sprawdzenie regulaminu 1 stycznia rano.
+3. **Nagłówek „Co trwa teraz i co dalej"** przestawiony na styczeń.
+
+**Uwaga do rozstrzygnięcia z 28.12.** Ta decyzja domyka przy okazji tamto pytanie — zostajemy przy **jednym adresie** `/kalendarz-promocji-lego/` rozszerzanym na 2027, zamiast zakładać `/kalendarz-promocji-lego-2027/`. Tak to wykonuję, ale jeśli Marek chciał osobnej strony na rocznik, wystarczy słowo: sekcja styczniowa jest na tyle świeża, że przeniesienie jej pod nowy adres to jeden przebieg, a nie przepisywanie.
+
+**Czego jutrzejszy przebieg NIE zrobi bez osobnej decyzji:** tytułu i leadu strony („Kalendarz promocji LEGO 2026: wrzesień–grudzień") nie przepisuję na 2027 w tym samym ruchu — tytuł jest w indeksie wyszukiwarki i w kolejce indeksacji, więc jego zmiana to osobny krok, który warto zrobić świadomie, a nie przy okazji zamykania grudnia.
+**Kto:** — Code (wykonanie 1.01), Marek (tytuł i lead, jeśli zmieniamy)
+
+
 ## 2026-12-31 06:10 · RADAR · Do zrobienia
 
 **LEGO.pl · 31.12** — **obniżyło próg gratisu w trakcie trwania akcji**: 27 grudnia kafelek upominku 40776 żądał „ponad 705 zł", dziś rano przy tym samym upominku i tej samej dacie końca stoi **„ponad 625 zł"**. Nie napisał o tym nikt — znalezione u źródła, nie u konkurencji.
