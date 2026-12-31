@@ -170,6 +170,27 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-31 06:10 · RADAR · Do zrobienia
+
+**LEGO.pl · 31.12** — **obniżyło próg gratisu w trakcie trwania akcji**: 27 grudnia kafelek upominku 40776 żądał „ponad 705 zł", dziś rano przy tym samym upominku i tej samej dacie końca stoi **„ponad 625 zł"**. Nie napisał o tym nikt — znalezione u źródła, nie u konkurencji.
+**Mamy?** — tak, od dziś: kalendarz poprawiony w ośmiu miejscach (nagłówek sekcji, tabela warunków, nawigacja, H2 grudnia, przeliczenie wartości i sekcja o styczniu).
+**Zrobić:** — zrobione, razem z wnioskiem na przyszły sezon: **próg podany w zapowiedzi nie jest progiem, który zastaniesz w koszyku** — w grudniu zmienił się cztery razy (330 → 625 → 705 → 625), dwa razy w dół. Przeliczenie wartości upominku też poprawione: 109,99 zł to przy nowym progu około 18% jego wartości, nie 16%.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**LEGO.pl · 31.12** — ósmy i ostatni odczyt wyprzedaży: **105 pozycji, 64 zestawy, 11 po −50%**.
+**Mamy?** — tak: pełna tabela ośmiu odczytów w `#grudzien-wyprzedaz`.
+**Zrobić:** — zrobione: bilans całej akcji (**ubyło 44% zestawów, ale 68% rabatów −50%**) plus niespodzianka z ostatniego dnia — **rabatów −50% jest 11, czyli o jeden więcej niż wczoraj**. Pula nie topnieje monotonicznie, zestawy potrafią do niej wrócić; dopisane, bo psuje to proste „im później, tym mniej".
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Z wczorajszego zgłoszenia — częściowo załatane.** Zrzuty Empiku i x-komu poszły wczoraj (commit `f3ccd3d`: 5015 cen Empiku, 382 x-komu) i pokrycie 152 styczniowych zestawów wzrosło z **5/152 do 133/152** dla Empiku oraz z **0/152 do 94/152** dla x-komu. **Smyk nadal 0/152** — jutro premiera, a to jedyny sklep bez żadnego pokrycia, bo jego mapa adresów pochodzi z jednorazowego zrzutu katalogu i nowości same do niej nie wchodzą. Bez odpowiedzi zostaje też pytanie, skąd ten zrzut wziąć.
+**Kto:** — Marek (skąd zrzut katalogu Smyka), potem Code
+
+**Dwie luki w rejestrze przecieków** (z aktualizacji fanklockow z 30.12, obie do weryfikacji u źródła branżowego, nie do przepisania z ich tabeli):
+**1.** ICONS nie ma **ani jednej pozycji F1 na 2027**, a oni zapowiadają historyczny bolid — przy naszym szerokim pokryciu Formuły 1 (Speed Champions 77267–77277, cztery zestawy City, dwa Editions, kalendarz 43057) to wyrwa akurat w serii dla dorosłego kolekcjonera.
+**2.** Marzec 2027 w Editions mamy tylko jako dwa bolidy, **bez zapowiadanej fali piłkarskiej** — a to seria, wokół której kręciła się grudniowa akcja Media Expert z 43018.
+**Kto:** — Code (Scout)
+
+
 ## 2026-12-30 21:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0108 Premiery — Ponad 160 nowości LEGO w styczniu 2027, przewodnik dla dzieci i rodziców (11 zdjęć w paczce): https://tylkoklocki.pl/artykuly/ponad-160-nowosci-lego-w-styczniu-2027-przewodnik-dla-dzieci/ . Uwaga importera: brak artykułu o 60528 — link prowadzi do huba zestawu. Commit `87eca69`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.

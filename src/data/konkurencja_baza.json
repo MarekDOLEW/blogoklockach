@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-30",
-  "przebieg": "scheduled 2026-12-30 05:53",
+  "ostatnia_aktualizacja": "2026-12-31",
+  "przebieg": "scheduled 2026-12-31 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 559,
+  "liczba_wpisow": 564,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-30 (Radar): NAJWAZNIEJSZE - za dwa dni wchodzi 152 zestawy, a nasze tabele cen nie pokaza przy nich Smyka ani x-komu. Policzone na zestawach z premiera 2027-01 w sety.json: linki Smyka 0/152, x-kom 0/152, Empik 5/152, przy Allegro 138/152, Media Expert 115/152, Planeta Klockow 40/152. Same ceny Smyka sa swieze (280 zestawow z data 29.12), ale smyk-odswiez.mjs czyta adresy z redirects.smyk, a mapa Smyka ma 704 wpisy z jednorazowego zrzutu katalogu i nowosci same do niej nie wchodza; x-kom i Empik dociaga poniedzialkowy zrzut, czyli najwczesniej 4 stycznia, trzy dni po premierze. Sygnal przyszedl z aktualizacji fanklockow, ktorzy wskazali dobre ceny przedsprzedazowe stycznia wlasnie w Smyku. 43058 FERRARI - DIAGNOZA DOMKNIETA. Wczoraj zglosilem, ze zestaw ma na LEGO.pl cene 389,99 zl, a u nas zadnej, i ze przyczyny nie ustalilem. Dzis ustalona: wyszukiwarka LEGO.pl na zapytanie '43058' NIE ZWRACA tego zestawu (oddaje 20 niezwiazanych numerow), a adres categories/lego-editions oddaje sama strone zgod. Karta istnieje wylacznie pod bezposrednim adresem, a nasz zaciag chodzi po dwoch listingach (all-sets i sales-and-deals) - wiec to nie blad parsera ani zaciagu, tylko granica metody opartej na listingach. Sprawa pilna, bo Piotr opublikowal dzis tekst o obu bolidach z cena 389,99 zl w tytule, a hub /zestaw/43058/ tej ceny nie pokazuje. Potrzebny odczyt ceny z pojedynczej karty po numerze - czyli rozszerzenie sciezki lego-strony.mjs, ktora dzis sprawdza tylko istnienie karty. WYPRZEDAZ, siodmy i przedostatni odczyt: 110 pozycji, 65 zestawow, 10 po -50%. Bilans calej akcji na dzien przed koncem: ubylo 43% zestawow, ale az 71% rabatow -50% (z 34 na 10) - najglebszy prog schodzil najszybciej. Dopisane do kalendarza wraz z wnioskiem zakupowym: przy akcji 'do wyczerpania zapasow' ostatni dzien jest najgorszym momentem, nie najlepszym. Luka na luty: rejestr przeciekow ma ZERO pozycji wielkanocnych na 2027 (sprawdzone z normalizacja diakrytykow), a fanklockow maja juz pierwsze informacje o lutowych zestawach wielkanocnych. zklockow siodmy dzien bez nowosci."
+  "obserwacje_biezace": "2026-12-31 (Radar): ZNALEZIONE U ZRODLA, nie u konkurencji - LEGO OBNIZYLO PROG GRATISU W TRAKCIE AKCJI. 27.12 kafelek upominku 40776 zadal 'ponad 705 zl', dzis rano przy tym samym upominku i tej samej dacie konca stoi 'ponad 625 zl'. To czwarta zmiana progu w grudniu (330 -> 625 -> 705 -> 625) i druga w dol. Kalendarz poprawiony w osmiu miejscach, z wnioskiem na przyszly sezon: prog podany w zapowiedzi nie jest progiem, ktory zastaniesz w koszyku. Przeliczenie wartosci upominku tez zmienione: 109,99 zl to przy nowym progu okolo 18% jego wartosci. WYPRZEDAZ ZAMKNIETA, osmy i ostatni odczyt: 105 pozycji, 64 zestawy, 11 po -50%. Bilans calej akcji: ubylo 44% zestawow, ale 68% rabatow -50%. Niespodzianka w ostatnim odczycie: rabatow -50% jest 11, czyli o JEDEN WIECEJ niz wczoraj - pula nie topnieje monotonicznie, zestawy potrafia do niej wrocic. Dopisane do kalendarza, bo to psuje proste 'im pozniej, tym mniej'. Z WCZORAJSZEGO ZGLOSZENIA: linki sklepow dla styczniowej fali CZESCIOWO ZALATANE - zrzuty Empiku i x-komu poszly wczoraj (commit f3ccd3d: 5015 cen Empiku, 382 x-komu) i pokrycie styczniowych 152 zestawow wzroslo z 5/152 do 133/152 dla Empiku i z 0/152 do 94/152 dla x-komu. SMYK NADAL 0/152 - to jedyny sklep bez pokrycia na jutrzejsza premiere, bo jego mapa adresow pochodzi z jednorazowego zrzutu katalogu i nowosci same do niej nie wchodza. 43058 nadal bez ceny. LUKI W REJESTRZE PRZECIEKOW, obie z aktualizacji fanklockow z 30.12: (1) ICONS nie ma ani jednej pozycji F1 na 2027, a oni zapowiadaja historyczny bolid - przy naszym szerokim pokryciu F1 (Speed Champions 77267-77277, City, Editions) to wyrwa akurat w serii dla doroslego kolekcjonera; (2) marzec 2027 w Editions mamy tylko jako dwa bolidy, bez zapowiadanej fali pilkarskiej. Obie do weryfikacji u zrodla branzowego przez Scouta, nie do przepisania z ich tabeli. zklockow osmy dzien bez nowosci; promoklocki bez zmian - caly grudzien bez zmiany struktury poza zniknieciem tagu kalendarza adwentowego 25.12."
  },
  "publikacje": [
   {
@@ -6594,6 +6594,65 @@
    "ocena": "POMIJAMY",
    "sklepy_linkowane": [],
    "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi LEGO 2027: ICONS - aktualizacja 30.12 (historyczny bolid F1 na ten rok)",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-icons/",
+   "data_publikacji": "2026-12-30",
+   "data_wykrycia": "2026-12-31",
+   "typ": "zapowiedz",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Zapowiadaja historyczny bolid F1 w serii Icons na 2027. Sprawdzone u nas z normalizacja diakrytykow: nasze pokrycie Formuly 1 na 2027 jest szerokie - pelna siatka Speed Champions (77267-77277, marzec), cztery zestawy City ze stycznia, dwa duze Editions (43058, 43059) i kalendarz 43057 - ale ICONS nie ma ani jednej pozycji F1 na 2027. Najblizszy odpowiednik to 10353 Williams FW14B z 2026. Pozycja dla Scouta: zweryfikowac u zrodla branzowego (StoneWars/PromoBricks), ktory to rocznik i numer, i dopisac z wlasnym zrodlem. Historyczny bolid w Icons to zestaw dla doroslego kolekcjonera, czyli nasz czytelnik AFOL."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi LEGO 2027: Editions - aktualizacja 30.12 (pilkarski lineup na marzec)",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-editions/",
+   "data_publikacji": "2026-12-30",
+   "data_wykrycia": "2026-12-31",
+   "typ": "zapowiedz",
+   "ocena": "LUKA",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Marcowa fala pilkarska w serii Editions. U nas marzec 2027 w Editions to wylacznie dwa bolidy F1 (43058, 43059) - zadnych zestawow pilkarskich. Seria pilkarska Editions jest dla nas istotna, bo 43018 (cieszynka Messiego) to zestaw, wokol ktorego kreci sie grudniowa akcja Media Expert i ktory bil u nas rekordy minimum. Do weryfikacji i dopisania przez Scouta."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "Recenzja LEGO Minecraft 21605 Forteca Netheru",
+   "url": "https://faniklockow.pl/2026/12/30/lego-minecraft-21605-forteca-netheru-recenzja-zestawu-czy-warto-go-kupic/",
+   "data_publikacji": "2026-12-30",
+   "data_wykrycia": "2026-12-31",
+   "typ": "recenzja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Zestaw mamy w danych; recenzje u nas pisze Piotr i o kolejce decyduje on."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi COBI 2027 (Historical Collection, Action Town) i odswiezenie ofert 30.12",
+   "url": "https://fanklockow.pl/zapowiedzi-cobi-2027-action-town/",
+   "data_publikacji": "2026-12-30",
+   "data_wykrycia": "2026-12-31",
+   "typ": "zapowiedz",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "COBI poza zakresem; plus rutynowe odswiezenie stalego zestawienia ofert."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 31.12 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2026-12-31",
+   "data_wykrycia": "2026-12-31",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego. Caly grudzien bez zmiany struktury poza zniknieciem tagu kalendarza adwentowego 25.12."
   }
  ],
  "obserwacje_strategiczne": {

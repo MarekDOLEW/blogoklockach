@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-30"
+zaktualizowano: "2026-12-31"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -41,7 +41,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">18–19.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem tramwaju</b> – listopadowy odpowiednik wrześniowej akcji, 15:00–17:00 w salonach, ograniczona liczba sztuk</a></li>
 <li><span class="okna__data">30.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — koniec tygodnia Black Friday</b> – dwa polybagi przy zakupach od 210 zł (30719 wymagał Insiders, 30718 nie) i 40888 do zakupu obejmującego 21375 Godzillę; cały tydzień BF/CM zamknął się 30.11 o północy</a></li>
 <li><span class="okna__data">27–29.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Dwa gratisy progowe Black Friday</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, bez wymogu Insiders; okno zamknęło się 29.11, dzień przed końcem tygodnia BF</a></li>
-<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Wyprzedaż do −50%, podwójne punkty na 18 zestawów i gratis od 705 zł — wszystko do 31.12</b> – przecena idzie do wyczerpania zapasów i z dnia na dzień traci najgłębsze rabaty, a miesiąc kończy się najwyższym progiem upominku w grudniu</a></li>
+<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Wyprzedaż do −50%, podwójne punkty na 18 zestawów i gratis od 625 zł — wszystko kończy się 31.12</b> – przecena straciła przez tydzień 43% zestawów i 71% rabatów −50%, a próg upominku LEGO obniżyło w trakcie akcji z 705 na 625 zł</a></li>
 </ul>
 
 <span class="status status--ok">potwierdzone</span> to termin oficjalnie ogłoszony, <span class="status status--maybe">przewidywane</span> – powtarzalny wzorzec z poprzednich lat, data może się przesunąć.
@@ -651,13 +651,13 @@ odwieżyliśmy 12 listopada). Jeśli i tak kupujesz w Smyku zestaw z tej półki
 poduszkę dodaj; jeśli ten sam zestaw jest taniej w innym sklepie, policz różnicę,
 zanim dopłacisz.
 
-<h2 id="grudzien">Grudzień: 304 wycofania, wyprzedaż do −50%, podwójne punkty i gratis od 705 zł do 31.12 <span class="status status--trwa">trwa</span></h2>
+<h2 id="grudzien">Grudzień: 304 wycofania, wyprzedaż do −50%, podwójne punkty i gratis — wszystko kończy się 31.12 <span class="status status--trwa">ostatni dzień</span></h2>
 
 **Tydzień Black Friday jest zamknięty i to zmienia zasadę zakupową na ten miesiąc.**
 Przez listopad sensowna rada brzmiała „poczekaj do końca miesiąca". Teraz jest odwrotnie: największe
 okno rabatów minęło, a to, co zostaje do świąt, to **termin dostawy i dostępność**, nie cena.
 Przy zestawach z listy wycofań różnica jest jeszcze ostrzejsza — one nie tanieją, one się kończą.
-Przez trzy tygodnie jedyne, co LEGO dokładało po 1 grudnia, to [punkty i dwa gratisy progowe](#grudzien-punkty) — żadnej przeceny. **To się zmieniło 24 grudnia:** na LEGO.pl ruszyła wyprzedaż do **31 grudnia** z rabatami do **50%**, czyli głębszymi niż stała sekcja „Czyszczenie magazynu" — ale pula kurczy się z dnia na dzień, bo akcja działa do wyczerpania zapasów. Szczegóły w [osobnej sekcji](#grudzien-wyprzedaz). Od **26 grudnia** doszły jeszcze [podwójne punkty Insiders na osiemnaście zestawów](#grudzien-punkty-2) i [gratis 40776 od 705 zł](#grudzien-gratis-705) — oba do 31 grudnia.
+Przez trzy tygodnie jedyne, co LEGO dokładało po 1 grudnia, to [punkty i dwa gratisy progowe](#grudzien-punkty) — żadnej przeceny. **To się zmieniło 24 grudnia:** na LEGO.pl ruszyła wyprzedaż do **31 grudnia** z rabatami do **50%**, czyli głębszymi niż stała sekcja „Czyszczenie magazynu" — ale pula kurczy się z dnia na dzień, bo akcja działa do wyczerpania zapasów. Szczegóły w [osobnej sekcji](#grudzien-wyprzedaz). Od **26 grudnia** doszły jeszcze [podwójne punkty Insiders na osiemnaście zestawów](#grudzien-punkty-2) i [gratis 40776, dziś od 625 zł](#grudzien-gratis-705) — oba kończą się 31 grudnia.
 
 Grudzień wygląda inaczej niż listopad i to nie jest słabsza wersja Black Friday. Listopad jest miesiącem rabatów, grudzień – miesiącem **terminów**: dostaw, końca produkcji i ostatniego w roku okna punktowego.
 
@@ -729,15 +729,16 @@ Grudzień potwierdza wzorzec z tej tabeli: LEGO ogłasza takie akcje **z dnia na
 Pierwsza i jedyna przecena LEGO.pl w tym miesiącu. Z regulaminu: trwa **od 24 do 31 grudnia
 2026 albo do wyczerpania zapasów** — i to drugie zastrzeżenie jest tu ważniejsze od daty.
 
-**Co się zmieniło przez sześć dób.** 24 grudnia rano wyprzedaż obejmowała 170 produktów,
-w tym 114 zestawów (34 po −50%). 30 grudnia rano, na dzień przed końcem akcji, zostało
-**110 pozycji i 65 zestawów, a próg −50% skurczył się z 34 do 10** — wszystkie odczyty są nasze, z listingu LEGO.pl, a liczbę
-pozycji potwierdza licznik na samej stronie. Ubytki zestawów szły nierówno: −20, −6, −8, −2, −9, −4.
+**Jak akcja wyglądała od początku do końca.** 24 grudnia rano obejmowała 170 produktów,
+w tym 114 zestawów (34 po −50%). 31 grudnia, w ostatnim dniu, zostało
+**105 pozycji i 64 zestawy** — wszystkie odczyty są nasze, z listingu LEGO.pl, a liczbę
+pozycji potwierdza licznik na samej stronie. Ubytki zestawów szły nierówno: −20, −6, −8, −2, −9, −4, −1.
 Dwa dni po świętach akcja wyglądała, jakby stanęła, a nazajutrz znowu ruszyła, więc nie
-prognozowaliśmy, co zostanie na ostatni dzień. **Dziś, na dzień przed końcem, bilans wygląda
-tak: akcja straciła 43% zestawów, ale aż 71% rabatów −50%** — najgłębszy próg schodził
-najszybciej i to jest jedyna prawidłowość, jaką widać w tych liczbach. Jeśli planujesz zakup
-z tej listy, ostatni dzień akcji jest najgorszym momentem, a nie najlepszym. Z wigilijnej czołówki zeszły już między innymi [72039 Mario Kart — Bowser i jego zamek](/zestaw/72039/)
+prognozowaliśmy, co zostanie na koniec — i dobrze, bo w ostatnim odczycie **rabatów −50% jest 11,
+czyli o jeden więcej niż dzień wcześniej**: pula nie topnieje monotonicznie, zestawy potrafią do
+niej wrócić. **Bilans całej akcji: ubyło 44% zestawów, ale 68% rabatów −50%** — najgłębszy próg
+schodził najszybciej. Jeśli planujesz zakup z takiej listy, ostatni dzień jest najgorszym
+momentem, a nie najlepszym. Z wigilijnej czołówki zeszły już między innymi [72039 Mario Kart — Bowser i jego zamek](/zestaw/72039/)
 i [75684 Powitanie w Emerald City](/zestaw/75684/): ich karty produktowe nadal pokazują cenę
 po −50%, ale obok stoi **„Chwilowo niedostępne"** (sprawdzone 25 grudnia). Przecena nie zniknęła —
 zniknął towar.
@@ -751,6 +752,7 @@ zniknął towar.
 | 28.12 rano | 125 | 78 | 15 |
 | 29.12 rano | 113 | 69 | 11 |
 | 30.12 rano | 110 | 65 | 10 |
+| 31.12 rano | 105 | 64 | 11 |
 
 **Co z tego wynika przy zakupie.** Przy wyprzedaży „do wyczerpania zapasów" czekanie na ostatni
 dzień akcji działa odwrotnie niż w Black Friday: 31 grudnia zostanie sama końcówka, w dodatku
@@ -766,14 +768,14 @@ jest tańszy od wyprzedażowej ceny LEGO.pl — przy mniejszych pozycjach zdarza
 Pełną listę okazji z pierwszego dnia akcji, z cenami przed obniżką i po niej, rozpisaliśmy
 w [osobnym tekście](/artykuly/wyprzedaz-na-lego-pl-do-31-grudnia-114-zestawow-taniej-o-20-50-zamek/).
 
-<h3 id="grudzien-gratis-705">Gratis od 705 zł do 31.12: wraca drugi zestaw z zeszłych świąt <span class="status status--trwa">trwa</span></h3>
+<h3 id="grudzien-gratis-705">Gratis do 31.12: próg spadł z 705 na 625 zł w trakcie akcji <span class="status status--trwa">ostatni dzień</span></h3>
 
 Po gratisie [40778](#grudzien-punkty), który skończył się w Wigilię, LEGO dołożyło kolejny — i znowu
 nie jest to nowy zestaw. Ze strony promocji LEGO.pl, sprawdzonej 27 grudnia rano:
 
 | Akcja | Warunek | Termin |
 |---|---|---|
-| gratis [40776 Stoisko z gorącą czekoladą](/zestaw/40776/) (256 elementów, 10+, wycena LEGO 109,99 zł) | zakupy LEGO za **ponad 705 zł** | **koniec 31.12.2026** |
+| gratis [40776 Stoisko z gorącą czekoladą](/zestaw/40776/) (256 elementów, 10+, wycena LEGO 109,99 zł) | zakupy LEGO za **ponad 625 zł** (do 27.12 było 705 zł) | **koniec 31.12.2026** |
 
 **To znowu zestaw z poprzedniego sezonu.** 40776 ma w naszych danych rocznik **2025** i był świątecznym
 upominkiem LEGO już rok temu, dokładnie jak [40778](#grudzien-punkty) dwa tygodnie temu. Grudzień
@@ -785,15 +787,19 @@ zawiera dziś **wyłącznie warunki [podwójnych punktów](#grudzien-punkty-2) i
 warunków tego gratisu nie ma tam wcale. Kafelek akcji podaje próg i datę końca, ale nie mówi, od
 kiedy akcja trwa (serwisy branżowe pisały o niej 26 grudnia), ani czy obowiązuje limit jednej sztuki
 na gospodarstwo domowe, ani czy liczą się zakupy w LEGO Store — te zastrzeżenia stały przy każdej
-poprzedniej akcji tego roku. **Przy progu ponad 705 zł sprawdź naliczenie upominku w koszyku, zanim
-dołożysz cokolwiek do zamówienia.** Osobna rzecz do sprawdzenia przy kasie: regulamin podwójnych
+poprzedniej akcji tego roku. **Sprawdź naliczenie upominku w koszyku, zanim
+dołożysz cokolwiek do zamówienia** — tym bardziej że sam próg LEGO zmieniło w trakcie akcji. Osobna rzecz do sprawdzenia przy kasie: regulamin podwójnych
 punktów zabrania łączenia tamtej oferty z inną ofertą Insiders, zniżką ani kuponem — czy dotyczy to
 także gratisu progowego, nie jest nigdzie napisane, więc to pytanie do koszyka, nie do nas.
 
-**Próg grudnia zamyka się najwyżej w miesiącu.** Drabina wyglądała tak: 330 zł (9–16.12), 625 zł
-(17–24.12), teraz ponad 705 zł. Upominek jest przy tym wyceniany na 109,99 zł, czyli **około 16%
-wartości progu** — mniej niż typowa przecena w sklepie zewnętrznym. Zasada się nie zmienia: gratis
-ma sens tylko wtedy, gdy te 705 zł wydasz i tak.
+**Próg zmienił się w trakcie trwania akcji — czwarty raz w grudniu.** Kiedy sprawdzaliśmy stronę
+promocji 27 grudnia, kafelek żądał **ponad 705 zł**; 31 grudnia rano stoi przy nim **ponad 625 zł**,
+przy tym samym upominku i tej samej dacie końca. Cała grudniowa drabina wygląda więc tak:
+330 zł (9–16.12), 625 zł (17–24.12), ponad 705 zł (26–27.12), ponad 625 zł (31.12). Upominek
+wyceniony na 109,99 zł to przy nowym progu **około 18% jego wartości** — wciąż mniej niż typowa
+przecena w sklepie zewnętrznym. Zasada się nie zmienia: gratis ma sens tylko wtedy, gdy te 625 zł
+wydasz i tak. Wniosek na przyszły sezon jest inny i ważniejszy: **próg podany w zapowiedzi nie jest
+progiem, który zastaniesz w koszyku** — w grudniu zmienił się cztery razy, dwa razy w dół.
 
 <h3 id="grudzien-punkty-2">Podwójne punkty Insiders 26–31.12: osiemnaście zestawów, imiennie <span class="status status--ok">potwierdzone</span></h3>
 
@@ -893,10 +899,10 @@ zestawów naraz – i od razu z trzema upominkami progowymi. Wszystkie trzy mamy
 
 **Dlaczego wszystkie trzy są doniesieniem, a nie potwierdzeniem.** Dane pochodzą z katalogów i serwisów
 branżowych, a nie z regulaminu LEGO.pl – a grudzień pokazał, ile to warte: próg upominku zmieniał się
-w tym miesiącu dwa razy (330 → 625 → ponad 705 zł), a Rok Kozy, o którym serwisy pisały jako o akcji
+w tym miesiącu cztery razy (330 → 625 → 705 → 625 zł), a Rok Kozy, o którym serwisy pisały jako o akcji
 „tuż po świętach", przesunął się ostatecznie **o cztery tygodnie**, bo LEGO pomyliło się we własnym
 komunikacie. Progi w euro nie przeliczają się też wprost na złote: grudniowe 705 zł to nie jest żadna
-okrągła kwota, tylko wynik kursu. Wpiszemy tu konkretne warunki, gdy staną w sekcji „Zasady i warunki"
+okrągła kwota, tylko wynik kursu — a i ona potrafi się zmienić w trakcie trwania akcji. Wpiszemy tu konkretne warunki, gdy staną w sekcji „Zasady i warunki"
 na stronie promocji LEGO.pl – tak samo jak robiliśmy to przez cały ten kalendarz.
 
 **A co z poświąteczną przeceną?** Krąży opinia, że najgłębsze rabaty na wycofywane zestawy przychodzą
