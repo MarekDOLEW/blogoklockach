@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-31 14:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0111 Premiery — BrickLink Designer Program, pięć zestawów 10. serii z przedsprzedażą od 5 lutego 2027 (5 zdjęć w paczce): https://tylkoklocki.pl/artykuly/bricklink-designer-program-piec-zestawow-10-serii-z-przedsprzedaza/ . Commit `bb38c7a`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 31.12.2026 — Audyt całego systemu (Claude Code)
 
 Raport: `materialy/audyt-2026-12-31.md` (+ PDF i sześć raportów cząstkowych w `materialy/audyt-2026-12-31/`).
