@@ -353,6 +353,19 @@ linii SMART Play, 559,99 dla zapowiedzi Icons) — obsługuje je Łowca regułą
 
 ## Historia zmian harmonogramu
 
+**31.12.2026 (Smyk — piątkowy odczyt włączony; automat Firecrawl przedłużony do 31.01.2027)**
+- Powód: decyzja Marka 31.12 (raport Kontrolera 28.12, decyzja 3). Pula Firecrawl po
+  odnowieniu 23.12 to **15 029 kredytów/mies.** (było 5 000; 28.12: 13 636 wolnych), a automat
+  w `smyk-odswiez.mjs` wygasał 31.12 — od 05.01 wtorkowy Smyk przy blokadzie skończyłby
+  się na 0 cen. Blokada bota Smyka trwa (kontrola linków 28.12: 6 z 18 kart „blokada").
+- `DO_KIEDY_AUTO` w `scripts/smyk-odswiez.mjs`: `2026-12-31` → `2027-01-31` (RUNBOOK „Smyk",
+  `scripts/README.md`). Piątkowy `trig_01SLg8WTqDmV7GW29RJKpgpG` **włączony**
+  (`update_trigger enabled=true`), nazwa „(do 31.12)" → „(do 31.01)"; pierwszy przebieg
+  pt 01.01.2027 05:30. Koszt: dwa odczyty tygodniowo ≈ 5 600 kredytów/mies. z 15 029.
+- Prompt piątkowy („bez Firecrawla, 0 kredytów", „do końca grudnia") jest nieaktualny jak
+  prompt „Dane wt" (zapis 01.12) — o źródle decyduje skrypt; zmiana wymagałaby delete+create
+  na stałej sesji. Po 31.01.2027 znów decyzja Marka: skasować albo przedłużyć.
+
 **14.12.2026 (Smyk — piątkowy odczyt znów wyłączony; Firecrawl do 23.12 bez zapasu)**
 - Blokada bota Smyka wróciła 08.12 (Dane wt: próbka 12 kart czysta, pełny przebieg 611/704
   błędów — blokada narasta w trakcie przebiegu, próbka jej nie łapie); 11.12 piątkowy

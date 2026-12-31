@@ -1262,21 +1262,21 @@
    "https://tylkoklocki.pl/zestaw/42170/"
   ],
   "2026-12-31": [
+   "https://tylkoklocki.pl/zestaw/43036/",
+   "https://tylkoklocki.pl/zestaw/11391/",
+   "https://tylkoklocki.pl/zapowiedzi-lego-2027/",
+   "https://tylkoklocki.pl/zestaw/10374/",
+   "https://tylkoklocki.pl/zestaw/34101/",
+   "https://tylkoklocki.pl/zestaw/34106/",
+   "https://tylkoklocki.pl/zestaw/34105/",
+   "https://tylkoklocki.pl/zestaw/71888/",
+   "https://tylkoklocki.pl/zestaw/42254/",
+   "https://tylkoklocki.pl/zestaw/67023/",
    "https://tylkoklocki.pl/artykuly/lego-editions-43058-ferrari-sf-26-i-43059-cadillac-mac-26-bolidy-f1/",
    "https://tylkoklocki.pl/artykuly/najciekawsze-zestawy-lego-2026-podsumowanie-roku/",
    "https://tylkoklocki.pl/serie/the-lego-movie/",
-   "https://tylkoklocki.pl/zestaw/77058/",
-   "https://tylkoklocki.pl/zestaw/10913/",
-   "https://tylkoklocki.pl/zestaw/40709/",
-   "https://tylkoklocki.pl/zestaw/40721/",
-   "https://tylkoklocki.pl/zestaw/77005/",
-   "https://tylkoklocki.pl/zestaw/77037/",
-   "https://tylkoklocki.pl/zestaw/77050/",
-   "https://tylkoklocki.pl/zestaw/11513/",
-   "https://tylkoklocki.pl/zestaw/21356/",
    "https://tylkoklocki.pl/zestaw/30692/",
-   "https://tylkoklocki.pl/zestaw/42170/",
-   "https://tylkoklocki.pl/zestaw/77053/"
+   "https://tylkoklocki.pl/zestaw/40709/"
   ]
  },
  "stany": {
@@ -1797,10 +1797,10 @@
    "d": "2026-12-07"
   },
   "https://tylkoklocki.pl/zapowiedzi-lego-2027/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
    "c": "2026-11-29",
-   "d": "2026-12-07"
+   "d": "2026-12-31"
   },
   "https://tylkoklocki.pl/artykuly/allegro-black-weeks-2026-lego/": {
    "v": "PASS",
@@ -3285,10 +3285,10 @@
    "d": "2026-11-07"
   },
   "https://tylkoklocki.pl/zestaw/10374/": {
-   "v": "PASS",
-   "s": "Submitted and indexed",
-   "c": "2026-11-05",
-   "d": "2026-11-07"
+   "v": "NEUTRAL",
+   "s": "Crawled - currently not indexed",
+   "c": "2026-12-04",
+   "d": "2026-12-31"
   },
   "https://tylkoklocki.pl/zestaw/10412/": {
    "v": "PASS",
@@ -6589,6 +6589,918 @@
    "s": "Discovered - currently not indexed",
    "c": null,
    "d": "2026-12-30"
+  },
+  "https://tylkoklocki.pl/zestaw/43036/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11391/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11046/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11088/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11091/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11092/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11093/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11094/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11096/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11098/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11100/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11102/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11222/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11223/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11229/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11392/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11394/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11515/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11516/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11518/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11519/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11532/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11533/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11534/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11535/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11536/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/11537/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21599/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21600/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21601/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21602/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21603/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21604/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21605/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/21606/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30737/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30744/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30745/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30747/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30748/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30749/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30751/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/30757/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/31222/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/34101/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/34102/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/34103/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/34104/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/34105/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/34106/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/40977/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/40992/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42245/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42248/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42254/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42706/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42708/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42709/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42711/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42712/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42713/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42714/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42715/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42717/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42718/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42719/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42726/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/42728/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43057/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43308/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43309/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43310/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43311/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43313/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43314/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43315/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43324/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43332/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/43340/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/50028/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/50029/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/50038/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60513/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60514/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60515/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60516/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60517/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60518/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60519/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60520/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60521/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60526/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60527/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60528/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60530/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60532/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60533/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60534/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60535/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60536/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60539/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/60541/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67001/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67002/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67003/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67004/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67005/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67006/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67008/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67009/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67012/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67022/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/67023/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71054/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71055/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71873/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71875/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71876/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71877/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71879/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71880/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71881/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71882/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71883/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71888/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/71889/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72052/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72054/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72055/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72056/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72057/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72058/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72060/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/72061/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75463/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75464/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75466/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75467/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75470/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75476/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75478/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75480/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75482/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/75495/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/76479/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/76481/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/76482/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/76483/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/76487/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/77084/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/77088/": {
+   "v": "NEUTRAL",
+   "s": "URL is unknown to Google",
+   "c": null,
+   "d": "2026-12-31"
+  },
+  "https://tylkoklocki.pl/zestaw/77280/": {
+   "v": "NEUTRAL",
+   "s": "Discovered - currently not indexed",
+   "c": null,
+   "d": "2026-12-31"
   }
  }
 }

@@ -30,11 +30,11 @@
 // 12 kart (08.12 i 11.12 próbka wyszła czysta, a pełny przebieg miał 611–621 błędów na 704:
 // blokada narasta w trakcie przebiegu), ale także w trakcie: po każdych PROBKA_KROK
 // kartach liczony jest udział blokad od początku przebiegu —
-// ale tylko do DO_KIEDY_AUTO (koniec 2026, do decyzji Marka w styczniu), tylko gdy
+// ale tylko do DO_KIEDY_AUTO (31.01.2027 — przedłużone 31.12.2026; kolejna decyzja w styczniu), tylko gdy
 // jest FIRECRAWL_KEY i gdy na koncie zostaje zapas kredytów na listing LEGO.pl.
 // Pełny przebieg to ~704 kredyty (wszystkie karty, także wyprzedane — nie wiemy
-// z góry, które). Raz w tygodniu (wtorek, „Dane wt"); piątkowy drugi odczyt
-// wyłączony 01.12 na czas blokady, żeby nie podwajać kosztu.
+// z góry, które). Wtorek („Dane wt") i od 31.12.2026 znów piątek (drugi odczyt,
+// ~5 600 kredytów/mies. z puli 15 029 — pula wzrosła 23.12 z 5 000).
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFile } from 'node:child_process';
@@ -53,7 +53,7 @@ const limit = Number(arg[arg.indexOf('--limit') + 1]) || 0;
 const ROWNOLEGLE = Number(arg[arg.indexOf('--rownolegle') + 1]) || 6;
 const FIRECRAWL_WYMUS = arg.includes('--firecrawl');
 const FIRECRAWL_NIGDY = arg.includes('--bez-firecrawl');
-const DO_KIEDY_AUTO = '2026-12-31';   // automatyczne przełączenie tylko do tej daty
+const DO_KIEDY_AUTO = '2027-01-31';   // automatyczne przełączenie tylko do tej daty (pierwotnie 31.12.2026; przedłużone decyzją Marka 31.12.2026 przy puli 15 029 kredytów)
 const PROBKA = 12;                    // ile kart curl-em, zanim zdecydujemy o Firecrawlu
 const PROBKA_KROK = 48;               // co ile kart curl-em sprawdzamy udział blokad w trakcie przebiegu
 const ZAPAS_KREDYTOW = 800;           // tyle musi zostać po przebiegu (listing LEGO.pl ~75/tydz., karty ME)

@@ -1951,13 +1951,18 @@ bez rozróżniania wielkości liter.
 
 Od 01.12 `smyk-odswiez.mjs` **sam decyduje o źródle**: pierwsze 12 kart czyta
 curl-em; gdy co najmniej połowa to blokada, resztę (i te 12) czyta przez Firecrawl.
-Trzy bezpieczniki: tylko do **31.12.2026** (`DO_KIEDY_AUTO` — po tej dacie trzeba
-jawnie `--firecrawl` albo odnowić decyzję), tylko z `FIRECRAWL_KEY`, tylko gdy po
+Trzy bezpieczniki: tylko do **31.01.2027** (`DO_KIEDY_AUTO` — po tej dacie trzeba
+jawnie `--firecrawl` albo odnowić decyzję; pierwotnie 31.12.2026, przedłużone 31.12.2026 decyzją Marka,
+gdy pula Firecrawl wzrosła do 15 029 kredytów/mies.), tylko z `FIRECRAWL_KEY`, tylko gdy po
 przebiegu zostanie **≥800 kredytów** (`ZAPAS_KREDYTOW` — listing LEGO.pl ~75/tydz.,
 karty ME). Koszt pełnego przebiegu to ~704 kredyty (czytamy wszystkie karty, także
 wyprzedane — nie wiemy z góry, które), czyli ~2 800 na miesiąc z puli 5 000; dlatego
 **raz w tygodniu** (wtorek, „Dane wt") — piątkowy trigger `trig_01SLg8WTqDmV7GW29RJKpgpG`
 wyłączony 01.12 (`enabled: false`, nie skasowany — do włączenia, gdy blokada minie).
+**31.12.2026:** przy puli 15 029 kredytów Marek zgodził się na dwa odczyty tygodniowo przez
+Firecrawl (~5 600/mies.) — piątkowy trigger włączony z powrotem (`enabled: true`, nazwa „do 31.01"),
+`DO_KIEDY_AUTO` = 2027-01-31. Prompt piątkowy nadal mówi „bez Firecrawla, 0 kredytów" — nieaktualne,
+nieszkodliwe (o źródle decyduje skrypt), zmiana wymagałaby delete+create na stałej sesji.
 Gdy blokada minie, próbka curl-em przejdzie i skrypt wróci do 0 kredytów sam.
 **Tak się stało 04–07.12**: Łowca 04.12 odczytał Smyka curl-em (470 ofert), próbka 07.12 dała
 0 blokad na 12 kart; piątkowy trigger włączony z powrotem 07.12. Jedyny przebieg przez

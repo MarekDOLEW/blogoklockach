@@ -68,6 +68,23 @@ const KARENCJA_DNI = 14;
 const DZIALY = ['/wycofania/', '/serie/', '/promocje-lego/', '/ekskluzywne/', '/przecieki/', '/prezentowniki/', '/aktualnosci/', '/artykuly/'];
 const STARY_CRAWL_DNI = 14;
 const MIEJSC_DLA_DZIALOW = 8;
+// ── pilne (decyzja Marka 31.12.2026, raport Kontrolera 28.12): huby zestawów z premierą
+// w ciągu PREMIERA_DNI dni i huby z ≥ KLIKNIEC_PROG polskimi kliknięciami afiliacyjnymi
+// w 7 dniach (Workers Analytics Engine, jak kliki-raport.mjs). Powód: 28.12 huby 11391
+// (Wieża zegarowa) i 43036 (Yamal) były cztery dni przed premierą „URL is unknown to
+// Google", a 10374 — najczęściej klikany hub tygodnia 21.12 — zeskanowany bez indeksu
+// od 04.12; żaden nie doszedł do przeglądu, bo huby bez ofert sortują się w klasie 5
+// na końcu i budżet API kończy się wcześniej. Te adresy sprawdzamy PRZED resztą i, gdy
+// nie są w indeksie, biorą do PILNE_MIEJSC miejsc na liście (po hubach działów).
+// Karencja jak dla reszty: zgłoszony w 14 dniach wraca tylko, gdy Google od zgłoszenia
+// nie zajrzał. Bez CF_ACCOUNT_ID/CF_API_TOKEN pilne liczą się tylko z premier.
+const PILNE_MIEJSC = 6;
+const PREMIERA_DNI = 14;        // premiera za ≤ 14 dni albo ≤ 7 dni temu (pole `premiera` RRRR-MM; sam rok = pomijamy)
+const KLIKNIEC_PROG = 10;
+// `--pilne /zestaw/10374/,/zapowiedzi-lego-2027/` — adresy dopisane ręcznie na dziś: sprawdzane
+// jak pilne (także gdy pamięć ma dla nich PASS), wchodzą poza limitem PILNE_MIEJSC, gdy nie są
+// w indeksie i karencja pozwala.
+const PILNE_RECZNIE_SCIEZKI = String(opcja('pilne', '')).split(',').map((s) => s.trim()).filter(Boolean);
 const SITE = 'https://tylkoklocki.pl';
 const KATALOG = 'materialy/indeksacja';
 const HISTORIA = `${KATALOG}/historia.json`;
@@ -227,6 +244,81 @@ if (dzialyDzis) {
     wybrane.push({ url: adresy[j], lastmod: null, mapa: 'dzialy', k: [0, 0], ponowka: null, ...s, odswiezenie: true, wiekCrawla: Number.isFinite(wiek) ? Math.floor(wiek) : null });
   });
 }
+// ── pilne: premiera za chwilę albo dużo kliknięć (patrz PILNE_MIEJSC wyżej) ──
+const pilne = new Map(); // url -> powód
+const sety = JSON.parse(fs.readFileSync('src/data/sety.json', 'utf8'));
+const PILNE_RECZNIE = PILNE_RECZNIE_SCIEZKI.map((s) => (s.startsWith('http') ? s : `${SITE}${s}`));
+for (const u of PILNE_RECZNIE) pilne.set(u, 'ręcznie (--pilne)');
+{
+  const wSitemapie = new Set(wpisy.map((w) => w.url));
+  for (const [nr, z] of Object.entries(sety)) {
+    const p = z?.premiera;
+    if (typeof p !== 'string' || p.length !== 7) continue; // sam rok („2027") — miesiąc nieznany
+    const dni = (Date.parse(`${p}-01`) - Date.parse(dzis)) / 864e5;
+    if (!(dni <= PREMIERA_DNI && dni >= -7)) continue;
+    const url = `${SITE}/zestaw/${nr}/`;
+    if (wSitemapie.has(url)) pilne.set(url, `premiera ${p}`);
+  }
+  if (process.env.CF_ACCOUNT_ID && process.env.CF_API_TOKEN) {
+    try {
+      const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CF_ACCOUNT_ID}/analytics_engine/sql`, {
+        method: 'POST',
+        headers: { authorization: `Bearer ${process.env.CF_API_TOKEN}`, 'content-type': 'text/plain' },
+        body: `SELECT blob2 AS nr, SUM(_sample_interval) AS k FROM idz_kliki WHERE timestamp > NOW() - INTERVAL '7' DAY AND blob6 = 'human' AND blob5 = 'PL' GROUP BY nr HAVING k >= ${KLIKNIEC_PROG} ORDER BY k DESC LIMIT 50`,
+      });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      for (const w of (await r.json()).data ?? []) {
+        const url = `${SITE}/zestaw/${w.nr}/`;
+        if (!wSitemapie.has(url)) continue;
+        const powod = `kliknięcia PL 7 dni: ${w.k}`;
+        pilne.set(url, pilne.has(url) ? `${pilne.get(url)}, ${powod}` : powod);
+      }
+    } catch (e) {
+      console.error(`Analytics Engine (kliknięcia do hubów): ${String(e.message).slice(0, 120)} — pilne tylko z premier.`);
+    }
+  } else console.log('Bez CF_ACCOUNT_ID/CF_API_TOKEN — pilne tylko z premier, bez kliknięć.');
+}
+let pilnych = 0;
+let pilnychSprawdzono = 0;
+{
+  // ręczne omijają pamięć PASS: 28.12 `/zapowiedzi-lego-2027/` miał PASS z 07.12 w pamięci,
+  // a API mówiło „Crawled – currently not indexed" — Google wypadł ze strony po odczycie.
+  const adresy = [...pilne.keys()].filter((u) => !noindex(u) && (PILNE_RECZNIE.includes(u) || !passPamietany(u)) && ostatnio.get(u) !== dzis);
+  const kandydaciPilni = [];
+  for (let i = 0; i < adresy.length && wywolan < BUDZET_API; i += 5) {
+    const partia = adresy.slice(i, i + 5);
+    const wyniki = await Promise.allSettled(partia.map((u) => stan(u)));
+    wyniki.forEach((r, j) => {
+      const url = partia[j];
+      if (r.status === 'rejected') {
+        bledyApi += 1;
+        console.error(`API (pilne ${url}): ${String(r.reason?.message ?? r.reason).slice(0, 120)} — pomijam adres.`);
+        return;
+      }
+      const s = r.value;
+      wywolan += 1;
+      pilnychSprawdzono += 1;
+      licznik[s.stan] = (licznik[s.stan] ?? 0) + 1;
+      historia.stany[url] = { v: s.verdict ?? null, s: s.stan, c: s.crawl?.slice(0, 10) ?? null, d: dzis };
+      if (s.verdict === 'PASS') return;
+      const zgl = ostatnio.get(url);
+      const wKarencji = zgl && dniOd(zgl) < KARENCJA_DNI;
+      if (wKarencji && s.crawl && s.crawl.slice(0, 10) >= zgl) return; // Google był po zgłoszeniu i nie wziął — czeka karencję
+      const ranga = /unknown/i.test(s.stan) ? 0 : /Discovered/i.test(s.stan) ? 1 : 2;
+      const nr = /\/zestaw\/([^/]+)\//.exec(url)?.[1];
+      // w obrębie rangi: huby z dłuższym opisem (więcej treści) przed pustymi
+      const tresc = nr ? (sety[nr]?.opis?.length ?? 0) : 0;
+      kandydaciPilni.push({ url, lastmod: null, mapa: 'pilne', k: [5, 0], ponowka: wKarencji ? zgl : null, ...s, pilny: pilne.get(url), ranga, tresc, reczny: PILNE_RECZNIE.includes(url) });
+    });
+  }
+  kandydaciPilni.sort((a, b) => Number(b.reczny) - Number(a.reczny) || a.ranga - b.ranga || b.tresc - a.tresc || a.url.localeCompare(b.url));
+  for (const w of kandydaciPilni) {
+    if (w.reczny) { wybrane.push(w); continue; } // poza limitem
+    if (pilnych >= PILNE_MIEJSC) continue;
+    pilnych += 1;
+    wybrane.push(w);
+  }
+}
 // Jedno sprawdzenie trwa ok. 7 s, więc pytamy po 5 adresów naraz; kolejność
 // priorytetu zostaje, bo partie idą po kolei.
 const juz = new Set(wybrane.map((w) => w.url));
@@ -271,8 +363,8 @@ for (const z of zeskanowane) if (wybrane.length < ILE) wybrane.push(z);
 const NAZWY = ['strona główna / listing', 'artykuł / prezentownik', 'seria', 'deal', 'nowości', 'hub zestawu', 'inne'];
 console.log(`Pominięte bez pytania API (PASS w pamięci < ${PASS_PAMIEC_DNI} dni): ${pominietePass}.`);
 console.log(`Sprawdzone w API: ${wywolan} (budżet ${BUDZET_API}). Stany: ${Object.entries(licznik).map(([k, v]) => `${k}: ${v}`).join('; ')}`);
-console.log(`Do zgłoszenia dziś: ${wybrane.length} (w tym ponownie, bez wizyty Google od zgłoszenia: ${ponowione}; huby działów do odświeżenia crawla: ${odswiezane})`);
-for (const w of wybrane) console.log(`  ${w.url}  — ${w.stan}, ${w.odswiezenie ? 'hub działu, ODŚWIEŻENIE' : NAZWY[w.k[0]] ?? '?'}, ostatni crawl: ${w.crawl?.slice(0, 10) ?? 'nigdy'}`);
+console.log(`Do zgłoszenia dziś: ${wybrane.length} (w tym ponownie, bez wizyty Google od zgłoszenia: ${ponowione}; huby działów do odświeżenia crawla: ${odswiezane}; pilne — premiera/kliknięcia: ${pilnych} z ${pilne.size} kandydatów, sprawdzonych ${pilnychSprawdzono})`);
+for (const w of wybrane) console.log(`  ${w.url}  — ${w.stan}, ${w.odswiezenie ? 'hub działu, ODŚWIEŻENIE' : w.pilny ? `PILNE (${w.pilny})` : NAZWY[w.k[0]] ?? '?'}, ostatni crawl: ${w.crawl?.slice(0, 10) ?? 'nigdy'}`);
 
 if (bledyApi) console.log(`Błędy API (pominięte adresy): ${bledyApi}${przerwany ? ', przegląd przerwany' : ''}`);
 // Bez ani jednego sprawdzenia nie wiemy nic o stanie indeksu — pusta kolejka z napisem
@@ -305,17 +397,18 @@ const md = [
   '„Przekroczono limit” — przerwij; reszta wróci jutro. Jeśli wynik mówi „Adres URL jest w Google”,',
   'nie klikaj, idź dalej — WYJĄTEK: adres oznaczony „ODŚWIEŻENIE” zgłaszaj zawsze, także gdy jest',
   'w Google (to hub działu, którego Google nie odwiedził od tygodni; prośba wymusza nowy crawl).',
+  'Adres oznaczony „PILNE” to hub zestawu tuż przed premierą albo często klikany — zgłaszaj jak zwykłe (gdy „jest w Google”, nie klikaj).',
   'Nic poza tym nie klikaj i niczego nie zmieniaj w ustawieniach.',
   'Na koniec napisz w rozmowie: ile adresów zgłoszonych, na którym przerwał limit.',
   '',
   '## Adresy na dziś',
   '',
-  ...wybrane.map((w, i) => `${i + 1}. ${w.url} — ${w.stan}${w.crawl ? `, crawl ${w.crawl.slice(0, 10)}` : ''}${w.odswiezenie ? ` — **ODŚWIEŻENIE** (hub działu, crawl ${w.wiekCrawla ?? '?'} dni temu — zgłoś mimo „jest w Google”)` : ''}${w.ponowka ? ` (ponownie: w kolejce ${w.ponowka}, Google nie odwiedził)` : ''}${/noindex/i.test(w.stan ?? '') ? ' (to stary odczyt Google — w serwisie strona już nie ma noindex)' : ''}`),
+  ...wybrane.map((w, i) => `${i + 1}. ${w.url} — ${w.stan}${w.crawl ? `, crawl ${w.crawl.slice(0, 10)}` : ''}${w.odswiezenie ? ` — **ODŚWIEŻENIE** (hub działu, crawl ${w.wiekCrawla ?? '?'} dni temu — zgłoś mimo „jest w Google”)` : ''}${w.pilny ? ` — **PILNE** (${w.pilny})` : ''}${w.ponowka ? ` (ponownie: w kolejce ${w.ponowka}, Google nie odwiedził)` : ''}${/noindex/i.test(w.stan ?? '') ? ' (to stary odczyt Google — w serwisie strona już nie ma noindex)' : ''}`),
   ...(wybrane.length ? [] : ['Brak — wszystkie sprawdzone adresy są w indeksie albo zgłoszone w ciągu 14 dni.']),
   '',
   '## Stan sprawdzonych adresów',
   '',
-  `Sprawdzone dziś w API: ${wywolan}${bledyApi ? ` (błędy API: ${bledyApi}${przerwany ? ', przegląd przerwany – lista może być krótsza' : ''})` : ''}. Ponownie w kolejce (bez wizyty Google od zgłoszenia): ${ponowione}. Huby działów do odświeżenia crawla${dzialyDzis ? '' : ' (tylko w poniedziałek)'}: ${odswiezane}.`,
+  `Sprawdzone dziś w API: ${wywolan}${bledyApi ? ` (błędy API: ${bledyApi}${przerwany ? ', przegląd przerwany – lista może być krótsza' : ''})` : ''}. Ponownie w kolejce (bez wizyty Google od zgłoszenia): ${ponowione}. Huby działów do odświeżenia crawla${dzialyDzis ? '' : ' (tylko w poniedziałek)'}: ${odswiezane}. Pilne (premiera w ${PREMIERA_DNI} dni albo ≥${KLIKNIEC_PROG} polskich kliknięć w 7 dniach): ${pilnych} z ${pilne.size} kandydatów.`,
   ...Object.entries(licznik).map(([k, v]) => `- ${k}: ${v}`),
   '',
 ].join('\n');
