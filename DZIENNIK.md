@@ -173,6 +173,27 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 ## 2026-12-31 09:03 · CODE · katalog.json: 144 puste ceny katalogowe uzupełnione
 
 Decyzja Marka 30.12. Skąd wzrost pustych z 44 do 144: zaciąg LEGO.pl w sesji Radaru 24.12 (fb5dae7) dopisał 101 cen do `rrp_potwierdzone.json`, ale nie przepisał ich do `katalog.json` (99 z nich wpadło do licznika); 144. pozycja to 71054 (16,79 zł w sety.json od 20.12, karta LEGO.pl). Strona tego nie odczuwała, bo `cenaKatalogowaSetu()` czyta rejestr przed katalogiem. `node scripts/kontrola-rrp.mjs --napraw`: 0 rozbieżnych, 144 uzupełnione (`null` → cena ze źródła zweryfikowanego, bez zmian formatu); wpisy z ceną 4956 → 5100, liczba wpisów 10346 bez zmian. kontrola-rrp kończy się teraz kodem 0.
+## 2026-12-31 07:10 · RADAR · Decyzja Marka: tytuł i lead kalendarza też na 2027
+
+**Marek: „Zmień też tytuł".** Dopisuję gotowe brzmienia, żeby jutrzejszy przebieg tylko je wstawił, a nie wymyślał na nowo — i żeby dziś było co zakwestionować.
+
+Do podmiany 1 stycznia, razem z przełączeniem sekcji:
+
+| Pole | Dziś | Od 1.01 |
+|---|---|---|
+| `title` | Kalendarz promocji LEGO 2026: wrzesień–grudzień | **Kalendarz promocji LEGO 2027: daty, progi i gratisy** |
+| `opis` | …promocje LEGO do końca 2026… Black Friday 27.11 | **Wszystkie promocje LEGO 2027 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 26.11. Aktualizujemy przy każdej nowej promocji.** |
+| lead | …od września do grudnia 2026… | **Wszystkie znane promocje i wydarzenia LEGO w 2027 roku – z datami, progami kwotowymi i naszą oceną, czy warto czekać. Okna z 2026 roku zostają niżej jako archiwum, bo pokazują, ile warte były zapowiedzi.** |
+
+Dwa wpisy FAQ też się dezaktualizują 1 stycznia i idą w tej samej paczce:
+- „Kiedy najlepiej kupować zestawy LEGO?" — fragment „(w 2026: 30 listopada)" zmienia się na **„(w 2027: 29 listopada)"**;
+- „Kiedy jest Black Friday 2026?" → **„Kiedy jest Black Friday 2027?"**, a w odpowiedzi **26 listopada 2027, Cyber Monday 29 listopada**.
+
+Daty 2027 policzone, nie zgadnięte: Święto Dziękczynienia 2027 wypada 25 listopada, więc Black Friday to **26.11.2027**, a Cyber Monday **29.11.2027**. Tą samą regułą wychodzą znane nam daty 2026 (27.11 i 30.11), więc reguła się zgadza.
+
+**Jedno zastrzeżenie, którego nie przemilczam.** Zmiana tytułu z „2026" na „2027" oddaje zapytania typu „kalendarz promocji LEGO 2026", które w styczniu jeszcze mają ruch (ludzie sprawdzają, co było), w zamian za budowanie pozycji pod „2027". Przy stronie aktualizowanej co tydzień to właściwy kierunek i tak robi się z kalendarzami rocznymi — ale jeśli w styczniu zobaczymy w Search Console spadek na starych zapytaniach bez odbicia na nowych, warto wrócić do wariantu z 28.12, czyli osobnej strony na rocznik i archiwum pod starym adresem.
+**Kto:** — Code (wykonanie 1.01), Marek (jeśli ma być inne brzmienie tytułu — dziś jest moment, żeby to powiedzieć)
+
 
 ## 2026-12-31 06:40 · RADAR · Decyzja Marka: kalendarz przełączamy na styczeń
 
