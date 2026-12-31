@@ -119,7 +119,7 @@ const meta = (w) =>
               <span class="set-meta">{meta(w)}</span>
             </td>
 
-            <td class="kol-status">
+            <td class="kol-status"><span class="status-stos">
               <span class={badge.klasa}>{badge.tekst}</span>
               {(w.dodatkowe ?? []).map((z) => <span class={z.klasa}>{z.tekst}</span>)}
               {/* plakietka naszego tekstu (Premiera / Recenzja / Artykuł) pod statusem – od 20.11.2026 (Marek), wcześniej pod nazwą */}
@@ -134,7 +134,7 @@ const meta = (w) =>
               {w.kiedy && w.status !== 'eol' && w.status !== 'sprzedaz' && (
                 <span class="set-kiedy">znika: {w.kiedy}</span>
               )}
-            </td>
+            </span></td>
 
             <td class="kol-cena">
               {w.oferta ? (

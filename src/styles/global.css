@@ -1222,7 +1222,7 @@ main a:not([class]):has(img) { background: none; text-decoration: none; }
   padding: 3px 10px; border-radius: 999px; vertical-align: middle; white-space: nowrap;
   background: rgba(224,49,47,0.10); color: #b3201f; border: 1px solid rgba(224,49,47,0.28);
 }
-.tabela-setow .kol-status .tag-eol { display: block; width: max-content; margin-top: 5px; }
+.tabela-setow .kol-status .tag-eol { display: block; width: max-content; }
 .tabela-cen .kc-cena .tag-eol, .tabela-cen .kc-cena .tag-wyprzedane { margin-left: 8px; }
 .tabela-cen tr.wiersz-eol td { color: var(--granat-60); }
 .tabela-cen .kc-eol-info { font-size: 0.82rem; color: var(--granat-60); white-space: nowrap; }
@@ -1888,7 +1888,11 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible,
   .katalog .tabela-setow .kol-foto { width: 156px; padding-right: 40px; }
   .katalog .tabela-setow .set-opis { max-width: 72ch; }
 }
-.tabela-setow .kol-status .badge-artykul { display: inline-block; margin: 6px 0 0; }
+.tabela-setow .kol-status .badge-artykul { display: inline-block; margin: 0; }
+/* Plakietki w kolumnie statusu: stały odstęp 6 px także, gdy zawijają się do kolejnego
+   wiersza (Marek 31.12.2026 – „skleiły się" na telefonie i na głównej). */
+.tabela-setow .kol-status .status-stos { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; }
+.tabela-setow .kol-status .set-kiedy { flex-basis: 100%; }
 
 /* --- Katalog serii, pasek i kolumna Status (Marek 20.11.2026, desktop) ---
    Lista „Rok premiery" sięga do miejsca, w którym w tabeli zaczyna się kolumna
@@ -1900,8 +1904,8 @@ a.przycisk[href^="/idz/"]:hover, a.przycisk[href^="/idz/"]:focus-visible,
   .katalog .pasek-filtr .pf-pole:has(> .pf-rok) { flex: 0 0 236px; }
   .katalog .pasek-filtr .pf-pole:has(> .pf-rok) select { width: 100%; min-width: 0; }
   .katalog .tabela-setow .kol-status { text-align: center; }
-  .katalog .tabela-setow .kol-status > * { display: block; width: max-content; min-width: 116px; margin: 0 auto; box-sizing: border-box; text-align: center; }
-  .katalog .tabela-setow .kol-status > * + * { margin-top: 6px; }
+  .katalog .tabela-setow .kol-status .status-stos { flex-direction: column; align-items: center; }
+  .katalog .tabela-setow .kol-status .status-stos > * { display: block; width: max-content; min-width: 116px; margin: 0; box-sizing: border-box; text-align: center; }
   .katalog .tabela-setow .kol-status .badge-artykul { font-size: 0.75rem; padding: 3px 10px; line-height: inherit; vertical-align: baseline; }
 }
 
