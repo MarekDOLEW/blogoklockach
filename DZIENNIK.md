@@ -170,6 +170,16 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 31.12.2026 — Audyt całego systemu (Claude Code)
+
+Raport: `materialy/audyt-2026-12-31.md` (+ PDF i sześć raportów cząstkowych w `materialy/audyt-2026-12-31/`).
+Zakres: SEO i indeksacja, runnery, dziury w procesach, afiliacje, panel, ceny, opisy, rynek, modele i koszty.
+Najważniejsze: przychód ~600 zł/90 dni (06.11: 63 zł), ChatGPT 1 206 vs Google 21 sesji; Workers Builds
+panelu pada w 22/33 buildów bez sygnału; Routine „Smyk drugi odczyt pt" dubluje Łowcę (ryzyko ~1 400 kredytów
+Firecrawla w piątek); 97 otwartych pozycji „Do zrobienia"; z planu 06.11 weszło mniej niż połowa.
+Decyzje E1–E13 z domyślną odpowiedzią do środy 07.01 — lista w raporcie. Plan „Teraz" (20 pozycji) rusza po decyzjach.
+
+
 ## 2026-12-31 09:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0109 Premiery — Nowości LEGO w styczniu 2027 dla fanów filmów i gier (Super Mario, Star Wars na 50-lecie, Harry Potter, NINJAGO, Minecraft; 12 zdjęć w paczce): https://tylkoklocki.pl/artykuly/nowosci-lego-w-styczniu-2027-dla-fanow-filmow-i-gier-super-mario/ . Commit `2fca634`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
