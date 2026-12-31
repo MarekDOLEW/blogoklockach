@@ -2201,3 +2201,16 @@ a.set-sklepy { margin-top: 6px; text-decoration: underline; text-underline-offse
 /* Prezentownik: „Wszystkie ceny" pod boksem sklepów to ten sam granatowy przycisk co „Sprawdź w …"
    (Marek 30.12.2026); żółte podkreślenie linków do /zestaw/ w treści go nie dotyczy. */
 .prose a.prezent__wszystkie { border-bottom: 0; margin: 0 0 0 4px; vertical-align: middle; }
+
+/* Mobile: tabela markdown w treści nie może rozpychać kolumny artykułu (31.12.2026,
+   artykuł „Ponad 160 nowości" miał tabele o min. szerokości 402 px). Kolumna siatki
+   dostaje min-width: 0, a szeroka tabela przewija się w poziomie zamiast wypychać stronę. */
+/* .prose ma margin-inline: auto; jako element siatki z automatycznymi marginesami dostaje
+   szerokość fit-content, czyli max(min-content, kolumna) — szeroka tabela rozciągała więc
+   całą kolumnę. W siatce artykułu kolumna ma być zawsze równa torowi. */
+.artykul-uklad > .prose { margin-inline: 0; width: 100%; min-width: 0; justify-self: center; }
+@media (max-width: 760px) {
+  .prose > table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose > table tbody, .prose > table thead { display: table-row-group; }
+  .prose > table thead { display: table-header-group; }
+}
