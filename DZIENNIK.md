@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-31 09:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0109 Premiery — Nowości LEGO w styczniu 2027 dla fanów filmów i gier (Super Mario, Star Wars na 50-lecie, Harry Potter, NINJAGO, Minecraft; 12 zdjęć w paczce): https://tylkoklocki.pl/artykuly/nowosci-lego-w-styczniu-2027-dla-fanow-filmow-i-gier-super-mario/ . Commit `2fca634`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2026-12-31 08:15 · RADAR · Kalendarz 2027 pod osobnym adresem — ZROBIONE, zmiana planu z 07:10
 
 **Marek: „zrób osobną stronę pod nowym adresem".** To unieważnia wpis z 07:10 (przepisanie tytułu starej strony na 2027) — **jutrzejszy przebieg NIE zmienia tytułu `/kalendarz-promocji-lego/`**. Stara strona zostaje jako zapis sezonu 2026 i jej tytuł „Kalendarz promocji LEGO 2026: wrzesień–grudzień" jest dla archiwum poprawny; to akurat zaleta tego wariantu, bo nic nie trzeba przepisywać.
