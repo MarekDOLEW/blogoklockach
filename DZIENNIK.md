@@ -464,6 +464,7 @@ Raport: `materialy/kontroler-2026-12-28.md` (PDF u Marka). Mail „Zadania bez w
 **Zrobić:** — potwierdzić deal w panelu (`deale_potwierdzone.json`), żeby oferta pokazała się na stronie — albo skorygować RRP 779,99, jeśli uznajemy go za nierynkowy; przy −74% w regularnym sklepie decyzja jest pilna, bo zapas może zejść w dni
 **Kto:** — Marek (decyzja, panel)
 ↻ 2026-12-25: okno 199 zł w ME zamknęło się po jednym dniu — karta wróciła na 309 zł; w zamian Allegro zeszło na 278 zł (−64%, nadal na sicie). Minimum 199 zł z 24.12 zostaje w ceny_baza.
+→ zamknięte 2026-12-31: Marek potwierdził deal w czacie Łowcy — wpis 43018 w `deale_potwierdzone.json` (279,94 Allegro), oferta przestaje być ukrywana. Tego samego dnia karta ME wróciła z ~280 na 578,90 zł (odczyt Firecrawl), więc cena ME skorygowana w danych; post wstrzymany do decyzji Marka, bo ofertę sklepową zastąpiła marketplace'owa.
 
 ## 2026-12-24 06:20 · RADAR · Do zrobienia
 

@@ -2,7 +2,7 @@
  "_meta": {
   "opis": "Oferty poniżej 50% POTWIERDZONEJ ceny katalogowej (rrp_potwierdzone.json), które człowiek sprawdził w sklepie i uznał za prawdziwe. Bez wpisu tutaj taka oferta nie wchodzi do tabel cen, meta/JSON-LD ani deali (src/lib/oferty.js → podejrzanyRynek). Wpis obowiązuje, dopóki cena w feedzie nie spadnie poniżej potwierdzonej kwoty — niższa cena wymaga ponownego sprawdzenia. Sekcja 'odrzucone' (od 17.09.2026): werdykty „fałsz\" po sprawdzeniu — oferta zostaje ukryta jak każda niepotwierdzona, a podejrzany-rynek-mail.mjs przestaje o nią pytać; niższa cena niż oceniona wraca do maila.",
   "regula": "kontrola-rrp.mjs, sekcja „Test rynkowy” pokazuje kandydatów; po sprawdzeniu w przeglądarce dopisz numer z ceną, sklepem, datą i kto sprawdził. Append-only.",
-  "zaktualizowano": "2026-11-16"
+  "zaktualizowano": "2026-12-31"
  },
  "potwierdzone": {
   "60339": {
@@ -53,6 +53,13 @@
    "data": "2026-11-16",
    "kto": "Marek",
    "uwagi": "Wesołe roślinki z kodem black-weeks5 (x-kom, do 22.11) przy RRP 81,99 — cena z mailingu SalesMasters i z karty x-komu po 10:00 16.11"
+  },
+  "43018": {
+   "cena": 279.94,
+   "sklep": "allegro",
+   "data": "2026-12-31",
+   "kto": "Marek",
+   "uwagi": "Lionel Messi — cieszynka przy RRP 779,99: rynek od tygodni gra 270–310 zł, minimum 199 zł (ME, 24.12). Marek potwierdził deal w czacie Łowcy 31.12. Tego samego dnia karta ME wróciła z ~280 na 578,90 (odczyt Firecrawl 31.12), więc potwierdzenie obejmuje bieżące oferty ~280 zł (Allegro 279,94); cena niższa niż 279,94 wraca do maila."
   }
  },
  "odrzucone": {
