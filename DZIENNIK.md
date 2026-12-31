@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-31 09:03 · CODE · katalog.json: 144 puste ceny katalogowe uzupełnione
+
+Decyzja Marka 30.12. Skąd wzrost pustych z 44 do 144: zaciąg LEGO.pl w sesji Radaru 24.12 (fb5dae7) dopisał 101 cen do `rrp_potwierdzone.json`, ale nie przepisał ich do `katalog.json` (99 z nich wpadło do licznika); 144. pozycja to 71054 (16,79 zł w sety.json od 20.12, karta LEGO.pl). Strona tego nie odczuwała, bo `cenaKatalogowaSetu()` czyta rejestr przed katalogiem. `node scripts/kontrola-rrp.mjs --napraw`: 0 rozbieżnych, 144 uzupełnione (`null` → cena ze źródła zweryfikowanego, bez zmian formatu); wpisy z ceną 4956 → 5100, liczba wpisów 10346 bez zmian. kontrola-rrp kończy się teraz kodem 0.
+
 ## 2026-12-31 06:40 · RADAR · Decyzja Marka: kalendarz przełączamy na styczeń
 
 **Marek: „Tak, przełącz".** Zapisuję, bo przebieg Radaru 1 stycznia ma to wykonać, a kontener między przebiegami bywa odtwarzany.
