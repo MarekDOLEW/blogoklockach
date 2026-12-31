@@ -170,6 +170,22 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2026-12-31 08:15 · RADAR · Kalendarz 2027 pod osobnym adresem — ZROBIONE, zmiana planu z 07:10
+
+**Marek: „zrób osobną stronę pod nowym adresem".** To unieważnia wpis z 07:10 (przepisanie tytułu starej strony na 2027) — **jutrzejszy przebieg NIE zmienia tytułu `/kalendarz-promocji-lego/`**. Stara strona zostaje jako zapis sezonu 2026 i jej tytuł „Kalendarz promocji LEGO 2026: wrzesień–grudzień" jest dla archiwum poprawny; to akurat zaleta tego wariantu, bo nic nie trzeba przepisywać.
+
+**Zrobione dziś:**
+- nowa strona **`/kalendarz-promocji-lego-2027/`** (110 linii): lead z odesłaniem do archiwum 2026, sekcja „Co trwa teraz i co dalej" z trzema styczniowymi oknami, `#styczen` z tabelą trzech upominków (50029 bez progu, 50038 od 160 euro, 50028 na 21–31.01 od 70 euro — wszystkie jako **doniesienie**), `#styczen-premiery` (ponad 160 premier, Star Wars na 50-lecie, modular 11391), `#styczen-wydarzenia` (13–14.01, Ferrari F80, przewidywane) oraz `#jak-kupowac` z trzema zasadami wyniesionymi z sezonu 2026;
+- własne FAQ nowej strony, w tym nowy wpis **„Czy próg gratisu podany w zapowiedzi jest tym, który zastanę w koszyku?"** — bo to najmocniejsza rzecz, jakiej nauczył nas grudzień, i nie było jej w FAQ 2026;
+- Black Friday 2027 policzony regułą czwartego czwartku: **26.11.2027**, Cyber Monday **29.11.2027** (reguła sprawdzona na znanych datach 2026);
+- na starej stronie: **wskaźnik na nową tuż pod leadem** (ważny, bo do `/kalendarz-promocji-lego/` linkuje **35 tekstów w serwisie** i te linki dalej prowadzą do archiwum) oraz sekcja `#grudzien-styczen` zamieniona w jednoakapitowe odesłanie — tabela trzech upominków **nie jest duplikowana**, żyje tylko na stronie 2027.
+
+**Czego jutrzejszy przebieg jeszcze dopilnuje:** statusów trzech grudniowych akcji na „zakończone" (dziś trwają do 23:59) oraz pierwszego sprawdzenia regulaminu LEGO.pl pod kątem styczniowych upominków — jeśli wejdą do „Zasad i warunków", tabela na stronie 2027 przechodzi z „doniesienia" na „potwierdzone".
+
+**Do obserwacji, nie do zrobienia.** Przy tym wariancie generyczna fraza „kalendarz promocji LEGO" dalej celuje w adres z treścią 2026, a nowa strona startuje bez historii. 35 linków wewnętrznych też prowadzi do archiwum. Dlatego wskaźnik na górze starej strony jest tu elementem konstrukcji, a nie ozdobnikiem. Jeśli w lutym Search Console pokaże, że stara strona zbiera ruch na zapytania o bieżące promocje, najtańszą korektą jest przekierowanie wewnętrznych linków w tekstach na adres 2027 — numerów adresów nie ruszamy.
+**Kto:** — Code (wykonane), Marek (do wiadomości)
+
+
 ## 2026-12-31 09:03 · CODE · katalog.json: 144 puste ceny katalogowe uzupełnione
 
 Decyzja Marka 30.12. Skąd wzrost pustych z 44 do 144: zaciąg LEGO.pl w sesji Radaru 24.12 (fb5dae7) dopisał 101 cen do `rrp_potwierdzone.json`, ale nie przepisał ich do `katalog.json` (99 z nich wpadło do licznika); 144. pozycja to 71054 (16,79 zł w sety.json od 20.12, karta LEGO.pl). Strona tego nie odczuwała, bo `cenaKatalogowaSetu()` czyta rejestr przed katalogiem. `node scripts/kontrola-rrp.mjs --napraw`: 0 rozbieżnych, 144 uzupełnione (`null` → cena ze źródła zweryfikowanego, bez zmian formatu); wpisy z ceną 4956 → 5100, liczba wpisów 10346 bez zmian. kontrola-rrp kończy się teraz kodem 0.

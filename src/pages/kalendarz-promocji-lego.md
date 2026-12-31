@@ -16,6 +16,11 @@ faq:
     a: "Nie łączą się, ale uwaga na uproszczenie: punkty Insiders to faktycznie wyłącznie sklep LEGO, natomiast gratisy progowe potrafią zrobić i sklepy zewnętrzne – 7 października 2026 Media Expert dawał 43018 Lionel Messi – cieszynka do zakupów od 2500 zł. Sklepy zewnętrzne (Media Expert, Empik, al.to, Amazon, Allegro) konkurują przede wszystkim ceną, często niższą niż katalogowa nawet poza promocjami LEGO.com. Licząc, co się bardziej opłaca, pamiętaj o jednym: wartość gratisu podaje się w cenie katalogowej, a nie w tej, za którą faktycznie chodzi on na rynku. Tamten Messi ma w cenniku 779,99 zł, ale w dniu promocji dało się go kupić od około 400 zł – i to ta druga kwota jest prawdziwą korzyścią z progu."
 ---
 
+**Szukasz promocji na teraz? Ten kalendarz zamyka rok 2026 — bieżące akcje prowadzimy w
+[kalendarzu promocji LEGO 2027](/kalendarz-promocji-lego-2027/).** Ta strona zostaje jako zapis
+sezonu wrzesień–grudzień 2026: wszystkie okna z datami, progami i warunkami z regulaminów, razem
+z tym, co się w nich zmieniło w trakcie trwania akcji.
+
 Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z datami, progami kwotowymi i naszą oceną, czy warto czekać. **Kalendarz aktualizujemy przy każdej potwierdzonej zmianie** (datę widzisz nad tytułem).
 
 <h2 id="teraz">Co trwa teraz i co dalej</h2>
@@ -885,32 +890,12 @@ je LEGO — progi gratisów poszły 625 → 330 → 625 zł, a termin Roku Kozy 
 tygodnie. Przy takiej zmienności zasada jest prosta: **regulamin sprawdzasz w dniu zakupu, nie
 tydzień wcześniej.**
 
-<h3 id="grudzien-styczen">Styczeń 2027: trzy upominki już w danych, polskich progów jeszcze nie ma</h3>
+<h3 id="grudzien-styczen">Styczeń 2027: osobny kalendarz</h3>
 
-Styczeń zaczyna się od największej fali premier w roku – LEGO wprowadza zwykle ponad sto pięćdziesiąt
-zestawów naraz – i od razu z trzema upominkami progowymi. Wszystkie trzy mamy już w danych, ale
-**żaden nie ma jeszcze polskiego regulaminu**, więc podajemy to, co wiadomo, i oznaczamy, skąd:
-
-| Upominek | Warunek wg źródła | Termin | Status |
-|---|---|---|---|
-| [50029 Kasa biletowa](/zestaw/50029/) (237 elementów, 18+) | zakup [11391 Wieży zegarowej](/zestaw/11391/), **bez progu kwotowego** | od 1.01 | <span class="status status--maybe">doniesienie</span> |
-| [50038 Papużki na kwitnącej gałązce](/zestaw/50038/) | próg zamówienia **160 euro** w strefie euro, polskiej kwoty brak | od 1.01 | <span class="status status--maybe">doniesienie</span> |
-| [50028 Rok Kozy](/zestaw/50028/) (168 elementów, 8+) | próg zamówienia **70 euro** w strefie euro, polskiej kwoty brak | **21–31.01** | <span class="status status--maybe">doniesienie</span> |
-
-**Dlaczego wszystkie trzy są doniesieniem, a nie potwierdzeniem.** Dane pochodzą z katalogów i serwisów
-branżowych, a nie z regulaminu LEGO.pl – a grudzień pokazał, ile to warte: próg upominku zmieniał się
-w tym miesiącu cztery razy (330 → 625 → 705 → 625 zł), a Rok Kozy, o którym serwisy pisały jako o akcji
-„tuż po świętach", przesunął się ostatecznie **o cztery tygodnie**, bo LEGO pomyliło się we własnym
-komunikacie. Progi w euro nie przeliczają się też wprost na złote: grudniowe 705 zł to nie jest żadna
-okrągła kwota, tylko wynik kursu — a i ona potrafi się zmienić w trakcie trwania akcji. Wpiszemy tu konkretne warunki, gdy staną w sekcji „Zasady i warunki"
-na stronie promocji LEGO.pl – tak samo jak robiliśmy to przez cały ten kalendarz.
-
-**A co z poświąteczną przeceną?** Krąży opinia, że najgłębsze rabaty na wycofywane zestawy przychodzą
-dopiero po świętach. Możliwe, ale **nie mamy na to własnych danych** – notowania cen zbieramy od
-sierpnia 2026, więc nie widzieliśmy jeszcze ani jednego stycznia. Pierwszy sygnał jest raczej
-przeciwny: [grudniowa wyprzedaż](#grudzien-wyprzedaz) nie pogłębia rabatów, tylko traci pozycje –
-najgłębszy próg stopniał z 34 zestawów do 16 w trzy dni. Zamiast powtarzać cudzą obserwację,
-sprawdzimy styczeń na własnych notowaniach i dopiszemy tu wynik.
+Styczniowe akcje — trzy upominki progowe, ponad 160 premier i „Zbuduj i Zabierz" z Ferrari F80 —
+prowadzimy już w [kalendarzu promocji LEGO 2027](/kalendarz-promocji-lego-2027/#styczen).
+Tam też trafi wynik sprawdzenia, czy poświąteczne przeceny wycofywanych zestawów naprawdę są
+głębsze: notowania cen zbieramy od sierpnia 2026, więc stycznia jeszcze nie widzieliśmy.
 
 Jeśli szukasz konkretnych pomysłów na prezent, zajrzyj do naszych [prezentowników](/prezentowniki/).
 
