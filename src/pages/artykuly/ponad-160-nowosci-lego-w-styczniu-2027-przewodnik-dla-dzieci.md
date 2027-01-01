@@ -4,6 +4,7 @@ title: "Ponad 160 nowości LEGO w styczniu 2027 – przewodnik dla dzieci i rodz
 opis: "Ponad 160 nowości LEGO na styczeń 2027. Część 1 przewodnika: DUPLO, City, Friends, Disney, Creator i nowe Cutelings – ceny i co wybrać dla dziecka."
 seo_tytul: "Nowości LEGO styczeń 2027 – przewodnik dla dzieci"
 data: "2026-12-30"
+zaktualizowano: "2027-01-01"
 kategoria: "Premiery"
 cykl: "Przewodnik po nowościach LEGO – styczeń 2027"
 czesc: 1
@@ -14,7 +15,7 @@ zestawy: ["60535", "60536", "42719", "11096", "34101", "11093", "43314", "43340"
 
 Styczeń 2027 przynosi jedną z największych fal nowości w historii LEGO: ponad 160 zestawów z ponad 20 serii. Prawie wszystkie trafią do sprzedaży 1 stycznia 2027, a cztery duże modele dla dorosłych – Wieża zegarowa, plakat „Nowej nadziei”, Ferrari F80 i Dzika orchidea – 4 stycznia, przy czym członkowie programu LEGO Insiders mogą je kupić już 1 stycznia. Ta fala to nie tylko liczba. Pojawia się zupełnie nowa seria Cutelings, Super Mario zaczyna od nowa z klasycznymi minifigurkami zamiast elektronicznych figurek, a trzy serie świętują jubileusze: 50 lat „Gwiezdnych wojen”, 20 lat budynków modułowych i 10 lat BrickHeadz.
 
-Przewodnik dzielimy na trzy części według odbiorców. Ta pierwsza dotyczy dzieci od półtora roku do mniej więcej dziesięciu lat i ich rodziców: DUPLO, City, Friends, Disney, Creator 3 w 1, Classic, Koci Domek Gabi, Spidey i nowe Cutelings. Kolejne części opiszą zestawy dla fanów filmów, seriali i gier oraz modele dla dorosłych kolekcjonerów.
+Przewodnik dzielimy na trzy części według odbiorców. Ta pierwsza dotyczy dzieci od półtora roku do mniej więcej dziesięciu lat i ich rodziców: DUPLO, City, Friends, Disney, Creator 3 w 1, Classic, Koci Domek Gabi, Spidey i nowe Cutelings. Kolejne części opisują [zestawy dla fanów filmów, seriali i gier](/artykuly/nowosci-lego-w-styczniu-2027-dla-fanow-filmow-i-gier-super-mario/) oraz [modele dla dorosłych kolekcjonerów](/artykuly/nowosci-lego-w-styczniu-2027-dla-doroslych-wieza-zegarowa-na-20-lecie/).
 
 ![Chłopiec bawi się zestawem LEGO City 60535 Modułowy posterunek policji z radiowozem, helikopterem złodziejaszka i policyjnym dronem](/zdjecia/artykuly/ponad-160-nowosci-lego-w-styczniu-2027-przewodnik-dla-dzieci/1.webp)
 ## Cała styczniowa fala w liczbach
@@ -187,6 +188,6 @@ Creator 3 w 1 dostaje dziesięć zestawów, a wiele z nich pasuje do podobnego, 
 
 Dla malucha do 3 lat najwięcej zabawy daje 11096 Dzikie zwierzęta z młodymi, a gdy budżet jest mniejszy – lotnisko lub bolidy DUPLO za 84,99 zł. Przedszkolak ucieszy się z Gabi, Spidey'ego albo małych zestawów Disney, a jeśli lubi zwierzaki – z Magicznego zamku dla kotów i psów. Dla dziecka w wieku 7–10 lat najmocniejsze są dwa duże zestawy City: modułowy posterunek, jeśli liczy się zabawa w scenki, i elektryczny pociąg, jeśli dziecko interesuje się koleją. Fanom Friends najwięcej możliwości daje galeria handlowa, a twórczym dzieciom – szkoła sztuki. Cutelings to raczej drobny prezent dla miłośnika uroczych postaci niż zestaw do długiego budowania. Kto nie zna jeszcze zainteresowań dziecka, najmniej ryzykuje z Creator 3 w 1.
 
-W kolejnych częściach przewodnika opiszemy nowości dla fanów „Gwiezdnych wojen”, Harry'ego Pottera, Marvela, NINJAGO, Minecrafta i odnowionego Super Mario, a na koniec modele dla dorosłych z Wieżą zegarową na czele.
+W [drugiej części przewodnika](/artykuly/nowosci-lego-w-styczniu-2027-dla-fanow-filmow-i-gier-super-mario/) opisujemy nowości dla fanów „Gwiezdnych wojen”, Harry'ego Pottera, Marvela, NINJAGO, Minecrafta i odnowionego Super Mario, a w [trzeciej](/artykuly/nowosci-lego-w-styczniu-2027-dla-doroslych-wieza-zegarowa-na-20-lecie/) modele dla dorosłych z Wieżą zegarową na czele.
 
 Zdjęcia: © The LEGO Group.

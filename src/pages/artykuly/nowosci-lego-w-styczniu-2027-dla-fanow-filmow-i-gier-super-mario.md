@@ -4,6 +4,7 @@ title: "Nowości LEGO w styczniu 2027 dla fanów filmów i gier – Super Mario 
 opis: "Nowości LEGO na styczeń 2027 dla fanów filmów i gier: Super Mario z minifigurkami, Star Wars na 50-lecie, Harry Potter, NINJAGO, Minecraft. Ceny i wybór."
 seo_tytul: "Nowości LEGO styczeń 2027 – licencje i gry"
 data: "2026-12-31"
+zaktualizowano: "2027-01-01"
 kategoria: "Premiery"
 cykl: "Przewodnik po nowościach LEGO – styczeń 2027"
 czesc: 2
@@ -162,6 +163,6 @@ Jedynym styczniowym Speed Champions jest 77280 Supersamochód sportowy Lamborghi
 
 Jeśli dziecko zna gry Nintendo, styczeń to najlepszy moment na wejście w Super Mario. Seria startuje od nowa i nie wymaga już elektronicznej figurki, a zamek Bowsera jest jej najmocniejszym zestawem. Fanom „Gwiezdnych wojen” w wieku szkolnym najwięcej daje Pojedynek na Bespinie, a małe zestawy jubileuszowe lepiej kupować dla minifigurek. Fan Harry'ego Pottera, który ogląda serial, ucieszy się z Ekspresu do Hogwartu, a ten, który zna filmy, z zimowego zamku. W NINJAGO najpewniejszym wyborem jest Perła Przeznaczenia, a w Minecrafcie zamek z turniejem rycerskim. Dla dziecka zainteresowanego nauką warto sięgnąć po Układ Słoneczny Technic.
 
-W ostatniej części przewodnika opiszemy modele dla dorosłych kolekcjonerów: Wieżę zegarową na 20-lecie budynków modułowych, plakat „Nowej nadziei”, Ferrari F80, nowe Botanicals i zestawy na Święto Wiosny.
+W [ostatniej części przewodnika](/artykuly/nowosci-lego-w-styczniu-2027-dla-doroslych-wieza-zegarowa-na-20-lecie/) opisujemy modele dla dorosłych kolekcjonerów: Wieżę zegarową na 20-lecie budynków modułowych, plakat „Nowej nadziei”, Ferrari F80, nowe Botanicals i zestawy na Święto Wiosny.
 
 Zdjęcia: © The LEGO Group.
