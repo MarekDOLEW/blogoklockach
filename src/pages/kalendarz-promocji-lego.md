@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2026: wrzesień–grudzień"
 opis: "Wszystkie promocje LEGO do końca 2026 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 27.11. Aktualizujemy przy każdej nowej promocji."
 data: "2026-08-17"
-zaktualizowano: "2026-12-31"
+zaktualizowano: "2027-01-01"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -31,7 +31,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">21–22.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-insiders"><b>Weekend Insiders: dwa gratisy, kod INSIDERS10 i podwójne punkty</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, kod INSIDERS10 (–10%) dla zapisujących się do programu; okno zamknęło się 22.11 o 23:59, oba gratisy mają wrócić przy Black Friday</a></li>
 <li><span class="okna__data">9–20.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-40906"><b>40906 Restauracje świata: Japonia</b> (wycena 84,99 zł) – zakupy co najmniej 745 zł, <b>wymagane Insiders</b>, wyłącznie online; LEGO wydłużyło to okno z 15 na 20 listopada i <b>zamknęło je 20.11</b></a></li>
 <li><span class="okna__data">9–15.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-40906"><b>Dwa polybagi na LEGO.pl</b> – 30720 Urodzinowa potańcówka Arielki i Florka przy zakupach Disney od 165 zł i 30762 Batman z retro gry wideo przy zakupach DC lub Batman od 165 zł; okno zamknęło się 15.11</a></li>
-<li><span class="okna__data">od 11.11</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#smyk-poduszka"><b>Smyk: poduszka-maskotka za 1 zł</b> – do jednego zestawu LEGO od 359 zł; terminu zakończenia Smyk nie podaje</a></li>
+<li><span class="okna__data">od 11.11</span><span class="status status--maybe">nie wiadomo</span><a class="okna__opis" href="#smyk-poduszka"><b>Smyk: poduszka-maskotka za 1 zł</b> – do jednego zestawu LEGO od 359 zł; terminu zakończenia Smyk nie podaje</a></li>
 <li><span class="okna__data">1–20.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-40906"><b>40898 Wenecka taksówka wodna</b> – upominek do zakupu 11388 Wenecka okolica; LEGO wydłużyło to okno z 8 na 20 listopada i <b>zamknęło je 20.11</b></a></li>
 <li><span class="okna__data">28.10–8.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-40889"><b>Dwa gratisy progowe na LEGO.pl</b> – 40889 Buduj, maluj i baw się! (wycena 81,99 zł) od 540 zł i 30727 Minimodel TIE Advanced z serii Star Wars od 165 zł; okno zamknęło się 8.11</a></li>
 <li><span class="okna__data">20–27.10</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#pazdziernik-kumulacja"><b>Trzy gratisy naraz na LEGO.pl</b> – 30717 od 165 zł, 40916 Kwiatowa ramka od 625 zł i 40765 Ośrodek szkoleniowy na Kamino od 670 zł w zestawach Star Wars; okno minęło 27.10</a></li>
@@ -46,7 +46,7 @@ Wszystkie znane promocje i wydarzenia LEGO od września do grudnia 2026 – z da
 <li><span class="okna__data">18–19.11</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem tramwaju</b> – listopadowy odpowiednik wrześniowej akcji, 15:00–17:00 w salonach, ograniczona liczba sztuk</a></li>
 <li><span class="okna__data">30.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Cyber Monday — koniec tygodnia Black Friday</b> – dwa polybagi przy zakupach od 210 zł (30719 wymagał Insiders, 30718 nie) i 40888 do zakupu obejmującego 21375 Godzillę; cały tydzień BF/CM zamknął się 30.11 o północy</a></li>
 <li><span class="okna__data">27–29.11</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#listopad-bf"><b>Dwa gratisy progowe Black Friday</b> – 40914 Szafa grająca retro od 1070 zł i 40918 Zimowa śnieżna kula od 705 zł, bez wymogu Insiders; okno zamknęło się 29.11, dzień przed końcem tygodnia BF</a></li>
-<li><span class="okna__data">grudzień</span><span class="status status--trwa">trwa</span><a class="okna__opis" href="#grudzien"><b>Wyprzedaż do −50%, podwójne punkty na 18 zestawów i gratis od 625 zł — wszystko kończy się 31.12</b> – przecena straciła przez tydzień 43% zestawów i 71% rabatów −50%, a próg upominku LEGO obniżyło w trakcie akcji z 705 na 625 zł</a></li>
+<li><span class="okna__data">grudzień</span><span class="status status--stop">zamknięte</span><a class="okna__opis" href="#grudzien"><b>Wyprzedaż do −50%, podwójne punkty na 18 zestawów i gratis od 625 zł — wszystko kończy się 31.12</b> – przecena straciła przez tydzień 43% zestawów i 71% rabatów −50%, a próg upominku LEGO obniżyło w trakcie akcji z 705 na 625 zł</a></li>
 </ul>
 
 <span class="status status--ok">potwierdzone</span> to termin oficjalnie ogłoszony, <span class="status status--maybe">przewidywane</span> – powtarzalny wzorzec z poprzednich lat, data może się przesunąć.
@@ -636,7 +636,12 @@ Uwaga na pseudopromocje: część sklepów podnosi ceny przed BF, żeby „rabat
 
 **Praktyczna rada:** listę prezentów ułóż **przed** Black Friday – z [prezentowników](/prezentowniki/) albo [stron serii](/serie/) – i w dniu promocji tylko porównuj ceny z tabel na podstronach zestawów, zamiast wybierać w biegu.
 
-<h3 id="smyk-poduszka">Smyk: poduszka-maskotka za złotówkę do zestawu od 359 zł <span class="status status--trwa">trwa</span></h3>
+<h3 id="smyk-poduszka">Smyk: poduszka-maskotka za złotówkę do zestawu od 359 zł <span class="status status--maybe">nie wiadomo</span></h3>
+
+**Stan na 1 stycznia 2027: nie wiemy, czy ta akcja jeszcze trwa.** Smyk nigdy nie podał daty
+zakończenia, a my zamykamy ten kalendarz razem z sezonem 2026, więc przestajemy ją śledzić. Nie
+piszemy „zakończona", bo tego nie sprawdziliśmy — jeśli planujesz z niej skorzystać, sprawdź
+warunki w samym Smyku.
 
 Pierwsza w tym sezonie akcja progowa sklepu zewnętrznego, którą potwierdziliśmy u źródła.
 Smyk pisze na swojej stronie promocji: „Kup zestaw LEGO za min. 359 zł i odbierz miękką
@@ -656,7 +661,7 @@ odwieżyliśmy 12 listopada). Jeśli i tak kupujesz w Smyku zestaw z tej półki
 poduszkę dodaj; jeśli ten sam zestaw jest taniej w innym sklepie, policz różnicę,
 zanim dopłacisz.
 
-<h2 id="grudzien">Grudzień: 304 wycofania, wyprzedaż do −50%, podwójne punkty i gratis — wszystko kończy się 31.12 <span class="status status--trwa">ostatni dzień</span></h2>
+<h2 id="grudzien">Grudzień: 304 wycofania, wyprzedaż do −50%, podwójne punkty i gratis — wszystko skończyło się 31.12 <span class="status status--stop">zamknięte</span></h2>
 
 **Tydzień Black Friday jest zamknięty i to zmienia zasadę zakupową na ten miesiąc.**
 Przez listopad sensowna rada brzmiała „poczekaj do końca miesiąca". Teraz jest odwrotnie: największe
@@ -686,7 +691,7 @@ To jest najważniejsza liczba grudnia i nie ma nic wspólnego z promocjami. Na [
 
 Wyjątkiem są zestawy w dystrybucji wyłącznie LEGO.com, oznaczone u nas jako [ekskluzywne](/ekskluzywne/). Tam po końcu produkcji nie ma dokąd pójść i zostaje rynek wtórny, zwykle drożej.
 
-<h3 id="grudzien-punkty">Gratis od 625 zł do 24 grudnia — i dlaczego tańsze okno już minęło <span class="status status--trwa">trwa</span></h3>
+<h3 id="grudzien-punkty">Gratis od 625 zł do 24 grudnia — i dlaczego tańsze okno już minęło <span class="status status--ok">zakończone</span></h3>
 
 **17 grudnia LEGO znowu wymieniło akcję, a próg wrócił do 625 zł.** Z regulaminu na stronie promocji LEGO.com, sprawdzonego dziś rano:
 
@@ -729,7 +734,7 @@ Dla porządku: tak wyglądały poprzednie okna tego roku i to z nich wynikał ry
 
 Grudzień potwierdza wzorzec z tej tabeli: LEGO ogłasza takie akcje **z dnia na dzień** i zmienia progi w locie – 625 zł przez pierwszy tydzień, 330 zł przez drugi. Dlatego nie warto planować zakupu pod próg zapowiadany przez serwisy fanowskie; warto mieć gotową listę i sprawdzić regulamin w dniu zakupu.
 
-<h3 id="grudzien-wyprzedaz">Wyprzedaż na LEGO.pl 24–31.12: do −50%, ale pula się kurczy z dnia na dzień <span class="status status--trwa">trwa</span></h3>
+<h3 id="grudzien-wyprzedaz">Wyprzedaż na LEGO.pl 24–31.12: do −50%, ale pula kurczyła się z dnia na dzień <span class="status status--ok">zakończone</span></h3>
 
 Pierwsza i jedyna przecena LEGO.pl w tym miesiącu. Z regulaminu: trwa **od 24 do 31 grudnia
 2026 albo do wyczerpania zapasów** — i to drugie zastrzeżenie jest tu ważniejsze od daty.
@@ -773,7 +778,7 @@ jest tańszy od wyprzedażowej ceny LEGO.pl — przy mniejszych pozycjach zdarza
 Pełną listę okazji z pierwszego dnia akcji, z cenami przed obniżką i po niej, rozpisaliśmy
 w [osobnym tekście](/artykuly/wyprzedaz-na-lego-pl-do-31-grudnia-114-zestawow-taniej-o-20-50-zamek/).
 
-<h3 id="grudzien-gratis-705">Gratis do 31.12: próg spadł z 705 na 625 zł w trakcie akcji <span class="status status--trwa">ostatni dzień</span></h3>
+<h3 id="grudzien-gratis-705">Gratis do 31.12: próg spadł z 705 na 625 zł w trakcie akcji <span class="status status--ok">zakończone</span></h3>
 
 Po gratisie [40778](#grudzien-punkty), który skończył się w Wigilię, LEGO dołożyło kolejny — i znowu
 nie jest to nowy zestaw. Ze strony promocji LEGO.pl, sprawdzonej 27 grudnia rano:
@@ -806,7 +811,7 @@ przecena w sklepie zewnętrznym. Zasada się nie zmienia: gratis ma sens tylko w
 wydasz i tak. Wniosek na przyszły sezon jest inny i ważniejszy: **próg podany w zapowiedzi nie jest
 progiem, który zastaniesz w koszyku** — w grudniu zmienił się cztery razy, dwa razy w dół.
 
-<h3 id="grudzien-punkty-2">Podwójne punkty Insiders 26–31.12: osiemnaście zestawów, imiennie <span class="status status--ok">potwierdzone</span></h3>
+<h3 id="grudzien-punkty-2">Podwójne punkty Insiders 26–31.12: osiemnaście zestawów, imiennie <span class="status status--ok">zakończone</span></h3>
 
 Ostatnia akcja tego roku i jedyna, która dotyczy dużych zestawów. Z regulaminu na stronie
 promocji LEGO.pl, sprawdzonego 26 grudnia rano: **podwójne punkty Insiders obowiązują

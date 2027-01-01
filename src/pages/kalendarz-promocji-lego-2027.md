@@ -3,7 +3,7 @@ layout: ../layouts/Artykul.astro
 title: "Kalendarz promocji LEGO 2027: daty, progi i gratisy"
 opis: "Wszystkie promocje LEGO 2027 w jednym miejscu: daty, progi kwotowe, gratisy GWP i Black Friday 26.11. Aktualizujemy przy każdej potwierdzonej zmianie."
 data: "2026-12-31"
-zaktualizowano: "2026-12-31"
+zaktualizowano: "2027-01-01"
 kategoria: "Kalendarze"
 faq:
   - q: "Kiedy najlepiej kupować zestawy LEGO?"
@@ -24,7 +24,7 @@ zostawiamy go, bo pokazuje, ile warte bywają zapowiedzi, zanim staną w regulam
 <h2 id="teraz">Co trwa teraz i co dalej</h2>
 
 <ul class="okna">
-<li><span class="okna__data">od 1.01</span><span class="status status--maybe">doniesienie</span><a class="okna__opis" href="#styczen-gratisy"><b>Trzy upominki progowe na start roku</b> – 50029 Kasa biletowa do zakupu Wieży zegarowej 11391 (bez progu kwotowego), 50038 Papużki od 160 euro i 50028 Rok Kozy w oknie 21–31.01 od 70 euro; polskich progów LEGO jeszcze nie podało</a></li>
+<li><span class="okna__data">1–10.01</span><span class="status status--ok">potwierdzone</span><a class="okna__opis" href="#styczen-gratisy"><b>Gratis 50029 Kasa biletowa od 835 zł</b> – wbrew zapowiedziom nie jest dodatkiem do Wieży zegarowej, tylko zwykłym upominkiem progowym; 50038 Papużki 1 stycznia nie weszły do oferty, a 50028 Rok Kozy czeka na okno 21–31.01</a></li>
 <li><span class="okna__data">1.01</span><span class="status status--ok">potwierdzone</span><a class="okna__opis" href="#styczen-premiery"><b>Ponad 160 premier naraz</b> – największa fala roku, w tym siedem zestawów Star Wars na 50-lecie sagi i modular 11391 Wieża zegarowa na dwudziestolecie serii</a></li>
 <li><span class="okna__data">13–14.01</span><span class="status status--maybe">przewidywane</span><a class="okna__opis" href="#styczen-wydarzenia"><b>„Zbuduj i Zabierz" z mikromodelem Ferrari F80</b> – model składany na miejscu w salonach LEGO, w ograniczonej liczbie sztuk; termin z jednego polskiego serwisu branżowego, u LEGO niepotwierdzony</a></li>
 </ul>
@@ -36,25 +36,35 @@ zestaw, który właśnie wchodzi do sprzedaży, nie jest przeceniony z definicji
 miesiącu ugrać, siedzi w upominkach progowych i w cenach sklepów zewnętrznych, które od pierwszego
 dnia bywają niższe od katalogowych.
 
-<h3 id="styczen-gratisy">Trzy upominki progowe <span class="status status--maybe">doniesienie</span></h3>
+<h3 id="styczen-gratisy">Upominki progowe: jeden ruszył, jeden nie wszedł, jeden czeka <span class="status status--ok">potwierdzone</span></h3>
 
-Wszystkie trzy mamy w danych, ale **żaden nie ma jeszcze polskiego regulaminu**, więc podajemy to,
-co wiadomo, i oznaczamy, skąd:
+Pierwszy upominek roku już działa i **jego warunki znamy ze strony promocji LEGO.pl**, a nie
+z zapowiedzi. Pozostałe dwa czekają:
 
-| Upominek | Warunek wg źródła | Termin | Status |
+| Upominek | Warunek | Termin | Status |
 |---|---|---|---|
-| [50029 Kasa biletowa](/zestaw/50029/) (237 elementów, 18+) | zakup [11391 Wieży zegarowej](/zestaw/11391/), **bez progu kwotowego** | od 1.01 | <span class="status status--maybe">doniesienie</span> |
-| [50038 Papużki na kwitnącej gałązce](/zestaw/50038/) (409 elementów, 8+) | próg zamówienia **160 euro** w strefie euro, polskiej kwoty brak | od 1.01 | <span class="status status--maybe">doniesienie</span> |
+| [50029 Kasa biletowa](/zestaw/50029/) (237 elementów, 18+, wycena LEGO 104,99 zł) | zakupy LEGO za **ponad 835 zł** | **1–10.01** | <span class="status status--ok">potwierdzone</span> |
+| [50038 Papużki na kwitnącej gałązce](/zestaw/50038/) (409 elementów, 8+) | zapowiadany próg 160 euro w strefie euro — **akcja nie ruszyła 1 stycznia** | brak terminu | <span class="status status--maybe">doniesienie</span> |
 | [50028 Rok Kozy](/zestaw/50028/) (168 elementów, 8+) | próg zamówienia **70 euro** w strefie euro, polskiej kwoty brak | **21–31.01** | <span class="status status--maybe">doniesienie</span> |
 
-**Dlaczego wszystkie trzy są doniesieniem, a nie potwierdzeniem.** Dane pochodzą z katalogów
-i serwisów branżowych, a nie z sekcji „Zasady i warunki" na stronie promocji LEGO.pl. Grudzień 2026
-pokazał, ile to warte: próg upominku zmieniał się cztery razy (330 → 625 → 705 → 625 zł), raz już
-**w trakcie trwania akcji**, a gratis 50028 Rok Kozy, o którym serwisy pisały jako o akcji „tuż po
-świętach", przesunął się ostatecznie **o cztery tygodnie**, bo LEGO pomyliło się we własnym
-komunikacie. Progi w euro nie przeliczają się też wprost na złote – grudniowe „ponad 705 zł" to nie
-była żadna okrągła kwota, tylko wynik kursu. Wpiszemy tu konkretne warunki, gdy staną w regulaminie;
-sprawdzamy go codziennie rano.
+**Zapowiedzi rozminęły się z rzeczywistością — i to jest tu najważniejsza informacja.** Przed
+1 stycznia serwisy branżowe pisały, że 50029 Kasa biletowa będzie dodatkiem **wyłącznie do zakupu
+[11391 Wieży zegarowej](/zestaw/11391/) i bez progu kwotowego**. Strona promocji LEGO.pl, sprawdzona
+1 stycznia rano, mówi co innego: to **zwykły upominek progowy od 835 zł**, niezwiązany z żadnym
+konkretnym zestawem, w oknie **1–10 stycznia**. Zmieniła się więc i zasada, i długość akcji, i sama
+jej natura. Drugi zapowiadany upominek, [50038 Papużki](/zestaw/50038/), **1 stycznia w ogóle nie
+wszedł do oferty** i nowego terminu LEGO nie podało.
+
+To nie pierwszy raz: w grudniu 2026 próg upominku zmieniał się cztery razy (330 → 625 → 705 →
+625 zł), raz już **w trakcie trwania akcji**, a 50028 Rok Kozy przesunął się **o cztery tygodnie**,
+bo LEGO pomyliło się we własnym komunikacie. Progi w euro nie przeliczają się przy tym wprost na
+złote — 835 zł to nie jest okrągła kwota, tylko wynik kursu przy niemieckich 200 euro.
+
+**Czego strona promocji nie mówi, a niemiecki serwis branżowy twierdzi:** że z progu wyłączone są
+[75467 Nowa nadzieja](/zestaw/75467/) i [42248 Ferrari F80](/zestaw/42248/), a upominek przysługuje
+raz na gospodarstwo domowe. W polskiej sekcji „Zasady i warunki" nie ma dziś ani słowa o tej akcji —
+jest tam wyłącznie stała oferta bezpłatnej dostawy — więc te dwa zastrzeżenia traktujemy jako
+doniesienie i radzimy sprawdzić naliczenie upominku w koszyku przed złożeniem zamówienia.
 
 **Rok Kozy wyprzedza samo święto.** Chiński Nowy Rok zaczyna się 17 lutego 2027, a okno upominku
 kończy się 31 stycznia – akcja jest więc trzy tygodnie przed świętem, które upamiętnia.

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "opis": "Baza znanych publikacji konkurencji - Radar Konkurencji (blog o klockach LEGO)",
-  "ostatnia_aktualizacja": "2026-12-31",
-  "przebieg": "scheduled 2026-12-31 05:53",
+  "ostatnia_aktualizacja": "2027-01-01",
+  "przebieg": "scheduled 2027-01-01 05:53",
   "monitorowane_serwisy": [
    "fanklockow.pl",
    "faniklockow.pl",
@@ -10,9 +10,9 @@
    "promoklocki.pl",
    "klockoradar.pl"
   ],
-  "liczba_wpisow": 564,
+  "liczba_wpisow": 570,
   "dostep": "fanklockow.pl i faniklockow.pl: dziala curl -A '<UA przegladarki>' https://<serwis>/feed/ - RSS to podstawowe i jedyne rzetelne zrodlo ich kadencji (strony glowne pokazuja wycinek). promoklocki.pl i zklockow.pl: curl i WebFetch dostaja 403 (challenge Cloudflare) - to sie nie zmienilo. ALE 03.10.2026 OBA SERWISY WESZLY FIRECRAWLEM: HTTP 200 przez mcp firecrawl_scrape z proxy 'basic' (zklockow.pl strona glowna - lista produktow i pelne menu sekcji; promoklocki.pl - format 'links' daje kategorie i karty produktow za 1 kredyt, format 'json' za 5). Wczesniejszy zapis, ze dla tych dwoch serwisow 'jedynym zrodlem pozostaje WebSearch', JEST NIEPRAWDZIWY i zostal wycofany - WebSearch byl obejsciem z czasow, gdy nie probowalismy Firecrawla. Monitoring strukturalny tych serwisow robimy teraz Firecrawlem. Nadal NIE DZIALAJA (nie powtarzac): WebFetch (403), headless Chromium/Playwright przez proxy sesji (ERR_CONNECTION_RESET).",
-  "obserwacje_biezace": "2026-12-31 (Radar): ZNALEZIONE U ZRODLA, nie u konkurencji - LEGO OBNIZYLO PROG GRATISU W TRAKCIE AKCJI. 27.12 kafelek upominku 40776 zadal 'ponad 705 zl', dzis rano przy tym samym upominku i tej samej dacie konca stoi 'ponad 625 zl'. To czwarta zmiana progu w grudniu (330 -> 625 -> 705 -> 625) i druga w dol. Kalendarz poprawiony w osmiu miejscach, z wnioskiem na przyszly sezon: prog podany w zapowiedzi nie jest progiem, ktory zastaniesz w koszyku. Przeliczenie wartosci upominku tez zmienione: 109,99 zl to przy nowym progu okolo 18% jego wartosci. WYPRZEDAZ ZAMKNIETA, osmy i ostatni odczyt: 105 pozycji, 64 zestawy, 11 po -50%. Bilans calej akcji: ubylo 44% zestawow, ale 68% rabatow -50%. Niespodzianka w ostatnim odczycie: rabatow -50% jest 11, czyli o JEDEN WIECEJ niz wczoraj - pula nie topnieje monotonicznie, zestawy potrafia do niej wrocic. Dopisane do kalendarza, bo to psuje proste 'im pozniej, tym mniej'. Z WCZORAJSZEGO ZGLOSZENIA: linki sklepow dla styczniowej fali CZESCIOWO ZALATANE - zrzuty Empiku i x-komu poszly wczoraj (commit f3ccd3d: 5015 cen Empiku, 382 x-komu) i pokrycie styczniowych 152 zestawow wzroslo z 5/152 do 133/152 dla Empiku i z 0/152 do 94/152 dla x-komu. SMYK NADAL 0/152 - to jedyny sklep bez pokrycia na jutrzejsza premiere, bo jego mapa adresow pochodzi z jednorazowego zrzutu katalogu i nowosci same do niej nie wchodza. 43058 nadal bez ceny. LUKI W REJESTRZE PRZECIEKOW, obie z aktualizacji fanklockow z 30.12: (1) ICONS nie ma ani jednej pozycji F1 na 2027, a oni zapowiadaja historyczny bolid - przy naszym szerokim pokryciu F1 (Speed Champions 77267-77277, City, Editions) to wyrwa akurat w serii dla doroslego kolekcjonera; (2) marzec 2027 w Editions mamy tylko jako dwa bolidy, bez zapowiadanej fali pilkarskiej. Obie do weryfikacji u zrodla branzowego przez Scouta, nie do przepisania z ich tabeli. zklockow osmy dzien bez nowosci; promoklocki bez zmian - caly grudzien bez zmiany struktury poza zniknieciem tagu kalendarza adwentowego 25.12."
+  "obserwacje_biezace": "2027-01-01 (Radar): pierwszy dzien nowego kalendarza i od razu dowod, po co czekamy z tabela do regulaminu. Zapowiedzi mowily, ze 50029 Kasa biletowa bedzie dodatkiem WYLACZNIE do zakupu 11391 Wiezy zegarowej i BEZ progu kwotowego. Strona promocji LEGO.pl, sprawdzona 1.01 rano, mowi co innego: to zwykly upominek progowy od PONAD 835 ZL, niezwiazany z zadnym konkretnym zestawem, w oknie 1-10 stycznia, wyceniony na 104,99 zl. Zmienila sie zasada, dlugosc akcji i sama jej natura. Drugi zapowiadany upominek, 50038 Papuzki, 1 stycznia w ogole nie wszedl do oferty i terminu brak. Trzeci, 50028 Rok Kozy, dalej czeka na okno 21-31.01 i zostaje doniesieniem. Tabela na /kalendarz-promocji-lego-2027/ przepisana: 50029 z doniesienia na POTWIERDZONE z polska kwota, 50038 na 'akcja nie ruszyla', plus akapit o tym, czym konkretnie zapowiedzi sie rozminely z rzeczywistoscia. Wylaczenia 75467 i 42248 oraz limit jeden na gospodarstwo podaje StoneWars; polska sekcja 'Zasady i warunki' nie zawiera o tej akcji ani slowa (jest tam wylacznie stala oferta darmowej dostawy), wiec te zastrzezenia zostaja doniesieniem z rada sprawdzenia w koszyku. PRZELACZENIE SEZONU WYKONANE. Na /kalendarz-promocji-lego/ zamkniete wszystkie statusy 'trwa': H2 grudnia i nawigacja na 'zamkniete', trzy akcje (gratis 40778, wyprzedaz 24-31.12, gratis 40776) i podwojne punkty na 'zakonczone'. Wyjatek zrobiony swiadomie: akcja Smyka z poduszka-maskotka dostala status 'nie wiadomo', a nie 'zakonczona', bo Smyk nigdy nie podal daty konca i tego NIE SPRAWDZILISMY - dopisane zdanie wyjasniajace zamiast cichego zamkniecia. Na stronie 2026 nie zostal ani jeden status 'trwa'. Konkurencja na tym samym temacie: fanklockow wydali o 00:15 poradnik 'Kasa biletowa od 1.01.27 (duze zmiany!)', faniklockow dzien wczesniej poradnik na caly styczen - pisany 31 grudnia, wiec z warunkami, ktore nazajutrz okazaly sie inne. To jest dokladnie roznica metody, ktora mamy opisana w obu kalendarzach."
  },
  "publikacje": [
   {
@@ -6653,6 +6653,74 @@
    "ocena": "POMIJAMY",
    "sklepy_linkowane": [],
    "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego. Caly grudzien bez zmiany struktury poza zniknieciem tagu kalendarza adwentowego 25.12."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Poradnik LEGO.pl: Kasa biletowa od 1.01.27 (duze zmiany!)",
+   "url": "https://fanklockow.pl/poradnik-lego-pl-promocje-na-poczatek-2027-roku/",
+   "data_publikacji": "2027-01-01",
+   "data_wykrycia": "2027-01-01",
+   "typ": "promocja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [
+    "LEGO.com (TradeDoubler/linksynergy)"
+   ],
+   "notatki": "Poradnik zakupowy pod nowy gratis, z dopiskiem 'duze zmiany' - bo akcja wyszla inna, niz sami zapowiadali. Sprawdzone u zrodla 1.01 rano i mamy to samo, tylko z polska kwota: 50029 Kasa biletowa NIE jest dodatkiem do zakupu 11391, tylko zwyklym upominkiem progowym od PONAD 835 ZL, w oknie 1-10 stycznia, wyceniony przez LEGO na 104,99 zl. Przed swietami serwisy pisaly, ze bedzie bez progu i wylacznie do Wiezy zegarowej - zmienila sie wiec i zasada, i dlugosc akcji, i sama jej natura. Drugi zapowiadany upominek, 50038 Papuzki, 1 stycznia w ogole nie wszedl do oferty. Nasza strona /kalendarz-promocji-lego-2027/ ma juz potwierdzone warunki; StoneWars dokłada wylaczenia 75467 i 42248 oraz limit jeden na gospodarstwo, ale polska sekcja 'Zasady i warunki' nie zawiera o tej akcji ani slowa, wiec te dwa zastrzezenia zostaja u nas doniesieniem."
+  },
+  {
+   "serwis": "faniklockow.pl",
+   "tytul": "LEGO - styczen 2027: premiery, promocje i gratisy. Poradnik zakupowy",
+   "url": "https://faniklockow.pl/2026/12/31/lego-styczen-2027-premiery-promocje-i-gratisy-poradnik-zakupowy/",
+   "data_publikacji": "2026-12-31",
+   "data_wykrycia": "2027-01-01",
+   "typ": "promocja",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Ten sam temat dzien wczesniej, w formie poradnika na caly styczen. U nas odpowiada mu nowa strona /kalendarz-promocji-lego-2027/, zalozona 31.12 na polecenie Marka. Roznica metody jest widoczna: oni pisali 31 grudnia o warunkach, ktore 1 stycznia okazaly sie inne, my czekalismy z tabela do regulaminu."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Zapowiedzi 2027: Friends, K-pop Demon Hunters, Pokemon (aktualizacje 1.01)",
+   "url": "https://fanklockow.pl/zapowiedzi-lego-2027-pokemon/",
+   "data_publikacji": "2027-01-01",
+   "data_wykrycia": "2027-01-01",
+   "typ": "zapowiedz",
+   "ocena": "NOTUJEMY",
+   "sklepy_linkowane": [],
+   "notatki": "Trzy aktualizacje zapowiedzi w nocy 1 stycznia: rocznicowy zestaw Friends na oficjalnych zdjeciach, wiecej o majowych zestawach K-pop Demon Hunters, pierwsze Pokemony 18+ w lutym. Do sprawdzenia przez Scouta przy okazji kolejnego przegladu przeciekow - dzis nie zglaszam jako osobnej pozycji, bo to zapowiedzi na luty i maj, poza biezacym ruchem zakupowym."
+  },
+  {
+   "serwis": "zklockow.pl",
+   "tytul": "Aktualnosci 31.12: dodany 50029 Kasa biletowa",
+   "url": "https://zklockow.pl/aktualnosci",
+   "data_publikacji": "2026-12-31",
+   "data_wykrycia": "2027-01-01",
+   "typ": "produkt",
+   "ocena": "MAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Pierwszy ruch od 23.12. Numer mamy w sety.json z warunkami z polskiej strony promocji."
+  },
+  {
+   "serwis": "fanklockow.pl",
+   "tytul": "Film: Nasze TOP5 zestawow LEGO roku 2026",
+   "url": "https://fanklockow.pl/top5-zestawow-lego-roku-2026/",
+   "data_publikacji": "2026-12-31",
+   "data_wykrycia": "2027-01-01",
+   "typ": "inne",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Podsumowanie roku w formie wideo - format, ktorego u nas nie ma."
+  },
+  {
+   "serwis": "promoklocki.pl",
+   "tytul": "Kontrola strukturalna 01.01 - bez zmian",
+   "url": "https://promoklocki.pl/",
+   "data_publikacji": "2027-01-01",
+   "data_wykrycia": "2027-01-01",
+   "typ": "produkt",
+   "ocena": "POMIJAMY",
+   "sklepy_linkowane": [],
+   "notatki": "Te same 14 kategorii, nadal zero linkow /tag/, nadal brak /black-friday-lego."
   }
  ],
  "obserwacje_strategiczne": {

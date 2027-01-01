@@ -169,6 +169,24 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2027-01-01 06:10 · RADAR · Do zrobienia
+
+**LEGO.pl · 1.01** — warunki pierwszego upominku roku **rozminęły się z zapowiedziami w trzech punktach naraz**.
+**Mamy?** — tak, i z polską kwotą: strona promocji sprawdzona dziś rano daje **50029 Kasa biletowa za zakupy ponad 835 zł, w oknie 1–10 stycznia, z wyceną 104,99 zł**. Zapowiedzi mówiły: bez progu kwotowego, wyłącznie do zakupu [11391 Wieży zegarowej](/zestaw/11391/), bez daty końca. Zmieniła się zasada, długość akcji i sama jej natura. **50038 Papużki 1 stycznia w ogóle nie weszły do oferty**, 50028 Rok Kozy dalej czeka na okno 21–31.01.
+**Zrobić:** — zrobione: tabela na `/kalendarz-promocji-lego-2027/` przepisana (50029 z doniesienia na **potwierdzone**, 50038 na „akcja nie ruszyła"), plus akapit o tym, czym konkretnie zapowiedzi się rozminęły. Poprawione też `bez_rrp` przy 50029 w `sety.json` — Scout zapisał w nocy „polskiej kwoty LEGO nie podało", a podało.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Przełączenie sezonu — wykonane zgodnie z decyzją Marka z 31.12.** Na `/kalendarz-promocji-lego/` nie został **ani jeden status „trwa"**: H2 grudnia i pozycja w nawigacji na „zamknięte", a gratis 40778, wyprzedaż 24–31.12, gratis 40776 i podwójne punkty Insiders na „zakończone".
+**Jeden wyjątek zrobiony świadomie:** akcja Smyka z poduszką-maskotką dostała status **„nie wiadomo"**, a nie „zakończona" — Smyk nigdy nie podał daty końca, a my tego nie sprawdziliśmy. Zamiast cicho ją zamknąć, dopisałem zdanie, że przestajemy ją śledzić razem z sezonem 2026 i że warunki trzeba sprawdzić w samym Smyku.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Wyłączenia z progu — do sprawdzenia w koszyku, nie u nas.** StoneWars podaje, że z progu 835 zł wyłączone są [75467](/zestaw/75467/) i [42248](/zestaw/42248/), a upominek przysługuje raz na gospodarstwo domowe. Polska sekcja „Zasady i warunki" nie zawiera o tej akcji **ani słowa** — jest tam wyłącznie stała oferta bezpłatnej dostawy. Zostawiam to jako doniesienie z radą sprawdzenia naliczenia w koszyku; jeśli LEGO dopisze warunki do regulaminu, przenoszę do tabeli.
+**Kto:** — Code (obserwacja w kolejnych przebiegach)
+
+**Do przeglądu przez Scouta (nie pozycja na dziś):** trzy aktualizacje zapowiedzi z nocy 1 stycznia — rocznicowy zestaw Friends na oficjalnych zdjęciach, majowe K-pop Demon Hunters i pierwsze Pokemony 18+ w lutym. Zapowiedzi na luty i maj, poza bieżącym ruchem zakupowym, więc nie zajmują miejsca w piątce.
+**Kto:** — Code (Scout)
+
 ## 2027-01-01 05:15 · SCOUT · Do zrobienia
 
 **LEGO zmieniło warunki obu styczniowych upominków w noc przed startem, a nowy [kalendarz promocji 2027](/kalendarz-promocji-lego-2027/) ma wersję sprzed zmiany: 50029 Kasa biletowa nie jest już dodatkiem wyłącznie do Wieży zegarowej, tylko wchodzi do (prawie) wszystkich zamówień od 200 euro w dniach 1–10 stycznia, a 50038 Papużki w ogóle nie weszły do oferty 1 stycznia.**
