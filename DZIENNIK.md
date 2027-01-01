@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2027-01-01 21:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Aktualizacje Piotra pod tymi samymi adresami: 0108 Premiery (ponad 160 nowości w styczniu 2027, przewodnik dla dzieci i rodziców) https://tylkoklocki.pl/artykuly/ponad-160-nowosci-lego-w-styczniu-2027-przewodnik-dla-dzieci/ (uwaga importera: brak artykułu o 60528 — link do huba) i 0109 Premiery (nowości dla fanów filmów i gier) https://tylkoklocki.pl/artykuly/nowosci-lego-w-styczniu-2027-dla-fanow-filmow-i-gier-super-mario/ . Oba pliki miały wcześniej tylko commity skrzynki — bez strat dodatków z sesji. Commit `c8bb1af`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2027-01-01 14:52 · CODE · Skrzynka tekstów Piotra
 
 Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Nowy: 0110 Premiery — Nowości LEGO w styczniu 2027 dla dorosłych (Wieża zegarowa 11391, plakat „Nowej nadziei”, Ferrari F80, Botanicals): https://tylkoklocki.pl/artykuly/nowosci-lego-w-styczniu-2027-dla-doroslych-wieza-zegarowa-na-20-lecie/ (uwaga importera: brak artykułu o 11391 — link do huba zestawu). Aktualizacje Piotra pod tymi samymi adresami: 0104 (50029 Kasa biletowa) https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-50029-kasa-biletowa-ma-byc-upominkiem-do-wiezy/ i 0106 (50038 Papużki) https://tylkoklocki.pl/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/ — oba pliki miały wcześniej tylko commity skrzynki, więc nadpisanie nie skasowało dodatków z sesji. Commit `f11d484`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
