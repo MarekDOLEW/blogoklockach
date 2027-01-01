@@ -170,6 +170,10 @@ Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
 
+## 2027-01-01 09:52 · CODE · Skrzynka tekstów Piotra
+
+Źródło: GitHub (`tylkoklocki-teksty/do-publikacji/`). Opublikowano: 0099 Historyczne — Zestawy LEGO tylko dla Ameryki: Town, Space i Castle, których Europa nie widziała (7 zdjęć w paczce): https://tylkoklocki.pl/artykuly/zestawy-lego-tylko-dla-ameryki-town-space-i-castle-ktorych-europa-nie/ . Uwagi importera (bez blokady): opis 172 znaki (limit 160), tytuł SEO 69 znaków (limit 60). Commit `d4f617f`. Powiadomienie wysłane (same linki). Mail i panel: brak nowych plików.
+
 ## 2027-01-01 06:10 · RADAR · Do zrobienia
 
 **LEGO.pl · 1.01** — warunki pierwszego upominku roku **rozminęły się z zapowiedziami w trzech punktach naraz**.
