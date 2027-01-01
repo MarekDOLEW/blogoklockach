@@ -1,41 +1,40 @@
 ---
 layout: ../../layouts/Artykul.astro
-title: "Nieoficjalnie: LEGO 50038 Papużki na kwitnącej gałązce mają być upominkiem od 1 stycznia 2027 – 409 elementów"
-opis: "Od 1 stycznia LEGO ma dodawać do większych zamówień zestaw 50038 Papużki z 409 elementów. Co wiadomo o warunkach, a czego LEGO.pl jeszcze nie podało?"
-seo_tytul: "Nieoficjalnie: LEGO 50038 Papużki upominkiem od 1 stycznia"
+title: "LEGO 50038 Papużki na kwitnącej gałązce – upominek nie ruszył 1 stycznia na LEGO.pl, nowego terminu brak"
+opis: "Upominek LEGO 50038 Papużki z 409 elementów nie ruszył 1 stycznia na LEGO.pl. Co wiadomo o warunkach i jaki gratis można dostać teraz?"
+seo_tytul: "LEGO 50038 Papużki – upominek nie ruszył 1 stycznia"
 data: "2026-12-28"
+zaktualizowano: "2027-01-01"
 kategoria: "Aktualności"
 okladka: "50038"
 zestawy: ["50038", "50029", "11391"]
 ---
 
-Od 1 stycznia 2027 roku sklep LEGO ma dodawać do większych zamówień zestaw LEGO Creator 50038 Papużki na kwitnącej gałązce. Zestaw ma już zdjęcia i numer, a kilka niezależnych źródeł podaje te same zagraniczne progi zakupów. Polskich warunków jednak nie ma: 28 grudnia regulamin promocji na LEGO.pl nie wymieniał tego upominku, a jego karta w sklepie jeszcze nie działała. Dlatego na razie traktujemy tę akcję jako nieoficjalną.
+Zestaw LEGO Creator 50038 Papużki na kwitnącej gałązce miał być od 1 stycznia 2027 roku dodawany do większych zamówień w sklepie LEGO. Akcja na razie nie wystartowała: 1 stycznia rano regulamin promocji na LEGO.pl nie wymieniał tego upominku, a jego karta w sklepie nie działała. LEGO nie podało nowego terminu ani progu w złotych.
 
 ![LEGO Creator 50038 Papużki na kwitnącej gałązce – cztery kolorowe papużki na gałązkach z różowymi kwiatami](/zdjecia/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/1.webp)
 ## Cztery papużki z 409 elementów
 
 Zestaw liczy 409 elementów i jest przeznaczony dla osób w wieku 8+ – obie informacje widać na zdjęciu pudełka. Model przedstawia cztery papużki w różnych kolorach: niebieską, zieloną, żółtą i różową, siedzące na brązowych gałązkach z różowymi kwiatami. Gałązki można połączyć w jedną kompozycję albo ustawić osobno.
 
-Jak na zestaw dodawany do zamówień to sporo klocków – dla porównania obecny upominek, 40776 Stoisko z gorącą czekoladą, liczy 256 elementów. Nazwa „Papużki na kwitnącej gałązce” to nasze tłumaczenie angielskiej nazwy z pudełka, Parakeets on Floral Branch; oficjalnej polskiej LEGO jeszcze nie podało.
+Jak na zestaw dodawany do zamówień to sporo klocków – dla porównania grudniowy upominek, 40776 Stoisko z gorącą czekoladą, liczył 256 elementów. Nazwa „Papużki na kwitnącej gałązce” to nasze tłumaczenie angielskiej nazwy z pudełka, Parakeets on Floral Branch; oficjalnej polskiej LEGO jeszcze nie podało.
 
 ![LEGO 50038 Papużki na kwitnącej gałązce – gałązki ustawione osobno na stoliku](/zdjecia/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/2.webp)
-## Warunki akcji – na razie bez polskiej kwoty
+## Nieoficjalne warunki akcji
 
-Papużki mają być dodawane do zamówień powyżej określonej wartości, niezależnie od tego, jakie zestawy trafią do koszyka. Próg ma wynosić 145 funtów w Wielkiej Brytanii, 160 dolarów w USA i 160 euro w strefie euro. Kwoty dla Polski nie znamy, a przeliczenie walut jej nie zastąpi – LEGO.pl ustala własne progi, które poznamy dopiero z regulaminu. Akcja ma ruszyć 1 stycznia w sklepie internetowym LEGO i trwać do wyczerpania zapasów, ale daty zakończenia nie podano.
+Według nieoficjalnych informacji Papużki mają być dodawane do zamówień powyżej określonej wartości, niezależnie od tego, jakie zestawy trafią do koszyka. Próg ma wynosić 145 funtów w Wielkiej Brytanii, 160 dolarów w USA i 160 euro w strefie euro. Kwoty dla Polski nie znamy, a przeliczenie walut jej nie zastąpi – LEGO.pl ustala własne progi, które poznamy dopiero z regulaminu. Akcja miała ruszyć 1 stycznia, ale tak się nie stało, więc zapowiadane warunki też mogą się zmienić.
 
 ![LEGO 50038 Papużki na kwitnącej gałązce – papużki i elementy gałązek podczas budowy](/zdjecia/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/3.webp)
-## Dwa styczniowe upominki, dwa różne warunki
+## Co można dostać teraz: Kasa biletowa od 835 zł
 
-Papużki nie są jedynym upominkiem przygotowanym na początek stycznia. Na LEGO.pl pojawiła się już karta zestawu 50029 Kasa biletowa, oznaczonego jako upominek przy zakupie: 237 elementów, wiek 18+, wartość 104,99 zł. LEGO opisuje go jako dodatek do zakupu modularu 11391 Wieża zegarowa, a według nieoficjalnych informacji akcja ma ruszyć 1 stycznia. Więcej piszemy w [artykule o Kasie biletowej 50029](/artykuly/nieoficjalnie-lego-50029-kasa-biletowa-ma-byc-upominkiem-do-wiezy/).
+Na początku stycznia na LEGO.pl działa inny upominek: 50029 Kasa biletowa z 237 elementów, wyceniona na 104,99 zł. Jest dodawana do zakupów za co najmniej 835 zł od 1 do 10 stycznia albo do wyczerpania zapasów. Nie trzeba przy tym kupować Wieży zegarowej 11391, choć wcześniej tak zapowiadano. Regulamin wyłącza dwa zestawy: Ferrari F80 (42248) i plakat „Nowej nadziei” (75467). Pełne warunki opisujemy w [artykule o Kasie biletowej 50029](/artykuly/nieoficjalnie-lego-50029-kasa-biletowa-ma-byc-upominkiem-do-wiezy/).
 
-![LEGO Icons 50029 Kasa biletowa – upominek do Wieży zegarowej 11391](/zdjecia/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/4.webp)
-To dwa osobne mechanizmy: Kasa biletowa zależy od konkretnego zestawu w koszyku, a Papużki – od łącznej wartości zamówienia. Na rynkach zagranicznych kupujący Wieżę zegarową mają dostać oba upominki naraz, bo cena modularu przekracza tamtejszy próg. W Polsce 11391 kosztuje 1119,99 zł; członkowie programu LEGO Insiders mogą go kupić od 1 do 3 stycznia, a pozostali klienci od 4 stycznia [sprawdź aktualne ceny LEGO 11391](/zestaw/11391/). Czy na LEGO.pl zakup samej Wieży także wystarczy na oba upominki, okaże się po publikacji regulaminu.
-
+![LEGO Icons 50029 Kasa biletowa – upominek przy zakupach od 835 zł](/zdjecia/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/4.webp)
 ## Czego jeszcze nie wiemy
 
-Brakuje progu w złotych, daty zakończenia akcji i ewentualnego limitu na jedno gospodarstwo domowe. Nie wiadomo też, czy upominek będzie dostępny w sklepach stacjonarnych LEGO, bo informacje na ten temat są niespójne. Tekst zaktualizujemy, gdy LEGO opublikuje polskie warunki.
-
-Kto planuje zakupy jeszcze w tym roku, może skorzystać z trwającej akcji: do 31 grudnia LEGO.pl dodaje do większych zamówień internetowych [Stoisko z gorącą czekoladą 40776](/artykuly/stoisko-z-goraca-czekolada-40776-gratis-na-lego-pl-i-podwojne-punkty/).
+Nie wiadomo, kiedy i czy Papużki trafią do polskiej oferty, jaki będzie próg w złotych i jak długo potrwa akcja. Jeśli zależy Ci tylko na tym upominku, na razie nie ma powodu spieszyć się z zamówieniem. Tekst zaktualizujemy, gdy LEGO poda polskie warunki.
 
 ![Pudełko zestawu LEGO Creator 50038 Papużki na kwitnącej gałązce](/zdjecia/artykuly/nieoficjalnie-lego-50038-papuzki-na-kwitnacej-galazce-maja-byc/5.webp)
+Aktualizacja (1 stycznia 2027): upominek nie pojawił się w regulaminie LEGO.pl w zapowiadanym terminie – poprawiliśmy tytuł i opis akcji oraz dodaliśmy oficjalne warunki Kasy biletowej 50029.
+
 Zdjęcia: © The LEGO Group.
