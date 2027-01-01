@@ -169,6 +169,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2027-01-01 05:15 · SCOUT · Do zrobienia
+
+**LEGO zmieniło warunki obu styczniowych upominków w noc przed startem, a nowy [kalendarz promocji 2027](/kalendarz-promocji-lego-2027/) ma wersję sprzed zmiany: 50029 Kasa biletowa nie jest już dodatkiem wyłącznie do Wieży zegarowej, tylko wchodzi do (prawie) wszystkich zamówień od 200 euro w dniach 1–10 stycznia, a 50038 Papużki w ogóle nie weszły do oferty 1 stycznia.**
+**Mamy?** — częściowo: dane obu zestawów w `sety.json` są już przepisane na stan po starcie sprzedaży, ale strona kalendarza mówi co innego — wiersz 46 podaje „zakup Wieży zegarowej, bez progu kwotowego", wiersz 47 „próg 160 euro, od 1.01", a kafel w wierszu 27 wymienia trzy upominki jako dostępne od 1 stycznia.
+**Zrobić:** — poprawić w `src/pages/kalendarz-promocji-lego-2027.md` wiersze 27, 46 i 47: 50029 — próg 200 euro, okno 1–10 stycznia (albo do wyczerpania zapasów), wyłączone zestawy 75467 i 42248, limit jeden na gospodarstwo domowe; 50038 — akcja nie ruszyła, termin nieznany.
+**Kto:** — Code (strona)
+
 
 ## 2026-12-31 14:52 · CODE · Skrzynka tekstów Piotra
 
