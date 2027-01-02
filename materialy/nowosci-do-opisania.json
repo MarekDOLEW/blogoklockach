@@ -3,8 +3,8 @@
     "opis": "Zestawy dopisane do sety.json (głównie przez Scouta) z datą dopisania — lista dla Piotra w panelu (zakładka Opisy). Append-only.",
     "zrodlo": "scripts/nowosci-do-panelu.mjs",
     "start": "2026-11-06",
-    "aktualizacja": "2027-01-01",
-    "liczba_pozycji": 269
+    "aktualizacja": "2027-01-02",
+    "liczba_pozycji": 270
   },
   "baza": [
     "10280",
@@ -3182,6 +3182,13 @@
       "seria": "Ekskluzywne i promocyjne",
       "premiera": "2025-10",
       "dodano": "2026-12-29"
+    },
+    {
+      "nr": "42720",
+      "nazwa": "Nowoczesny dom Olivii",
+      "seria": "Friends",
+      "premiera": "2027-02",
+      "dodano": "2027-01-02"
     }
   ]
 }

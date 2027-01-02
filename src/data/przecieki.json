@@ -11,7 +11,7 @@
    "zmieniony": "zestaw wszedł, ale inny numer, cena albo termin",
    "obalony": "zestaw nie wszedł w zapowiadanym oknie ani w kolejnych 3 miesiącach"
   },
-  "zaktualizowano": "2026-12-27",
+  "zaktualizowano": "2027-01-02",
   "pola": {
    "opis": "tekst dla czytelnika, pokazywany na /przecieki/: co wiadomo, na czym opiera się przeciek, czego brakuje – w aktualnym stanie, bez historii zmian i bez języka roboczego (od 11.10.2026)",
    "uwagi": "notatki robocze Scouta (historia podnoszenia pewności, co i kiedy sprawdzono) – NIE są pokazywane na stronie",
@@ -4070,12 +4070,21 @@
      "nazwa": "StoneWars",
      "url": "https://www.stonewars.de/news/lego-friends-neuheiten-januar-2027/",
      "data": "2026-12-06"
+    },
+    {
+     "nazwa": "Brickset",
+     "url": "https://brickset.com/article/137632",
+     "data": "2027-01-01"
     }
    ],
    "dodano": "2026-12-06",
-   "uwagi": "06.12.2026: w tabeli zbiorczej StoneWars o styczniowej fali Friends numer 42720 stoi z liczbą elementów 1122, ale bez ceny i bez miesiąca premiery (serwis wpisał znaki zapytania), a nazwa „Olivia’s Modern House (15th Anniversary)” jest u nich w nawiasie kwadratowym ze znakiem zapytania. Bricksetu dla tego numeru nie ma w liście Friends 2027. Jedno źródło branżowe plus sama liczba elementów, więc pewność niska.",
-   "opis": "Serię Friends czeka w 2027 roku piętnasta rocznica, a w zestawieniu styczniowych nowości pojawił się numer 42720 z 1122 elementami i roboczą nazwą wskazującą na nowoczesny dom Olivii w wersji rocznicowej. Ceny ani miesiąca premiery nie podało żadne źródło, a nazwa jest na razie przypuszczeniem serwisu, nie oficjalną. Przy tej liczbie elementów byłby to największy zestaw Friends od lat – na razie jednak tylko numer w tabeli.",
-   "rozstrzygniecie": null
+   "uwagi": "06.12.2026: w tabeli zbiorczej StoneWars o styczniowej fali Friends numer 42720 stoi z liczbą elementów 1122, ale bez ceny i bez miesiąca premiery (serwis wpisał znaki zapytania), a nazwa „Olivia’s Modern House (15th Anniversary)” jest u nich w nawiasie kwadratowym ze znakiem zapytania. Bricksetu dla tego numeru nie ma w liście Friends 2027. Jedno źródło branżowe plus sama liczba elementów, więc pewność niska. 02.01.2027: rozstrzygnięte jako potwierdzony — Brickset opublikował zapowiedź 1 stycznia o 18:40, a karta katalogowa podaje 1122 elementy, 9+, 89,99 euro, dostępność „Retail\" i premierę 1 lutego 2027. Liczba elementów zgadza się co do sztuki, termin mieści się w podanym przez źródło roczniku 2027, ceny źródło nie podawało. Pewność zostaje „niska\", bo rozstrzygnięcie jej nie zmienia.",
+   "opis": "Friends kończy w 2027 roku piętnaście lat, a zestawem rocznicowym jest piętrowy dom Olivii z 1122 elementów. LEGO potwierdziło go 1 stycznia 2027 roku: numer 42720, wiek 9+, cena 89,99 euro w strefie euro i premiera 1 lutego 2027 roku. Liczba elementów zgadza się z tą, która krążyła w grudniowym zestawieniu nowości, a robocza nazwa okazała się trafna. Polskiej ceny katalogowej producent jeszcze nie podał.",
+   "rozstrzygniecie": {
+    "kiedy": "2027-01-02",
+    "wynik": "potwierdzony",
+    "co_sie_zmienilo": "LEGO ujawniło zestaw 1 stycznia 2027 roku jako 42720 Nowoczesny dom Olivii: 1122 elementy — dokładnie tyle, ile podawało źródło — wiek 9+, cena 89,99 euro w strefie euro i premiera 1 lutego 2027 roku. Robocza nazwa okazała się trafna, a rocznicowy charakter potwierdzony: Friends kończy w 2027 roku piętnaście lat."
+   }
   },
   {
    "id": "gwp-modular-2027",

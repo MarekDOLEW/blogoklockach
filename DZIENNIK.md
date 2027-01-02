@@ -169,6 +169,13 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+## 2027-01-02 05:10 · SCOUT · Do zrobienia
+
+**Friends dostało zestaw na piętnastolecie serii: 42720 Nowoczesny dom Olivii, 1122 elementy, 9+, 89,99 euro, premiera 1 lutego 2027 — największy i najdroższy zestaw tej serii w pierwszej fali roku.**
+**Mamy?** — tak po stronie danych: [42720](/zestaw/42720/) w `sety.json`, a grudniowy przeciek o tym numerze rozstrzygnięty jako potwierdzony (liczba elementów zgodna co do sztuki). Tekstu nie ma, polskiej ceny katalogowej LEGO jeszcze nie podało.
+**Zrobić:** — tekst premierowy o piętnastoleciu Friends z 42720 jako osią: seria wystartowała w 2012 roku, a ten dom jest odpowiednikiem Nowoczesnej rezydencji Andrei 42639 w mniejszej skali. Do publikacji przed 1 lutego, najlepiej gdy pojawi się polska cena.
+**Kto:** — Piotr (tekst)
+
 
 ## 2027-01-01 21:52 · CODE · Skrzynka tekstów Piotra
 
