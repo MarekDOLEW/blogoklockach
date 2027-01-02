@@ -169,6 +169,26 @@ skasowane — jeśli szukasz czegoś starszego, jest tam:
 Archiwizuje `node scripts/archiwum-dziennika.mjs`.
 
 <!-- WPISY PONIŻEJ — wszystko nad tą linią zostaje w dzienniku na zawsze -->
+
+## 2027-01-02 06:20 · RADAR · Do zrobienia
+
+**promoklocki.pl · 2.01** — **pierwsza prawdziwa zmiana struktury od początku monitoringu** (sierpień 2026): menu kategorii zniknęło z HTML strony głównej. Wczoraj 14 linków `/lego-<seria>-c<N>`, dziś zero.
+**Mamy?** — nie dotyczy nas jako treść, ale **psuje naszą metodę**: odcisk, po którym rozpoznawaliśmy zmiany u nich, opierał się właśnie na liczeniu linków kategorii.
+**Zrobić:** — zrobione: nowy odcisk zapisany w `obserwacje_strategiczne` — strona główna oddaje dziś około 59 linków, wyłącznie produktowych i `/offer/`, bez kategorii, tagów i linków zewnętrznych; w markdownie stoją etykiety „Kategoria" i „Sortowanie" bez linków pod nimi. Bez tego każdy kolejny przebieg raportowałby „0 kategorii" jako nową zmianę.
+**Kto:** — Code (dane) — wykonane.
+
+Sprawdzone dwoma niezależnymi odczytami po 59 linków i potwierdzone brakiem ciągów `lego-…-c<N>` w markdownie. Strona oddaje normalną treść (24 KB, karty produktów), więc to nie awaria, tylko nawigacja przeniesiona poza HTML — najpewniej kontrolka JS. Dla nich to utrata linkowania wewnętrznego.
+
+**fanklockow.pl · 1.01** — zestaw rocznicowy Friends „już na LEGO.pl".
+**Mamy?** — mieliśmy błędnie: Scout dopisał dziś rano 42720 z adnotacją „polskiej ceny katalogowej LEGO jeszcze nie podało", a karta istniała już z ceną. Sprawdzone u źródła 02.01: **389,99 zł**, przedsprzedaż z wysyłką od 1 lutego, oficjalna nazwa **„Nowoczesny dom Olivii — 15-lecie"**, etykieta **„Ekskluzywne"** i **ograniczenie trzech sztuk** na kupującego.
+**Zrobić:** — zrobione: poprawione w `sety.json` nazwa, `opis`, `dla_rodzica`, `dla_afol` i flaga `ekskluzyw`. Dla czytelnika najważniejsza jest ekskluzywność: w dystrybucji wyłącznie LEGO nie ma co czekać na rabat sklepu zewnętrznego, więc cena z przedsprzedaży jest prawdopodobnie tą, którą zapłaci.
+**Kto:** — Code (dane, strona) — wykonane.
+
+**Wzorzec do rozważenia przez Scouta — drugi raz po 43036 z 24.12.** Gdy nowość z przecieków trafia do `sety.json` w dniu, w którym LEGO otwiera jej przedsprzedaż, wpis rodzi się nieaktualny: mówi „ceny nie ma", a cena jest na karcie. Sugestia: przy nowościach z premierą w najbliższych tygodniach sprawdzać kartę produktu przed zapisem, a nie tylko źródła przeciekowe.
+**Kto:** — Code (Scout)
+
+**Sprawdzone i bez zmian:** regulamin gratisu 50029 ten sam co wczoraj (ponad 835 zł, koniec 10.01). **Obawa z 30.12 o ceny katalogowe styczniowej fali była nieuzasadniona:** 126 ze 152 styczniowych zestawów jest w rejestrze RRP, a huby czytają z rejestru, gdy `sety.json` nie ma ceny — sprawdzone na 42254, gdzie w danych pusto, a na stronie stoi 429,99 zł.
+
 ## 2027-01-02 05:10 · SCOUT · Do zrobienia
 
 **Friends dostało zestaw na piętnastolecie serii: 42720 Nowoczesny dom Olivii, 1122 elementy, 9+, 89,99 euro, premiera 1 lutego 2027 — największy i najdroższy zestaw tej serii w pierwszej fali roku.**
